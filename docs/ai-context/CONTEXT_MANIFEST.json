@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "discoveryDate": "2026-12-09",
+  "repositories": [
+    {
+      "id": "root",
+      "path": ".",
+      "branch": "main",
+      "baselineCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
+      "lastAnalysisCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
+      "workingTreeSummary": "Modified assessment report; nested repositories tracked independently; existing untracked IDE and Cursor paths."
+    },
+    {
+      "id": "backend",
+      "path": "ClappN",
+      "branch": "aug26-dev-2",
+      "baselineCommit": "263987db973787bae636356828edbd356feed3e2",
+      "lastAnalysisCommit": "263987db973787bae636356828edbd356feed3e2",
+      "workingTreeSummary": "Unstaged feature, migration, test and smoke edits. No staged paths."
+    },
+    {
+      "id": "frontend",
+      "path": "clapp-dashboard",
+      "branch": "2026-08-09-8tt0",
+      "baselineCommit": "8c105f85b2ec8903c2518d3956412c14d2de8787",
+      "lastAnalysisCommit": "8c105f85b2ec8903c2518d3956412c14d2de8787",
+      "workingTreeSummary": "Unstaged and untracked route, feature and tooling changes. No staged paths."
+    }
+  ],
+  "modules": [
+    {
+      "id": "workspace",
+      "repositoryId": "root",
+      "sourcePaths": [
+        "PROJECT_ASSESSMENT_REPORT.md",
+        ".cursor/plans"
+      ],
+      "contextDocuments": [
+        "PROJECT_MAP.md",
+        "PROJECT_STATUS.md"
+      ],
+      "taskIds": [
+        "CTX-001"
+      ],
+      "analysisStatus": "inventory-only",
+      "verificationStatus": "not-run",
+      "freshnessStatus": "behavior-not-assessed"
+    },
+    {
+      "id": "backend-access",
+      "repositoryId": "backend",
+      "sourcePaths": [
+        "src/main/java/biz/craftline/server/config",
+        "src/main/java/biz/craftline/server/feature/usermanagement",
+        "src/main/java/biz/craftline/server/feature/businessstore",
+        "src/test/java/biz/craftline/server/config"
+      ],
+      "contextDocuments": [
+        "PROJECT_MAP.md",
+        "TESTING.md"
+      ],
+      "taskIds": [
+        "ASSESS-401"
+      ],
+      "analysisStatus": "inventory-only",
+      "verificationStatus": "not-run",
+      "freshnessStatus": "behavior-not-assessed"
+    },
+    {
+      "id": "backend-features",
+      "repositoryId": "backend",
+      "sourcePaths": [
+        "src/main/java/biz/craftline/server",
+        "src/main/resources/db/migration",
+        "src/test",
+        "postman",
+        "pom.xml",
+        ".github/workflows",
+        "smoke"
+      ],
+      "contextDocuments": [
+        "PROJECT_MAP.md",
+        "TESTING.md"
+      ],
+      "taskIds": [
+        "ASSESS-402",
+        "ASSESS-601"
+      ],
+      "analysisStatus": "inventory-only",
+      "verificationStatus": "not-run",
+      "freshnessStatus": "behavior-not-assessed"
+    },
+    {
+      "id": "dashboard",
+      "repositoryId": "frontend",
+      "sourcePaths": [
+        "src",
+        "package.json",
+        "package-lock.json",
+        "vite.config.ts",
+        "vitest.config.ts",
+        ".github/workflows"
+      ],
+      "contextDocuments": [
+        "PROJECT_MAP.md",
+        "TESTING.md"
+      ],
+      "taskIds": [
+        "ASSESS-501",
+        "ASSESS-601"
+      ],
+      "analysisStatus": "inventory-only",
+      "verificationStatus": "not-run",
+      "freshnessStatus": "behavior-not-assessed"
+    }
+  ]
+}

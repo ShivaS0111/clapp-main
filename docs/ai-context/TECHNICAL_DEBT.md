@@ -1,0 +1,28 @@
+# Technical debt
+
+## Scoped POS order
+
+- **DEBT-601-01 · Contract drift.** Order detail has an unmatched payment lookup and a legacy invoice view shape. Align client models with the active contracts when the relevant workflow changes are approved. [API to UI mapping](API_UI_MAPPING.md)
+- **DEBT-601-02 · Duplicate checkout abstractions.** The active POS page, its modal, the POS client, and standalone order, payment and invoice clients use parallel representations. Capture the active DTO boundaries and constrain future changes to the active path. [Frontend assessment](FRONTEND_ASSESSMENT.md)
+- **DEBT-601-03 · Missing workflow verification.** Existing unit tests cover discount parsing, service logic and selected permission checks. Add database and browser acceptance evidence when runtime scope and test isolation are agreed. Cover rollback, settlement, lifecycle accounting and duplicate submissions. [Testing](TESTING.md)
+- **DEBT-601-04 · Narrow test baseline.** Legacy JSX syntax blocks project-wide frontend type checking, and earlier backend targeted suites found fixture mismatches. Keep those failures visible when comparing future results. [Testing](TESTING.md)
+
+## Role-scoped onboarding
+
+- **DEBT-601-05 · Inconsistent action authorization.** Business, store and employee pages mix read guards with separate backend write permissions. Map each visible action to its specific permission and scoped resource. [Onboarding mapping](API_UI_MAPPING.md#onb-001--create-a-business-and-provision-its-owner)
+- **DEBT-601-06 · Disconnected provisioning and browser state.** Owner and employee provisioning use different entry points. Employee account creation precedes the assignment transaction, and browser workspace/cache state follows separate update paths. Verify retry, rollback and session isolation under the approved workflow. [Employee mapping](API_UI_MAPPING.md#onb-003--assign-an-employee-and-record-lifecycle) · [Workspace mapping](API_UI_MAPPING.md#onb-004--enter-the-assigned-workspace)
+
+## Catalog-to-stock and promotions
+
+- **DEBT-601-07 · Overlapping inventory mutation paths.** Lot create, lot replacement/deletion, manual transactions and aggregate-only stock adjustments have different persistence behavior. Maintain an explicit reconciliation model and add end-to-end integrity evidence when verification is approved. [Stock trace](API_UI_MAPPING.md#cat-003--price-and-stock-a-store-offering)
+- **DEBT-601-08 · Live and mock promotion surfaces.** The active management page and mock store tab can communicate different state. Record the intended authoritative surface and avoid presenting mock status as live data. [Promotion trace](API_UI_MAPPING.md#cat-004--create-and-activate-a-promotion)
+
+## Customer registration and bookings
+
+- **DEBT-601-09 · Parallel address representations.** Inline address text and linked address records have separate persistence and scope checks. Record the authoritative representation per workflow and verify consistency where both are used. [Address trace](API_UI_MAPPING.md#cus-002--maintain-a-linked-address)
+- **DEBT-601-10 · Divergent booking creation paths.** Standalone DTO and order-item nesting carry different linkage fields. Keep a single source of booking ownership and add contract evidence before changing either entry point. [Booking-to-order trace](API_UI_MAPPING.md#bkg-002--associate-a-booking-with-an-order)
+
+## Account and permission administration
+
+- **DEBT-601-11 · User model drift.** The dashboard uses string status, role and permission fields in a general mutation whose backend request represents enabled state and profile fields. Define distinct typed account-state, role assignment and permission contracts with observable outcomes. [User role trace](API_UI_MAPPING.md#iam-003--assign-user-roles-and-individual-permissions)
+- **DEBT-601-12 · Inconsistent access refresh after privilege changes.** Shared role edits and individual save attempts can update local state before the server-resolved context reflects effective permissions. Verify refresh timing, invalidation and denied states across sessions. [Shared privileges trace](API_UI_MAPPING.md#iam-002--edit-shared-role-permissions)

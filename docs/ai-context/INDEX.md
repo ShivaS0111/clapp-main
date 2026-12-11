@@ -3,7 +3,12 @@
 Start with [context policy](CONTEXT_POLICY.md), [handover](HANDOVER.md), and the active task in the [analysis plan](ANALYSIS_PLAN.md). Use [analysis progress](ANALYSIS_PROGRESS.md) to find completed work.
 
 - [Project status](PROJECT_STATUS.md) summarizes the evidence and open questions.
+- [Development roadmap](DEVELOPMENT_ROADMAP.md) lists prioritized work and release acceptance criteria.
+- [Cash-first MVP scope](MVP_SCOPE.md) records the approved launch boundaries and open environment checks.
 - [Project map](PROJECT_MAP.md) covers architecture, repository boundaries, backend, frontend and existing references.
+- [Backend assessment](BACKEND_ASSESSMENT.md) records the authorization and tenant scope trace.
+- [Frontend assessment](FRONTEND_ASSESSMENT.md) records active dashboard routes, session handling and API client findings.
+- [Feature coverage](FEATURE_COVERAGE.md) and [API to UI mapping](API_UI_MAPPING.md) track workflow evidence. [Gap analysis](GAP_ANALYSIS.md) and [technical debt](TECHNICAL_DEBT.md) record follow-up work.
 - [Domain and decisions](DOMAIN_AND_DECISIONS.md) tracks business rules and architectural decision evidence.
 - [Testing](TESTING.md) lists available checks and how to record verification.
 - [Context manifest](CONTEXT_MANIFEST.json) maps repository-relative source paths to documentation and tasks.

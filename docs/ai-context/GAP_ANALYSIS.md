@@ -1,0 +1,38 @@
+# Gap analysis
+
+## Scoped POS order
+
+Priority is provisional and reflects payment integrity and cashier workflow. The linked trace records source and verification boundaries.
+
+- **GAP-601-01 · P0 · Tender state and provider evidence.** POS-003 can display paid from a client-submitted order snapshot. Confirm approved cash and gateway state rules and require provider evidence for gateway settlement. Depends on tender policy and a safe provider environment. [Payment trace](API_UI_MAPPING.md#pos-003--settle-tender-and-show-payment-status)
+- **GAP-601-02 · P1 · Payment lookup and refund feedback.** POS-003/004 need the scoped backend transaction list contract, a transaction selection rule and accurate cancellation messaging. Depends on refund policy and transaction state. [Lifecycle trace](API_UI_MAPPING.md#pos-004--complete-cancel-or-refund)
+- **GAP-601-03 · P1 · Invoice refresh and response fields.** POS-005 needs consistent invoice data after generation and a valid view model. Confirm invoice timing and the handling of discounted lines. [Invoice trace](API_UI_MAPPING.md#pos-005--generate-and-view-an-invoice)
+- **GAP-601-04 · P1 · Cashier permission and status journey.** `/pos` requires `order.create`, while discount preview, order views, completion, refunds and invoicing require additional permissions. Confirm the intended operator roles and verify both authorized and denied paths. Cashier and finance responsibilities are pending approval. [Feature coverage](FEATURE_COVERAGE.md)
+
+## Role-scoped onboarding
+
+DEV-002 removed credential logs, added a platform-admin creation gate, aligned the dashboard create actions, and scoped newly provisioned owner roles to the business membership. Existing global grants need a separate owner decision. Database-backed onboarding verification remains open.
+
+DEV-002 also added store-to-business validation and role delegation checks on assignment writes, authorization before employee provisioning, and in-memory employee workspace isolation. Existing grants, database-backed rollback and authenticated workspace verification remain open.
+
+- **GAP-601-05 · P0 · Business provisioning authorization and credentials.** Confirm which accounts may create a business and whether the global owner role is required. Remove owner password data from the business client's console logging. [Business provisioning trace](API_UI_MAPPING.md#onb-001--create-a-business-and-provision-its-owner)
+- **GAP-601-06 · P1 · Store and employee assignment ownership.** DEV-002 added store ownership and role delegation checks, authorization before account provisioning, and invitation after commit. The onboarding role selector contract and database and HTTP verification remain open. [Store trace](API_UI_MAPPING.md#onb-002--create-a-store-under-the-business) · [Employee trace](API_UI_MAPPING.md#onb-003--assign-an-employee-and-record-lifecycle)
+- **GAP-601-07 · P1 · Workspace and employee data isolation.** Refresh effective permissions on valid workspace switches and isolate browser employee data by account and scope. Verify denial and failure states with two tenants. [Workspace trace](API_UI_MAPPING.md#onb-004--enter-the-assigned-workspace)
+
+Business, store, employee and membership writes bind action permissions to the relevant business, including both businesses before employee transfers. Ordinary store edits preserve the existing owner. Authenticated verification remains open. [Backend assessment](BACKEND_ASSESSMENT.md#dev-002--business-and-store-write-permissions)
+
+## Catalog-to-stock and promotions
+
+- **GAP-601-08 · P1 · Catalog route parity.** Confirm which service and brand helpers are called by active actions, then align those contracts. Catalog edits need clear failure feedback and a verified ownership model. [Catalog trace](API_UI_MAPPING.md#cat-001--maintain-the-business-catalog)
+- **GAP-601-09 · P1 · Stock and pricing consistency.** Confirm canonical master and offering IDs across stock receipt, active prices and reservation. Verify quantity reconciliation for direct adjustments and authoritative checkout pricing before treating the workflow as complete. [Stock trace](API_UI_MAPPING.md#cat-003--price-and-stock-a-store-offering)
+- **GAP-601-10 · P1 · Promotion workspace and UI coverage.** Align list gating with `coupon.read`, derive or require a valid business for store-scoped create, and establish which screen owns active promotion management. Define required usage/update flows and verify preview versus saved order totals. [Promotion trace](API_UI_MAPPING.md#cat-004--create-and-activate-a-promotion)
+
+## Customer registration and bookings
+
+- **GAP-601-11 · P1 · Customer scoping and address ownership.** Align create scope with workspace selection, expose mutation failures, and establish whether linked addresses are required. Verify customer and address authorization consistently across detail and write paths, including loyalty adjustment. [Customer trace](API_UI_MAPPING.md#cus-001--register-and-maintain-a-scoped-customer) · [Address trace](API_UI_MAPPING.md#cus-002--maintain-a-linked-address)
+- **GAP-601-12 · P1 · Booking scheduling and linkage.** Define appointment validation, related-record scope, conflict handling and lifecycle rules. Reconcile standalone and nested booking storage and verify an approved linking flow in the dashboard. [Booking trace](API_UI_MAPPING.md#bkg-001--create-and-manage-a-service-appointment) · [Order linkage trace](API_UI_MAPPING.md#bkg-002--associate-a-booking-with-an-order)
+
+## Account and permission administration
+
+- **GAP-601-13 · P1 · Account and role mutation contracts.** Replace the UI's status and role/permissions assumptions with the approved backend actions and request fields. Verify each mutation by reloading server state and checking resulting access. Decide whether individual override writes belong in MVP. [User administration trace](API_UI_MAPPING.md#iam-001--maintain-scoped-user-accounts) · [User role trace](API_UI_MAPPING.md#iam-003--assign-user-roles-and-individual-permissions)
+- **GAP-601-14 · P1 · Recovery completion and revocation.** Confirm whether the dashboard must own the reset-completion screen, and verify the full recovery and session invalidation lifecycle in an authorized test environment. [Account lifecycle trace](API_UI_MAPPING.md#iam-004--change-or-recover-credentials-and-end-sessions)

@@ -1,12 +1,26 @@
 # Project status
 
-2026-12-09 baseline. [Project map](PROJECT_MAP.md) records the checked-out revisions and working-tree evidence.
+## ASSESS-701 · Readiness assessment · 2026-12-09
 
-- **Backend:** Java service entry point, feature packages, migrations, CI definitions and test sources were observed. Module behavior, transaction paths, tenant isolation and contract accuracy are unknown at discovery depth.
-- **Frontend:** React bootstrapping, feature directories and route declarations for business/store, orders, POS, bookings, promotions and invoices were observed. Route behavior, role coverage, user experience, API wiring and workflow completion remain unverified.
-- **Integration and workflow readiness:** Unknown. The observed source paths give candidates for later tracing from user action to persistence and result.
-- **Security, deployment and production readiness:** Unknown. Security dependencies, configuration and pipeline names show areas to inspect. Runtime configuration, pipeline results and deployment evidence are pending.
-- **Test verification:** No application build, test, smoke run or deployment was executed for initialization.
-- **Owner assessment:** The estimate of roughly 90% backend completion and a frontend lag is an unverified hypothesis. Approved MVP workflows, acceptance criteria and a denominator are needed for percentages. Record source evidence and runtime verification independently.
+Assessed clean application revisions: ClappN `b4346af5353ba11d07e3b4df60d34fdaec30f5cd` and dashboard `906ccf724de91f6e762a773d05e9683f55ea70ea`. The 21 catalogued capabilities are the audited inventory. The owner subsequently approved a cash-first MVP covering 13 capability IDs with defined sub-scopes. No percentage was assigned. [Feature coverage](FEATURE_COVERAGE.md) · [Approved MVP scope](MVP_SCOPE.md)
 
-Resolve these inputs during the approved next phase: authoritative requirements, target roles and tenant boundaries, expected MVP workflows, intended paired backend/frontend revisions, and a safe environment for execution checks. The root assessment report and Cursor plan provide leads whose claims require verification.
+### Assessment criteria
+
+- Functional implementation requires an active entry point and the relevant service, contract, persistence and lifecycle behavior.
+- Integration requires matching frontend/backend contracts, permission and scope behavior, and accurate user-visible results.
+- Runtime verification requires recorded checks at the paired revisions, against the approved role and data conditions. Partial unit evidence is recorded independently.
+- Release readiness requires the approved workflow checks, tenant isolation and payment integrity, reproducible test and build evidence, and a verified staging deployment with schema and rollback evidence.
+
+### Evidence and release disposition
+
+- **Backend functional coverage:** The main business, store, employee, catalog, inventory, order, payment and invoice components exist. The source review identified gaps in creation authorization, tenant attribution, manual inventory reconciliation, settlement confirmation, and booking lifecycle enforcement. Targeted checks passed in multiple slices. Several existing test fixtures failed or errored. [Backend assessment](BACKEND_ASSESSMENT.md) · [Testing](TESTING.md)
+- **Frontend functional coverage:** Active routes cover the main operational areas. The root dashboard type-check, all 39 configured Vitest tests, and the production build passed locally on the reviewed checkout with pending edits. Browser behavior and accessibility remain unverified. [Frontend assessment](FRONTEND_ASSESSMENT.md) · [Testing](TESTING.md)
+- **Integration and workflow readiness:** Twenty-one capabilities were mapped at source depth, and none was verified end to end. Checkout places orders and handles discount mismatch, but settlement, payment lookup, refund feedback and invoice display have gaps. Onboarding, catalog, stock, customer, booking and account flows also have scoped contract or policy gaps. [API/UI mapping](API_UI_MAPPING.md) · [Gap analysis](GAP_ANALYSIS.md)
+- **Security readiness:** DEV-002 removed credential logs and added onboarding authorization, store ownership checks, scoped delegation, employee cache isolation and workspace header pairing. Business, store, employee and membership writes check action permissions in the relevant business. Authenticated tenant verification and existing grant policy remain open. [Backend assessment](BACKEND_ASSESSMENT.md) · [Frontend assessment](FRONTEND_ASSESSMENT.md)
+- **Deployment readiness:** Backend CI declares compile, unit and MySQL thorough checks, with a separate manually triggered staging smoke workflow. Frontend CI declares install, lint, test and build. This review verified the definitions and local results only. Paired CI outcomes, fresh and upgrade migrations, staging smoke and rollback remain open. [Backend CI](../../ClappN/.github/workflows/ci.yml) · [Staging smoke](../../ClappN/.github/workflows/staging-smoke.yml) · [Dashboard CI](../../clapp-dashboard/.github/workflows/ci.yml)
+- **Production disposition:** Release approval is pending. The cash-first P0 work covers tenant boundaries and onboarding credentials, explicit cash handling, and a verified paired deployment. Gateway settlement and provider refunds are deferred. [Development roadmap](DEVELOPMENT_ROADMAP.md)
+- **Cash-first checkout:** DEV-003 wired pending placement, explicit cash receipt and separate paid completion into POS. DEV-005 added cancellation messaging, restricted invoice issuance to paid, completed orders and moved PDF downloads onto the shared authenticated client. Live paired verification remains pending. [Frontend assessment](FRONTEND_ASSESSMENT.md#dev-005--invoice-pdf-transport)
+
+### Comparison with the owner's estimate
+
+The source evidence supports that the backend has substantial workflow implementation and that the dashboard has gaps in active integration. The frontend also has a working production bundle and source-level wiring across the core routes. The available evidence cannot validate the estimate of roughly 90% backend completion or quantify the difference between the two applications. Both need approved acceptance criteria and runtime evidence before a numeric readiness claim.

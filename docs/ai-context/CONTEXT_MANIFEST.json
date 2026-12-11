@@ -15,16 +15,16 @@
       "path": "ClappN",
       "branch": "aug26-dev-2",
       "baselineCommit": "263987db973787bae636356828edbd356feed3e2",
-      "lastAnalysisCommit": "263987db973787bae636356828edbd356feed3e2",
-      "workingTreeSummary": "Unstaged feature, migration, test and smoke edits. No staged paths."
+      "lastAnalysisCommit": "b4346af5353ba11d07e3b4df60d34fdaec30f5cd",
+      "workingTreeSummary": "DEV-002 assessed pending onboarding and target-business authorization. DEV-003 added pending tender, explicit receipt and paid cash completion. DEV-005 added store-scoped invoice timing and reuse of active invoices. DEV-004 aligned the business-type permission catalog and four backend test fixtures, and restored the store offered service price response."
     },
     {
       "id": "frontend",
       "path": "clapp-dashboard",
       "branch": "2026-08-09-8tt0",
       "baselineCommit": "8c105f85b2ec8903c2518d3956412c14d2de8787",
-      "lastAnalysisCommit": "8c105f85b2ec8903c2518d3956412c14d2de8787",
-      "workingTreeSummary": "Unstaged and untracked route, feature and tooling changes. No staged paths."
+      "lastAnalysisCommit": "906ccf724de91f6e762a773d05e9683f55ea70ea",
+      "workingTreeSummary": "DEV-002 assessed pending business visibility, credential fixes, workspace isolation and store edits. DEV-003 wired pending cash, receipt and completion. DEV-005 aligned cancellation, invoice display and authenticated PDF downloads. DEV-004 repaired inactive offers JSX, store offered product types, POS feature types, and privileges page types. Both dashboard TypeScript configurations exclude the unused deprecated routers and their legacy business pages. Report, business directory, Card, and Modal tests now run in Vitest with jsdom. Store offered service types now follow the read and write contracts. Category responses and admin dashboard consumers use the shared API envelope. Coupon, offer, and package rows use supported gated button props. Feature and shared index exports resolve to existing modules. Access-control views use current auth fields and route guards use the shared role type. User and employee management actions and context exports type-check. Product and service catalog write payloads are aligned with the request models. Store forms, filters, and order display use the current data contracts. The root dashboard type-check passes after the final package, lot, business, select, and React declaration repairs. DEV-004 cleared 8 unused bindings from user and employee management, approvals, and customers. DEV-004 also cleared 23 unused-variable findings in coupons, offers, packages, lots, and brands. DEV-004 also cleared unused-variable findings in the showcase, dashboard, and shared components. No unused-variable findings remain in dashboard source. Dashboard lint now passes with zero errors and zero warnings after hook dependency and Fast Refresh fixes. Lint evidence is recorded in TESTING.md."
     }
   ],
   "modules": [
@@ -37,10 +37,14 @@
       ],
       "contextDocuments": [
         "PROJECT_MAP.md",
-        "PROJECT_STATUS.md"
+        "PROJECT_STATUS.md",
+        "DEVELOPMENT_ROADMAP.md",
+        "MVP_SCOPE.md"
       ],
       "taskIds": [
-        "CTX-001"
+        "CTX-001",
+        "ASSESS-701",
+        "DEV-001"
       ],
       "analysisStatus": "inventory-only",
       "verificationStatus": "not-run",
@@ -49,26 +53,33 @@
     {
       "id": "backend-access",
       "repositoryId": "backend",
+      "lastAnalysisCommit": "b4346af5353ba11d07e3b4df60d34fdaec30f5cd",
       "sourcePaths": [
         "src/main/java/biz/craftline/server/config",
         "src/main/java/biz/craftline/server/feature/usermanagement",
         "src/main/java/biz/craftline/server/feature/businessstore",
-        "src/test/java/biz/craftline/server/config"
+        "src/main/java/biz/craftline/server/feature/membership",
+        "src/test/java/biz/craftline/server/config",
+        "src/test/java/biz/craftline/server/feature/businessstore",
+        "pom.xml"
       ],
       "contextDocuments": [
+        "BACKEND_ASSESSMENT.md",
         "PROJECT_MAP.md",
         "TESTING.md"
       ],
       "taskIds": [
-        "ASSESS-401"
+        "ASSESS-401",
+        "DEV-002"
       ],
-      "analysisStatus": "inventory-only",
-      "verificationStatus": "not-run",
-      "freshnessStatus": "behavior-not-assessed"
+      "analysisStatus": "shared-authorization-and-representative-reads-reviewed",
+      "verificationStatus": "38-targeted-unit-tests-passed-end-to-end-pending",
+      "freshnessStatus": "fresh-for-reviewed-slice"
     },
     {
       "id": "backend-features",
       "repositoryId": "backend",
+      "lastAnalysisCommit": "b4346af5353ba11d07e3b4df60d34fdaec30f5cd",
       "sourcePaths": [
         "src/main/java/biz/craftline/server",
         "src/main/resources/db/migration",
@@ -80,19 +91,24 @@
       ],
       "contextDocuments": [
         "PROJECT_MAP.md",
-        "TESTING.md"
+        "TESTING.md",
+        "FEATURE_COVERAGE.md",
+        "API_UI_MAPPING.md",
+        "GAP_ANALYSIS.md",
+        "TECHNICAL_DEBT.md"
       ],
       "taskIds": [
         "ASSESS-402",
         "ASSESS-601"
       ],
-      "analysisStatus": "inventory-only",
-      "verificationStatus": "not-run",
-      "freshnessStatus": "behavior-not-assessed"
+      "analysisStatus": "workflow-and-standalone-contract-source-assessment-complete",
+      "verificationStatus": "standalone-contracts-37-passed-1-error-prior-results-in-TESTING.md-end-to-end-pending",
+      "freshnessStatus": "fresh-for-reviewed-slice"
     },
     {
       "id": "dashboard",
       "repositoryId": "frontend",
+      "lastAnalysisCommit": "906ccf724de91f6e762a773d05e9683f55ea70ea",
       "sourcePaths": [
         "src",
         "package.json",
@@ -102,16 +118,22 @@
         ".github/workflows"
       ],
       "contextDocuments": [
+        "FRONTEND_ASSESSMENT.md",
         "PROJECT_MAP.md",
-        "TESTING.md"
+        "TESTING.md",
+        "FEATURE_COVERAGE.md",
+        "API_UI_MAPPING.md",
+        "GAP_ANALYSIS.md",
+        "TECHNICAL_DEBT.md"
       ],
       "taskIds": [
         "ASSESS-501",
-        "ASSESS-601"
+        "ASSESS-601",
+        "DEV-002"
       ],
-      "analysisStatus": "inventory-only",
-      "verificationStatus": "not-run",
-      "freshnessStatus": "behavior-not-assessed"
+      "analysisStatus": "active-dashboard-route-and-workflow-source-assessment-complete",
+      "verificationStatus": "build-and-2-configured-tests-passed-typecheck-failed-browser-and-live-api-pending",
+      "freshnessStatus": "fresh-for-reviewed-slice"
     }
   ]
 }

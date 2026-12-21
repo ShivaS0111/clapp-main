@@ -1,5 +1,32 @@
 # Feature coverage
 
+- POS Proceed to Payment automatically displays the server GST and payable breakdown before cash order placement. [Testing](TESTING.md#pos-payment-preview-breakdown)
+
+- Immediate account and session revocation verified across account disabling, administrator revocation, logout and password change. The open dashboard signs out and old tokens cannot regain access after re-enabling the account. [Testing](TESTING.md#immediate-account-and-session-revocation)
+
+- Employees with no active business memberships have a dedicated dashboard with personal Profile and access refresh. No unauthorized overview or workspace data requests were observed in the live lifecycle and reload checks. [Testing](TESTING.md#no-active-business-dashboard)
+
+- Active-session membership suspension, deactivation, removal and reactivation verified with two businesses. Tenant access was removed immediately on the backend and the dashboard updated automatically; the enabled personal account remained available. [Testing](TESTING.md#active-session-employee-lifecycle-verification)
+
+- Active-session permissions and store assignment changes automatically synchronize in the dashboard, including recovery when an active store is revoked. Chrome verified the role downgrade, POS workspace reload and role restoration using the same session. [Testing](TESTING.md#active-session-permission-and-workspace-synchronization)
+
+- Business-level and store-level role changes were verified on the same employee across Business Admin, Store Manager, Business Manager and Cashier, including the return to the original assignment and permissions. [Testing](TESTING.md#employee-role-transitions-and-access)
+
+- Store Manager and Cashier store assignments require at least one store. Form validation, API enforcement, successful assignment and list filters were verified locally. [Testing](TESTING.md#required-stores-for-store-managers-and-cashiers)
+
+- Employees edit supports assigning multiple stores and restoring business-wide scope within the employee's business. Both transitions were verified through the form, list and filters against the local backend. [Testing](TESTING.md#employees-multi-store-edit-form)
+
+- Employee role and store changes verified for business-wide and multi-store memberships. The list displays updated assignments, and its filters respect assigned roles, stores and business scope after edits and reloads. [Testing](TESTING.md#employees-role-and-store-assignment-changes)
+
+- Manual discount authorization, fixed and percentage line/bill discounts applied after eligible promotions, mixed GST rounding, cash, inventory and invoices verified locally with and without promotions. [Testing](TESTING.md)
+
+
+- Mixed-order GST (product extra/service included and product included/service extra) verified in local POS preview, payment, stock, invoice API, invoice tab and PDFs with a product-only coupon and bill promotion. [Testing](TESTING.md)
+
+
+- Catalog GST defaults and POS prefill are implemented and verified with isolated MySQL V27 and Chrome, including product extra GST, service included GST, editable rates, discounts, cash and matching invoice PDFs. See [Testing](TESTING.md).
+
+
 ## ASSESS-601 · Scoped POS checkout
 
 Baseline: clean dashboard `906ccf724de91f6e762a773d05e9683f55ea70ea` and ClappN `b4346af5353ba11d07e3b4df60d34fdaec30f5cd`. This checkpoint maps one cashier workflow. The acceptance checks are proposed pending confirmation of tender, fulfillment and invoicing policies. No completion percentage is calculated.

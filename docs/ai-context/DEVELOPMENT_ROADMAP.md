@@ -55,7 +55,7 @@ Proposed sequence from ASSESS-701. Tasks without an explicit status are unassign
 - Scope and objective: fix active URL mismatches, align master/offer/lot identifiers and price precedence, verify stock adjustments, and connect approved promotion management actions to their APIs.
 - Dependencies and blockers: DEV-001 catalog and stock policies, DEV-002 scope policy, and a clean test schema for database coverage.
 - Acceptance: a store offering can be stocked and priced, displays the same stock and price used by checkout, and a scoped promotion produces reconciled preview and saved totals.
-- Next action: trace one offering ID through lot receipt, price history and order allocation. [Catalog capability map](FEATURE_COVERAGE.md) · [Gaps](GAP_ANALYSIS.md)
+- Manual lot updates and deletion reconcile aggregate inventory and record signed adjustments in the same transaction. Product Details lot selling-price creation and versioned updates passed isolated MySQL custom-permission checks. The owner-approved FEFO selling-price rule resolves catalog, promotion preview and checkout consistently across distinct offering, lot and master IDs. Coupon and automatic promotion calculations, stale price confirmation and saved checkout totals passed. V24 corrects cancellation usage from the ledger, and new orders record accurate promotion-specific redemption amounts and reverse cancelled redemptions. Next action: verify coupon administration writes with custom permissions. Historical stock corrections, historical completed-order attribution and aggregate-only entry paths require separate reconciliation evidence. [Testing](TESTING.md) · [Catalog capability map](FEATURE_COVERAGE.md) · [Gaps](GAP_ANALYSIS.md)
 
 ## DEV-007 · P1 · Align account and customer administration
 
@@ -69,4 +69,4 @@ Proposed sequence from ASSESS-701. Tasks without an explicit status are unassign
 - Scope and objective: exercise the approved cash-first workflows on paired builds with isolated tenant data. Verify fresh and upgrade schema behavior, CI outcomes, staging smoke, cash lifecycle and operational rollback.
 - Dependencies and blockers: DEV-001 environment and approved workflows, DEV-004 repeatable checks, and resolution or explicit disposition of P0 and MVP defects above.
 - Acceptance: record paired CI and staging evidence, migration readiness, authorized and denied tenant checks, cash and inventory reconciliation, and browser results against agreed criteria. Identify evidence still missing before release approval.
-- Next action: confirm the staging and database bootstrap inputs with the owner. [Readiness criteria](PROJECT_STATUS.md) · [Testing](TESTING.md)
+- Next action: verify the updated backend job and dashboard on paired hosted CI runs. Confirm the staging deployment, tenant fixture, and rollback inputs with the owner. [Readiness criteria](PROJECT_STATUS.md) · [Testing](TESTING.md)

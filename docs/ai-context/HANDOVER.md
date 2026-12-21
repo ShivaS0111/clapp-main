@@ -1,5 +1,386 @@
 # Handover
 
+Codex in progress on enforcing selected business scope, membership overrides and isolated regression.
+
+## Dual membership verification
+
+Codex confirmed a cross-business authorization failure in the isolated backend. See TESTING.md. Prioritize enforcing target business ownership, avoiding combined permissions when no workspace is selected, and deciding how existing account-wide overrides should migrate. No runtime changes in this verification.
+
+## Workspace isolation
+
+Completed single-membership verification. See TESTING.md for role coverage, direct links and live cashier reassignment. No application changes.
+
+## Status and permission regression
+
+Completed by Codex. Corrected Orders completion, package status toggle and Store Details permission checks. The expanded order rerun resolved three initial test misses. [Three-role results](TESTING.md#three-role-operational-restrictions) include 351 blocked API attempts and 753 browser results after combining reruns. Local CSV evidence is in ClappN/target.
+
+## Dashboard status controls
+
+Completed by Codex. Shared dashboard controls in `src/common/useWriteAccess.ts` and `src/components/shell/WorkspaceNotice.tsx` use inactive IDs and employee status from the backend me context. Booking staff checks use scoped availability endpoints. Deploy the backend with the dashboard. [Verification](TESTING.md#dashboard-status-controls)
+
+## Operational status checks
+
+Completed by Codex. Server write checks cover the selected workspace and target business or store. Booking staff use employee membership IDs. Active, suspended, inactive and restored access were exercised on local Java and isolated MySQL. No dashboard or schema changes. [Verification and exceptions](TESTING.md#operational-status-checks)
+
+## Inactive store sales
+
+POS checks scoped store availability on entry, focus and every ten seconds while visible. Store sales require status 1. Order writes check the store under a shared database lock. Gateway initiation checks before starting a payment. Historical reads, cancellation and settlement callbacks remain available. [Verification](TESTING.md#inactive-store-sales)
+
+## Thermal receipt allocation
+
+V35 records the bill discount share on order and invoice items. Both thermal widths use checkout's line calculation for the combined discount, included bill share, GST and payable. Older rows use proportional allocation and cannot recover every historical combination of stacked discounts. [Verification](TESTING.md#thermal-receipt-allocation)
+
+## Checkout cart items
+
+CheckoutItems lists quantity, unit price, allocated discount, GST and payable under Customer details. Cash checkout remains on the right. Back to cart edits items. [Verification](TESTING.md#checkout-cart-items)
+
+## Cart panel checkout and Orders
+
+On Proceed to Payment, POSPage_refactored hides the catalog and replaces it with Customer details on the left. Cash checkout replaces the cart on the right. The tabs stay visible. Mobile stacks customer details above payment. Back to cart restores the catalog and in-progress cart. Done returns a fresh sale to an empty cart. The Orders page uses compact rows and status filters. Expand a paid, completed order to print its PDF. A missing invoice requires an explicit Generate & print action and invoice.create. [Verification](TESTING.md#orders-and-cart-panel)
+
+## Direct cash receipt printing
+
+After Record cash, PaidOrderReceipt reads the paid order for 58 mm or 80 mm printing without completing the order or creating an invoice. Requires order.read, payment.read and invoice.read. V34 stores the original tender in payment_info.cash_received_minor. Cash change uses the saved tender minus the recorded payment. Older payments with no tender omit these fields. [Verification](TESTING.md#direct-cash-receipts)
+
+## Thermal receipts
+
+Order Details → Invoice → Paper supports 58 mm and 80 mm, defaulting to 80 mm and remembering the choice locally. ThermalReceipt uses the current order store name, authorized store contacts, saved invoice billing and GST, and recorded payment. The standard invoice download is unchanged. [Verification](TESTING.md#thermal-receipts)
+
+## POS billing history and receipts
+
+V33 stores sale-time billing details for new POS cash orders and their invoices. The dashboard uses billingCustomer. Customer contacts require customer.read. Prior sales use the recorded ID or Guest Customer. Print receipt is on the live Order Details Invoice tab. The mock Store Sales action remains separate. [Verification](TESTING.md#pos-billing-snapshots)
+
+## Inline POS checkout
+
+The active POS workspace replaces the cart with cash checkout. Blank details allow guest orders. Selecting or creating a customer binds the customer ID to the sale. Lookup covers active and VIP customers in the selected store. [Testing](TESTING.md#inline-pos-checkout)
+
+## One GST mode per POS line
+
+Chrome and isolated MySQL V32 verified mutually exclusive GST modes, including split CGST and SGST under both included and extra pricing. Both discounted mixed checkouts matched the invoice API, Invoice tab and PDF. [Testing](TESTING.md#one-gst-mode-per-pos-line)
+
+## Saved POS draft coupons
+
+Drafts retain codes entered through the cart or payment dialog. The draft estimate uses saved quantities, GST and manual discounts. Proceed to Payment requests a fresh server quote for the restored code and current automatic promotions. Chrome and isolated MySQL V32 verified both the changed-promotion and paused-coupon paths. [Testing](TESTING.md#saved-pos-draft-coupons)
+
+## Saved POS draft pricing
+
+The Drafts tab shows subtotal, discounts, included and extra GST, and estimated payable from the same calculation as the cart. Chrome on isolated MySQL V32 verified that the ₹359.10 draft and two mixed product-and-service drafts at ₹881.68 and ₹1,401.35 matched their resumed server checkout and saved orders. [Testing](TESTING.md#saved-pos-draft-pricing)
+
+## POS and invoice currency
+
+The active POS uses the same INR formatter as the invoice screens, including the Revenue and Average Order Value cards. Generated invoice PDFs identify the currency as INR. [Testing](TESTING.md#pos-and-invoice-currency)
+
+## POS discount dialog GST estimate
+
+The item and bill discount dialog uses the same GST estimator as the cart. Chrome and isolated MySQL V32 verified the 359.10 payable from the discount dialog through cash checkout, the saved order and the invoice API, tab, and PDF. [Testing](TESTING.md#pos-discount-dialog-gst-estimate)
+
+## POS item GST and payable estimates
+
+The live POS cart shows the GST rate, included or extra tax amount, and estimated payable beside each item. The estimate updates with quantity, GST, and entered discounts. Proceed to Payment uses the server quote with eligible promotions. [Testing](TESTING.md#pos-item-gst-and-payable-estimates)
+
+## Flyway V31 checksum mismatch
+
+The local backend starts on `clapp` after restoring the applied V31 checksum and moving refresh-token account binding into V32. The IDE restart applied V32 through Flyway, and an independent startup validated all migrations and reported healthy. No Flyway repair was used. [Testing](TESTING.md#flyway-v31-checksum-mismatch)
+
+The production-copy verification is blocked pending a backup or an isolated restore. The user confirmed no backup is available, and the local MySQL server exposes only the already-upgraded development `clapp` schema. Production GST and invoice preservation remains unverified.
+
+## POS payment preview breakdown
+
+Codex updated Proceed to Payment to load the server subtotal, included and extra GST, per-item GST, and payable automatically. Chrome verified a stocked $120 item with $9.91 included GST and $0.00 extra GST, then placed the order at $120.00 before enabling cash entry. [Testing](TESTING.md#pos-payment-preview-breakdown)
+
+## Immediate account and session revocation
+
+Codex completed backend account and session enforcement with Flyway V31. Account disabling, administrator revocation, logout and password changes invalidate access and refresh tokens. Account edits preserve verification, lock and expiry flags. Chrome verified sign-out from an open Employees screen. The isolated V30 upgrade preserved valid legacy refresh tokens for renewal; legacy access tokens require renewal. [Testing](TESTING.md#immediate-account-and-session-revocation)
+
+## Account disabling and active-session revocation
+
+Codex verified a security gap on isolated MySQL V30. Account disabling blocked new login but existing access tokens and refresh tokens remained usable, including protected tenant reads. Administrative refresh-token revocation blocked all tested refresh tokens, while issued access tokens continued working and dashboard polling retained access. The browser signed out on its next forced renewal, yet the old access token still worked. The account enable/disable update also reset unrelated account flags. Follow-up is immediate account-status enforcement and server-side access-session revocation. [Testing](TESTING.md#account-disabling-and-active-session-revocation)
+
+## No-active-business dashboard
+
+Codex completed the personal-account-only dashboard for employees without active business memberships. Overview metric reads and workspace store name loading now follow their actual read permissions. Chrome verified all six membership lifecycle changes with isolated MySQL V30, including the empty dashboard after suspension, deactivation and removal, automatic restoration, and reload without any tenant API requests. [Testing](TESTING.md#no-active-business-dashboard)
+
+## Active-session employee lifecycle verification
+
+Codex verified six lifecycle changes in Chrome with isolated MySQL V30. Suspending one membership moved the employee to their remaining business. Suspending, deactivating or removing the final active membership cleared all membership-derived roles, grants and workspace choices while preserving the personal account session. Reactivation restored access automatically. The empty dashboard still attempts two unauthorized reads, which the backend rejects. [Testing](TESTING.md#active-session-employee-lifecycle-verification)
+
+## Active-session permission and workspace synchronization
+
+Codex implemented foreground ten-second context checks, focus and visibility refresh, and refresh after access denial. Invalid store recovery resolves and applies an accessible workspace before refreshing the route contents. Role grants, navigation, and loaded screen data now follow the resolved context without signing out. The local isolated Chrome scenario verified downgrade, revoked store recovery and promotion with the original token. [Testing](TESTING.md#active-session-permission-and-workspace-synchronization)
+
+## Already signed-in employee role and store changes
+
+Codex verified the existing session against isolated MySQL V30 without changing its access token. Backend permission and store checks took effect on the next request. The dashboard retained its previous permission and store choices until a context refresh. Profile refresh updated the role when the active store remained valid, but could not recover a revoked active store. Reload recovered Beta and the same session. Follow-up is automatic context synchronization and invalid-workspace recovery while signed in. [Testing](TESTING.md#already-signed-in-employee-role-and-store-changes)
+
+## Employee role transitions and access
+
+Codex completed the role-transition verification in Chrome on isolated MySQL V30. A platform administrator edited the same employee through Business Admin, Store Manager, Business Manager, Cashier, and Business Admin again. All 125 browser screen observations matched role and scope expectations. Restoring the original role and business-wide assignment restored the exact original grants. [Testing](TESTING.md#employee-role-transitions-and-access)
+
+## Required stores for Store Managers and Cashiers
+
+Codex completed the role-specific store assignment rule. Both roles require an explicit store in Employee and Membership writes. The edit form disables Business-wide and explains the requirement, including validation of an empty selection. Chrome and isolated MySQL V30 verified both roles, successful saves, list filters and the retained Business Owner option. [Testing](TESTING.md#required-stores-for-store-managers-and-cashiers)
+
+## Store Manager and Cashier assignment access
+
+Codex verified both seeded roles in Chrome against the local backend and an isolated MySQL V30 schema. Selected stores granted Alpha and Beta. Business-wide cleared their store access while preserving the role's screen permissions. Restoring Selected stores recovered both stores. The 106 screen observations matched the current grants and workspace rules. [Testing](TESTING.md#store-manager-and-cashier-assignment-access)
+
+## Edited employee sign-in and workspace access
+
+Codex verified the seeded Business Owner employee after three edits in the Employees form. Fresh sign-ins exposed Alpha and Beta, then Alpha, Beta and Gamma, then Alpha and Beta again. The foreign business and its store were denied throughout. All 55 browser screen checks matched the expected scope and role grants. [Testing](TESTING.md#edited-employee-sign-in-and-workspace-access)
+
+## Employees multi-store edit form
+
+Codex completed and verified the store checklist and Business-wide option in Chrome with a fresh isolated MySQL V30 schema. A business owner saved two stores from a store-specific workspace and then restored business-wide scope through the same form. List labels, role preservation, store filters, workspace scoping, and the second business passed. [Testing](TESTING.md#employees-multi-store-edit-form)
+
+## Employees role and store assignment changes
+
+Owner is Codex. Completed with 16 Chrome row-set checks against the local backend and isolated MySQL V30. Employee edits preserve assignment sets outside the edited field. Employee rows display role and store assignments. Membership updates preserve omitted sets and accept an explicit empty store set to restore business-wide scope. Both store workspaces and a second business passed. [Testing](TESTING.md#employees-role-and-store-assignment-changes)
+
+## Employees search and assignment filters
+
+Owner: Codex. Verified with Chrome and isolated MySQL V30. Employee list results now support filtering by multiple roles, scoped store assignments and business-wide membership. Search and Clear filters passed, including a switch between businesses. [Testing](TESTING.md)
+
+## Employees count and rows
+
+The Employees page now starts from the API-scoped employee rows. It previously initialized an additional exact-match store filter from the workspace, hiding business-wide memberships and memberships whose representative store ID differed from the selected assignment. The optional page filters start clear, and an empty filtered list offers a reset. Regression coverage exercises both membership shapes and filter reset. Local Chrome verification with isolated MySQL V30 passed all six business/store workspace checks, including an A2 employee with representative store A1. [Testing](TESTING.md)
+
+## Production-safe Flyway lifecycle and schema design
+
+Owner: Codex. Completed. Enforced validation and explicit provisioning, added the V1–V30 checksum test and V30 schema alignment, and fixed a production profile startup blocker. Verified two isolated upgrades, production readiness and 30 focused tests. The development backend automatically applied V30; all nine pre-existing data table fingerprints match V29. Actual production remains untested. [Testing](TESTING.md)
+
+## Existing local clapp database V29 startup verification
+
+Owner: Codex. Completed on the existing local clapp database at port 3306. Actual startup log records V26 to V29 applied successfully without checksum repair at 13:36:55–56. All source and live history checksums match. The secondary startup on port 19091 used Flyway, Hibernate validation, read-only pool and disabled seeding; health UP and database UP. All ten before/after table fingerprints matched including nine orders, 25 order items, four pre-V29 invoices and eight invoice lines. There are eight legacy order GST/split-rate records but no positive-tax or new-format GST invoice snapshots. Original backend port 9090 remains healthy. The migration predated this session, so actual data equality was checked across validation startup; isolated pre-/post-migration data preservation was independently verified earlier. [Testing](TESTING.md)
+
+## Flyway V26 startup checksum repair by forward migration
+
+Owner: Codex. Completed source correction and isolated upgrade verification. User reported V26 applied 1390778790 and local 768943116. Exact checksum confirmed for original V26 before appended split fields; restored the original and added V29 with independent conditional CGST/SGST invoice columns. Two original-V26 test schemas upgraded and preserved invoice history (one already had CGST column), and backend startup at V29 passed Flyway and Hibernate validation plus permission denial smoke. The actual local clapp database was not modified. [Testing](TESTING.md)
+
+
+## Manual discount role and workspace permission matrix
+
+Owner: Codex. Completed and verified. Fixed a cross-business gap allowing order.create from A to combine with order.discount in B when A headers or no headers were supplied. Manual preview now requires order.create or coupon.read in the target business and manual placement requires target order.create, both with target order.discount. Final isolated matrix passed 99 API assertions and 45 browser control assertions for default and custom role grants, explicit denials, preview-only permissions, store assignments, dual-business memberships, legacy claimed discounts, and cash-order update protection. Denied calls left stock and orders unchanged. All 105 focused backend tests passed. [Testing](TESTING.md)
+
+## Manual product and bill discounts with mixed GST
+
+Owner: Codex. Completed and locally verified. Owner approved order.discount and manual discounts after eligible promotions, before GST. POS and server share the explicit fixed/percentage request contract and server-calculated rounded amounts. The ungranted cashier received 403 for preview and placement; a test-only grant permitted both mixed orders. First order payable 881.68 with 86.20 discount, 28.52 included and 93.88 extra GST. Stacked order payable 1,268.68 with 230.62 discount, 44.71 included and 50.30 extra GST. Cash, inventory, saved line and bill types, invoice API, invoice tab and extracted PDF reconciled. Promotion-only usage and FEFO regression also passed. Backend 84 and dashboard 48 tests, lint, typecheck and build passed. [Testing](TESTING.md)
+
+## Mixed product and service GST checkout
+
+Owner: Codex. Completed and verified on fresh MySQL V28 and Chrome. Two mixed orders with colliding product/service offering IDs confirmed product-only coupon and automatic bill allocation, distinct GST defaults and per-cart overrides, cash receipt, inventory, invoice API, invoice tab and PDF. First order payable 1,791.44 with 63.09 included and 183.44 extra; second payable 1,253.35 with 26.80 included and 105.35 extra. V28 snapshots item type and name for invoice identification, both POS selectors use type plus ID, and the invoice tab displays GST breakdown. All 81 targeted backend and 47 dashboard tests, lint, typecheck and build passed. [Testing](TESTING.md)
+
+## Catalog GST defaults and POS prefill
+
+Owner: Codex. Completed and locally verified. Manage Products and Manage Services share GST configuration fields and previews. V27 persists treatment and rates in the master catalog, scoped offerings expose them, and POS preloads them with editable per-line controls. Owner browser saves, cashier product override, service default checkout with test-only store_service.read, cash, stock, invoice API and PDF all passed against fresh MySQL V27. The product order totaled 1,802.46 with 274.96 extra GST; the service totaled 299.00 with 45.61 included GST. Backend 85 focused tests and dashboard 47 tests, lint, typecheck and build passed. [Testing](TESTING.md)
+
+## POS GST valuation and invoices verified
+
+Owner: Codex. Restored per-line GST mode and rate selection with IGST or a CGST and SGST/UTGST split. Shared backend valuation uses sale-time discounts and extracts included tax using Rule 35. V26 stores invoice GST snapshots. Chrome and the local backend on fresh MySQL V26 verified split GST extra of 274.96 and a 1,802.46 payable, included IGST of 85.81 within a 562.50 payable, and both invoice PDFs. [Testing](TESTING.md) POS rates and component selection are entered by an order-authorized operator; automatic classification and statutory invoice completeness are outside this slice.
+
+## POS price rollover and checkout totals verified
+
+Owner: Codex. POS reloads prices after order placement, carries cart coupons to payment, and uses the same calculated discounts in line amounts and cart totals. The active cash checkout no longer adds a hard-coded GST estimate to cart rows. A production tax contract remains separate. Fresh isolated MySQL V25 and Chrome verified FEFO pricing 525 → 575 → 625, including the last switch without a page reload. The 575 sale saved 1,725 subtotal, 197.50 discount and 1,527.50 payable. Stock reconciled to 13 total, 7 available, 6 sold and zero blocked. [Testing](TESTING.md)
+
+## FEFO priced-lot selection and lot creation
+
+Owner: Codex. Price resolution now skips unpriced available lots before falling back to the business catalog amount. Allocation remains FEFO. Manage Lots accepts an optional initial selling price for users with pricing.create, separately from purchase cost. Backend saves it against the generated lot ID in the lot creation transaction. Chrome and the local backend on fresh MySQL V25 verified the Add Lot form, catalog and checkout pricing, and rollback of stock and lot creation for an invalid selling price. [Testing](TESTING.md)
+
+## Existing lot linkage audit
+
+Owner: Codex. Audited 85 existing isolated MySQL schemas using read-only queries and checked the repository's historical dump. The only mismatches were two copies of the deliberate cross-business `MISLINKED-LEGACY` fixture. The dump's single lot links to its own store and offering. None of these rows had evidence warranting relinking. A read-only audit of the configured local development database found 33 lots, all linked to existing offerings at the correct store. In fresh isolated MySQL V25, a fixture with a known destination was repaired transactionally, and the local backend confirmed 8 total units, 6 available, 2 sold and a selling price of 630. No development rows were changed. [Testing](TESTING.md)
+
+## Store offering price and lot linkage verified
+
+Owner: Codex. Found missing offering-store validation on lot creation and an offering price-history endpoint that treated the offering ID as a lot ID. Added exact store-offering lot queries, strict price identity, history timestamps, read-only versus write controls, and explicit selling-price source labels. Chrome and fresh isolated MySQL V25 verified separate offering and lot IDs, wrong-store rejection, catalog fallback 499, initial lot price 525, replacement 575, and recovery of an unpriced offering by setting 321. Read-only pricing permissions and live orders and reviews passed. [Testing](TESTING.md) Orders and reviews remain on the same Product Details page.
+
+## Product Details live sections and scope verified
+
+Owner: Codex. Removed mock sellers, order history and reviews. Seller data uses the scoped store read API. Product history uses the offering and stored allocation identity, excludes unrelated service lines, and requires both order and offering read grants. V25 introduces offering-specific review storage; review reads use the offering read grant. Fresh isolated MySQL V25 and Chrome verified six profiles: Business Owner, Assistant Manager with seller/order denies, Business Admin without offering read, Store Manager without store read, Business Manager without order read, and System Admin selecting Business B. Product order totals excluded the same-ID service, seller and order permissions were independent, ratings used stored reviews, and workspace misalignment returned HTTP 403 and cleared the detail. Review submission is a separate workflow. Next, verify the review submission and moderation requirements or continue Offer Management custom writes. [Testing](TESTING.md)
+
+## Catalog direct Add and mobile create/edit regression verified
+
+Owner: Codex. Both offering list Add buttons now seed the form from the active workspace when no deep link is present. Chrome at 1440×900 verified the direct buttons, all eight create/edit previews, an uploaded thumbnail and offering-only detail access on isolated MySQL V24. Both offering create API responses were HTTP 201. All observed catalog and lookup responses succeeded except the intentional missing-product request (HTTP 400). The styled 390×844 run repeated all eight write flows, previews and the detail checks with hit-tested Add/Edit/Save controls and drawer logout. The offering pages default to cards on narrow screens. The initial mobile harness launched Vite with the backend working directory, so Tailwind omitted utilities; running it from the dashboard directory resolved that test issue. Lint, typecheck, 43 tests and production build passed. Next, replace remaining Product Details seller, order and review sample data with scoped live data. [Testing](TESTING.md)
+
+## Catalog forms and Store Offered Product details verified
+
+Product, service, store-offered product and store-offered service create/edit forms now share a live preview. Product creation exposes catalog price and failed writes keep the draft open. Product Details uses the offering read grant, renders saved offering images with authenticated requests, and provides a stable link back to the list. Chrome verified all four create/edit flows, preview values, thumbnail upload and display, offering-only access, and missing-product recovery against isolated MySQL V24. Seller, order and review samples in Product Details remain a separate integration task. [Testing](TESTING.md)
+
+## Coupon management custom writes verified
+
+Chrome verified create, edit, activate and pause with isolated MySQL V24. Creating saves a draft. The reused form submits API-compatible benefit types and partial edits preserve targets. Five custom profiles verified the existing screen role gate and independent API permissions. Next, verify Offer Management writes with custom permissions. [Testing](TESTING.md)
+
+## Promotion redemption accounting and cancellation verified
+
+Each applied promotion now records its actual accepted line or bill contribution. Lower discount claims are attributed in promotion application order within the corresponding entitlement. Cancellation reverses redemption usage and amounts transactionally while retaining audit rows; repeated cancellation, paid-order reversal and cross-business cancellation cannot reverse usage. Migration V24 backfills cancelled historical redemptions and rebuilds active counters while preserving original recorded amounts. Isolated MySQL verified exact coupon/cart attribution, both usage caps, lower claims, cancellations, legacy backfill and browser cash checkout. Next, verify coupon management create/edit/activation and custom permission combinations. [Testing](TESTING.md)
+
+## FEFO promotion preview and checkout totals verified
+
+Promotion preview now resolves the live FEFO price, obtains the actual business and actor from the scoped store/session, and supports checkout users with `order.create`. POS applies server preview quantities and discounts, and stale price/total claims return a confirmation rather than silently applying a different payable. Isolated MySQL and Chrome verified coupon plus automatic promotion, rollover, fallback, cancellation, cash receipt and PDF invoice. The checkout math passed. A separate accounting defect remains: redemption reporting splits the combined discount evenly between promotions, and cancellation leaves redemption usage recorded. Next, reconcile promotion-specific redemption amounts and cancellation behavior. [Testing](TESTING.md)
+
+## Catalog and checkout FEFO pricing verified
+
+The owner approved the next available FEFO lot selling price for the entire order line, using the business catalog amount when that lot has no price. Catalog, product detail and checkout now share that resolution and stock allocation uses the same ordered lot query. Isolated MySQL reproduced a cross-business numeric ID collision and verified its correction. The five catalog routes agreed at 525, 575 and 499 as availability changed, checkout saved a six-unit cross-lot order at 3,150, and browser POS completed a 575 sale and downloaded its invoice. Business B also passed checkout using distinct offering and legacy master IDs. Next, verify promotion preview and saved checkout totals with FEFO prices. [Testing](TESTING.md)
+
+## Product Details lot pricing and custom grants verified
+
+Product Details now has a reusable selling-price control for each lot, gated by `pricing.read`, `pricing.create` and `pricing.update`. The backend separates initial price creation from versioned updates, uses the actual locked lot ID, enforces the current price version and reads immediately with fractional-second validity. Chrome verified four custom profiles and nine denied API requests. MySQL confirmed the original 525 price closed and the replacement 575 price current for a lot whose ID differs from its offering ID. Next, verify catalog and checkout price precedence when offering and lot IDs differ under DEV-006. [Testing](TESTING.md)
+
+## Manage Lots inventory reconciliation verified
+
+Manual lot quantity edits now adjust aggregate total and available stock by the signed difference. Deletion subtracts the quantity of an unused lot. Both write inventory adjustment records in the same transaction and lock the lot and aggregate inventory rows during mutations. Lot edits retain transaction-owned sold and blocked counts, and deletion rejects lots with reservations, sales or transaction history. Chrome verified the four custom permission profiles and nine direct denied API calls. Isolated MySQL confirmed 7 → 19 → 22 → 16 → 16 → 7 and the corresponding audit quantities. Next, verify Product Details write actions and custom grants, including lot-price changes. [Testing](TESTING.md)
+
+## Manage Lots custom grants verified, inventory reconciliation open
+
+Chrome verified create, edit and delete with four custom profiles. All nine direct denied writes returned HTTP 403, and the product deep link reloaded the retained lot. Fixed the always-on controls, numeric/string offering IDs, optional expiry and edit form defaults. The isolated database exposed an aggregate inventory discrepancy: a 12-unit lot was successfully deleted, but total inventory remained 19 instead of returning to 7. Next, reconcile manual lot edits/deletes with aggregate inventory under DEV-006 and rerun the permission and stock checks. [Testing](TESTING.md)
+
+## Store Details write actions and custom grants verified
+
+Store Details now gates order cancellation on `order.update` and appointment completion and cancellation on `booking.update`. Chrome verified the effective grants and controls for three custom profiles, and MySQL confirmed the saved statuses. Next, verify Manage Lots write actions with custom grants. [Testing](TESTING.md)
+
+## Stores write actions and custom grants verified
+
+Chrome verified create, edit, and delete with four permission combinations. Store creation uses the authorized business entity loaded from the database, and the edit form omits blank galleries. Next, verify Store Details write actions. [Testing](TESTING.md)
+
+## Manage Services write actions and custom grants verified
+
+Manage Services now calls the backend's scoped soft-delete operation through a route guarded by `service.delete`. Chrome verified create, edit, and delete with four custom grant combinations on isolated MySQL V23. Next, verify Store Details and Stores write workflows. [Testing](TESTING.md)
+
+## Manage Products write actions and custom grants verified
+
+Create, edit, and delete passed in Chrome with four custom permission combinations. Manage Products now filters out soft-deleted catalog entries. Next, verify Manage Services write actions. [Testing](TESTING.md)
+
+## Store Offered Services write actions and custom grants verified
+
+Chrome verified create, edit, and single-item delete with custom permissions on isolated MySQL V23. A deny overrode an explicit allow, and the dashboard matched each account's effective grants. Next, verify Manage Products write actions. [Testing](TESTING.md)
+
+## Store Offered Products write actions and custom grants verified
+
+Chrome verified create, edit, and single-item delete across four overridden seeded accounts. Effective grants matched the actions shown, including a deny overriding an explicit allow. Next, verify the corresponding Store Offered Services actions. [Testing](TESTING.md)
+
+## Full role-by-screen regression passed
+
+Chrome reran 35 seeded roles across all 26 active route templates on isolated MySQL V23. All 910 route guard outcomes matched. The customer order scope denial and missing invoice responses matched the fixture. Next, verify workflow actions and custom permission combinations beyond the seeded route matrix. [Testing](TESTING.md)
+
+## Store offering create and edit workflows repaired
+
+Store Details opens the existing offering forms with the selected store and business. Both forms identify the required base catalog item and omit empty JSON galleries. Add/edit actions follow their grants. Chrome verified creation and editing for both offerings under Business Owner on isolated MySQL V23. Next, rerun the full role-by-screen regression matrix. [Testing](TESTING.md)
+
+## Customer Order Details denial verified
+
+The original order fixture has no linked customer. A second order linked to the customer record with the signed-in account's email also returned 403 because the detail endpoint checks store scope. The business owner opened both orders. Order Details now shows a shared unavailable state for denied and missing orders. Customer self-service order access remains a separate authorization decision. Next, rerun the role-by-screen regression matrix. [Testing](TESTING.md)
+
+## Manage Services category reads aligned with permissions
+
+The category filter and form share choices derived from the directory or the visible service records, depending on access. Chrome verified the filter for all seven permitted roles. Next, review the Customer denial on Order Details against the fixture's ownership and the screen's denial handling. [Testing](TESTING.md)
+
+## User Role Permissions route aligned with directory grants
+
+The route and sidebar require `user.read` and `user.permissions`. The screen provides a role preview. The former Save request targeted a profile endpoint that ignores assignment fields and resets verification. Assignment editing remains pending a scoped contract. Chrome verified all six previously admitted roles. Next, investigate the supporting 403 on Manage Services. [Testing](TESTING.md)
+
+## Store Offered Services actions aligned with permissions
+
+Add, Edit, Delete, and bulk selection follow the existing grants. Chrome verified both views and all available forms for seven permitted seeded roles. The run did not submit writes. Next, trace the role and permissions directory 403s on User Role Permissions. [Testing](TESTING.md)
+
+## Store Offered Services directory reads aligned with permissions
+
+The list and add/edit form share the scoped business picker. Chrome verified the business and store filters and loaded the seeded service for all seven permitted roles. The form and row actions were outside the browser run. Next, check Store Offered Services action visibility and form access. [Testing](TESTING.md)
+
+## Product Details route and lot reads aligned with permissions
+
+Product Details requires catalog and store offering read access. Lots and stock are available with `inventory.read`, and the inactive Price History shortcut was removed. Chrome verified 12 admitted roles and two route denials without failed API requests. Next, trace the dependent directory 403s on Store Offered Services. [Testing](TESTING.md)
+
+## Employee Management directory reads aligned with permissions
+
+Employee Management requests role names only with `user.permissions` and uses listed employee role IDs as filter options otherwise. The unused permissions request was removed. Add Employee opens with permission-aware assignment choices. Chrome passed all eight permitted seeded role cases. Next, trace the dependent 403s on Product Details. [Testing](TESTING.md)
+
+## Manage Lots business and store reads aligned with permissions
+
+Manage Lots shares the scoped business picker with Store Offered Products. Inventory Manager can select an offered product directly because that role has lot and offering access without store-directory access. Chrome verified the seeded lot for all eight permitted roles. Write actions were outside this run. Next, trace the dependent roles and permissions requests on Employee Management. [Testing](TESTING.md)
+
+## Store Details supporting reads aligned with permissions
+
+Store Details checks the grant for each live tab and the metrics panel before fetching data. The overview omits restricted summaries. Chrome verified all seven live tab visibility rules and the metrics rule for 12 permitted seeded roles. The run opened permitted tabs without submitting writes. Next, trace the dependent 403s on Manage Lots. [Testing](TESTING.md)
+
+## Manage Products directory requests aligned with permissions
+
+The page checks access before requesting category and brand directories and uses metadata from catalog products for filters when directory access is unavailable. Chrome verified page entry and both filters for all 14 permitted seeded roles. Next, trace the dependent 403s on Store Details. [Testing](TESTING.md)
+
+## Store Offered Products actions aligned with permissions
+
+Table and grid actions now honor create, update, and delete grants independently. Manage Lots follows the active route rule, including for Assistant Manager. Add and edit load supporting lists only when permitted, and the inactive Price History shortcut was removed. Chrome passed 12 role cases on isolated MySQL V23. The run checked control visibility and form opening without submitting changes. Next, investigate dependent 403s on Manage Products. [Testing](TESTING.md)
+
+## Store Offered Products supporting reads aligned with permissions
+
+The business filter and form can use business names from scoped stores. The lot aggregate request requires `inventory.read`. Chrome verified the seeded offering and expected requests for all 12 permitted roles. Row actions and form submissions were outside this entry check. The existing row actions still need a permission review. Next, review those actions and their supporting reads before extending the screen matrix. [Testing](TESTING.md)
+
+## Stores supporting reads aligned with permissions
+
+Stores uses business names from the scoped store response for grouping and filtering. The business directory request requires `business.read`. Chrome verified the Stores list for 12 roles and closed the remaining Sales Associate and Customer POS entry checks. Next, trace the dependent 403 responses on Store Offered Products. [Testing](TESTING.md)
+
+## POS supporting reads aligned with permissions
+
+The dashboard checks the product, service, and inventory read permissions before requesting those resources from POS. The same inventory check applies after order placement. Chrome verified cashier cash checkout and the business owner's authorized reads on isolated MySQL V23. Sales Associate and Customer POS cases still need a browser rerun. Next, trace and fix the denied supporting requests on the Stores list. [Testing](TESTING.md)
+
+## Sidebar links aligned with route access
+
+All 10 previously visible denied links are hidden. Chrome verified direct denial and a permitted Orders link for each of the seven affected roles. Next, review the dependent API requests that return 403 on otherwise permitted screens, starting with cashier POS. [Testing](TESTING.md)
+
+## Order Details session loss fixed
+
+Removed the inactive payment-info request on entry. All 12 affected roles could open Order Details and then Profile in the browser. Next, reconcile sidebar visibility with route access for the 10 observed denied links. [Testing](TESTING.md)
+
+## Dashboard role-by-screen verification completed
+
+Tested 35 seeded roles on 26 active route templates in Chrome against the local backend. The matrix found an order-details session loss, sidebar links to denied routes, and permission-denied dependent requests on rendered screens. Next, fix the order-details call to the inactive payment-info endpoint and rerun the affected role cases. [Testing](TESTING.md)
+
+## DEV-008 · MySQL bootstrap wired into backend CI
+
+Backend thorough CI now loads the checked-in core schema into its MySQL service before tests. Workflow shell checks and native isolated MySQL verification passed. Next, confirm which pending backend and dashboard changes to publish and verify the paired hosted CI runs. [Testing](TESTING.md)
+
+## DEV-008 · Staging readiness assessed
+
+Local cash-first and clean-install evidence is ready. The backend thorough CI job starts with an empty MySQL schema and omits the core bootstrap. The staging smoke covers login and order placement by default. Paired hosted checks, an authorized staging deployment with isolated test data, upgrade validation, and rollback evidence remain open. Next, integrate the verified MySQL bootstrap into backend thorough CI and verify the workflow locally before a hosted run. [Testing](TESTING.md)
+
+## DEV-008 · Live browser cash checkout and invoice download passed
+
+Verified cashier cash checkout and owner invoice download in Chrome against migrated isolated MySQL. Fixed missing price enrichment in the store-scoped product list while retaining its store access check. Next, assess staging verification readiness and remaining release checks. [Testing](TESTING.md)
+
+## DEV-008 · Cash-first live API verification passed
+
+Verified cash placement, receipt, completion, inventory reconciliation, cancellation rules, invoice reuse, PDF response, and cross-business denial on migrated isolated MySQL. All 16 targeted dashboard tests passed. Next, verify the cash-first POS and invoice download in the browser against the migrated backend. [Testing](TESTING.md)
+
+## DEV-008 · Clean MySQL installation verified
+
+The supported MySQL bootstrap is checked in at `ClappN/db/bootstrap/mysql8-core-schema.sql`. On an empty isolated schema Flyway reached V23, Hibernate validation passed, and test workspaces seeded. Running the bootstrap again correctly rejected the existing database and preserved Flyway history. Next, exercise the cash-first workflows on the migrated schema. [Testing](TESTING.md)
+
+## DEV-008 · Permission level aligned and schema validation passed
+
+V23 converts the legacy integer permission level to nullable text. Flyway migrated the schema-only legacy bootstrap through V23, Hibernate validation passed, and test workspaces seeded successfully. Next, define and verify a clean-install baseline that works without importing the historical dump. [Testing](TESTING.md)
+
+## DEV-008 · Customer total-spent mapping aligned
+
+Customer persistence uses BigDecimal for MySQL DECIMAL(12,2), while the existing domain and API numeric types stay compatible. All 13 customer service tests passed. The next schema validation blocker is the INTEGER-to-VARCHAR mismatch in `permission.level`. [Testing](TESTING.md)
+
+## DEV-008 · MySQL baseline bootstrap investigated
+
+Flyway applied V2–V22 after a schema-only legacy bootstrap. The development profile started and seeded test workspaces after synthetic sequence initialization. Production-style validation failed on the `customers.total_spent` decimal mapping. Next, align the entity mapping with the existing DECIMAL column and rerun schema validation to reveal any further drift. [Testing](TESTING.md)
+
+## Dashboard overview live verification passed
+
+Verified the overview in Chrome against local Spring Boot and isolated MySQL with seeded business owner and cashier accounts. Owner counts updated on store and business changes. Both accounts displayed only their permitted overview links. Fresh-schema Flyway bootstrap failed at V3, so Hibernate initialized a separate schema for runtime verification. [Testing](TESTING.md)
+
+## Dashboard overview live verification pending
+
+The configured local backend was not listening on port 9090 and the production frontend configuration points to an example host. Seven focused overview, shell, and workspace-scope tests passed locally. Live verification requires a reachable test deployment and signed-in accounts with representative roles and switchable businesses and stores. [Testing](TESTING.md)
+
+## Responsive dashboard overview
+
+Implemented the approved overview on the existing home route. It reuses the dashboard shell and shared cards, keeps the existing data sources, and applies the destination route rules to shortcut visibility. Metric loading resets on account or workspace changes. [Testing](TESTING.md)
+
+## Responsive dashboard shell
+
+Implemented the approved Craftline shell in `clapp-dashboard/src/components/shell`. Desktop and mobile share the same permission-filtered navigation. The workspace switcher remains available in the header at both sizes. The route table and route guards retain their existing behavior. [Testing](TESTING.md)
+
 ## DEV-004 · Hosted dashboard verification pending
 
 The dashboard CI workflow runs on pushes and pull requests. The current dashboard fixes are local working-tree changes based on `906ccf724de91f6e762a773d05e9683f55ea70ea`. GitHub returned 404 for the unauthenticated Actions lookup and no cached credential was available for an authenticated read. No hosted result covers the pending changes. [Testing](TESTING.md)

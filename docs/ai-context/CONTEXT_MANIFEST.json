@@ -52,6 +52,9 @@
     },
     {
       "id": "backend-access",
+      "posRecovery": "8a6fb5a plus pending dashboard changes. Session recovery verified by jsdom with mocked services. 97 tests, typecheck, lint and build passed. Live retest pending.",
+      "workspaceOptions": "92b9394 plus MeContextController, MeContextResponse and MeContextControllerTest. Five H2 controller tests and 25 related checks passed. Live verification in TESTING.md.",
+      "scopeCheckpoint": "92b9394 with dashboard 8a6fb5a. V36, 18 contexts, 108 protected reads, browser replay and 240 write attempts passed in both role directions. Populated V35 upgrade passed with 20 legacy overrides, 24 contexts and 96 reads. See TESTING.md.",
       "repositoryId": "backend",
       "lastAnalysisCommit": "b4346af5353ba11d07e3b4df60d34fdaec30f5cd",
       "sourcePaths": [
@@ -59,12 +62,16 @@
         "src/main/java/biz/craftline/server/feature/usermanagement",
         "src/main/java/biz/craftline/server/feature/businessstore",
         "src/main/java/biz/craftline/server/feature/membership",
+        "src/main/resources/db/migration/V36__membership_permission_overrides.sql",
         "src/test/java/biz/craftline/server/config",
+        "src/test/java/biz/craftline/server/feature/usermanagement/api/controller/MeContextControllerTest.java",
         "src/test/java/biz/craftline/server/feature/businessstore",
         "pom.xml"
       ],
       "contextDocuments": [
         "BACKEND_ASSESSMENT.md",
+        "V36_GRANT_REVIEW.md",
+        "V35_GRANT_PREFLIGHT.sql",
         "PROJECT_MAP.md",
         "TESTING.md"
       ],
@@ -107,6 +114,7 @@
     },
     {
       "id": "dashboard",
+      "workspaceOptions": "8a6fb5a plus auth provider, context service and switcher changes. Browser, build and 94 tests passed.",
       "repositoryId": "frontend",
       "lastAnalysisCommit": "906ccf724de91f6e762a773d05e9683f55ea70ea",
       "sourcePaths": [

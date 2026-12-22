@@ -1,5 +1,7 @@
 # Project status
 
+Dashboard POS recovery implemented with [automated coverage](TESTING.md#pos-session-recovery). Live retest pending.
+
 ## ASSESS-701 · Readiness assessment · 2026-12-09
 
 Assessed clean application revisions: ClappN `b4346af5353ba11d07e3b4df60d34fdaec30f5cd` and dashboard `906ccf724de91f6e762a773d05e9683f55ea70ea`. The 21 catalogued capabilities are the audited inventory. The owner subsequently approved a cash-first MVP covering 13 capability IDs with defined sub-scopes. No percentage was assigned. [Feature coverage](FEATURE_COVERAGE.md) · [Approved MVP scope](MVP_SCOPE.md)

@@ -1,6 +1,119 @@
 # Testing
 
-## Dual membership isolation failed
+## POS session recovery
+
+Root 515c1fc with shared context edits. Dashboard 8a6fb5a plus existing auth and switcher edits and new AuthProvider, saleSession, POSPage_refactored, useAdvancedPOS, StoreSalesGate, POSCheckoutCustomer and AdvancedPOSPaymentModal changes. Backend 92b9394 with existing context and log edits, unchanged by this fix.
+
+Dashboard npm test passed 97 tests in 30 files. SaleRecovery.test.tsx uses the real gate, POS page, cart and checkout with mocked APIs and catalog selection. Two store checkouts restored distinct notes, customer inputs and coupon. Another user did not see the cart. Clearing removed details. A store pause and a store switch both cleared cash. A paid order was rejected. Switching during placement waited for the result and accepted a new cash amount once. Typecheck, lint and build passed. Build reported a chunk size warning.
+
+Automatic recovery lives in the signed-in tab until reload, logout or an incompatible permission change. Previously saved unscoped local drafts remain untouched and are not assigned to any user. Live browser retest of the sequence below remains open.
+
+## POS store switch after deactivation
+
+Root 515c1fc with context edits, backend 92b9394 and dashboard 8a6fb5a with the same pending workspace changes as below. In-app browser and isolated MySQL V36, one manager login. For each case deactivated Beta Two (22) in SQL, clicked Switch to Beta Three (23), reactivated 22, confirmed 23 remained selected and manually selected 22. No reload or sign-in between cases.
+
+- Two Canvas Totes at ₹250 total and a separate three-item ₹375 checkout with an unsaved buyer name each returned to an empty cart and zero drafts. No save prompt appeared. Neither created an order or reservation. The next checkout had a blank name.
+- Guest order 2 for ₹125 with ₹200 entered but unrecorded returned to an empty cart. Beta Three had no orders or sale details. Beta Two Orders showed order 2 pending. Record cash reopened it with a blank amount. Re-entering ₹200 and recording once showed ₹75 change.
+- SQL showed only the prior paid order 1 and new paid order 2 at store 22. Payment 2 held ₹125 and 20000 minor units received. Two total item rows and two allocations. Available stock moved from 98 to 97 and reserved stock from two to three at placement, unchanged after recovery. Restored all store statuses and signed out. No application changes.
+
+## POS sale interruption and recovery
+
+Root 515c1fc with pending context, backend 92b9394 and dashboard 8a6fb5a with existing workspace changes. Chrome on isolated MySQL V36 used one signed-in Store Manager tab at Beta Two. Toggled synthetic store 22 directly in MySQL three times from active to inactive and back. No page reload, business change or alternative store selection. StoreSalesGate checks on focus and visibility and polls every ten seconds while visible.
+
+1. Cart with two Canvas Totes at ₹125 each disappeared behind the inactive notice. On reactivation the same two items and ₹250 payable returned.
+2. Unsaved checkout also disappeared. Demo Buyer, quantity and quote returned intact. Neither cycle created orders, payments or reservations. Cleared the test name to proceed as a guest.
+3. Placed order 1 and entered ₹300. During deactivation Record cash disappeared. A separate authenticated POST /api/orders/1/cash-receipt with amountReceivedMinor 30000 returned HTTP 400 for inactive store. MySQL retained one BLOCKED order, one PENDING payment with no tender and two reserved units. After reactivation and returning focus, ₹300 and ₹50 change were intact. One Record cash action produced one PAID payment for ₹250 with tender 30000 minor units. Done returned to an empty cart. MySQL confirmed one order, one item row, one lot allocation and two units still reserved pending fulfillment. Store statuses restored. No live business data or payment gateway used.
+
+## Signed-in store status changes
+
+Root 515c1fc, backend 92b9394 and dashboard 8a6fb5a with the pending workspace switcher and query test changes below. Chrome used one synthetic employee login against isolated V36. Changed store.status directly in the fixture while the dashboard overview stayed open. No reload or second login.
+
+- Alpha cashier with one active store and an inactive duplicate saw Alpha One → No active stores → Alpha One as plain text.
+- Beta manager selected Beta Two. Deactivation replaced the dropdown with Switch to Beta Three. Without user action, reactivation restored the dropdown with Beta Two selected.
+- Repeated deactivation and explicitly switched to Beta Three. Its name appeared directly. Reactivating Beta Two restored the dropdown with Beta Three still selected.
+
+Confirmed all five fixture store statuses matched baseline. Signed out of the isolated tab. No changes to Kavya Traders. This verifies the switcher, not administrative edit controls or transaction writes.
+
+## Workspace query regression
+
+Backend 92b9394 plus pending workspace controller and DTO, new MeContextControllerTest and existing log changes. Root 515c1fc with context edits. Dashboard 8a6fb5a with existing switcher edits unchanged. Java 17 offline Maven `mvn -o -Dtest=MeContextControllerTest,UserScopeResolverTest,SecurityContextServiceScopeTest,OperationalAccessTest test` passed 30 tests without skips. Five controller tests use H2 with constructed request scopes and real SQL for business names, active siblings, inactive duplicates, unassigned and foreign stores, missing store.read, empty selection and unrestricted scope. This complements the live MySQL evidence below.
+
+## Local workspace header verification
+
+Chrome on localhost:5173/home with the local API on 9090 and existing business owner session showed Kavya Traders and Kavya Ladies Corner & Boutique as plain text with no dropdown. Stores count was one. Read-only local MySQL confirmed active 953 and inactive 954 under 1052. Focused WorkspaceSwitcher and AuthProvider Vitest rerun passed all six tests. Local verification used the workspace switcher revisions below with migration and demo seeding disabled.
+
+## Workspace switcher
+
+Root 515c1fc with pending context edits. Backend 92b9394 with MeContextController and MeContextResponse changes and pre-existing log edits. Dashboard 8a6fb5a with AuthProvider, WorkspaceSwitcher, their tests and meContextService changes. Java 17 offline Maven test passed 73 cases across FlywayMigrationHistoryTest, UserScopeResolverTest, SecurityContextServiceScopeTest, EmployeeServiceTest, MembershipServiceTest and OperationalAccessTest. Dashboard npm test passed 94 tests across 29 files. npm run typecheck and npm run build passed with a Vite chunk size warning.
+
+In-app browser on isolated V36 verified named businesses, Alpha's single active store as text despite an inactive duplicate, Beta's two assigned active options excluding an unassigned third, selection of Beta Three, return to Alpha and reload. Signed out and shut down the fixture. Component tests cover the single-business example, empty choices and explicit switching away from an inactive store. AuthProvider.test.tsx verifies the sole store is resolved and persisted with its business.
+
+## V35 grant preflight
+
+Root 515c1fc with pending documentation, backend 92b9394 with existing log changes, dashboard 8a6fb5a untouched. Ran V35_GRANT_PREFLIGHT.sql via mysql on isolated MySQL 8.0.45 after Flyway target 35. Empty input returned READY with zero totals. Five synthetic accounts with six memberships included a suspended business, overlapping denials and extra account and membership role grants. Two users had five ambiguous grants. One distinct grant needed review across two active businesses. Other rows comprised four KEEP_DENIED, three ROLE_COVERED and one HOLD_INACTIVE. Flyway target 36 applied one migration and validated. PowerShell Compare-Object matched all ten predicted grant ID, membership ID and denial flag combinations against archived grants without a membership copy. Running the preflight on V36 returned STOP_CHECK_FLYWAY. No production data tested.
+
+## Archived grant review
+
+Root 515c1fc with existing context edits, backend 92b9394 with pre-existing log changes, dashboard 8a6fb5a clean. Ran V36_GRANT_REVIEW.sql through the MySQL client in read-only transactions on local development and isolated upgrade-13072 with super_read_only enabled on the fixture. Confirmed version 36 on both. [Counts and decisions](V36_GRANT_REVIEW.md) exclude production. Fixture shutdown confirmed.
+
+## Populated V35 upgrade
+
+Backend 92b9394 with an existing dirty application log, root 515c1fc with context edits, dashboard 8a6fb5a untouched. Isolated MySQL 8.0.45, db/bootstrap/mysql8-core-schema.sql, Flyway 9.16.3 baseline 1 and target 35. Loaded synthetic data before starting ServerApplication with seeding and automatic baselining disabled. Startup applied only V36__membership_permission_overrides.sql. Flyway validate and a second migrate passed with zero pending migrations. No separate V35 application revision was available. The baseline was SQL data, not a pre-upgrade API run.
+
+Five accounts each had inventory.read and booking.read grants plus user.read and booking.read denials. A minimal fixture role granted user.read and order.read. Immediate comparison matched all 20 legacy rows including IDs, reasons, actors and timestamps, nine table checksums and 35 prior migration history entries. V36 archived 16 member overrides and left four nonmember overrides active. Four grant pairs and 12 denial pairs appeared on the expected memberships.
+
+| Case | Memberships | Effective V36 behavior |
+| --- | --- | --- |
+| 1 | Alpha | Inventory allowed only in Alpha |
+| 2 | Alpha and Beta | Inventory blocked in both until an explicit Alpha grant enabled Alpha alone |
+| 3 | Alpha and suspended Beta | Inventory blocked in both before and after Beta reactivation |
+| 4 | Suspended Beta only | Grant copied, usable in Beta only after reactivation |
+| 5 | None | Account retained inventory.read but neither tenant was accessible |
+
+PowerShell Invoke-WebRequest checked /api/me/context and inventory, employee, booking and order reads with Alpha, Beta and neither header. All 24 contexts and 96 reads matched, including denials overriding role permissions and overlapping grants. No-header reads targeted Alpha. Both active memberships required selection. Local evidence in ClappN/target/upgrade-13072/initial.csv and reactivated.csv. Restored suspended statuses and removed the test reassignment. Only the membership checksum changed after the lifecycle tests, consistent with the two updated timestamps. Services stopped. Production data was not used.
+
+## Dual membership writes
+
+Codex reused the isolated MySQL V36 fixture below. Backend 92b9394, dashboard 8a6fb5a untouched, root 515c1fc with pending context changes. Started ServerApplication with seeding disabled. PowerShell Invoke-WebRequest used one login per role assignment. The same employee was Store Manager in Alpha and Cashier in Beta, then the reverse. Separate synthetic employee targets, bookings and stock rows existed in both businesses.
+
+For each target, tried PUT /api/employees/{membershipId}, POST /api/booking-details/{id}/status, POST /api/store-inventory/{storeId}/{productId}/add and /sell, and POST /api/customers with matching and mismatched business and store fields. Local evidence is in ClappN/target/write-regression.csv. Suffix 1 denotes Alpha and 2 denotes Beta. For mixed customer bodies, target denotes the business and the store belongs to the other business.
+
+| Request headers | HTTP 200 or 201 | HTTP 403 |
+| --- | ---: | ---: |
+| Business only | 12 | 36 |
+| Store only | 12 | 36 |
+| Matching business and store | 12 | 36 |
+| Conflicting business and store | 0 | 48 |
+| Neither, before and after selection | 0 | 48 |
+
+All 240 outcomes matched. For valid selections, 60 ordinary foreign writes, 24 mixed customer bodies and 24 same-business cashier attempts on manager operations were denied. Both roles could create a local customer. Only a local manager could perform the four other writes.
+
+Compared MySQL CHECKSUM TABLE after each request against the preceding state for employee_profile, employee_profile_history, membership, membership_role, membership_store_scope, membership_status_history, membership_role_assignment_history, booking_details, store_inventory, store_inventory_transaction and customers. No denied request changed these tables. Each permitted request changed state and matched its target query. Each business ended with six customers, three employee name and job title revisions, a cancelled booking, three incoming units and three sold units, leaving 100 available. This covers the listed API operations only.
+
+## Live dual membership regression
+
+Codex tested backend 92b9394 and dashboard 8a6fb5a with root 515c1fc plus context edits. Both application checkouts started clean. Ran ServerApplication on Java 17 with the compiled Maven classpath and H2 console disabled, and Vite on loopback. Fresh isolated MySQL 8.0.45 used db/bootstrap/mysql8-core-schema.sql, Flyway baseline 1 and migrations through V36. The demo seeder logged a HashMap entity error. Verified the seeded role catalog and inserted both synthetic businesses, stores, employee profiles and memberships explicitly. Services shut down after testing.
+
+PowerShell Invoke-WebRequest used one login per role assignment. Each of nine cases requested /api/me/context and six GETs under /api covering employees/business/{businessId}, booking-details/store/{storeId} and store-inventory/{storeId} for both businesses. Repeated with Store Manager and Cashier reversed. All 18 contexts and 108 reads matched expectations.
+
+| Selection per run | Manager business reads | Cashier business reads |
+| --- | --- | --- |
+| Manager business, store or both | 200 for all three | 403 for all three |
+| Cashier business, store or both | 403 for all three | 403 for all three |
+| Neither header, before and after switching | 403 for all three | 403 for all three |
+| Alpha business with Beta store | 403 for all three | 403 for all three |
+
+Unselected context returned both choices with zero roles and permissions. Conflicting headers denied context too. Manager received 60 permissions and cashier 15. Manager reads returned one employee and empty booking and inventory lists.
+
+In-app browser sign-in without a saved selection showed Loading workspace and selected Alpha. The employee cannot clear the business while memberships are active. Alpha → Beta → Alpha in both role directions showed only the manager's employee row, empty Bookings and the Lots product selector for the manager. Cashier navigation omitted all three and direct links showed Access Denied. With both memberships suspended, /employee-management, /bookings and /manage-lots showed the personal dashboard with No active workspace. Restoring memberships selected Alpha with cashier restrictions. No protected writes or populated upgrade tested.
+
+## Dual membership remediation
+
+Backend fb746e3 with pending scope, membership, employee and V36 changes. Root 9580ee9 with pending context edits. Dashboard ba6cbdf with existing changes, untouched. Java 17 and Maven 3.9.9 compiled the working tree. The initial sandbox run stalled during OperationalAccessTest. The compiled rerun passed 73 tests with no skips using `mvn -o -Dtest=FlywayMigrationHistoryTest,UserScopeResolverTest,SecurityContextServiceScopeTest,EmployeeServiceTest,MembershipServiceTest,OperationalAccessTest surefire:test`.
+
+Ran src/main/resources/db/migration/V36__membership_permission_overrides.sql directly on isolated MySQL 8.0.45 over shared memory with networking disabled. Minimal membership, permission and legacy override tables contained one grant and denial per account. Only the sole membership received a grant. All three memberships including the suspended one received denials. Both legacy tables archived rows for members only. This checks SQL behavior on a fixture. Full Flyway upgrade, authenticated endpoint replay and browser switching remain to verify.
+
+## Dual membership isolation failed on V35
 
 Local Java, fresh isolated MySQL through V35 and Chrome. One synthetic employee had Store Manager in A and Cashier in B. In the same browser session A → B → A hid and restored Bookings, Lots and Employee Management. The selected role in the workspace context changed correctly.
 

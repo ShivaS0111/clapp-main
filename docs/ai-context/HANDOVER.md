@@ -1,6 +1,30 @@
 # Handover
 
-Codex in progress on enforcing selected business scope, membership overrides and isolated regression.
+Codex implemented [POS session recovery](TESTING.md#pos-session-recovery). The next verification is an isolated live store switch during billing and pending cash. Earlier loss reports below predate this fix.
+
+Codex verified [POS store switching](TESTING.md#pos-store-switch-after-deactivation). Unsaved cart and billing input disappear without a draft. Placed orders remain recoverable through Orders with fresh cash entry. The isolated fixture now has two paid orders awaiting fulfillment. See GAP_ANALYSIS.md.
+
+Codex verified [POS sale interruption and recovery](TESTING.md#pos-sale-interruption-and-recovery). Cart, billing input and pending tender survived reactivation in the same workspace. The isolated fixture retains one paid order awaiting fulfillment. No application edits.
+
+Codex verified [signed-in store deactivation and restoration](TESTING.md#signed-in-store-status-changes) in Chrome. Both the retained selection and an explicit switch survived reactivation. No application edits.
+
+Codex completed the DEV-002 [workspace query regression](TESTING.md#workspace-query-regression). All 30 focused backend tests passed.
+
+## Workspace business and store names
+
+Codex confirmed the single-store header in the local Chrome business owner session. [Local verification](TESTING.md#local-workspace-header-verification)
+
+Codex completed the [workspace switcher](TESTING.md#workspace-switcher). Deploy the backend before or with the dashboard. A sole active store is selected and displayed directly. If the current store becomes inactive, switching to another store requires an explicit action. No migration required.
+
+## Dual membership remediation
+
+Codex verified the [V35 read-only preflight](V35_GRANT_PREFLIGHT.sql) against an isolated Flyway upgrade. All ten grant and membership pairs matched. Run on a current V35 snapshot before rollout and retain the output for [V36 reconciliation](V36_GRANT_REVIEW.md).
+
+Codex completed the [archived grant report](V36_GRANT_REVIEW.md) for local development and the synthetic fixture. No local archived grants. The fixture has two inventory decisions and two denied booking grants. Production review needs a verified snapshot or read-only query output. No grants changed.
+
+Codex completed the [populated V35 upgrade](TESTING.md#populated-v35-upgrade). Single membership grants survived, multi-membership grants require explicit reassignment, and denials followed all existing memberships. Review archived ambiguous grants before rollout.
+
+Codex completed the [write regression](TESTING.md#dual-membership-writes) and [live V36 read and browser regression](TESTING.md#live-dual-membership-regression) in both role directions. All 240 write attempts and 108 protected reads matched expectations. Browser switching, restricted links and no active workspace passed.
 
 ## Dual membership verification
 

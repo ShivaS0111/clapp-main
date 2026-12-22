@@ -1,5 +1,9 @@
 # API to UI mapping
 
+## Workspace header
+
+GET /api/me/context supplies workspaceBusinesses and activeStoreOptions as ordered id and name pairs. MeContextController restricts businesses to accessible IDs for employees. Store options require a selected active business, active stores and workspace access. Store names require store.read or unrestricted access. AuthProvider resolves a sole store on business selection. WorkspaceSwitcher consumes these options without a paginated store lookup. Accessible and inactive ID lists remain available to other consumers.
+
 ## Employee list assignment filters
 
 Account disabling is separate from employee membership status. `PUT /api/users/{id}` revokes access and refresh tokens when enabled or the account email changes. Authenticated requests and refreshes check current account status and the persisted session version. The existing administrator revocation endpoint, logout, and password reset or change revoke both token types. Profile and account-status edits preserve verification, lock and expiry flags. [Account revocation evidence](TESTING.md#immediate-account-and-session-revocation)

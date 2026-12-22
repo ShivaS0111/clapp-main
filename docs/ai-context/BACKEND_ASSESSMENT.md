@@ -1,5 +1,9 @@
 # Backend assessment
 
+## Dual membership scope
+
+UserScopeResolver keeps workspace choices separate from effective authorization. Multiple active memberships without selection yield no tenant roles, permissions or effective IDs for ordinary users. A store identifies its owning business and conflicting selections fail. Membership denials follow grants. V36 archives legacy overrides for members and copies grants only for a single membership, counting suspended memberships too. Ambiguous grants require review and explicit reassignment. Accounts without memberships retain legacy rows. [Verification limits](TESTING.md#dual-membership-remediation)
+
 ## Manual checkout target business permissions
 
 Manual placement authorizes both order.create and order.discount in the target store's owning business; preview requires order.create or coupon.read as well as order.discount in that target. A store must be in the principal's accessible store set. A selected workspace or absent headers cannot aggregate permissions from different business memberships. The target checks run before price and promotion evaluation. [Order service](../../ClappN/src/main/java/biz/craftline/server/feature/ordermanagement/application/service/OrderServiceImpl.java) · [Promotion controller](../../ClappN/src/main/java/biz/craftline/server/feature/couponmanagement/api/controller/PromotionController.java) · [Testing](TESTING.md)

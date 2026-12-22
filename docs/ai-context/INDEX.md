@@ -11,6 +11,7 @@ Start with [context policy](CONTEXT_POLICY.md), [handover](HANDOVER.md), and the
 - [Feature coverage](FEATURE_COVERAGE.md) and [API to UI mapping](API_UI_MAPPING.md) track workflow evidence. [Gap analysis](GAP_ANALYSIS.md) and [technical debt](TECHNICAL_DEBT.md) record follow-up work.
 - [Domain and decisions](DOMAIN_AND_DECISIONS.md) tracks business rules and architectural decision evidence.
 - [Testing](TESTING.md) lists available checks and how to record verification.
+- [V35 pre-upgrade SQL](V35_GRANT_PREFLIGHT.sql) predicts reassignment candidates. [V36 grant review](V36_GRANT_REVIEW.md) explains the results and post-upgrade checks.
 - [Context manifest](CONTEXT_MANIFEST.json) maps repository-relative source paths to documentation and tasks.
 - [Templates](TEMPLATES.md) supplies task, assessment, decision and handover fields.
 

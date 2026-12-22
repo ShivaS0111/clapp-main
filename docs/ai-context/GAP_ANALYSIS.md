@@ -1,5 +1,9 @@
 # Gap analysis
 
+## POS recovery live retest
+
+The [previous loss on store change](TESTING.md#pos-store-switch-after-deactivation) is covered by the [session recovery fix](TESTING.md#pos-session-recovery). Repeat the isolated browser sequence with a cart, incomplete billing and an unpaid order before rollout.
+
 ## Scoped POS order
 
 Priority is provisional and reflects payment integrity and cashier workflow. The linked trace records source and verification boundaries.

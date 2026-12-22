@@ -1,5 +1,9 @@
 # Feature coverage
 
+- POS restores unfinished sales per signed-in user, business and store. Pending payments require fresh tender. [Test scope](TESTING.md#pos-session-recovery)
+
+- Workspace header shows named businesses and only their active assigned stores. A single store appears as text. [Verification](TESTING.md#workspace-switcher)
+
 - POS Proceed to Payment automatically displays the server GST and payable breakdown before cash order placement. [Testing](TESTING.md#pos-payment-preview-breakdown)
 
 - Immediate account and session revocation verified across account disabling, administrator revocation, logout and password change. The open dashboard signs out and old tokens cannot regain access after re-enabling the account. [Testing](TESTING.md#immediate-account-and-session-revocation)

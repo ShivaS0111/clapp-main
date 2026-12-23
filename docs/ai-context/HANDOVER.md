@@ -1,5 +1,7 @@
 # Handover
 
+Codex fixed the [store edit route](TESTING.md#store-edit-route). Dashboard tests, typecheck, lint and build passed. Local Chrome confirmed the prefilled edit route for store 953 against its detail page. No save performed.
+
 Codex implemented [POS session recovery](TESTING.md#pos-session-recovery). The next verification is an isolated live store switch during billing and pending cash. Earlier loss reports below predate this fix.
 
 Codex verified [POS store switching](TESTING.md#pos-store-switch-after-deactivation). Unsaved cart and billing input disappear without a draft. Placed orders remain recoverable through Orders with fresh cash entry. The isolated fixture now has two paid orders awaiting fulfillment. See GAP_ANALYSIS.md.

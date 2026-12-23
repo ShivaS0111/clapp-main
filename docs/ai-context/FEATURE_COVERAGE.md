@@ -1,5 +1,7 @@
 # Feature coverage
 
+- [Store edit links](TESTING.md#store-edit-route) open the existing modal with store.read and store.update permission.
+
 - POS restores unfinished sales per signed-in user, business and store. Pending payments require fresh tender. [Test scope](TESTING.md#pos-session-recovery)
 
 - Workspace header shows named businesses and only their active assigned stores. A single store appears as text. [Verification](TESTING.md#workspace-switcher)

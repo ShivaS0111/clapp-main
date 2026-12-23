@@ -52,6 +52,7 @@
     },
     {
       "id": "backend-access",
+      "storeEditRoute": "03bb303 plus pending dashboard edits. MemoryRouter regression, 100 tests, typecheck, lint and build passed. Chrome verified store 953 form values without saving.",
       "posRecovery": "8a6fb5a plus pending dashboard changes. Session recovery verified by jsdom with mocked services. 97 tests, typecheck, lint and build passed. Live retest pending.",
       "workspaceOptions": "92b9394 plus MeContextController, MeContextResponse and MeContextControllerTest. Five H2 controller tests and 25 related checks passed. Live verification in TESTING.md.",
       "scopeCheckpoint": "92b9394 with dashboard 8a6fb5a. V36, 18 contexts, 108 protected reads, browser replay and 240 write attempts passed in both role directions. Populated V35 upgrade passed with 20 legacy overrides, 24 contexts and 96 reads. See TESTING.md.",

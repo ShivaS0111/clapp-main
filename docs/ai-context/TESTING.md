@@ -1,5 +1,9 @@
 # Testing
 
+## Store edit route
+
+Root a6dffeb with context updates, dashboard 03bb303 with MasterPage, routePermissions, StoreHeader, useStore, StoreListPage and StoreEditRoute.test changes. MemoryRouter with mocked store hooks verified /stores/edit/953 selects the requested record, preserves inactive status on update and returns to /stores. Missing records and read-only users cannot open the editor. Dashboard tests passed 100/100 across 31 files. Typecheck, lint and build passed. Local Chrome subsequently showed the Edit Store dialog at /stores/edit/953. Name, owner, description, address, phone, email, hours and active status matched /store/953. The form showed Retail Store. No save performed. The separate button navigation check was interrupted by user activity.
+
 ## POS session recovery
 
 Root 515c1fc with shared context edits. Dashboard 8a6fb5a plus existing auth and switcher edits and new AuthProvider, saleSession, POSPage_refactored, useAdvancedPOS, StoreSalesGate, POSCheckoutCustomer and AdvancedPOSPaymentModal changes. Backend 92b9394 with existing context and log edits, unchanged by this fix.

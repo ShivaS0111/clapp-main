@@ -1,5 +1,13 @@
 # Handover
 
+Catalog products, catalog services and product lots can store an optional MRP. Product and service lists, store offerings, Product Details and POS show selling price, MRP and a discount percent when selling is below MRP. Lot MRP overrides catalog MRP when the resolved selling price comes from that lot. Checkout still uses the current selling price. Local Chrome on Kavya Traders verified catalog product and service MRP, lot MRP on Bangles, and the 25% offering and POS display. Store-offered services were empty on that store. Deploy the backend before or with the dashboard. [Testing](TESTING.md#catalog-and-lot-mrp)
+
+The dashboard sidebar shows a menu item only when the signed-in account can open that route. Local Chrome on Kavya Traders hid Business Types, Access Privileges and Promotions, and direct visits to those routes showed Access Denied. Packages remained visible and opened. [Testing](TESTING.md#sidebar-permission-visibility)
+
+Manage Products and Manage Services now preselect the business types of the stores assigned to the signed-in user. Defaults use every assigned store in the active business. Add Product and Add Service start with those same types. Edit keeps the record’s saved types. Clear all filters still empties the business-type filter. Local Chrome on Kavya Traders showed Retail Store from the sole assigned store. A live account with stores of different types was not available. [Testing](TESTING.md#assigned-store-business-type-defaults)
+
+Catalog multi-select is implemented on Manage Products and Manage Services. Products accept multiple business types, categories and brands. Services accept multiple business types and categories. V37 stores the extra assignments and keeps the original foreign keys as the primary values. Local Chrome on Kavya Traders verified create, edit, list display and OR/AND filters. Delete stayed unavailable, so `MultiSelect Verify Product` and `MultiSelect Verify Service` remain inactive in that catalog. Deploy the backend before or with the dashboard. [Testing](TESTING.md#catalog-multi-select)
+
 Codex fixed the [store edit route](TESTING.md#store-edit-route). Dashboard tests, typecheck, lint and build passed. Local Chrome confirmed the prefilled edit route for store 953 against its detail page. No save performed.
 
 Codex implemented [POS session recovery](TESTING.md#pos-session-recovery). The next verification is an isolated live store switch during billing and pending cash. Earlier loss reports below predate this fix.

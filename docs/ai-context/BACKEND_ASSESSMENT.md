@@ -1,5 +1,13 @@
 # Backend assessment
 
+## Catalog and lot MRP
+
+V38 adds nullable `mrp` on `business_product`, `business_service` and `product_lot`. Catalog writes reject negative MRP and a selling price above MRP. Catalog updates keep stored MRP when the field is omitted. Lot create validates MRP against the optional initial selling price. Lot update rejects a negative MRP and keeps stored MRP when omitted. Offering reads attach MRP for display. Product offerings prefer the priced FEFO lot MRP. [V38](../../ClappN/src/main/resources/db/migration/V38__catalog_and_lot_mrp.sql) · [CatalogMrp](../../ClappN/src/main/java/biz/craftline/server/feature/businesstype/application/service/CatalogMrp.java) · [Testing](TESTING.md#catalog-and-lot-mrp)
+
+## Catalog multi business types and brands
+
+V37 adds join tables for product business types, product brands and service business types, and backfills them from the existing foreign keys. Writes accept `businessTypeIds` or `brandIds`, or the original single IDs. The first resolved ID stays on the primary foreign key. Reads return both the lists and the primary objects. Lookups by business type match the primary key or any join-table assignment. [V37](../../ClappN/src/main/resources/db/migration/V37__catalog_multi_business_types_and_brands.sql) · [Testing](TESTING.md#catalog-multi-select)
+
 ## Dual membership scope
 
 UserScopeResolver keeps workspace choices separate from effective authorization. Multiple active memberships without selection yield no tenant roles, permissions or effective IDs for ordinary users. A store identifies its owning business and conflicting selections fail. Membership denials follow grants. V36 archives legacy overrides for members and copies grants only for a single membership, counting suspended memberships too. Ambiguous grants require review and explicit reassignment. Accounts without memberships retain legacy rows. [Verification limits](TESTING.md#dual-membership-remediation)

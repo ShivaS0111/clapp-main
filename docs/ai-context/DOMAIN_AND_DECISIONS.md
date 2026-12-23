@@ -1,5 +1,22 @@
 # Domain and decisions
 
+## Catalog and lot MRP (requested 2026-12-23)
+
+- Catalog products, catalog services and product lots may store an optional MRP. Selling price stays independent. When both MRP and selling price are present, selling price cannot exceed MRP. MRP cannot be negative.
+- Product and service surfaces show MRP and a discount percent derived from MRP versus the current selling price. Zero percent is hidden. Checkout and promotions continue to use the current selling price.
+- When a product selling price comes from a FEFO lot, that lot’s MRP is used if present. Otherwise the catalog MRP is used. [Verification](TESTING.md#catalog-and-lot-mrp)
+
+## Assigned-store catalog business types (requested 2026-12-23)
+
+- Manage Products and Manage Services start with every business type used by the stores assigned to the signed-in user in the active business. Multiple assigned-store types are all selected.
+- Add Product and Add Service use the same defaults. Edit keeps the saved record types. Clear all filters still shows the unfiltered catalog. [Verification](TESTING.md#assigned-store-business-type-defaults)
+
+## Catalog multi assignment (requested 2026-12-23)
+
+- A catalog product may belong to multiple business types, categories and brands. A catalog service may belong to multiple business types and categories. The first selected business type or brand remains the primary assignment for older readers.
+- List filters match a row when it has any selected value in that dimension. Active dimensions combine together.
+- Existing single-ID write fields remain accepted. [Verification](TESTING.md#catalog-multi-select)
+
 ## Manual sale-time discounts (owner approved 2026-12-20)
 
 - Require order.discount in the store's owning business for explicit manual discount claims, plus order.create in that same business for placement or order.create/coupon.read for preview. BUSINESS_OWNER and SYSTEM_ADMIN receive the new permission through RBAC seed; other roles may receive an explicit grant. Coupon-only POS remains available to existing users.

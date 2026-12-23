@@ -1,5 +1,9 @@
 # Project status
 
+Catalog products, catalog services and product lots can store an optional MRP. Product and service surfaces show MRP and a discount percent against the current selling price. Local Chrome on Kavya Traders verified catalog MRP, lot MRP and the offering and POS product display. [Testing](TESTING.md#catalog-and-lot-mrp)
+
+The dashboard sidebar shows only menu items the signed-in account can open. Manage Products and Manage Services preselect the business types of the signed-in user’s assigned stores. Catalog multi-select for business types, categories and brands is implemented on those screens. Local Chrome verified create, edit, filters and the Retail Store default for Kavya Traders. [Testing](TESTING.md#assigned-store-business-type-defaults)
+
 Dashboard POS recovery implemented with [automated coverage](TESTING.md#pos-session-recovery). Live retest pending.
 
 ## ASSESS-701 · Readiness assessment · 2026-12-09

@@ -1,5 +1,56 @@
 # Testing
 
+## Catalog and lot MRP
+
+Root `0c77ba9` with shared context updates. Backend `b21972d` on `dec26-dev` plus pending MRP source and V38. Dashboard `0b196a7` on `2026-08-09-8tt0` plus pending catalog, lot, offering and POS display files. Local backend on port 9090 applied V38; `/actuator/health` reported UP.
+
+Backend `.\mvnw.cmd -q "-Dtest=CatalogMrpTest,BusinessProductServiceImplTest,BusinessServicesServiceImplTest,FlywayMigrationHistoryTest" test` passed 25 tests. `CatalogMrpTest` covers missing MRP, selling at or below MRP, negative MRP and selling above MRP. The existing catalog service tests do not assert MRP persistence. Dashboard `npm run typecheck`, `npm run lint`, `npm test` and `npm run build` passed. Vitest ran 110 tests in 34 files, including `mrpDiscount.test.ts`. The production build reported a chunk-size warning. Bundle `dist/assets/index-f8189abd.js`.
+
+Local Chrome used the signed-in Kavya Traders business-owner session.
+
+- Manage Products saved `MultiSelect Verify Product` with catalog price 80 and MRP 100. The list showed `80.00` and `MRP 100.00 20% off`.
+- Manage Services saved `MultiSelect Verify Service` with price 100 and MRP 125. The edit form showed `20% off`. The list showed `100.00` and `MRP 125.00 20% off`.
+- Manage Lots saved MRP 120 on Bangles FEFO lot `sdgrtgrtb`. The lot list showed purchase cost `$100` and `MRP $120`.
+- Store Offered Products showed Bangles at `90.00` with `MRP 120.00 25% off`. Product Details showed the same selling price, MRP and discount. POS featured and recent Bangles cards showed `₹90.00` and `MRP ₹120.00 25% off`.
+
+Kavya Ladies Corner & Boutique had no store-offered services, so POS and offering service MRP display were not live-checked. `MultiSelect Verify Product` and `MultiSelect Verify Service` remain inactive. Isolated MySQL upgrade from a populated pre-V38 snapshot was not run. Checkout math was not re-run; MRP is display-only against the current selling price.
+
+## Sidebar permission visibility
+
+Root `0c77ba9` with shared context updates. Backend `b21972d` on `dec26-dev`, unchanged. Dashboard `0b196a7` on `2026-08-09-8tt0` plus pending catalog files and `DashboardShell.test.tsx`.
+
+`getLinks` already hides a destination unless `canOpenRoute` allows it. Dashboard `npm run typecheck` and `npm run lint` passed. `DashboardShell.test.tsx` passed, including a BUSINESS_OWNER fixture that keeps only Products when the account has `product.read`, and a broader owner fixture that omits Business Types, Access Privileges and Promotions.
+
+Local Chrome used the signed-in Kavya Traders business-owner session. Profile showed BUSINESS_OWNER and 75 permissions. The sidebar listed Dashboard, Business, Stores, Categories, Products, Services, Store Offered Products, Store Offered Services, Packages, Point of Sale, Orders, Customers, Bookings, Lots, Invoices, User Management, Employee Management, User Role Permissions and Profile. Business Types, Access Privileges and Promotions were absent. Direct visits to `/promotions`, `/privileges` and `/business-types` showed Access Denied. Packages opened from the sidebar. A live cashier or other restricted role was not signed in for this pass.
+
+## Assigned-store business type defaults
+
+Root `0c77ba9` with shared context updates. Backend `b21972d` on `dec26-dev`, unchanged by this slice. Dashboard `0b196a7` on `2026-08-09-8tt0` plus pending catalog multi-select files and the assigned-store default files. Local backend `/actuator/health` reported UP.
+
+Dashboard `npm run typecheck`, `npm run lint`, `npm test` and `npm run build` passed. Vitest ran 106 tests in 33 files, including `assignedStoreBusinessTypes.test.ts`. The production build reported a chunk-size warning. Bundle `dist/assets/index-b263767b.js`.
+
+Local Chrome used the signed-in Kavya Traders business-owner session. Stores listed one assigned store, Kavya Ladies Corner & Boutique. Edit Store showed Retail Store. No save was performed.
+
+- Reloading `/manage-products` preselected Retail Store. Add Product opened with Retail Store. Edit on `MultiSelect Verify Product` still showed Retail Store and E-Commerce Platform. Clear all filters restored All Business Types and the same 7 products.
+- Reloading `/manage-services` preselected Retail Store. Add Service opened with Retail Store. Edit on `MultiSelect Verify Service` still showed Retail Store and E-Commerce Platform. Clear all filters restored All Business Types and the same 4 services.
+
+The helper tests cover collecting every unique type from assigned stores, keeping only the active business, and returning no defaults when no assigned store matches. A live session whose assigned stores use more than one business type was not available. SYSTEM_ADMIN with no active business is coded to skip defaults; that path was not exercised in Chrome.
+
+## Catalog multi-select
+
+Root `0c77ba9` with shared context updates. Backend `0e499fd` on `dec26-dev` plus pending catalog changes and V37. Dashboard `0b196a7` on `2026-08-09-8tt0` plus pending catalog form, filter and client changes. Local backend on port 9090 applied V37; `/actuator/health` reported UP.
+
+Backend `.\mvnw.cmd -q "-Dtest=BusinessProductServiceImplTest,BusinessServicesServiceImplTest,BusinessProductControllerTest,BusinessServiceControllerTest,FlywayMigrationHistoryTest" test` passed 46 tests. Those service and controller tests still cover single assignment. They do not assert join-table persistence of extra IDs. Dashboard `npm run typecheck`, `npm run lint`, `npm test` and `npm run build` passed. Vitest ran 103 tests in 32 files, including `catalogFilterMatch.test.ts`. The production build reported a chunk-size warning.
+
+Local Chrome used the signed-in Kavya Traders business-owner session.
+
+- Manage Products filters accept multiple business types, categories and brands. Fashion plus Beauty & Personal Care showed Bangles. Adding Apple hid Bangles. Adding Lifestyle restored Bangles. Retail Store plus E-Commerce Platform kept Bangles.
+- Add Product saved `MultiSelect Verify Product` with Retail Store and E-Commerce Platform, Electronics and Fashion, and Apple and Samsung. The list showed the joined names. Edit reloaded all six chips. Filtering by E-Commerce Platform showed only that product. Delete was unavailable, so the product was deactivated. Totals after that run: 7 products, 5 active, 2 inactive.
+- Manage Services filters accept multiple business types and categories. Food hid Thorough Template Service; adding Thorough Category restored the original three services.
+- Add Service saved `MultiSelect Verify Service` with Retail Store and E-Commerce Platform and Electronics and Fashion. The list showed Electronics, Fashion. Edit reloaded both business-type chips and both category chips. Filtering by E-Commerce Platform showed only that service. Adding Fashion, then Electronics, kept it visible. Delete was unavailable, so the service was deactivated. Totals after that run: 4 services, 3 active, 1 inactive.
+
+Existing single-ID create and update clients remain compatible. Isolated MySQL upgrade from a populated pre-V37 snapshot was not run in this pass.
+
 ## Store edit route
 
 Root a6dffeb with context updates, dashboard 03bb303 with MasterPage, routePermissions, StoreHeader, useStore, StoreListPage and StoreEditRoute.test changes. MemoryRouter with mocked store hooks verified /stores/edit/953 selects the requested record, preserves inactive status on update and returns to /stores. Missing records and read-only users cannot open the editor. Dashboard tests passed 100/100 across 31 files. Typecheck, lint and build passed. Local Chrome subsequently showed the Edit Store dialog at /stores/edit/953. Name, owner, description, address, phone, email, hours and active status matched /store/953. The form showed Retail Store. No save performed. The separate button navigation check was interrupted by user activity.

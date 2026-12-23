@@ -1,5 +1,21 @@
 # Analysis progress
 
+## Catalog and lot MRP implemented
+
+- Catalog products, catalog services and product lots persist optional MRP. Product and service surfaces show MRP and a discount percent. Focused backend tests, dashboard checks and local Chrome on Kavya Traders passed. Store-offered services were empty on that store. [Testing](TESTING.md#catalog-and-lot-mrp)
+
+## Sidebar permission visibility confirmed
+
+- The dashboard sidebar already hides destinations the signed-in account cannot open. Local Chrome on Kavya Traders matched that rule, and a regression test covers owner and limited-permission fixtures. [Testing](TESTING.md#sidebar-permission-visibility)
+
+## Assigned-store business type defaults implemented
+
+- Manage Products and Manage Services preselect every business type from the signed-in user’s assigned stores. Dashboard checks and local Chrome on Kavya Traders passed. A live multi-type store assignment was not available. [Testing](TESTING.md#assigned-store-business-type-defaults)
+
+## Catalog multi-select implemented
+
+- Manage Products and Manage Services save and filter multiple business types and categories. Products also save and filter multiple brands. V37 stores the extra assignments. Local Chrome, focused backend tests and dashboard checks passed. [Testing](TESTING.md#catalog-multi-select)
+
 ## ASSESS-701 · Readiness and roadmap complete
 
 - Consolidated source, local verification and deployment configuration evidence at the assessed revisions. Defined readiness criteria and a prioritized roadmap. MVP denominator and production verification remain open. [Project status](PROJECT_STATUS.md) · [Development roadmap](DEVELOPMENT_ROADMAP.md)

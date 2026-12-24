@@ -1,10 +1,22 @@
 # Domain and decisions
 
+## Lot and offering stock counts (requested 2026-12-24)
+
+- Offering and lot stock show total quantity, blocked quantity, sold quantity and remaining quantity. Remaining is total minus blocked minus sold. Inactive lots contribute no remaining stock.
+- Store Offered Products reads those counts from store inventory. Manage Lots and Product Details read them from each lot and use the same lot columns for purchase cost, MRP, selling price and received sales. Manage Lots defaults to all products, groups lots under each product, and keeps those groups collapsed until the product is clicked. [Verification](TESTING.md#manage-lots-grouped-products)
+
+## Lot purchase cost and sales received (requested 2026-12-24)
+
+- Lot lists show purchase cost only after the operator opens the info icon. The dialog includes unit purchase cost, quantity and entire lot price.
+- Add Lot keeps entire lot price equal to quantity times purchase cost. Entering entire lot price sets purchase cost to that amount divided by quantity. The saved lot field remains unit purchase cost.
+- Each lot row shows the amount received so far from completed sales of that lot. The info dialog lists quantity-by-price lines such as `10x120`. A line with a discount shows the original selling price and the discount, for example `3x35 (-5 discount)`. The line amount is quantity times selling price minus that discount. Line discounts and the item’s share of a bill discount are both included. The sum of the line amounts is the received total. [Verification](TESTING.md#lot-sales-discount)
+
 ## Catalog and lot MRP (requested 2026-12-23)
 
 - Catalog products, catalog services and product lots may store an optional MRP. Selling price stays independent. When both MRP and selling price are present, selling price cannot exceed MRP. MRP cannot be negative.
 - Product and service surfaces show MRP and a discount percent derived from MRP versus the current selling price. Zero percent is hidden. Checkout and promotions continue to use the current selling price.
 - When a product selling price comes from a FEFO lot, that lot’s MRP is used if present. Otherwise the catalog MRP is used. [Verification](TESTING.md#catalog-and-lot-mrp)
+- Store service offering MRP is the catalog master MRP. Changing MRP from Store Offered Services updates that catalog service. Selling-price history is stored per store service or product lot. MRP changes are not versioned in price history. [Verification](TESTING.md#lot-service-price-and-history)
 
 ## Assigned-store catalog business types (requested 2026-12-23)
 
@@ -29,6 +41,18 @@ The code and route names indicate a business/store administration and commerce d
 Current observed structure places the Spring service and dashboard in separate Git roots. This workspace-level knowledge base and six thin adapters are the initialization decision for `CTX-001`. Existing architecture and business rules require source or owner evidence before recording them as decisions.
 
 For future decisions capture the task ID, date, decision owner, approval status, context, options considered, decision, consequences, and supporting paths. For business rules capture the authorizing requirement, relevant roles and scope, state transitions, enforcement locations and verification evidence.
+
+## Cash and gateway checkout (requested 2026-12-24)
+
+- POS checkout keeps cash as the default tender and also offers Razorpay and Stripe. Cash still records an explicit receipt. Gateway orders stay pending until provider evidence is verified: Razorpay checkout signature plus a captured or authorized payment of the saved amount, or a Stripe Checkout session whose payment status is paid.
+- The local confirm endpoint is not used by POS. Placeholder Razorpay or Stripe keys fail initiation and leave the order unpaid. Paid cash and paid gateway orders cannot be cancelled without a refund flow. Enabling gateway checkout does not by itself mark the platform as collecting consideration for TCS. [Verification](TESTING.md#cash-and-gateway-checkout)
+
+## GST compliance flow (requested 2026-12-24)
+
+- Platform GST configuration records the operator GSTIN, whether the platform collects consideration, and the TCS rate. Default local cash POS does not collect consideration, so TCS stays zero. TCS applies only when the platform collects consideration for taxable supplies by another registered seller. Unregistered sellers and exempt, nil or non-GST supplies are excluded. Composition goods sold intra-state still attract TCS. TCS is 1% of taxable value excluding GST, split as CGST/SGST or IGST, and is deducted from seller settlement rather than added to the customer payable. [CBIC e-commerce FAQ](https://cbic-gst.gov.in/hindi/sectoral-faq.html) · [ONDC tax guidance](https://resources.ondc.org/guidanceontax)
+- Business GST configuration stores GSTIN, taxpayer type, state, enrolment number and PAN. A regular or composition seller needs a GSTIN. An unregistered seller needs an enrolment number. Regular sellers cannot charge GST until a GSTIN is configured. Composition and unregistered sellers issue a bill of supply, cannot collect GST, and cannot make inter-state supplies.
+- Products store HSN and services store SAC, plus taxable, exempt, nil or non-GST classification. Checkout copies those values onto the order line. In-store place of supply is the store GST state, otherwise the business state. Intra-state supplies use CGST and SGST. Inter-state supplies use IGST. An unset taxpayer type keeps the existing POS GST treatment so current checkout remains usable until the seller is configured.
+- Invoices snapshot seller name, GSTIN, address, state, place of supply, HSN/SAC, taxable value, TCS and seller settlement. [Testing](TESTING.md#gst-compliance-flow)
 
 ## POS GST valuation
 

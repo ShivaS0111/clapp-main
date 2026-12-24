@@ -1,5 +1,21 @@
 # Gap analysis
 
+## Store offered product and lot stock screens
+
+Stock columns for total, blocked, sold and remaining are implemented. Browser verification remains open because the dashboard is on the sign-in page after the earlier local admin login failure. [Testing](TESTING.md#store-offered-product-and-lot-stock)
+
+## Lot purchase cost and sales receipt screens
+
+The lot list, Add Lot price linking and completed-sales receipt dialog are implemented. Browser verification of those screens remains open because local admin sign-in failed. [Testing](TESTING.md#lot-purchase-cost-and-sales-received)
+
+## Gateway capture and provider keys
+
+POS can place a pending Razorpay or Stripe order. Local keys are placeholders, so a captured provider payment was not run. Configure real sandbox keys before treating gateway settlement as live-verified. Order 2 on Kavya remains pending after the missing-key check. [Testing](TESTING.md#cash-and-gateway-checkout)
+
+## GST compliance live verification
+
+V40 and the GST screens are implemented. Signed-in verification of platform settings, Kavya seller configuration, checkout and invoice PDF remains open because local admin sign-in failed. Kavya still has no GSTIN, HSN/SAC or GST rates. GSTR-8 filing, TCS adjustment on returns, and section 9(5) notified services are not implemented. In-store place of supply uses the store or business state because POS billing has no customer state code. [Testing](TESTING.md#gst-compliance-flow)
+
 ## POS recovery live retest
 
 The [previous loss on store change](TESTING.md#pos-store-switch-after-deactivation) is covered by the [session recovery fix](TESTING.md#pos-session-recovery). Repeat the isolated browser sequence with a cart, incomplete billing and an unpaid order before rollout.
@@ -8,7 +24,7 @@ The [previous loss on store change](TESTING.md#pos-store-switch-after-deactivati
 
 Priority is provisional and reflects payment integrity and cashier workflow. The linked trace records source and verification boundaries.
 
-- **GAP-601-01 · P0 · Tender state and provider evidence.** POS-003 can display paid from a client-submitted order snapshot. Confirm approved cash and gateway state rules and require provider evidence for gateway settlement. Depends on tender policy and a safe provider environment. [Payment trace](API_UI_MAPPING.md#pos-003--settle-tender-and-show-payment-status)
+- **GAP-601-01 · P0 · Tender state and provider evidence.** Gateway POS settlement now requires Razorpay signature and capture, or a paid Stripe session. Live capture still needs sandbox keys. The unused confirm endpoint can still mark a payment paid without provider evidence. [Payment trace](API_UI_MAPPING.md#pos-003--settle-tender-and-show-payment-status)
 - **GAP-601-02 · P1 · Payment lookup and refund feedback.** POS-003/004 need the scoped backend transaction list contract, a transaction selection rule and accurate cancellation messaging. Depends on refund policy and transaction state. [Lifecycle trace](API_UI_MAPPING.md#pos-004--complete-cancel-or-refund)
 - **GAP-601-03 · P1 · Invoice refresh and response fields.** POS-005 needs consistent invoice data after generation and a valid view model. Confirm invoice timing and the handling of discounted lines. [Invoice trace](API_UI_MAPPING.md#pos-005--generate-and-view-an-invoice)
 - **GAP-601-04 · P1 · Cashier permission and status journey.** `/pos` requires `order.create`, while discount preview, order views, completion, refunds and invoicing require additional permissions. Confirm the intended operator roles and verify both authorized and denied paths. Cashier and finance responsibilities are pending approval. [Feature coverage](FEATURE_COVERAGE.md)

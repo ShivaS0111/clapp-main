@@ -1,5 +1,17 @@
 # Project status
 
+Store Offered Products, Manage Lots and Product Details now show total, blocked, sold and remaining stock. Focused dashboard checks passed. Browser verification of those stock columns is still open after the earlier local admin sign-in failure. [Testing](TESTING.md#store-offered-product-and-lot-stock)
+
+Manage Lots and Product Details hide purchase cost behind an info icon. Add Lot links quantity, purchase cost and entire lot price. Lot rows show completed-sales receipts and a quantity-by-price history dialog. Focused backend tests and dashboard typecheck, lint and purchase-math tests passed. Browser verification of those lot screens is still open after local admin sign-in failed. [Testing](TESTING.md#lot-purchase-cost-and-sales-received)
+
+The lot Edit Price dialog now changes MRP and selling price. Manage Lots labels purchase cost, MRP and selling price separately. Local Chrome on Kavya verified the Black Bead Chains lot dialog and restored MRP 199. [Testing](TESTING.md#lot-mrp-in-price-dialog)
+
+Manage Lots, Store Offered Products, Product Details and Store Offered Services now expose lot selling-price change, service MRP and selling-price change, and selling-price history. Local Chrome on Kavya verified those screens and restored the original Alterations and Hair Rubber Bands prices. [Testing](TESTING.md#lot-service-price-and-history)
+
+POS checkout now offers cash, Razorpay and Stripe. Gateway orders stay pending until provider evidence is verified. Local Chrome placed a pending Razorpay order; captured payment still needs sandbox keys. [Testing](TESTING.md#cash-and-gateway-checkout)
+
+GST compliance for cash POS is implemented: platform TCS configuration, seller GSTIN and taxpayer type, HSN/SAC, place of supply, seller invoice snapshots and TCS settlement. Local backend applied V40. Signed-in GST screens and a live sale were not verified after local admin sign-in failed. [Testing](TESTING.md#gst-compliance-flow)
+
 Cash-first role grants are aligned. Cashier POS can read services and stock. Business owner can manage promotions. Store manager can add products and set a first lot price. `STORE_ADMIN` is seeded. Live Thorough Test Business checks and local Chrome matched those grants. The store-admin fixture account is still unprovisioned. [Testing](TESTING.md#cash-first-role-grant-alignment)
 
 Durable audit now records authentication, denials and mutating API actions, including login, customer create, price change, cash, completion and invoice generation. Live Thorough Test Business checks retrieved those rows and confirmed cashier lot transactions store the cashier user id. STORE_ADMIN is still missing. [Testing](TESTING.md#durable-mutation-audit)

@@ -1,5 +1,77 @@
 # Testing
 
+## Manage Lots grouped products
+
+Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending store lot list. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending grouped Manage Lots. Local backend on port 9090 restarted through DevTools at 19:05. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. Backend `.\mvnw.cmd -q "-Dtest=ProductLotControllerTest,ProductLotServiceImplTest" test` passed. Unauthenticated `GET /api/product-lots?storeId=1` returned 401.
+
+Local Chrome, signed in as the Kavya owner, opened `http://localhost:5173/manage-lots`. The product filter showed All products. The list showed 77 collapsed product groups and 77 lots. Clicking Tic-Tac Hair Clips expanded lot `KAVYA-tic-tac-hair-clips` with total 24, blocked 0, sold 5, remaining 19 and received ₹154.00. Clicking the product again collapsed the lot. Add Lot opened with a product selector. `/manage-lots?product=2` kept All products, filled the Kavya store filter, and expanded Tic-Tac Hair Clips.
+
+## Manage Lots columns
+
+Root `a31160b` with shared context updates. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending Manage Lots column changes. Dashboard Vite ran on port 5173. Local backend on port 9090.
+
+Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `http://localhost:5173/manage-lots`. Hair Rubber Bands lot `KAVYA-hair-rubber-bands` showed total 24, blocked 0, sold 4, remaining 20, received ₹90.00, MRP 40.00, selling price 25.00 and Active. Purchase cost opened ₹18.00 per unit, quantity 24 and entire lot price ₹432.00. The sales dialog listed `4x25 (-10 discount)` ₹90.00. Tic-Tac Hair Clips at `/manage-lots?product=2` showed total 24, blocked 0, sold 5, remaining 19, received ₹154.00, MRP 50.00 and selling price 35.00. The sales dialog listed `3x35 (-5 discount)` ₹100.00 and `2x30 (-6 discount)` ₹54.00. Product Details Lots for the same offering still showed the matching columns and received amount.
+
+## Lot sales discount
+
+Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending lot-sales source. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending lot sales display. Local backend on port 9090 restarted through DevTools at 18:27. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. Backend `.\mvnw.cmd -q "-Dtest=LotSalesQueryTest,ProductLotControllerTest" test` passed.
+
+Local Chrome, signed in as the Kavya owner, opened Manage Lots for Tic-Tac Hair Clips. Lot `KAVYA-tic-tac-hair-clips` showed total 24, blocked 0, sold 5, remaining 19 and received ₹154.00. The sales dialog listed `3x35 (-5 discount)` ₹100.00 and `2x30 (-6 discount)` ₹54.00. The ₹5 is the line discount on the three ₹35 units. The ₹6 is the bill-discount share on one of the two ₹30 units from the mixed order.
+
+## Store offered product and lot stock
+
+Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending source. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending stock display changes. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. Vitest `lotStock.test.ts` passed 4 tests.
+
+Local MySQL `clapp` store inventory and lots match. Hair Rubber Bands offering 1 has total 24, blocked 0, sold 4, remaining 20. Black Bead Chains offering 58 has total 24, blocked 0, sold 0, remaining 24. Local Chrome, signed in as the Kavya owner, showed Hair Rubber Bands at 24, 0, 4 and 20 on Manage Lots and Store Offered Products, and Tic-Tac Hair Clips at 24, 0, 5 and 19 on Manage Lots, Product Details and Store Offered Products. Store Offered Products also showed Black Bead Chains at remaining 24, total 24, blocked 0 and sold 0.
+
+## Lot purchase cost and sales received
+
+Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending GST, gateway, service-price and lot-sales source. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending GST, checkout, lot price and lot sales screens. Local backend on port 9090 restarted through DevTools at 17:23. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. Vitest `lotPurchaseMath.test.ts` passed 2 tests. Backend `.\mvnw.cmd -q "-Dtest=LotSalesQueryTest,ProductLotControllerTest" test` passed. Unauthenticated `GET /api/product-lots/1/sales` returned 401.
+
+Local MySQL `clapp` has Hair Rubber Bands lot `KAVYA-hair-rubber-bands` quantity 24, purchase cost 18, sold 2. Completed order 1 allocated 2 units from that lot at selling price 25. Black Bead Chains lot `KAVYA-black-bead-chains` has sold 0. Browser sign-in as `admin@clapp.local` failed, so Manage Lots, Add Lot quantity/unit/total linking, the purchase-cost info dialog and the sales-history dialog were not exercised in Chrome.
+
+## Lot MRP in price dialog
+
+Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending GST, gateway and service-price source. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending GST, checkout and lot price dialog changes. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as Local System Admin on Kavya, opened Manage Lots for Black Bead Chains. Lot `KAVYA-black-bead-chains` showed Purchase cost 90, MRP 199 and Selling price 129.00. Edit Price opened Selling price 129 and MRP 199. Saving MRP 209 updated the row to MRP 209. MRP 199 was then restored. Product Details Lots for the same offering showed Purchase cost 90.00, MRP 199.00 and the Edit Price dialog with both fields.
+
+## Lot, service price and history
+
+Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending GST, gateway and `StoreItemPriceServiceImpl` service-price item-type source. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending GST, checkout and pricing screens. Local backend on port 9090 restarted through DevTools at 17:05:19. Dashboard Vite ran on port 5173.
+
+Backend `.\mvnw.cmd -q "-Dtest=StoreServicePriceHandleServiceImplTest,StoreItemPriceControllerTest,StoreItemPriceServiceIdorTest" test` passed. Dashboard `npm run typecheck` and `npm run lint` passed. Vitest `PriceHistoryModal.test.ts` passed 1 test.
+
+Local Chrome, signed in as Local System Admin on Kavya, opened Manage Lots for Hair Rubber Bands. The lot `KAVYA-hair-rubber-bands` showed purchase 18, MRP 40, selling 25.00, Edit Price and Price History. Edit Price saved 26.00, then restored 25.00. Product Details Lots showed MRP 40.00 and the same selling-price controls. Store Offered Products listed History for Hair Rubber Bands and showed ₹25.00 current, ₹26.00 historical and the earlier ₹25.00. Store Offered Services listed Change price and History. Alterations saved selling ₹155.00 and MRP ₹255.00, history showed ₹155.00 current and ₹150.00 historical, then the original ₹150.00 / MRP ₹250.00 were restored. MRP history is not stored; history lists selling prices only.
+
+## Cash and gateway checkout
+
+Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending GST and payment source. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending GST and checkout screens. Local backend on port 9090 restarted at 16:40:38; `/actuator/health` reported UP. Payment startup listed Stripe and Razorpay with relaxed non-prod checks.
+
+Backend `.\mvnw.cmd -q "-Dtest=OrderServiceImplTest,PaymentServiceImplTest,PaymentControllerIdorTest" test` passed 60 tests. Coverage includes unpaid gateway completion denial, paid gateway completion, Razorpay signature rejection, captured Razorpay settlement, unpaid Stripe session rejection, paid Stripe session settlement, and cash-order gateway initiation denial. Dashboard `npm run typecheck`, `npm run lint` and Vitest for `cashReceipt`, `AdvancedPOSPaymentModal` and `SaleRecovery` passed 20 tests.
+
+Local Chrome, signed in on Kavya, showed Cash, Razorpay and Stripe on checkout. Cash kept Place cash order. Razorpay placed order 2 for ₹80.00 as BLOCKED PENDING. Pay with Razorpay returned `Razorpay keys not configured. Set RAZORPAY_KEY_ID and RAZORPAY_KEY_SECRET.` Orders showed Collect payment. Resume reopened Pay with Razorpay. `/payment/callback?orderId=2&status=cancelled` reported that payment was cancelled and the order is still pending. A captured Razorpay or Stripe payment was not exercised. Order 2 remains pending. Platform `collects_consideration` was left unchanged.
+
+## GST compliance flow
+
+Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending V40 and GST source. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending GST screens. Local backend on port 9090 applied V40; `/actuator/health` reported UP. Startup synced `BUSINESS_OWNER` to 82 permissions. Unauthenticated `GET /api/gst/platform` returned 401.
+
+Backend `.\mvnw.cmd -q "-Dtest=GstRulesTest,OrderServiceImplTest,PromotionControllerManualPermissionTest,InvoiceServiceImplUnitTest,InvoicePdfServiceTest,RbacSeedDataConsistencyTest,FlywayMigrationHistoryTest" test` passed 66 tests. `GstRulesTest` covers composition and unregistered GST suppression, intra-state CGST/SGST versus IGST, TCS on taxable value excluding GST, seller-collected cash, exempt supplies, and GSTIN/HSN validation. Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome opened the dashboard sign-in page. Sign-in as `admin@clapp.local` failed, so `/gst-settings`, the Kavya business GST tab, product HSN fields, checkout preview and invoice PDF were not exercised. Kavya state code, GSTIN, HSN/SAC and GST rates were not written. GSTR-8 filing, TCS return adjustments and section 9(5) services were not implemented.
+
 ## Cash-first role grant alignment
 
 Root `4165019` with shared context updates. Backend `a8b169c` on `dec26-dev` plus pending audit source, V39 and RBAC seed edits. Dashboard `ec59f46` on `2026-08-09-8tt0` plus pending role, route and store-assignment files. Local backend on port 9090 realigned grants on startup; `/actuator/health` reported UP. Dashboard Vite ran on port 5173.

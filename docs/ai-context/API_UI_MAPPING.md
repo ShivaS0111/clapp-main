@@ -117,3 +117,7 @@ Product Details seller uses `GET /api/stores/{storeId}` (`store.read`), product 
 ## IAM-004 · Change or recover credentials and end sessions
 
 `/profile` validates credential fields and calls `POST /api/auth/change-password`; the backend resolves the current account and revokes refresh tokens after the password change. The profile invokes logout after success. Administrative employee reset initiation calls `/api/auth/forgot-password`. The backend supports reset completion through `/api/auth/reset-password` and the client declares that call, but the active shell lacks a traced reset-completion page. Verify recovery links, error states, and token revocation timing. [Profile](../../clapp-dashboard/src/features/profile/pages/Profile.tsx) · [Employee client](../../clapp-dashboard/src/features/employeeManagement/services/employeeService.ts) · [Auth client](../../clapp-dashboard/src/features/auth/services/authServices.ts) · [Auth controller](../../ClappN/src/main/java/biz/craftline/server/feature/usermanagement/api/controller/AuthController.java)
+
+## IAM-005 · Review durable audit events
+
+`GET /api/audit-events?limit=` requires `user.read` and returns recent authentication, denial and mutating API events visible to the caller's businesses and member actors. System administrators see the full list. The dashboard has no audit screen. Request bodies are not stored. [Audit controller](../../ClappN/src/main/java/biz/craftline/server/feature/audit/api/controller/AuditEventController.java) · [Testing](TESTING.md#durable-mutation-audit)

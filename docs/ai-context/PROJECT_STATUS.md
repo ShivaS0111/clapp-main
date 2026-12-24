@@ -1,5 +1,9 @@
 # Project status
 
+Cash-first role grants are aligned. Cashier POS can read services and stock. Business owner can manage promotions. Store manager can add products and set a first lot price. `STORE_ADMIN` is seeded. Live Thorough Test Business checks and local Chrome matched those grants. The store-admin fixture account is still unprovisioned. [Testing](TESTING.md#cash-first-role-grant-alignment)
+
+Durable audit now records authentication, denials and mutating API actions, including login, customer create, price change, cash, completion and invoice generation. Live Thorough Test Business checks retrieved those rows and confirmed cashier lot transactions store the cashier user id. STORE_ADMIN is still missing. [Testing](TESTING.md#durable-mutation-audit)
+
 Catalog products, catalog services and product lots can store an optional MRP. Product and service surfaces show MRP and a discount percent against the current selling price. Local Chrome on Kavya Traders verified catalog MRP, lot MRP and the offering and POS product display. [Testing](TESTING.md#catalog-and-lot-mrp)
 
 The dashboard sidebar shows only menu items the signed-in account can open. Manage Products and Manage Services preselect the business types of the signed-in user’s assigned stores. Catalog multi-select for business types, categories and brands is implemented on those screens. Local Chrome verified create, edit, filters and the Retail Store default for Kavya Traders. [Testing](TESTING.md#assigned-store-business-type-defaults)

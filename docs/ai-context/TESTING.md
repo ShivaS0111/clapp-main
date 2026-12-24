@@ -1,5 +1,47 @@
 # Testing
 
+## Cash-first role grant alignment
+
+Root `4165019` with shared context updates. Backend `a8b169c` on `dec26-dev` plus pending audit source, V39 and RBAC seed edits. Dashboard `ec59f46` on `2026-08-09-8tt0` plus pending role, route and store-assignment files. Local backend on port 9090 realigned grants on startup; `/actuator/health` reported UP. Dashboard Vite ran on port 5173.
+
+Backend `.\mvnw.cmd -q "-Dtest=RbacSeedDataConsistencyTest,RolePermissionMatrixAspectTest,EmployeeServiceTest" test` passed 221 tests. Consistency checks cover cashier POS reads, missing refund and invoice-create grants, store-manager create grants, owner coupon grants, `STORE_ADMIN`, and owner delegation of the cash-first staff roles. Employee assignment now rejects an empty store list for `STORE_ADMIN`. Dashboard `npm run typecheck`, `npm run lint` and `npm test` passed. Vitest ran 110 tests in 34 files.
+
+Startup synced business owner 80, business admin 54, business manager 30, store owner 60, store admin 54, store manager 59, cashier 14, sales associate 14, inventory manager 21 and HR 0. Live `/api/me/context` matched those requested-role counts. Cashier `GET /api/store-service` and `GET /api/store-inventory/454` returned 200. Cashier refund and invoice generate returned 403. Store manager refund returned 403. Owner promotions returned 200. Store owner promotions returned 403. Business manager invoice generate returned 200 for completed order 40. Probe output is in `ClappN/target/rbac-grant-apply-verify.json`.
+
+Local Chrome signed in cashier, business owner and store manager. Cashier POS listed Thorough Template Product and Thorough Template Service, and Promotions showed Access Denied. Owner opened Promotions with New available. Store manager opened Manage Products with Add Product enabled and Delete disabled. `thorough.store_admin@clapp.test` still returned 401 because that fixture account was not created. Isolated MySQL and a live owner assignment of `STORE_ADMIN` were not exercised.
+
+## Permission catalog and role scope review
+
+Local MySQL `clapp` after backend RBAC alignment. 206 permissions, 36 roles. Live `role_permission` rows match `RbacSeedData`. `STORE_ADMIN` is absent. Twenty roles have no grants after alignment, including `GUEST` and the SQL-only specialist roles. Leftover live role `HR` keeps `user.create`, `user.read`, `user.update`, `user.delete` and `user.permissions`.
+
+Requested grant counts: business owner 75, business admin 50, store owner 93, store manager 60, cashier 15, business manager 28. Cashier is missing `store_service.read` and `inventory.read` for POS. Business manager lacks `payment.create` and `invoice.create`. Business admin lacks `inventory.create` and `pricing.create`. Store manager lacks `pricing.create` and `product.create`. Business owner lacks coupon permissions, so Promotions stays denied. Store owner holds `store.delete`, catalog delete and coupon writes that the business owner does not have. Cashier still holds `payment.refund` and `invoice.create`. Probe output is in `ClappN/target/rbac-live-catalog.json`. No seed grants were changed in this pass.
+
+## Durable mutation audit
+
+Root `4165019` with shared context updates. Backend `a8b169c` on `dec26-dev` plus pending audit source and V39. Dashboard `ec59f46` on `2026-08-09-8tt0`, unchanged. Local backend on port 9090 applied V39; `/actuator/health` reported UP.
+
+Backend `.\mvnw.cmd -q "-Dtest=AuditEventServiceTest,AuditCaptureFilterTest,UserScopeFilterTest,AuthControllerTest,AuthenticationSessionServiceTest,RequirePermissionInterceptorTest,RequirePermissionAspectTest,OrderServiceImplTest,ProductLotServiceImplTest" test` passed 106 tests. `AuditEventServiceTest` covers actor and workspace persistence, failed-login identity lookup and business-plus-member listing. `AuditCaptureFilterTest` covers successful customer create, skipped login, denied GET and skipped successful GET.
+
+Live Thorough Test Business API checks used the existing thorough accounts. Failed cashier login returned 401. Owner customer create returned 201 for customer 18. Cashier product create, employee history, order cancel and audit list returned 403. Cashier foreign business 302 and unassigned store 53 returned 403. Store owner updated lot 34 price and kept 120. Cashier placed order 40 for ₹120, recorded cash and completed it. Store owner generated invoice 8. Lot 34 BLOCK, UNBLOCK and SOLD for order 40 stored `performedBy` 214. Owner `GET /api/audit-events?limit=80` returned AUTH_LOGIN success and failure, AUTH_LOGOUT, customer create, lot price update, order create, cash receipt, completion, invoice generate, PERMISSION_DENIED, ACCESS_DENIED and SCOPE_DENIED, with actor, business and store where those values apply. Cashier audit list returned 403 `user.read`. Probe output is in `ClappN/target/audit-live-verify.json`.
+
+Request bodies, passwords and payment secrets are not stored. Login, refresh and validate are recorded only through the explicit auth events. Isolated MySQL upgrade from a populated pre-V39 snapshot, dashboard audit UI, refund of a captured payment, password-reset live flow and STORE_ADMIN were not exercised.
+
+## Role permission and audit validation
+
+Local Java on port 9090, dashboard on port 5173, and the Thorough Test Business fixture on local MySQL `clapp`. Backend `a8b169c` on `dec26-dev`. Dashboard `ec59f46` on `2026-08-09-8tt0`. No application source changes. Probe scripts and JSON results are in `ClappN/target/role-*-audit.*`.
+
+Requested roles: BUSINESS_OWNER, BUSINESS_ADMIN, STORE_OWNER, STORE_ADMIN, STORE_MANAGER, CASHIER, BUSINESS_MANAGER. `STORE_ADMIN` is absent from `RbacSeedData`, `db/role-permissions-data.sql` and dashboard routes. Login as `thorough.store_admin@clapp.test` returned 401.
+
+Live `/api/me/context` permission counts: owner 75, admin 50, store owner 93, store manager 60, cashier 15, business manager 28. Store scopes: owner, admin and business-wide manager saw stores 53, 353 and 454. Store owner and store manager saw 53 and 454. Cashier saw 454 only. Foreign business 302 and unassigned stores returned 403.
+
+API activities: all six existing roles created a customer. Store manager created lot 34. Store owner set lot price 120. Store manager and business admin were denied `pricing.create`. Cashier placed order 38 for ₹120, was denied cancel (`order.update`), recorded cash and completed the order. Invoice 6 generated for roles with `invoice.create`. Business manager was denied invoice create. Refund authz: owner, admin and business manager 403; store owner, store manager and cashier passed authz and received 400 for a missing payment. Business owner assigned the business manager to stores 53 and 454, then restored business-wide access. History recorded those assignment changes with `changedByUserId` 206. Cashier history read returned 403 `user.read`.
+
+Dashboard Chrome signed in each existing role. Owner opened POS, Orders and Customers, and Promotions showed Access Denied. Admin opened Manage Products with Delete disabled and was denied User Role Permissions. Store owner opened User Role Permissions and was denied Business. Store manager opened Manage Products with Add Product disabled. Cashier opened POS, added the ₹120 product, saw completed order 38, and was denied Lots and Invoices. Business manager saw all three stores, opened Employee Management with writes disabled, and was denied Lots, Invoices and Business.
+
+Audit: `ClappN/logs/app.log` recorded failed login WARN, permission deny WARN and scope deny WARN. Successful login was not logged as a login event; later requests logged `Loaded user`. Permission grants were DEBUG under the dev profile. Customer create, lot price, cash receipt, order complete and invoice generate had no durable audit row. Membership history is the durable record for the manager assignment. Lot 34 transactions recorded BLOCK, UNBLOCK and SOLD for order 38, with `performedBy` 0. Production `logging.level.biz.craftline.server=INFO` would hide DEBUG grants.
+
+Isolated MySQL, a real refund of a captured payment, and every dashboard write control were not exercised. That pass recorded the missing durable mutation audit; the later implementation is in [Durable mutation audit](#durable-mutation-audit).
+
 ## Catalog and lot MRP
 
 Root `0c77ba9` with shared context updates. Backend `b21972d` on `dec26-dev` plus pending MRP source and V38. Dashboard `0b196a7` on `2026-08-09-8tt0` plus pending catalog, lot, offering and POS display files. Local backend on port 9090 applied V38; `/actuator/health` reported UP.

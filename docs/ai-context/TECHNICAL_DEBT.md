@@ -7,6 +7,10 @@
 - **DEBT-601-03 · Missing workflow verification.** Existing unit tests cover discount parsing, service logic and selected permission checks. Add database and browser acceptance evidence when runtime scope and test isolation are agreed. Cover rollback, settlement, lifecycle accounting and duplicate submissions. [Testing](TESTING.md)
 - **DEBT-601-04 · Narrow test baseline.** Legacy JSX syntax blocks project-wide frontend type checking, and earlier backend targeted suites found fixture mismatches. Keep those failures visible when comparing future results. [Testing](TESTING.md)
 
+## Role permission audit
+
+- **DEBT-ROLE-AUDIT · Audit retrieval and payload limits.** Durable `audit_event` rows now cover authentication, denials and mutating API calls. The dashboard has no audit screen. The list API returns at most 200 rows and requires `user.read`. Request bodies are omitted, so the row records the action without the submitted fields. Permission denials can also write a companion HTTP denial row. [Testing](TESTING.md#durable-mutation-audit)
+
 ## Role-scoped onboarding
 
 - **DEBT-601-05 · Inconsistent action authorization.** Business, store and employee pages mix read guards with separate backend write permissions. Map each visible action to its specific permission and scoped resource. [Onboarding mapping](API_UI_MAPPING.md#onb-001--create-a-business-and-provision-its-owner)

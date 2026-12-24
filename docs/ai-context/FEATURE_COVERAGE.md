@@ -1,5 +1,11 @@
 # Feature coverage
 
+- Cash-first role grants now give cashier POS service and inventory reads, owner coupon management, store-manager catalog and first-price writes, and a seeded `STORE_ADMIN` role. Refund and invoice create stay off the cashier role. [Testing](TESTING.md#cash-first-role-grant-alignment)
+
+- Durable audit records authentication, permission and scope denials, and mutating API actions. Accounts with `user.read` can list those events. Live Thorough Test Business checks covered login, logout, customer create, lot price, cashier sale, invoice, denials and lot `performedBy`. STORE_ADMIN is not seeded. [Testing](TESTING.md#durable-mutation-audit)
+
+- Live role validation covered business owner, business admin, store owner, store manager, cashier and business manager on Thorough Test Business. STORE_ADMIN is not seeded. [Testing](TESTING.md#role-permission-and-audit-validation)
+
 - Catalog products, catalog services and product lots accept an optional MRP. Product and service lists, store offerings, Product Details and POS show MRP and a discount percent against the current selling price. [Testing](TESTING.md#catalog-and-lot-mrp)
 
 - Manage Products and Manage Services accept multiple business types and categories. Products also accept multiple brands. List filters match any selected value in a dimension. [Testing](TESTING.md#catalog-multi-select)

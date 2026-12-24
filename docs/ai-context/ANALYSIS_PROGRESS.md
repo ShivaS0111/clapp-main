@@ -1,5 +1,21 @@
 # Analysis progress
 
+## Cash-first role grant alignment
+
+- Seeded grants now match the cash-first role jobs: cashier POS reads, owner promotions, manager catalog and first price, store admin, and removal of refund, catalog-delete and privilege-admin grants that sat outside those scopes. Focused backend tests, dashboard checks, live Thorough Test Business probes and local Chrome checks passed. The store-admin fixture account was not created. [Testing](TESTING.md#cash-first-role-grant-alignment)
+
+## Permission catalog and role scope review
+
+- Live MySQL listed 206 permissions and the grants for 36 roles. Scope review found missing POS, pricing, cash and coupon permissions, plus store-owner and cashier grants that exceed the cash-first role boundaries. No seed changes. [Testing](TESTING.md#permission-catalog-and-role-scope-review)
+
+## Durable mutation audit implemented
+
+- V39 `audit_event` records authentication, denials and mutating API actions. Focused backend tests passed. Live Thorough Test Business checks retrieved the important actions and confirmed cashier lot `performedBy`. Dashboard audit UI was not added. [Testing](TESTING.md#durable-mutation-audit)
+
+## Role permission and audit validation
+
+- Live API and dashboard checks covered the six seeded requested roles on Thorough Test Business. STORE_ADMIN is absent. Permission and store-scope denials matched the seed. That pass identified the durable audit gaps later implemented. [Testing](TESTING.md#role-permission-and-audit-validation)
+
 ## Catalog and lot MRP implemented
 
 - Catalog products, catalog services and product lots persist optional MRP. Product and service surfaces show MRP and a discount percent. Focused backend tests, dashboard checks and local Chrome on Kavya Traders passed. Store-offered services were empty on that store. [Testing](TESTING.md#catalog-and-lot-mrp)

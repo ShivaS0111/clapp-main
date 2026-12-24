@@ -1,5 +1,14 @@
 # Domain and decisions
 
+## Store packages (requested 2026-12-24)
+
+- A package is a collection of store products, services, or both. Each line has its own quantity.
+- Suggested package price is the sum of current item selling prices times quantity. Product selling price and purchase cost follow the first available priced FEFO lot. Service minimum cost is the package analog of product purchase cost. Package purchase cost is quantity times product purchase cost plus quantity times service minimum cost.
+- Catalog services store minimum cost, MRP and selling price. Selling price cannot be below minimum cost.
+- Package totals are purchase cost, MRP, selling price and discount against the package price. Discount is MRP total minus package price, not below zero.
+- Package price can be edited. If a component price changes and the package price still equals the previous suggested price, the package price follows the new suggested price. The business is asked to review or edit the price.
+- Package creation searches products and services offered by the active store, matching store names and business catalog names. The catalog list stays closed until a search, then matching items can be multi-selected. Show as product, service and package checkboxes choose catalog display. A package may have an expiry date. POS sells an active, unexpired package at the current package price as order item type 4 and allocates product component quantities from lots. Place-order snapshots the package products, services and per-package quantities onto the order line. Invoice generation copies that snapshot. Later package edits do not rewrite historical orders or invoices. [Verification](TESTING.md#order-and-invoice-package-contents)
+
 ## Lot and offering stock counts (requested 2026-12-24)
 
 - Offering and lot stock show total quantity, blocked quantity, sold quantity and remaining quantity. Remaining is total minus blocked minus sold. Inactive lots contribute no remaining stock.

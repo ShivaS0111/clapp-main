@@ -1,5 +1,61 @@
 # Testing
 
+## Order and invoice package contents
+
+Root `2030ff0` with shared context updates. Backend `789e843` on `dec26-dev` plus pending V43 package-content snapshots on order and invoice lines. Dashboard `8e2677b` on `2026-08-09-8tt0` plus pending order and invoice package-content display. Local backend on port 9090 applied V43 through DevTools at 21:03. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. `npx vitest run src/features/orders/components/OrderBreakdown.test.tsx src/features/pos/components/ThermalReceipt.test.tsx` passed. Backend `.\mvnw.cmd -q "-Dtest=PackageContentsJsonTest,InvoicePdfServiceTest,OrderServiceImplTest,OrderServiceImplIdorTest,FlywayMigrationHistoryTest" test` passed.
+
+Local Chrome, signed in as the Kavya owner, placed cash order 6 for Hair Care Combo at ₹210.00, recorded ₹210 cash, and completed the order. Order details, the expanded Orders row and invoice 1 listed `2× Tic-Tac Hair Clips · Product` and `1× Alterations · Service`. Invoice PDF download returned `application/pdf`. Live PDF text extraction was not run because the PDF streams are compressed; `InvoicePdfServiceTest` extracted those same package lines from a generated PDF.
+
+## POS package sales
+
+Root `2030ff0` with shared context updates. Backend `789e843` on `dec26-dev` plus pending package checkout pricing, allocation and cashier `package.read`. Dashboard `8e2677b` on `2026-08-09-8tt0` plus pending POS package catalog and cart. Local backend on port 9090 restarted through DevTools at 20:56 and synced CASHIER to 15 permissions. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. `npx vitest run src/features/pos/pages/SaleRecovery.test.tsx src/features/pos/components/AdvancedPOSPaymentModal.test.tsx src/features/pos/hooks/useAdvancedPOS.test.tsx` passed. Backend `.\mvnw.cmd -q "-Dtest=OrderCatalogPriceResolverTest,OrderServiceImplTest,RbacSeedDataConsistencyTest" test` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/pos`. Recent Items listed Hair Care Combo as Pkg ₹210.00, MRP ₹350.00, 40% off. Search found the same package with available quantity 9. Adding it put Hair Care Combo in the cart at ₹210.00. Proceed to Payment showed server preview payable ₹210.00. The cart was cleared. A cash package order was not placed.
+
+## Package search multi-select
+
+Root `2030ff0` with shared context updates. Dashboard `8e2677b` on `2026-08-09-8tt0` plus pending package search multi-select. Dashboard Vite ran on port 5173. Local backend on port 9090.
+
+Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/packages` and New Package. The search box was empty and no catalog list was shown. Searching `hair` populated matching products with checkboxes. Hair Rubber Bands and Tic-Tac Hair Clips were selected and added together. Purchase total became ₹39.00. Searching `alter` listed Alterations as a service with Minimum cost ₹80.00. Adding that service raised purchase to ₹119.00 and checked Show as service. The draft was cancelled. Edit Package for Hair Care Combo showed the existing Tic-Tac and Alterations lines and hid the catalog until a search. That form was cancelled without saving.
+
+## Package line purchase and min cost
+
+Root `2030ff0` with shared context updates. Dashboard `8e2677b` on `2026-08-09-8tt0` plus pending package line cost display. Dashboard Vite ran on port 5173. Local backend on port 9090.
+
+Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/packages` and Edit Package for Hair Care Combo. Search results showed product purchase cost. Tic-Tac Hair Clips showed Purchase ₹21.00, selling ₹30.00 and MRP ₹50.00. Alterations showed Minimum cost ₹80.00, selling ₹150.00 and MRP ₹250.00. Total purchase cost was ₹122.00.
+
+## Store offered service add prices
+
+Root `2030ff0` with shared context updates. Dashboard `8e2677b` on `2026-08-09-8tt0` plus pending store offered service add-dialog price fields. Dashboard Vite ran on port 5173. Local backend on port 9090.
+
+Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened Store Offered Services and Add Service. The dialog showed Minimum cost, Selling price and MRP. Selecting Alterations prefilled 40, 150 and 250. Saving that already-offered service returned 400. Saree Pico was deleted and added again with minimum cost 30, selling 80 and MRP 120. The list showed Saree Pico at 80.00 / MRP 120.00. Change price then showed selling 80, minimum cost 30 and MRP 120.
+
+## Service min cost and package catalog flags
+
+Root `2030ff0` with shared context updates. Backend `789e843` on `dec26-dev` plus pending service minimum cost, package catalog flags and V42 source. Dashboard `8e2677b` on `2026-08-09-8tt0` plus pending service price fields, package search and catalog checkboxes. Local backend on port 9090 applied V42 through DevTools at 20:08. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. `npx vitest run src/features/packages/packagePricing.test.ts` passed. Backend `.\mvnw.cmd -q "-Dtest=PackagesOfferedByStoreServiceImplTest,StoreOfferedPackageControllerTest,StoreItemPriceServiceIdorTest,StoreServicePriceHandleServiceImplTest,ProductLotServiceImplTest" test` passed. Unauthenticated `GET /api/store-offered-packages/store/1` and `GET /api/business-service/list` returned 401.
+
+Local Chrome, signed in as the Kavya owner, opened Manage Services. Add Service and Edit Service showed Minimum cost, Selling price and MRP. Alterations was saved with minimum cost ₹40.00, selling ₹150.00 and MRP ₹250.00. The list then showed Min 40.00. Store Offered Services Change price for Alterations showed selling ₹150, minimum cost ₹40 and MRP ₹250. `/packages` listed Hair Care Combo purchase ₹82.00 after the min-cost save. New Package searched Alterations and Tic-Tac Hair Clips by name. Adding 1× Alterations showed purchase ₹40.00 and checked Show as service. Adding 1× Tic-Tac Hair Clips raised purchase to ₹61.00 and checked Show as product. Unchecking Show as product and saving hid Hair Care Combo from Store Offered Products while Store Offered Services still listed it. Restoring Show as product returned the combo to Store Offered Products. Hair Care Combo remains purchase ₹82.00, package price ₹210.00 and expiry 2027-03-31.
+
+## Package items, pricing and catalog
+
+Root `2030ff0` with shared context updates. Backend `789e843` on `dec26-dev` plus pending package item, pricing and V41 source. Dashboard `8e2677b` on `2026-08-09-8tt0` plus pending package form and catalog sections. Local backend on port 9090 applied V41 through DevTools at 19:49 and restarted after the package item update fix at 19:54. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. `npx vitest run src/features/packages/packagePricing.test.ts` passed. Backend `.\mvnw.cmd -q "-Dtest=PackagesOfferedByStoreServiceImplTest,StoreOfferedPackageControllerTest,StoreItemPriceServiceIdorTest,StoreServicePriceHandleServiceImplTest,ProductLotServiceImplTest" test` passed. Unauthenticated `GET /api/store-offered-packages/store/1` returned 401.
+
+Local Chrome, signed in as the Kavya owner, opened `http://localhost:5173/packages`. New Package searched Tic-Tac and Alterations by name and showed selling price, MRP and discount percent. Hair Care Combo used 2× Tic-Tac Hair Clips and 1× Alterations. The form suggested ₹210.00, total MRP ₹350.00, total selling ₹210.00 and discount ₹140.00 (40%). After save the list showed purchase ₹42.00, package price ₹210.00 and expiry 2027-03-31. Store Offered Products and Store Offered Services both listed Hair Care Combo. Changing Alterations selling price from ₹150 to ₹155 updated the package selling total and price to ₹215.00 and showed “Suggested package price is now 215.0”. Restoring Alterations to ₹150 returned the package to ₹210.00. Saving the reviewed package cleared the notice. A first update attempt failed on duplicate package items; the item merge fix was then verified by a successful save.
+
 ## Manage Lots grouped products
 
 Root `a31160b` with shared context updates. Backend `849bb63` on `dec26-dev` plus pending store lot list. Dashboard `26dbd23` on `2026-08-09-8tt0` plus pending grouped Manage Lots. Local backend on port 9090 restarted through DevTools at 19:05. Dashboard Vite ran on port 5173.

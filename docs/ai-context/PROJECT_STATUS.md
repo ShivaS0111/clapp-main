@@ -1,5 +1,17 @@
 # Project status
 
+Sold packages now show the included products, services and quantities on the order and invoice. Local Chrome on Kavya placed cash order 6 for Hair Care Combo and generated invoice 1. Both listed 2× Tic-Tac Hair Clips and 1× Alterations. [Testing](TESTING.md#order-and-invoice-package-contents)
+
+POS now lists active store packages with products and services. Local Chrome on Kavya found Hair Care Combo, added it at ₹210.00, and the server preview payable was ₹210.00. A cash package order was not placed. [Testing](TESTING.md#pos-package-sales)
+
+Package create and edit hide the catalog until a search, then populate matching products and services for multi-select. Local Chrome on Kavya searched `hair`, added two products together, then added Alterations from a service search. [Testing](TESTING.md#package-search-multi-select)
+
+The Add Store Service dialog now requires minimum cost, selling price and MRP. Local Chrome on Kavya verified the fields, catalog prefill and a Saree Pico add with minimum cost 30. [Testing](TESTING.md#store-offered-service-add-prices)
+
+Catalog services now store minimum cost, MRP and selling price. Package purchase cost includes service minimum cost. Package creation searches store offerings by store and business catalog names and uses Show as product, service and package checkboxes. Local Chrome on Kavya verified Alterations minimum cost ₹40, Hair Care Combo purchase ₹82, package search and catalog checkbox display. [Testing](TESTING.md#service-min-cost-and-package-catalog-flags)
+
+Packages now support product and service quantities, suggested pricing, totals, expiry and a review notice when component prices change. Matching packages appear on the store product and service catalogs. Local Chrome on Kavya verified create, search, totals, catalog display and the price-review notice. [Testing](TESTING.md#package-items-pricing-and-catalog)
+
 Store Offered Products, Manage Lots and Product Details now show total, blocked, sold and remaining stock. Focused dashboard checks passed. Browser verification of those stock columns is still open after the earlier local admin sign-in failure. [Testing](TESTING.md#store-offered-product-and-lot-stock)
 
 Manage Lots and Product Details hide purchase cost behind an info icon. Add Lot links quantity, purchase cost and entire lot price. Lot rows show completed-sales receipts and a quantity-by-price history dialog. Focused backend tests and dashboard typecheck, lint and purchase-math tests passed. Browser verification of those lot screens is still open after local admin sign-in failed. [Testing](TESTING.md#lot-purchase-cost-and-sales-received)

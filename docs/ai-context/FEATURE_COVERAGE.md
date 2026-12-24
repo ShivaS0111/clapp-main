@@ -1,5 +1,17 @@
 # Feature coverage
 
+- Sold packages list the included products, services and quantities on the order and invoice. [Testing](TESTING.md#order-and-invoice-package-contents)
+
+- POS lists active store packages with products and services and can add a package to the cart at the package price. [Testing](TESTING.md#pos-package-sales)
+
+- Package create and edit hide the catalog until a search, then populate matching products and services for multi-select. [Testing](TESTING.md#package-search-multi-select)
+
+- Store Offered Services add requires minimum cost, selling price and MRP, prefilled from the catalog service. [Testing](TESTING.md#store-offered-service-add-prices)
+
+- Catalog services store minimum cost, MRP and selling price. Package purchase cost uses product purchase cost and service minimum cost. Package creation searches store and business catalog names and uses Show as product, service and package checkboxes for catalog display. [Testing](TESTING.md#service-min-cost-and-package-catalog-flags)
+
+- Packages collect store products, services, or both, with quantity, suggested price, totals, expiry and a review notice when component prices change. Packages appear on the matching store product or service catalog. [Testing](TESTING.md#package-items-pricing-and-catalog)
+
 - POS checkout now offers cash, Razorpay and Stripe. Gateway settlement waits for provider evidence. Local Chrome placed a pending Razorpay order and showed the missing-key error. A captured provider payment was not run. [Testing](TESTING.md#cash-and-gateway-checkout)
 
 - GST compliance now covers platform TCS settings, seller GST registration, HSN/SAC classification, in-store place of supply, seller invoice snapshots and TCS settlement. Signed-in dashboard and live sale verification remain open. [Testing](TESTING.md#gst-compliance-flow)

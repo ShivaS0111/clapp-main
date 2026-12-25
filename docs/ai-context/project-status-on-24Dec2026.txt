@@ -1,0 +1,107 @@
+Current project status
+
+Snapshot
+
+Clapp is a store operations application: catalog, lots, cash POS, invoices, customers, staff bookings, and one-time packages. The latest local evidence is a Kavya store sale of Hair Care Combo for ₹210, completed as cash order 6 with invoice 1 listing the included products and services.
+
+The five-phase plan is still a plan. None of those phases is implemented.
+
+Checked today, 2026-12-25:
+
+
+
+
+
+Backend ClappN is on dec26-dev at 6d7ba63, clean, even with origin/dec26-dev.
+
+
+
+Dashboard clapp-dashboard is on 2026-08-09-8tt0 at 32412e7, clean, even with its remote.
+
+
+
+Shared docs are on root main at fc84611. The two application folders are nested Git checkouts, not files in the root repo.
+
+
+
+Schema is at Flyway V43. Local MySQL clapp has applied that migration.
+
+What is working and locally verified
+
+
+
+
+
+Store catalog. Products, services, store offerings, MRP, GST defaults, HSN/SAC, service minimum cost, and multi-select business types, categories, and brands.
+
+
+
+Lots and stock. FEFO pricing, lot MRP, purchase cost, remaining/blocked/sold counts, grouped Manage Lots, and sales receipts that include discounts.
+
+
+
+One-time packages. Named products and services with quantities, suggested price, expiry, catalog display flags, POS sale as item type 4, lot allocation for product parts, and order/invoice snapshots. Verified on Kavya. See TESTING.md.
+
+
+
+Cash POS. Pending order, cash receipt, completion, GST breakdown, promotions, manual discounts, thermal receipt, and invoice PDF.
+
+
+
+Access. Tenant-scoped roles, cashier POS grants, durable audit events, and sidebar items hidden when the signed-in account cannot open them.
+
+
+
+Customers and staff bookings. CRM customers exist. /bookings can store date, time, At Store or At Home, address, staff, and visit status. This is a staff form, not a subscription or customer app.
+
+What is implemented but not fully verified
+
+
+
+
+
+GST and TCS. V40 and the GST screens exist. Signed-in GST settings, a configured Kavya GSTIN, and a live GST invoice were not finished after an earlier admin sign-in failure. GSTR-8 filing is not built.
+
+
+
+Gateway checkout. POS can start Razorpay or Stripe. Local keys are placeholders, so a captured payment was not run. Kavya order 2 stayed pending.
+
+
+
+Some lot screens. Later Chrome checks verified Manage Lots and stock columns. Older notes still record one admin sign-in failure before those checks.
+
+
+
+Release environment. Cash-first MVP was approved on 2026-12-09. Staging, production upgrade, and rollback evidence remain open. Approved cash-first scope still defers scheduling and treats gateway payments as outside the original launch gate, even though the UI now offers them.
+
+What is not built
+
+These match the planned phases. Only unused permission names exist for subscriptions and warehouse transfers.
+
+
+
+
+
+Phase 1 store subscription. No term package, seats, remaining visits, renewal, or subscription-linked booking.
+
+
+
+Phase 2 home visiting as a store process. HOME and address can be saved. There is no service location flag, slot conflict check, or home-visit queue.
+
+
+
+Phase 3 customer app. Customers are CRM rows, not login accounts. Dashboard routes are for staff.
+
+
+
+Phase 4 B2C delivery. Delivery records exist at /api/delivery-info, but there is no staff delivery queue or dispatch workflow.
+
+
+
+Phase 5 B2B lot supply. Lots stay on one store. The store Suppliers tab uses mock data.
+
+Practical position
+
+The current product can run a store: set up catalog and lots, sell products, services, and one-time packages for cash, and issue invoices. It cannot yet sell a monthly service subscription, let customers book themselves, send an employee home as a managed visit, deliver products as a tracked workflow, or move lots from one store to another.
+
+The next implementation step, if the five-phase plan is accepted, is phase 1: staff sell a store subscription and book in-store visits. Existing one-time packages and POS stay as they are.

@@ -1,5 +1,21 @@
 # Project status
 
+Staff can book home visits. Services can be in-store, home, or both. Local Chrome on Kavya created walk-in home booking #9 with a ₹150.00 invoice, blocked an overlapping employee slot, completed subscription home booking #10, and still created in-store subscription booking #11. [Testing](TESTING.md#staff-home-visits)
+
+Phase 1 extra seats, renewal and booking quota errors are verified. Local Chrome on Kavya added Ramu to Flexible Package #2, showed the exhausted Alterations error on New Booking, and renewed Kavya Care Monthly into subscription #3 with a ₹2,000.00 invoice. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
+
+One booking can request more than one service, with or without a subscription. Local Chrome on Kavya completed walk-in booking #7 for Alterations and Saree Pico with Invoice #4 for ₹230.00, and completed subscription booking #8 for Dress Stitching and Alterations with the Flexible Package sale invoice. Walk-in cash is recorded after completion. [Testing](TESTING.md#booking-multiple-services)
+
+Completing a booking now attaches an invoice. Subscription visits reuse the subscription sale invoice. Walk-in visits create a cash service invoice. Local Chrome on Kavya completed booking #5 with Invoice #2 and booking #6 with Invoice #3 for ₹80.00. [Testing](TESTING.md#booking-invoice-after-completion)
+
+Booking lists and details now show customer name, service name and assigned staff name. Local Chrome on Kavya listed Ramu with Alterations or Saree Pico, and booking #5 showed Praveena. Thumbnails are deferred. [Testing](TESTING.md#booking-customer-service-and-staff-names)
+
+The New Booking window now uses the store name, customer search or create, staff search, and the selected customer's subscribed services. Local Chrome on Kavya found Ramu by name and phone, listed Kavya Care Monthly services, created booking #5, and created a missing customer from the same form. [Testing](TESTING.md#booking-form-names-and-search)
+
+Subscription package create now offers ready packages and a Flexible Package. The list shows each package with Sell this package, and Sell Subscription picks from that list. Local Chrome on Kavya saved Flexible Package and opened it for sale without recording the cash sale. [Testing](TESTING.md#subscription-package-create-options)
+
+Store subscriptions can be packaged, sold for cash, and used for in-store bookings with shared visit quotas. Local Chrome on Kavya sold Kavya Care Monthly, completed one Alterations visit, restored a cancelled visit, consumed a no-show visit, blocked a further Alterations booking at 0 remaining, and completed an unlimited Saree Pico visit. Ordinary `/packages` and POS package checkout still worked. Renewal and extra-seat assignment were later verified on Kavya. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
+
 Sold packages now show the included products, services and quantities on the order and invoice. Local Chrome on Kavya placed cash order 6 for Hair Care Combo and generated invoice 1. Both listed 2× Tic-Tac Hair Clips and 1× Alterations. [Testing](TESTING.md#order-and-invoice-package-contents)
 
 POS now lists active store packages with products and services. Local Chrome on Kavya found Hair Care Combo, added it at ₹210.00, and the server preview payable was ₹210.00. A cash package order was not placed. [Testing](TESTING.md#pos-package-sales)

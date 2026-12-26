@@ -1,5 +1,69 @@
 # Testing
 
+## Staff home visits
+
+Root `3e9ddcf` with shared context updates. Backend `6d7ba63` on `dec26-dev` plus pending V47 `visit_location` on catalog and store services, HOME booking checks, and staff overlap by duration. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending visit-location fields, Home Visits list and HOME booking form rules. Local backend on port 9090 applied V47 at 14:32 and restarted at 14:34. Dashboard Vite ran on port 5173.
+
+Backend `.\mvnw.cmd -q "-Dtest=BookingVisitServiceTest,SubscriptionBookingServiceTest,FlywayMigrationHistoryTest,BookingCompletionInvoiceServiceTest" test` passed. Dashboard `npm run typecheck`, `npm run lint` and `DashboardShell.test.tsx` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/manage-services`. Existing services showed Store. Alterations was edited to In store and home and then showed Store and home. `/store-offered-services` listed a Visit column; Alterations was still Store until the store offering was edited to In store and home, after which the row showed Store and home. `/home-visits` opened with 0 home visits. New Booking defaulted to At Home and listed only Alterations. Walkin Verify · 9000000001, Alterations, Praveena, 2027-01-08 16:00, address 12 Lake Road created booking #9. A second HOME booking for Ramu with Praveena at 16:15 showed `This employee is already booked in that time slot`. Booking #9 was confirmed and completed with Invoice #7. `/invoices` listed invoice 7 as Walkin Verify order 12 ₹150.00. Ramu then booked Flexible Package Alterations at home for 2027-01-09 11:00 as booking #10. Completing it reused Invoice #5. Active Subscriptions showed Flexible Package Alterations 1 left. `/bookings` New Booking for Ramu, Flexible Package, Dress Stitching, Praveena, 2027-01-10 10:00 STORE created booking #11. `/pos` still listed Alterations at ₹150.00 and Hair Care Combo at ₹210.00. Kavya Care Monthly #3 could not be booked on 2026-12-25 because its term starts 2027-01-25 and booking create checks that the subscription is active today.
+
+## Subscription renewal, extra seats and booking quota errors
+
+Root `3e9ddcf` with shared context updates. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending booking API error text, remaining visits after reserved bookings, extra-seat names and renewal cash defaults. Local backend on port 9090. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/subscriptions` and Active Subscriptions. Flexible Package #2 showed buyer Walkin Verify and seats `#1 Walkin Verify`. Adding Ramu filled seat `#2 Ramu` and hid Add seat. `/bookings` New Booking for Ramu then listed both Flexible Package and Kavya Care Monthly. Kavya Care Monthly showed Alterations · 0 left disabled and Saree Pico · unlimited. A home visit on that subscription stayed on the form and showed `Phase 1 subscription visits are in-store only`. Submitting Alterations then showed `No remaining visits for this service`. Renew on Kavya Care Monthly #1 opened Sell with Kavya Care Monthly, 1 month ₹2000, buyer Ramu and cash 2000. After accepting terms and recording cash, Active Subscriptions showed Kavya Care Monthly #1 RENEWED and Kavya Care Monthly #3 ACTIVE 2027-01-25 to 2027-02-24 with Alterations 2 left and Saree Pico unlimited. `/invoices` listed invoice 6 as Ramu order 11 ₹2,000.00. The renewed row no longer offered Add seat.
+
+## Booking multiple services
+
+Root `3e9ddcf` with shared context updates. Backend `6d7ba63` on `dec26-dev` plus pending V46 `booking_service` rows, booking `serviceIds`, multi-service visit reservation and multi-line walk-in invoices. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending New Booking service checkboxes. Local backend on port 9090 applied V46 at 08:34 and restarted at 08:35. Dashboard Vite ran on port 5173.
+
+Backend `.\mvnw.cmd -q "-Dtest=BookingCompletionInvoiceServiceTest,BookingDetailsNameEnricherTest,SubscriptionBookingServiceTest,FlywayMigrationHistoryTest" test` passed. Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/bookings`. Existing rows still showed customer and service names after the V46 backfill. New Booking listed store services as checkboxes. Walkin Verify · 9000000001 with Alterations and Saree Pico, Praveena, 2027-01-03 11:00 created booking #7 as `Walkin Verify — Alterations, Saree Pico`. Confirm then Complete left booking #7 Completed with Invoice #4. `/invoices` listed invoice 4 as Walkin Verify order 9 ₹230.00. Flexible Package was then sold to Walkin Verify for cash ₹1800 as subscription #2. Active Subscriptions showed visits `2 unlimited, 6 3 left`. Booking #8 for Dress Stitching and Alterations, Praveena, 2027-01-04 12:00 STORE listed `Walkin Verify — Dress Stitching, Alterations`. Confirm then Complete left booking #8 Completed with Invoice #5. `/invoices` listed invoice 5 as Walkin Verify order 10 ₹1,800.00, the Flexible Package sale. Active Subscriptions then showed `2 unlimited, 6 2 left`. Pay-at-booking for a walk-in visit was not implemented. Walk-in cash is recorded when the booking is completed.
+
+## Booking invoice after completion
+
+Root `3e9ddcf` with shared context updates. Backend `6d7ba63` on `dec26-dev` plus pending V45 booking invoice link and completion invoice source. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending completed-booking invoice display. Local backend on port 9090 applied V45 at 08:29. Dashboard Vite ran on port 5173.
+
+Backend `.\mvnw.cmd -q "-Dtest=BookingCompletionInvoiceServiceTest,BookingDetailsNameEnricherTest,SubscriptionBookingServiceTest,FlywayMigrationHistoryTest" test` passed. Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/bookings`. Completed subscription booking #4 showed Invoice #2 and downloaded `invoice-2.pdf`. Booking #5 was confirmed then completed and showed Invoice #2. New Booking for Walkin Verify · 9000000001, Saree Pico, Praveena, 2027-01-02 10:00 created booking #6. Confirm then Complete left booking #6 Completed with Invoice #3 and downloaded `invoice-3.pdf`. `/invoices` listed invoice 2 as Ramu order 7 ₹2,000.00 and invoice 3 as Walkin Verify order 8 ₹80.00. `/pos` still listed Saree Pico at ₹80.00 and Hair Care Combo at ₹210.00. The cart stayed empty.
+
+## Booking customer, service and staff names
+
+Root `3e9ddcf` with shared context updates. Backend `6d7ba63` on `dec26-dev` plus pending booking name enrichment. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending booking list name display. Local backend on port 9090. Dashboard Vite ran on port 5173.
+
+Backend `.\mvnw.cmd -q "-Dtest=BookingDetailsNameEnricherTest,SubscriptionBookingServiceTest" test` passed. Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/bookings`. Rows showed Ramu — Alterations for bookings #1 to #3, Ramu — Saree Pico for bookings #4 and #5, and Praveena on booking #5. Expanding booking #5 showed Customer Ramu, Service Saree Pico and Staff Praveena. Searching `Praveena` left only booking #5. Thumbnails were not added.
+
+## Booking form names and search
+
+Root `3e9ddcf` with shared context updates. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending booking form name, search and subscription service pickers. Dashboard Vite ran on port 5173. Local backend on port 9090.
+
+Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/bookings` and New Booking. Store showed Kavya. Searching `Ramu` listed Ramu · 9985820070. Searching `9985820070` listed the same customer. After selecting Ramu, Subscription listed Kavya Care Monthly · 2026-12-25 to 2027-01-24. Service then listed Alterations · 0 left as disabled and Saree Pico · unlimited. Staff search `Praveena` left Praveena · 8333123456. Booking #5 was created for 2026-12-31 11:30 STORE Pending. Searching `Walkin Verify` showed no match and Create new customer. Saving Walkin Verify with phone 9000000001 selected that customer and listed store services because there was no active subscription. The form was cancelled without a second booking.
+
+## Subscription package create options
+
+Root `3e9ddcf` with shared context updates. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending subscription package create options, package cards and direct sell pick. Dashboard Vite ran on port 5173. Local backend on port 9090.
+
+Dashboard `npm run typecheck` and `npm run lint` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/subscriptions`. New subscription package listed Monthly Care, Unlimited Care, Family Care and Flexible Package. Flexible Package opened with editable seats, services, quotas, terms and prices. Saving created Flexible Package with 2 seats, Dress Stitching unlimited, Alterations 3 visits, 1m ₹1800 and 3m ₹5000. The package list showed that card and Kavya Care Monthly, each with Sell this package. Sell this package on Flexible Package opened Sell Subscription with Flexible Package selected, term 1 month ₹1800 and cash received 1800. The sale was not recorded.
+
+## Store subscription packages
+
+Root `3e9ddcf` with shared context updates. Backend `6d7ba63` on `dec26-dev` plus pending V44 store subscription tables, `subscriptionmanagement` source, booking seat links, order item type 5, GST SAC lookup and subscription permission grants. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending `/subscriptions` screens and optional booking `subscriptionSeatId`. Local backend on port 9090 applied V44 at 07:32. Dashboard Vite ran on port 5173.
+
+Dashboard `npm run typecheck` and `npm run lint` passed. Backend `.\mvnw.cmd -q "-Dtest=SubscriptionBookingServiceTest,OrderCatalogPriceResolverTest,OrderServiceImplTest,RbacSeedDataConsistencyTest,FlywayMigrationHistoryTest" test` passed.
+
+Local Chrome, signed in as the Kavya owner, opened `/subscriptions` from the sidebar. Subscription Packages listed Kavya Care Monthly with 2 seats, Alterations · 2 visits, Saree Pico · unlimited, and 1m ₹2000. Active Subscriptions showed subscription #1 ACTIVE 2026-12-25 to 2027-01-24, buyer 1, seat #1 customer 1, visits `6 2 left, 7 unlimited`. `/bookings` created booking #1 for customer 1, service 6, staff 1, seat 1 on 2026-12-26 11:00 STORE. Confirm then Complete left booking #1 Completed, and Active Subscriptions showed `6 1 left, 7 unlimited`. Booking #2 on 2026-12-27 12:00 was cancelled, and remaining stayed `6 1 left`. Booking #3 on 2026-12-28 13:00 was confirmed then marked No Show, and remaining became `6 0 left`. A later Alterations booking with seat 1 stayed on the form; the backend logged `No remaining visits for this service` and returned 400. Booking #4 for Saree Pico service 7 completed, and remaining stayed `6 0 left, 7 unlimited`. `/packages` still listed Hair Care Combo at package price ₹210.00. POS listed Hair Care Combo as Pkg ₹210.00, added it to the cart at ₹210.00, then the cart was cleared. Renewal and extra-seat assignment were not run in the browser. The booking form did not display the quota error text.
+
 ## Order and invoice package contents
 
 Root `2030ff0` with shared context updates. Backend `789e843` on `dec26-dev` plus pending V43 package-content snapshots on order and invoice lines. Dashboard `8e2677b` on `2026-08-09-8tt0` plus pending order and invoice package-content display. Local backend on port 9090 applied V43 through DevTools at 21:03. Dashboard Vite ran on port 5173.

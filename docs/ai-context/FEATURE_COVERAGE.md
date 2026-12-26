@@ -1,5 +1,21 @@
 # Feature coverage
 
+- Staff can mark a service as in-store, home, or both, book a HOME visit with address and phone, assign an employee, and use `/home-visits`. Subscription quotas apply to home visits. Overlapping employee slots are blocked. [Testing](TESTING.md#staff-home-visits)
+
+- Active subscriptions can add a remaining seat and renew for cash. New Booking shows remaining visits after reserved bookings and the backend quota or create error. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
+
+- One booking can request more than one service. Walk-in completion invoices every selected service. A subscription booking reserves and consumes one visit per selected service. [Testing](TESTING.md#booking-multiple-services)
+
+- Completing a booking attaches an invoice. A subscription visit reuses the subscription sale invoice. A walk-in visit creates a cash service invoice. [Testing](TESTING.md#booking-invoice-after-completion)
+
+- Booking lists and details show customer name, service name and assigned staff name. Thumbnails are deferred. [Testing](TESTING.md#booking-customer-service-and-staff-names)
+
+- New Booking fills the active store by name, searches customers by name or phone, can create a missing customer, searches staff, and lists the selected customer's subscribed services. [Testing](TESTING.md#booking-form-names-and-search)
+
+- Subscription package create offers Monthly Care, Unlimited Care, Family Care and Flexible Package. The package list and Sell Subscription let the store pick a package directly. [Testing](TESTING.md#subscription-package-create-options)
+
+- Stores can define subscription packages, sell them for cash, assign the buyer as seat 1, and book in-store visits against shared quotas. Cancel restores a visit. Complete and no-show consume a limited visit. [Testing](TESTING.md#store-subscription-packages)
+
 - Sold packages list the included products, services and quantities on the order and invoice. [Testing](TESTING.md#order-and-invoice-package-contents)
 
 - POS lists active store packages with products and services and can add a package to the cart at the package price. [Testing](TESTING.md#pos-package-sales)
@@ -95,8 +111,8 @@ Same clean application revisions as the preceding workflow checkpoints. Acceptan
 
 - **CUS-001 · Register and maintain a scoped customer — partially implemented.** Customer CRUD is wired, but create only defaults the store, so business-only workspace creation can omit the required ownership. Acceptance: authorized users can create and find a customer in the intended business or store, and a rejected mutation shows a reason without changing data. Depends on the assigned workspace and approved scope policy. [Customer trace](API_UI_MAPPING.md#cus-001--register-and-maintain-a-scoped-customer)
 - **CUS-002 · Maintain a linked address — backend present, UI integration unverified.** The generic address API and client exist. The traced customer and booking forms edit inline address fields. Acceptance: determine which workflows require a linked address record, preserve ownership when editing it, and verify consistent rendering and scope across clients. [Address trace](API_UI_MAPPING.md#cus-002--maintain-a-linked-address)
-- **BKG-001 · Create and manage a service appointment — partially implemented.** The booking screen lists, creates, changes status and deletes. Form validation, conflict checks, rescheduling and action feedback are incomplete or unverified. Acceptance: choose valid scoped records and a valid slot, persist an appointment once, and show the correct lifecycle and errors. Depends on customer/service and store linkage. [Booking trace](API_UI_MAPPING.md#bkg-001--create-and-manage-a-service-appointment)
-- **BKG-002 · Associate a booking with an order — partially implemented.** The backend has an order-item association and nested booking path. The active checkout payload does not include nested booking details, and the nested mapper omits ownership and linkage fields. Acceptance: determine whether linking happens at booking or checkout, persist the same booking under the correct store/order item, and make it visible from both workflows. Depends on BKG-001 and POS-001. [Booking-to-order trace](API_UI_MAPPING.md#bkg-002--associate-a-booking-with-an-order)
+- **BKG-001 · Create and manage a service appointment — partially implemented.** The booking screen lists, creates, changes status and deletes. One booking can select more than one service. Form validation, conflict checks, rescheduling and action feedback are incomplete or unverified. Acceptance: choose valid scoped records and a valid slot, persist an appointment once, and show the correct lifecycle and errors. Depends on customer/service and store linkage. [Booking trace](API_UI_MAPPING.md#bkg-001--create-and-manage-a-service-appointment)
+- **BKG-002 · Associate a booking with an order — partially implemented.** Completing a walk-in booking now creates a cash service order for every selected service and stores the first order item. Nested POS booking details are still unused, and the nested mapper omits ownership and linkage fields. Acceptance: determine whether linking happens at booking or checkout, persist the same booking under the correct store/order item, and make it visible from both workflows. Depends on BKG-001 and POS-001. [Booking-to-order trace](API_UI_MAPPING.md#bkg-002--associate-a-booking-with-an-order)
 
 ## ASSESS-601 · Account and permission administration
 

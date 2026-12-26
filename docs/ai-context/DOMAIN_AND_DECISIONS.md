@@ -1,5 +1,18 @@
 # Domain and decisions
 
+## Store subscriptions (requested 2026-12-25)
+
+- A store subscription package is separate from a one-time POS package. Existing package item type 4, catalog services and staff bookings stay unchanged.
+- Phase 1 is cash-first and uses existing `subscription.create`, `subscription.read`, `subscription.manage` and `subscription.cancel` grants for business owner, store owner, store admin and store manager. Phase 2 lets staff book HOME visits when the store service supports home.
+- Catalog and store services store `visitLocation` STORE, HOME or BOTH. Existing rows default to STORE. A booking location is STORE or HOME. HOME requires an address and a customer phone. The assigned employee cannot overlap another PENDING, CONFIRMED or IN_PROGRESS booking; duration defaults to 30 minutes. Subscription quotas apply to home visits the same way as in-store visits. [Verification](TESTING.md#staff-home-visits)
+- Locked defaults: cash sale, manual renewal, shared visit quotas across seats, cancel restores a reserved visit, no-show uses a visit, unused visits expire with the term, the buyer is seat 1, and the store assigns the employee on the booking.
+- Flexible later: package-editable services, unlimited or quota visits, term prices, seat count, terms text, later employee choice, and later visit location.
+- Package create offers Monthly Care, Unlimited Care, Family Care and Flexible Package. Flexible Package leaves services, quotas, seats, terms and prices editable before save. The saved package list is the pick list for selling. [Verification](TESTING.md#subscription-package-create-options)
+- Sale writes order item type 5 with `termMonths`, records cash, completes the order and generates an invoice. Booking create reserves a visit. Cancel or delete restores it. Complete or no-show consumes a limited visit. [Verification](TESTING.md#store-subscription-packages)
+- Completing a booking attaches an invoice. A subscription visit reuses the subscription sale invoice and does not charge the visit again. A walk-in visit places a cash service order at the current selling price, records that cash, completes the order and generates a new invoice. V45 stores `booking_details.invoice_id`. [Verification](TESTING.md#booking-invoice-after-completion)
+- One booking can request more than one store service. V46 stores those services in `booking_service` and keeps `booking_details.service_id` as the first service. A subscription booking reserves one visit per selected service. Completing a walk-in booking invoices every selected service. Walk-in cash is recorded when the booking is completed. A subscription customer already paid at sale. Pay-at-booking was not added. [Verification](TESTING.md#booking-multiple-services)
+- Manual renewal records a new cash sale, marks the previous subscription RENEWED, and starts the new term the day after the previous end date. Remaining seats can be assigned later. New Booking shows remaining visits after reserved bookings and the backend create error. [Verification](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
+
 ## Store packages (requested 2026-12-24)
 
 - A package is a collection of store products, services, or both. Each line has its own quantity.

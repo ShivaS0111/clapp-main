@@ -1,5 +1,21 @@
 # Gap analysis
 
+## Booking multiple services and walk-in payment timing
+
+One booking can now request more than one service. Local Chrome on Kavya completed walk-in booking #7 for two services at ₹230.00 and subscription booking #8 for two entitled services without a second charge. Walk-in cash is recorded when the booking is completed. Pay-at-booking is not implemented. Customer service reps can update bookings but lack `payment.create` and `invoice.create`, so a walk-in completion by that role would still fail. [Testing](TESTING.md#booking-multiple-services)
+
+## Booking invoice after completion
+
+Completing a booking now attaches an invoice. Local Chrome on Kavya reused Invoice #2 for subscription booking #5 and created Invoice #3 for walk-in booking #6. A walk-in completion records cash for the current service selling price. Customer service reps can update bookings but lack `payment.create` and `invoice.create`, so a walk-in completion by that role would fail until those grants or a dedicated completion path are decided. [Testing](TESTING.md#booking-invoice-after-completion)
+
+## Staff home visits
+
+Phase 2 staff home visits are implemented. Local Chrome on Kavya booked a walk-in home visit, blocked an overlapping employee slot, completed a subscription home visit, and still created an in-store subscription booking. Later phases still cover the customer app, employee choice by the customer, delivery and B2B lots. Gateway checkout stays parked. Walk-in cash is still recorded after the visit is completed. Booking create still requires the subscription term to include today, so a renewed term that starts later cannot be booked yet. [Testing](TESTING.md#staff-home-visits)
+
+## Store subscription follow-up
+
+Phase 1 store subscriptions are implemented for in-store cash sale and booking quota. Local Chrome on Kavya verified package list, sold subscription, complete, cancel restore, no-show consume, exhausted quota, unlimited visits, extra-seat assignment, renewal and the booking form quota error. Package create options and direct sell pick were verified on Kavya. Home visits were later verified on Kavya. Later phases still cover customer-app sale, employee choice by the customer, and B2B lots. Gateway checkout stays parked. Walk-in cash is still recorded after the visit is completed. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
+
 ## Store offered product and lot stock screens
 
 Stock columns for total, blocked, sold and remaining are implemented. Browser verification remains open because the dashboard is on the sign-in page after the earlier local admin login failure. [Testing](TESTING.md#store-offered-product-and-lot-stock)

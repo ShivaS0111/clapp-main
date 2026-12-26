@@ -1,5 +1,29 @@
 # Feature coverage
 
+[Store product selling price](TESTING.md#store-product-selling-price) can be entered in Edit Product when no priced lot takes priority. Lot prices remain editable in Manage Lots.
+
+[Service duration edits](TESTING.md#service-duration-edits) persist after reload in isolated JPA testing.
+
+Catalog error icons explain missing or invalid fields only on store offerings and retail packages. Business catalog rows have no error icon. The store checks use effective prices. Brand-only service edits remain available under existing rules.
+
+[Express Saloons](TESTING.md#express-saloons-local-import) has 54 active in-store services per local branch. Pricing and package sales remain pending.
+
+[Mixed currency reports](TESTING.md#mixed-currency-reports) separate revenue and averages by transaction currency. Unlabelled business revenue removed.
+
+[Mixed currency store metrics](TESTING.md#mixed-currency-store-metrics) verified in Chrome with separate INR and GBP totals and averages. Temporary data removed.
+
+[Store revenue by currency](TESTING.md#store-revenue-by-currency) uses GET /api/stores/{storeId}/metrics. Each of todayByCurrency, lastSevenDaysByCurrency and monthByCurrency groups totals and counts by saved currency for completed and delivered sales. Legacy scalar revenue fields cover only the current currency.
+
+[GBP cash sale](TESTING.md#gbp-cash-sale) verified through payment, thermal receipt and generated invoice PDF after switching workspaces. Test rows removed.
+
+[Two-store currency switching](TESTING.md#two-store-currency-switching) passed in Chrome on POS, Products and Services. Historical INR records and cleanup verified.
+
+- [Edit Store country picker](TESTING.md#edit-store-country-picker) supports mouse selection and keyboard navigation in Chrome.
+
+- [Country-based currency](TESTING.md#store-currency) covers store assignment, workspace prices, POS, order and invoice history and gateway initiation. Currency conversion, region-specific taxes and mixed-currency reporting are outside this change.
+
+- Existing services with no minimum cost support [brand-only changes](TESTING.md#brand-only-edits-without-minimum-cost). New services and other edits still require a cost.
+
 - Staff can mark a service as in-store, home, or both, book a HOME visit with address and phone, assign an employee, and use `/home-visits`. Subscription quotas apply to home visits. Overlapping employee slots are blocked. [Testing](TESTING.md#staff-home-visits)
 
 - Active subscriptions can add a remaining seat and renew for cash. New Booking shows remaining visits after reserved bookings and the backend quota or create error. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
@@ -40,7 +64,7 @@
 
 - Catalog products, catalog services and product lots accept an optional MRP. Product and service lists, store offerings, Product Details and POS show MRP and a discount percent against the current selling price. [Testing](TESTING.md#catalog-and-lot-mrp)
 
-- Manage Products and Manage Services accept multiple business types and categories. Products also accept multiple brands. List filters match any selected value in a dimension. [Testing](TESTING.md#catalog-multi-select)
+- Manage Products and Manage Services accept multiple business types, categories and brands. Categories support hierarchy search, collapse and adding a child under a selected parent. [V49 checks](TESTING.md#category-navigation-and-service-brands) List filters match any selected value in a dimension. [Testing](TESTING.md#catalog-multi-select)
 
 - [Store edit links](TESTING.md#store-edit-route) open the existing modal with store.read and store.update permission.
 

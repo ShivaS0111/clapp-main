@@ -1,5 +1,35 @@
 # Project status
 
+[Two-store POS sales](TESTING.md#two-store-pos-sales) passed through payment, completion, receipt and invoice PDF. Test data removed.
+
+[POS price priority](TESTING.md#pos-price-priority) verified in Chrome at both Express branches through cart totals.
+
+[Store product selling price](TESTING.md#store-product-selling-price) verified in Chrome across two branches.
+
+Service duration edits fixed. [JPA persistence checks](TESTING.md#service-duration-edits) passed.
+
+Store Offered Products, Store Offered Services and Packages show configuration issues. Manage Products and Manage Services do not display the indicators. [Chrome verification](TESTING.md#catalog-error-indicators) and [store edit checks](TESTING.md#store-edit-warnings) passed.
+
+Express Saloons is provisioned locally. [Import checks](TESTING.md#express-saloons-local-import) cover the owner and both stores. Eight packages await terms.
+
+[Mixed currency reports](TESTING.md#mixed-currency-reports) verified in Chrome on active dashboard, POS and store reporting views. See verification limits in Testing.
+
+[Mixed currency store metrics](TESTING.md#mixed-currency-store-metrics) verified in Chrome with separate INR and GBP totals and averages. Temporary data removed.
+
+[Store revenue by currency](TESTING.md#store-revenue-by-currency) uses GET /api/stores/{storeId}/metrics. Each of todayByCurrency, lastSevenDaysByCurrency and monthByCurrency groups totals and counts by saved currency for completed and delivered sales. Legacy scalar revenue fields cover only the current currency.
+
+[GBP cash sale](TESTING.md#gbp-cash-sale) verified through payment, thermal receipt and generated invoice PDF after switching workspaces. Test rows removed.
+
+[Two-store currency switching](TESTING.md#two-store-currency-switching) passed in Chrome on POS, Products and Services. Historical INR records and cleanup verified.
+
+[Edit Store country selection and persistence](TESTING.md#edit-store-country-picker) verified in Chrome. Store edits preserve the original creator.
+
+[Store currency](TESTING.md#store-currency) implemented in the working trees. Local V50 applied and historical currency checked. [Browser verification](TESTING.md#local-v50-verification) passed for INR to GBP and back on one store.
+
+[Brand-only edits](TESTING.md#brand-only-edits-without-minimum-cost) on existing services with no minimum cost preserve the missing cost.
+
+[Category navigation and service brands](TESTING.md#category-navigation-and-service-brands) passed automated checks. Local V49 migration and [Chrome catalog checks](TESTING.md#local-v49-catalog-check) passed. [Service brand save, reload, replacement and clearing](TESTING.md#service-brand-persistence) passed.
+
 Staff can book home visits. Services can be in-store, home, or both. Local Chrome on Kavya created walk-in home booking #9 with a ₹150.00 invoice, blocked an overlapping employee slot, completed subscription home booking #10, and still created in-store subscription booking #11. [Testing](TESTING.md#staff-home-visits)
 
 Phase 1 extra seats, renewal and booking quota errors are verified. Local Chrome on Kavya added Ramu to Flexible Package #2, showed the exhausted Alterations error on New Booking, and renewed Kavya Care Monthly into subscription #3 with a ₹2,000.00 invoice. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)

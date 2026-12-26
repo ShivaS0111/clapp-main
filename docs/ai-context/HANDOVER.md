@@ -1,5 +1,49 @@
 # Handover
 
+Codex is checking historical POS prices after repricing.
+
+[Two-store POS sales](TESTING.md#two-store-pos-sales) passed through payment, completion, receipt and invoice PDF. Test data removed.
+
+Codex verified [POS price priority](TESTING.md#pos-price-priority) in Chrome across Express branches. Cleanup verified.
+
+Codex verified [store product selling price](TESTING.md#store-product-selling-price) on the local dashboard. Fixtures removed.
+
+Codex verified [store edit warnings](TESTING.md#store-edit-warnings) in Chrome. Cleaned up temporary records.
+
+Codex fixed [service duration edits](TESTING.md#service-duration-edits). Local backend reloaded. Live owner login rejected, no account changes.
+
+Codex restricted [catalog error indicators](TESTING.md#catalog-error-indicators) to store offerings and retail packages. Chrome checks passed on all five routes. Temporary records removed and nine table dumps matched.
+
+
+## Express Saloons setup and public catalog
+
+Codex added a configured-tenant public catalog for branch stock, current prices and in-store services, plus the dashboard entry at /express-saloons. ClappN/smoke/setup-express-saloons.ps1 uses the existing platform admin APIs to provision the business and two branches. Set APP_EXPRESS_SALOONS_BUSINESS_ID only after verifying the intended Express Saloons business ID. The endpoint serves an empty catalog while unset.
+
+The setup script also creates and verifies 54 catalog services and 54 active service offerings per branch, without creating prices or durations. Simulated authenticated API calls passed on initial import and rerun. The eight requested packages are pending their inclusions and selling terms. Clapp rejects retail packages without at least one service or product. The pending names are Haircut and styling packages, Hair spa packages, Facial and cleanup packages, Grooming packages, Complete makeover packages, Bridal and occasion packages, Monthly grooming packages, and Membership packages.
+
+Local provisioning complete for business 151 and stores 51 and 52. See [database checks](TESTING.md#express-saloons-local-import). Keep eight packages pending per user. Public catalog configuration remains unchanged. Branch managers still need to configure stock, pricing, durations, hours and contact details. The public catalog is an initial slice. Ordinary customer appointment booking, customer cart and history, other website sections, and remaining reporting are open. The existing customer app requires a subscription seat for self-service booking.
+
+
+Codex completed [Mixed currency reports](TESTING.md#mixed-currency-reports) and verified cleanup. Browser follow-up remains for expanded lot receipts and corrected customer counts.
+
+Codex verified [mixed-currency store metrics](TESTING.md#mixed-currency-store-metrics) in Chrome. Temporary orders removed and original Kavya figures confirmed.
+
+
+From the workspace root, on PowerShell 7, provision via the target Clapp backend using a platform administrator token. The script reads the temporary owner password securely when creating the business and uses the supplied Kaashi owner details. For an existing business, pass its verified ID with -BusinessId. Review both returned store records and use the returned business ID as APP_EXPRESS_SALOONS_BUSINESS_ID.
+
+    $adminToken = Read-Host 'Clapp platform admin access token' -AsSecureString
+    ./ClappN/smoke/setup-express-saloons.ps1 -BaseUrl http://localhost:9090 -AdminToken $adminToken
+
+Initial verification used backend cfbe0a7 and dashboard 4867f9c with pending workspace changes. Dashboard build, typecheck, scoped ESLint and the branch stock and pricing UI test passed. Seven backend tests passed across ExpressSalonCatalogControllerTest, CustomerAppServiceTest and ProductSellingPriceResolverTest using an isolated Maven build directory and the Byte Buddy test agent. The setup script created both branches and reused them on the second run against simulated API responses. The local backend health request timed out. Live database and branch verification remains pending.
+
+Codex verified the [GBP cash sale](TESTING.md#gbp-cash-sale) and removed the temporary records. Kavya is selected. Audit events retained.
+
+Codex verified [two-store currency switching](TESTING.md#two-store-currency-switching) and removed the temporary store. Only Kavya remains. [Country picker saves](TESTING.md#edit-store-country-picker) also passed. Other reporting surfaces remain outside the store metrics check.
+
+Codex fixed and verified [brand-only service edits](TESTING.md#brand-only-edits-without-minimum-cost). The original empty brands and All business selection were restored.
+
+Codex verified [V49 startup and catalog controls](TESTING.md#local-v49-catalog-check). V48 was already applied. Backend and Vite started on localhost ports 9090 and 5173. Test forms were closed without saving.
+
 Staff home visits are now browser-verified. Catalog and store services store visit location STORE, HOME or BOTH, defaulting existing rows to STORE. `/home-visits` lists HOME bookings. HOME requires an address and a customer phone, and only services that support home. The assigned employee cannot overlap another pending, confirmed or in-progress booking. Local Chrome on Kavya set Alterations to store and home, created walk-in home booking #9 with Invoice #7 for ₹150.00, blocked an overlapping Praveena slot, completed subscription home booking #10 with Invoice #5, saw Flexible Package Alterations drop to 1 left, and created in-store subscription booking #11. Local backend applied V47. [Testing](TESTING.md#staff-home-visits)
 
 Phase 1 extra-seat assignment, renewal and booking quota errors are now browser-verified. Local Chrome on Kavya added Ramu as seat 2 on Flexible Package #2, listed that package on Ramu's New Booking form, showed `No remaining visits for this service` for exhausted Alterations, and renewed Kavya Care Monthly #1 into Kavya Care Monthly #3 ACTIVE 2027-01-25 to 2027-02-24 with invoice 6 for ₹2,000.00. The booking form now shows the backend create error. Remaining visits subtract reserved bookings. Dashboard typecheck and lint passed. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)

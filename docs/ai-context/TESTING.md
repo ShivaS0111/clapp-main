@@ -1,5 +1,87 @@
 # Testing
 
+## Two-store POS sales
+
+Local Chrome on the same revisions as POS price priority. QA63 Styling Comb catalog INR 100, store 85 and 95, lots 115 and 75. Exact cash, one unit each, completed in Orders. Hitech City order 22/payment 18/invoice 13 retained INR 115 and Banjara Hills 23/19/12 retained INR 75. Reopened under All accessible. Payment, thermal preview, PDF line and total and database matched. Zero change. Removed 35 test rows including 12 inventory and lot movements. Across 19 ordered table dumps only unrelated payment 17 changed from pending to paid INR 400 and was preserved. Restored Hitech City with empty cart.
+
+## POS price priority
+
+Local Chrome, root 7cdc543, ClappN cfbe0a7 and dashboard 4867f9c with pending store pricing changes. One temporary catalog product with one stocked lot per Express branch. Product card, one-unit line, subtotal and total matched at Hitech City and Banjara Hills respectively. Catalog only INR 100 and 100, store prices 85 and 95, then lot prices 115 and 75 with both other prices still set. Switched branches without reloading. Cleared carts without checkout and restored All accessible. Removed eleven temporary rows. Ordered data dumps of 13 tables including orders matched before and after.
+
+## Store product selling price
+
+Root 7cdc543, backend cfbe0a7 and dashboard 4867f9c plus pending changes. Offline Maven ran 28 targeted tests including ProductSellingPriceResolverTest and StoreItemPriceServiceIdorTest. Dashboard npm test passed 138 tests, lint, typecheck and build passed. Chrome Edit Product blocked INR 105 above MRP 99. Saving INR 85.50 removed the Hitech City warning immediately and after reload. Banjara Hills remained unpriced. MySQL confirmed one offering price and null catalog amount. Removed four temporary rows and matched nine table data dumps.
+
+## Store edit warnings
+
+Local Chrome, Express Hitech City under All accessible. Root 7cdc543, dashboard 4867f9c and backend cfbe0a7 with pending store offering changes. Used Edit Product to fill a blank name and separately select a priced base comb (INR 65). There is no direct selling price input in that form. Edit Service saved minimum 45, selling 125 and MRP 160. All three icons cleared on save and stayed clear after reload. Reopened the service to confirm each field. Removed nine temporary MySQL rows including the new service type link and price. Ordered data dumps matched across nine tables. Chrome returned to zero products and 108 service offerings with 105 warnings.
+
+## Service duration edits
+
+ClappN cfbe0a7 with pending BusinessServicesServiceImpl.update and BusinessServicesServiceImplTest changes. Maven offline compiler:testCompile surefire:test passed 25 tests across BusinessServicesServiceImplTest and BusinessServiceControllerTest. Verified a previously unset duration saved as 45 through JPA, committed, cleared and reloaded in isolated H2. Unit coverage includes zero and omission. Local backend reloaded via DevTools. Saved local Express login rejected before any fixture creation. No live API or browser edit verified.
+
+## Catalog error indicators
+
+Dashboard 4867f9c plus pending catalog changes, context root 7cdc543. npm run test passed 138 tests including src/common/components/CatalogIssueIcon.test.tsx covering store links, display names, pricing, dialog dismissal, corrections and packages. npm run lint, typecheck and build passed. Source inspection confirmed icon usage only on store product and service offerings (desktop and mobile) and packages. Chrome verification on local Express Saloons with Hitech City test records (root 7cdc543, backend cfbe0a7 and dashboard 4867f9c plus pending work). Matched incomplete product and service had no icon on business pages. Opened store price, minimum cost, MRP and package contents, price and display dialogs. Applied temporary catalog price corrections in MySQL and saved the inactive package in Chrome. Verified all three cleared after reload. Removed six rows, matched ordered dumps of nine tables, restored All accessible with 105 warnings on 108 service offerings.
+
+## Express Saloons local import
+
+Root 7cdc543 with pending context edits, ClappN cfbe0a7 with pending smoke/setup-express-saloons.ps1, dashboard 4867f9c with pending catalog work. Backed up affected tables via mysqldump. With local API offline, imported the script service list in one guarded MySQL transaction against local clapp. Joined stored offers to exact requested names, categories, business type and currency in a separate session. Both branches have 17 hair, 11 skin, 7 grooming, 11 waxing and 8 nail services in INR, with no prices or durations. Verified addresses, active business owner membership limited to this business, BCrypt match and zero packages. No API login or public catalog test.
+
+## Mixed currency reports
+
+Local V50, 2026-12-26. Chrome on Kavya with three temporary completed orders and linked invoices and lot allocations. POS today showed INR 25 (one) and GBP 80 (two, average 40). Home, Store Sales and Analytics showed INR 8193.20 / 682.77 average and GBP 80 / 40. Store Orders split revenue. Both invoice screens showed INR 6495 / 811.88 and GBP 80 / 40. Product 1 showed INR 125 and GBP 80. Customer spend split correctly but the count was zero, so the count now uses the same completed orders. That last change and expanded lot receipts lack Chrome confirmation after minimization. Standalone ReportsDashboard has no route. 132 dashboard tests, lint, typecheck, build and 96 targeted backend tests passed including same-price mixed lot sales. Removed fixtures and matched ordered data dumps for 14 tables. Original 11 completed sales INR 8168.20 restored.
+
+## Mixed currency store metrics
+
+Root 7cdc543, backend cfbe0a7 and dashboard 4867f9c with pending metrics changes. Added four tagged local completed orders directly to Kavya on V50, without POS or payment writes. INR 231.80 and GBP 20 today, GBP 60 two days ago and GBP 100 ten days ago. Chrome /store/1 matched independent SQL for daily INR 231.80 and GBP 20, seven-day INR 8400 and GBP 80, monthly INR 8400 and GBP 180, and monthly averages INR 700 (12 sales) and GBP 60 (3 sales). Transactionally removed exactly four test rows. SHA-256 matched the ordered 14-table before and after dumps. Chrome returned to 12 orders, 11 completed, INR 8168.20 monthly revenue and INR 742.56 average without GBP amounts.
+
+## Store revenue by currency
+
+Root 7cdc543, backend cfbe0a7 and dashboard 4867f9c plus pending edits. Offline Maven wrapper targeted tests passed (87) including StoreControllerTest with legacy INR and GBP. Dashboard npm run test passed (131) including RevenueAmounts.test.tsx. Typecheck, lint and build passed. Restarted the local backend. Chrome /store/1 monthly and last seven days revenue of INR 8168.20 and monthly average 742.56 matched a read-only SQL check on 11 completed sales. See the subsequent mixed currency store metrics check above.
+
+## GBP cash sale
+
+Local V50, root 7cdc543, backend cfbe0a7 and dashboard 4867f9c with pending currency changes. Chrome POS placed guest service order 13 for Dress Stitching in temporary store 50001. Recorded 700.00 cash against GBP 699.00 and completed the order. Kavya showed 12 INR orders. All accessible showed those plus the GBP order. Generated invoice 8 from Orders after the switch. Chrome PDF preview showed order 13, Currency GBP, Dress Stitching and total 699.00. Reopened /orders/13 in All accessible. Payment showed PAID £699.00. Thermal preview showed GBP, amount paid £699.00, received £700.00 and change £1.00. MySQL payment_info uses linked order currency, amount 699 and cash_received_minor 70000. No gateway involved. Closed previews without printing. Switched to Kavya and removed the eight temporary records transactionally. SHA-256 matched across ordered data dumps for 14 tables covering store, offerings, pricing, scope, stock, orders, payments and invoices. Audit events retained. One store, 12 INR orders and 7 INR invoices remain.
+
+## Two-store currency switching
+
+Root 7cdc543, backend cfbe0a7 and dashboard 4867f9c with pending V50 changes. Local Chrome on Kavya Retail Business switched between Kavya and temporary Test London GBP using WorkspaceSwitcher without a page reload. The same browser document showed INR to GBP and back on POS, Manage Products and Manage Services. Hair Rubber Bands was 25 with MRP 40 and Dress Stitching was 699 with MRP 899. The service average was 457.83. Orders and Invoices showed 12 and 7 INR rows on Kavya, zero in London, then all original INR rows on return. Removed the temporary store, two offerings, inventory, lot and two prices in a guarded transaction. SHA-256 matched for ordered before and after mysqldump data from store, store_offered_product, store_offered_service, store_inventory, product_lot, store_item_price, membership_store_scope, orders and invoice. Chrome returned to a single Kavya label. No new sales.
+
+## Edit Store country picker
+
+Root 7cdc543, backend cfbe0a7 and dashboard 4867f9c plus pending edits. StoreCountryField uses a native select with autocomplete off. Local V50 Chrome Edit Store on Kavya saved Austria (EUR) by mouse and Australia (AUD) by keyboard. Both persisted after reload and POS showed €25 and A$25 respectively. Initial comparison revealed creator replacement. StoreServiceImpl now preserves createdBy, covered by StoreServiceImplTest. After backend restart, repeated Australia by type-ahead and reloaded. UTF-8 comparison against a pre-test mysqldump showed only country_code and updated_at changed. Restored both and confirmed all fields matched and Chrome showed the INR default. Offline Maven targeted test run passed 87 tests. Dashboard npm run test passed 129 including StoreEditRoute.test.tsx. Typecheck, lint and build passed.
+
+## Local V50 verification
+
+Root 7cdc543, backend cfbe0a7 and dashboard 4867f9c with the pending store currency changes. Local clapp V49 mysqldump with routines, events and triggers contained 97 base tables matching information_schema and a completion marker. SHA-256 recorded locally during verification. The tested Java 21 build restarted on loopback port 9090 and Flyway applied V50. SQL confirmed success, one active unassigned store, all 12 orders and 7 invoices in INR.
+
+Chrome on localhost:5173 showed the INR default and United Kingdom GBP search option in Edit Store. Chrome autofill intercepted the option click, so the save path was not tested live. A guarded MySQL update changed only Kavya country_code from NULL to GB. POS showed Hair Rubber Bands at £25 and Dress Stitching at £699. Services average changed from ₹457.83 to £457.83. All 12 orders and 7 invoices displayed INR. Restored NULL with a guarded update and confirmed INR returned before and after POS reload. No sale or payment submitted. Only one local store was available.
+
+## Store currency
+
+ClappN cfbe0a7 with pending changes, offline Maven wrapper test using Java 21 and a separate build directory. 87 targeted tests passed including StoreCurrencyTest, MeContextControllerTest and PaymentControllerIdorTest. The currency mismatch test verifies no gateway call. Dashboard 4867f9c plus pending changes passed npm run test (129 tests including src/common/useMoney.test.tsx and src/features/store/pages/StoreEditRoute.test.tsx), typecheck, lint and build. V50__store_country_and_currency.sql was not applied. Browser, provider and live MySQL checks remain open. Source diff checks passed. The backend generated app log has existing trailing whitespace.
+
+## Brand-only edits without minimum cost
+
+Root 7cdc543, local MySQL V49 and backend cfbe0a7 with existing service brand changes. Dashboard 4867f9c with pending catalog changes plus ServiceManagementPageNew, ServiceModal, serviceService and ServiceModal.test. In-app browser, Kavya Retail Business, Designer Blouse Stitching (1). Saved Apple and Samsung with blank minimum cost, reloaded, reopened Edit, cleared both, saved and reloaded. SQL confirmed brand IDs 1 and 2 then none. Minimum cost remained NULL at baseline and after each save. Price 799, MRP 999, duration 180, type 129 and categories 221 and 312 remained unchanged. The update date advanced to 2026-12-26. Restored the All business selection. Dashboard 127 tests in 42 files, typecheck, lint and build passed with the existing chunk-size warning. Tests cover omitted cost, explicit zero, new service, mixed edits and invalid replacement costs.
+
+## Service brand persistence
+
+Root 7cdc543, backend cfbe0a7 and dashboard 4867f9c with the V49 edits below. Local Chrome, Kavya Retail Business, Manage Services. Custom Stitching (5) started with zero brands. Saved Apple and Samsung, reloaded and reopened Edit, replaced Samsung with Sony, reloaded and reopened Edit, then removed both brands, saved and reloaded. The list and local MySQL agreed after each reload. The join table went from empty to IDs 1 and 2, then 1 and 3, then empty. All six services remained. Service fields matched the baseline except the updated date advanced from 2026-12-24 to 2026-12-26. Business type 129 and categories 221 and 316 were unchanged. Designer Blouse Stitching (1) was not saved because minimum cost is null and the form requires it.
+
+## Local V49 catalog check
+
+Root 7cdc543, backend cfbe0a7 and dashboard 4867f9c with the pending edits described below. MySQL 8.0.45 clapp was already at V48. The pre-V49 dump in the user profile CraftlineBackups folder included 96 table definitions, Flyway records and a completion marker. SHA-256 rechecked. No restore rehearsal. Started ServerApplication with the fresh catalog-verify49 classes and runtime dependencies on loopback port 9090. Flyway validated 49 migrations and applied V49 only. Both migration rows succeeded, all four V48 columns and both service-brand foreign keys were present. Health UP. Vite ran on localhost:5173 with VITE_API_BASE_URL set to http://localhost:9090 for this process. All three HTML routes returned 200.
+
+Chrome, Kavya Retail Business / Kavya. Categories showed 31 parents and 230 children. Collapse all left 31, searching Bike Accessories returned one match under Automotive and clearing restored 31. Category writes disabled for this user. Products and Services each accepted Retail Store and Ladies Corner & Boutique, Electronics and Fashion, Apple and Samsung together in both filters and Add forms. Clearing restored 77 products and 6 services. Both forms were dismissed without saving. No live service brand persistence test. Service average price displayed a dollar sign and clipped at the tested width.
+
+## Category navigation and service brands
+
+Root 7cdc543 with shared context changes. Dashboard 4867f9c plus Categories hierarchy, navigation, tests and service brand forms, list, filters and request mapping. Backend cfbe0a7 plus businesstype service brand mapping, assignment tests and V49. Dashboard npm test passed 124 tests in 41 files, including collapsed category search, parent selection and multiple brand selections. Typecheck, lint and production build passed with the existing large chunk warning.
+
+Maven default output has read-only generated resources. A temporary POM changed only the build directory to target/catalog-verify49. Offline JBR 21 with Byte Buddy agent passed 54 tests across BusinessProductServiceImplTest, BusinessServicesServiceImplTest, BusinessProductControllerTest, BusinessServiceControllerTest, BookingVisitServiceTest, CustomerAppServiceTest and FlywayMigrationHistoryTest. Verified V49 was copied. No migration was applied. Confirm MySQL persistence of two service brands and clearing them, plus browser layout on desktop and mobile, before rollout.
+
 ## Staff home visits
 
 Root `3e9ddcf` with shared context updates. Backend `6d7ba63` on `dec26-dev` plus pending V47 `visit_location` on catalog and store services, HOME booking checks, and staff overlap by duration. Dashboard `32412e7` on `2026-08-09-8tt0` plus pending visit-location fields, Home Visits list and HOME booking form rules. Local backend on port 9090 applied V47 at 14:32 and restarted at 14:34. Dashboard Vite ran on port 5173.

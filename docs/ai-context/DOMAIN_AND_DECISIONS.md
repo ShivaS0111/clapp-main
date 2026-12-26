@@ -1,5 +1,11 @@
 # Domain and decisions
 
+ProductSellingPriceResolver uses the first available priced lot in FEFO order, then the store offering price (store_item_price type 3), then the business catalog amount. A priced offering cannot be reassigned to a different store or base product.
+
+## Store currency
+
+Use the assigned ISO country and Java currency mapping. Unassigned stores and historical records default to INR. Checkout uses hundredths, so the picker excludes currencies with other precision. Assignment does not convert prices. Review numeric prices before selling in the new currency.
+
 ## Store subscriptions (requested 2026-12-25)
 
 - A store subscription package is separate from a one-time POS package. Existing package item type 4, catalog services and staff bookings stay unchanged.
@@ -47,7 +53,7 @@
 
 ## Catalog multi assignment (requested 2026-12-23)
 
-- A catalog product may belong to multiple business types, categories and brands. A catalog service may belong to multiple business types and categories. The first selected business type or brand remains the primary assignment for older readers.
+- A catalog product may belong to multiple business types, categories and brands. A catalog service may belong to multiple business types, categories and brands. Older readers use the primary business type and, for products, the primary brand. Service brands have no primary assignment.
 - List filters match a row when it has any selected value in that dimension. Active dimensions combine together.
 - Existing single-ID write fields remain accepted. [Verification](TESTING.md#catalog-multi-select)
 

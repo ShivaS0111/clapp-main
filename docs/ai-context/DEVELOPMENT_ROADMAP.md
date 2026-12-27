@@ -1,5 +1,25 @@
 # Development roadmap
 
+### Seller Web Push
+
+Chrome background and closed-tab delivery verified locally. Production requires its own signing settings per [push setup](../../ClappN/docs/SELLER_WEB_PUSH.md).
+
+### Seller alerts and subscription visits
+
+Assess a compact server event feed for large stores. Current visible-tab polling reads full authorized lists and can miss intermediate states. Closed-browser notifications and cross-session history are outside the current implementation.
+
+### [Customer marketplace](TESTING.md#customer-marketplace)
+
+Mobile Chrome viewport checked. Active subscription checked. Follow up on a physical phone. Cross-business matching of unbranded products would need shared product identifiers.
+
+### [Paid pickup refund](TESTING.md#paid-pickup-refund)
+
+Pending live Chrome check of the refund confirmation and customer purchase after reload. Review any pre-V52 pickups individually before enabling refunds on them.
+
+## Customer dashboard
+
+Pickup implemented. Product delivery remains future work. Confirm discovery beyond linked stores and uncollected reservation policy before expanding availability.
+
 Proposed sequence from ASSESS-701. Tasks without an explicit status are unassigned, with implementation pending approval and verification pending. Priorities reflect customer data, payment integrity, and workflow dependencies. DEV-001 records the proposed first-release scope for owner review.
 
 ## DEV-001 · P0 · Confirm MVP and verification scope

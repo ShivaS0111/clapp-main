@@ -1,5 +1,29 @@
 # Feature coverage
 
+### Seller Web Push
+
+V54 and persistent local development signing keys active. Chrome recorded order and booking notifications with the dashboard backgrounded and closed on localhost port 5174 using the main backend. Port 5173 retains its own permission. Temporary data removed. Tests cover registration, opt-out on logout, worker notification rendering and click routing with mocked browser APIs, fresh permission checks and expired endpoint removal.
+
+### Seller alerts and subscription visits
+
+Seller bell, count, dismissible alert and links to updated lists verified for a new order, new bookings, completion and cancellation. Scope and permission changes tested in SellerAlerts.test.tsx. Completed visits consumed once and customer cancellation released a reserved benefit.
+
+### Responsive marketplace
+
+Clapp product and service grids, seller comparison, searchable multi-select filters, sorting and mobile filter panel verified in Chrome. Active subscription verified in desktop Chrome and a 390px viewport. All 11 checked tables matched after cleanup. Physical device untested.
+
+### [Customer marketplace](TESTING.md#customer-marketplace)
+
+Products, Services, Sellers and Cart in CustomerAppPage. Seller means a linked store. CustomerShop groups branded products by normalized master name and brand set, otherwise by master ID. Legacy category status null remains visible. SellerCart shows personal purchase history and editable ratings. Product pickups check out by store. Service visits are scheduled individually. Cart quantities are scoped by user in tab session storage.
+
+### [Paid pickup refund](TESTING.md#paid-pickup-refund)
+
+Full cash refunds on paid, reserved customer pickups release stock and reverse redemptions transactionally. CustomerShop displays refunded amount and cancelled status. Completed orders and ordinary sales excluded.
+
+## Customer dashboard
+
+CustomerAppPage and CustomerShop provide linked store search, wishlist, purchases and booking summaries. CustomerCatalog and CustomerPickupService enforce the customer links. OrderManagementPage supports pickup cash collection.
+
 [Store product selling price](TESTING.md#store-product-selling-price) can be entered in Edit Product when no priced lot takes priority. Lot prices remain editable in Manage Lots.
 
 [Service duration edits](TESTING.md#service-duration-edits) persist after reload in isolated JPA testing.

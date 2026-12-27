@@ -1,5 +1,9 @@
 # Domain and decisions
 
+## Customer dashboard
+
+V51__customer_wishlist.sql keys entries by user, store, kind and offering. Explicit customer store links take precedence over business-wide links. Pickup reserves stock for one product per order with cash due at collection. Ordinary visits use configured duration and locations. Home visits require phone and address.
+
 ProductSellingPriceResolver uses the first available priced lot in FEFO order, then the store offering price (store_item_price type 3), then the business catalog amount. A priced offering cannot be reassigned to a different store or base product.
 
 ## Store currency

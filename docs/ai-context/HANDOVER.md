@@ -1,6 +1,32 @@
 # Handover
 
-Codex is checking historical POS prices after repricing.
+Codex implementing persistent seller inbox and verifying reload, login and cleanup.
+
+Native seller push deferred by user before implementation. No native delivery test or test records.
+
+Chrome on 5173 granted notification permission. Control delivery confirmed and all temporary records removed. Chrome site permission retained, no active seller subscription. All 20 table contents matched baseline. Full Chrome exit verified on Windows at localhost port 5173. Order 47 and booking 23 arrived about 4.3 seconds after restart. No immediate delivery while Chrome was fully exited. Site permission retained, test subscription removed, 20 table contents matched baseline.
+
+V54 and persistent local development signing keys active. Chrome recorded order and booking notifications with the dashboard backgrounded and closed on localhost port 5174 using the main backend. Port 5173 retains its own permission. Temporary data removed. [Checks](TESTING.md#seller-web-push).
+
+Seller alerts and subscription redemption checked in local Chrome. All 21 checked tables matched after cleanup. See [verification](TESTING.md#seller-alerts-and-subscription-visits).
+
+Active subscription verified in desktop Chrome and a 390px viewport. All 11 checked tables matched after cleanup.
+
+[Responsive marketplace](TESTING.md#responsive-marketplace) completed by Codex. Responsive Clapp marketplace verified in desktop Chrome and a 390px Chrome viewport. Test records removed and 24 tables matched their pre-test contents. Local V53 applied. Physical phone untested.
+
+[Paid pickup refund](TESTING.md#paid-pickup-refund) implemented by Codex. API and component checks passed, test records removed. Next verify staff and customer screens in a live browser when desktop focus is available.
+
+[Pickup cancellation](TESTING.md#pickup-cancellation) verified partly in Chrome and via API. Paid reversal superseded by V52. Cleanup verified.
+
+[Staff pickup](TESTING.md#staff-pickup) passed in Chrome with separate cashier and customer logins. Cleanup verified.
+
+[Customer browser verification](TESTING.md#customer-browser-verification) passed after correcting appointment dates. Temporary records removed.
+
+[Maven resource copying](TESTING.md#maven-resource-copying) recovered locally. Port 9090 released.
+
+[Individual price changes](TESTING.md#individual-price-changes) passed for both Express sales. All 21 table dumps matched after cleanup.
+
+[Historical POS prices](TESTING.md#historical-pos-prices) passed at both Express branches. Cleanup matched 21 table dumps.
 
 [Two-store POS sales](TESTING.md#two-store-pos-sales) passed through payment, completion, receipt and invoice PDF. Test data removed.
 

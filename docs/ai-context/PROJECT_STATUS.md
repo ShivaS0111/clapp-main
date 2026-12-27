@@ -1,5 +1,31 @@
 # Project status
 
+### Seller Web Push
+
+V54 and persistent local development signing keys active. Chrome recorded order and booking notifications with the dashboard backgrounded and closed on localhost port 5174 using the main backend. Port 5173 retains its own permission. Temporary data removed. [Configuration and rollout](../../ClappN/docs/SELLER_WEB_PUSH.md).
+
+### Seller alerts and subscription visits
+
+Seller alerts and subscription redemption checked in local Chrome. All 21 checked tables matched after cleanup. Dashboard 7c69fd5 plus local changes. Visible tabs check every 10 seconds and on focus.
+
+### Responsive marketplace
+
+Active subscription verified in desktop Chrome and a 390px viewport. All 11 checked tables matched after cleanup. Responsive Clapp marketplace verified in desktop Chrome and a 390px Chrome viewport. Test records removed and 24 tables matched their pre-test contents.
+
+### [Customer marketplace](TESTING.md#customer-marketplace)
+
+Local V53 applied, seller ratings and cart checkout verified via API. Dashboard suite passed. Desktop Chrome marketplace flows passed with temporary data removed.
+
+## Customer dashboard
+
+[Customer browser verification](TESTING.md#customer-browser-verification) passed after correcting appointment dates. Temporary records removed. [Pickup cancellation](TESTING.md#pickup-cancellation) passed via API before payment. [V52 cash pickup refunds](TESTING.md#paid-pickup-refund) verified via API and component tests. Final browser check pending. [Staff pickup](TESTING.md#staff-pickup) passed in Chrome with separate cashier and customer logins. Cleanup verified.
+
+[Maven resource copying](TESTING.md#maven-resource-copying) recovered locally. Port 9090 released.
+
+[Individual price changes](TESTING.md#individual-price-changes) passed for both Express sales. All 21 table dumps matched after cleanup.
+
+[Historical POS prices](TESTING.md#historical-pos-prices) passed at both Express branches. Cleanup matched 21 table dumps.
+
 [Two-store POS sales](TESTING.md#two-store-pos-sales) passed through payment, completion, receipt and invoice PDF. Test data removed.
 
 [POS price priority](TESTING.md#pos-price-priority) verified in Chrome at both Express branches through cart totals.

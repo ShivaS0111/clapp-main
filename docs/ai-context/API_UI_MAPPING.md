@@ -1,5 +1,31 @@
 # API to UI mapping
 
+### Seller Web Push
+
+SellerAlerts mounts SellerPushControl. Authenticated /api/me/seller-push GET returns the VAPID public key, POST binds the current seller workspace, GET and DELETE /{id} are owner scoped. The worker in public/seller-push.js shows minimal alerts and links to orders or bookings. V54 adds seller_push_device and seller_push_delivery with transactional triggers for orders, payment status and booking changes. SellerPushWorker rechecks access before WebPushSender sends encrypted payloads.
+
+### Seller alerts and subscription visits
+
+ShellHeader mounts SellerAlerts for resolved businesses with accessible active stores and order.read or booking.read. It compares existing orderService and bookingService getByStoreId or getAll responses every 10 seconds while visible and on focus. Initial load is silent. Seller events refresh useOrders and useBookings. History retains up to 30 changes in memory until reload, scope change or sign-out. No new endpoint or schema.
+
+### Responsive marketplace
+
+CustomerAppPage and CustomerShop retain existing customer-app endpoints. The dashboard filters and sorts locally and counts a grouped item once per category. No API or schema change.
+
+### [Customer marketplace](TESTING.md#customer-marketplace)
+
+CustomerAppController GET /api/customer-app/shop returns linked sellers with aggregate ratings, signed-in user ratings, offers and own orders with store IDs. PUT /api/customer-app/sellers/{storeId}/rating requires customer.preferences, active link and completed purchase. V53__customer_seller_rating.sql keeps one rating per store and user. POST /api/customer-app/pickup/cart requires order.create. CustomerPickupService validates one store, 1–100 distinct lines, quantities 1–99, currency and price in one transaction. Service scheduling uses the existing booking endpoint.
+
+### [Paid pickup refund](TESTING.md#paid-pickup-refund)
+
+OrderManagementPage.tsx uses orderService.refundPickup to POST /api/orders/{id}/pickup-cash-refund. OrderController and OrderServiceImpl require order.refund and store access. V52 stores immutable customer_pickup and cash_refunded_minor, cash_refunded_at and cash_refunded_by on orders. Only new customer checkouts set the flag. Legacy editable notes cannot authorize refunds.
+
+## Customer dashboard
+
+BookingDetailsDTO returns appointmentDay as a calendar date. Customer history and rescheduling use this field before falling back to appointmentDate.
+
+Under /api/customer-app, GET /shop returns offers and purchase summaries (order.read). PUT /wishlist?save=true or false takes storeId, kind and id (customer.preferences). POST /pickup takes storeId, productId (offering), quantity, unitPrice and currency (order.create). POST /bookings accepts storeId and one serviceIds entry for ordinary visits or a subscription seat for existing plans. The server derives customer identity.
+
 Edit Product sends optional price to PUT /api/store-product/{productId}. Backend checks pricing.create or pricing.update alongside store_product.update. Omission keeps existing prices.
 
 PUT /api/business-service/{id} persists supplied duration in minutes and preserves it on omission.

@@ -9,7 +9,7 @@
 
 ## Role permission audit
 
-- **DEBT-ROLE-AUDIT · Audit retrieval and payload limits.** Durable `audit_event` rows now cover authentication, denials and mutating API calls. The dashboard has no audit screen. The list API returns at most 200 rows and requires `user.read`. Request bodies are omitted, so the row records the action without the submitted fields. Permission denials can also write a companion HTTP denial row. [Testing](TESTING.md#durable-mutation-audit)
+- **DEBT-ROLE-AUDIT · Audit retrieval and payload limits.** Durable `audit_event` rows now cover authentication, denials and mutating API calls. `/audit-events` lists those rows. The list API returns at most 200 rows and requires `user.read`. Request bodies are omitted, so the row records the action without the submitted fields. Permission denials can also write a companion HTTP denial row. [Testing](TESTING.md#dashboard-audit-view)
 
 ## Role-scoped onboarding
 

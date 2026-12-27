@@ -1,6 +1,22 @@
 # Handover
 
-Codex implementing persistent seller inbox and verifying reload, login and cleanup.
+Order lifecycle and payment status are now separate. Local Flyway V57 remapped Kavya rows. Chrome on `/orders` showed Ready for pickup 4, including paid pickup 52 as `READY_FOR_PICKUP` with `PAYMENT_COMPLETED`, and unpaid pickups 33/42/43 as `READY_FOR_PICKUP` with `PAYMENT_PENDING`. POS Orders listed the same split. `/bookings` showed `BOOKING_PLACED` on booking 11 with Accept, and `SERVICE_COMPLETED` rows with Close booking and View invoice. See [checks](TESTING.md#lifecycle-and-payment-statuses).
+
+Orders now filters by date and status and lists the latest order first. Local Chrome on Kavya showed All time 21 orders starting at #57, Today 9 orders, Yesterday and Last week empty, Last 7 days 21, Last month empty, This month and This year 21, and a custom 24-25 Dec range with 12 orders. Status tabs showed Pending 0, Blocked 5, Completed 13 and Cancelled 3. Pending maps to CREATED. Order 52 still expanded with Complete and a disabled refund. See [checks](TESTING.md#orders-list-filters).
+
+Business capabilities passed in local Chrome on Kavya at desktop and a 390px viewport. `/capabilities` listed the seven switches as Inheriting Enabled and duration as Inheriting No additional limit. Disabling store Lot management hid Lots and blocked `/manage-lots` with `This feature is disabled in this workspace. Select another store to continue.` Inherit restored Lots. A temporary 30 minute duration override saved and then returned to inherit. Reload kept the restored defaults. See [checks](TESTING.md#business-capabilities).
+
+POS session recovery passed in local Chrome on Kavya. A temporary store `POS Recovery Verify` (53) was created so the owner could switch stores. Kavya cart Hair Rubber Bands ₹25.00 survived a switch away and back. Checkout name Recovery Buyer, phone 9000000099 and notes `Keep this note` also returned. Guest cash order 56 resumed after a switch with Cash received blank. Order 56 was cancelled. Store 53 was deactivated because the owner Delete stayed disabled. Reload hid the inactive store and left Kavya selected. Isolated store-deactivation was not repeated. See [checks](TESTING.md#pos-session-recovery).
+
+Mixed-currency report follow-up passed in local Chrome on Kavya. Store Customers showed Ramu and Walkin Verify at 4 completed orders each, with spend ₹5,518.20 and ₹2,260.00. `/customers` had still shown Total Orders 0, so that page now counts the same completed orders. After the change Ramu showed 4 orders and ₹5,518.20, Walkin Verify showed 4 orders and ₹2,260.00, and reload kept those counts. Expanded Manage Lots and Product Details showed Hair Rubber Bands received ₹90.00 from `4x25 (-10 discount)`, and Tic-Tac Hair Clips received ₹952.00. Kavya currently has INR sales only, so this pass did not recreate the earlier temporary GBP fixtures. See [checks](TESTING.md#mixed-currency-reports).
+
+Unpaid pickup cancellation passed in local Chrome on Kavya. Ramu reserved Black Hair Pins as order 53 for ₹20.00. The owner clicked Cancel, confirmed stock release, and Orders kept 53 CANCELLED PENDING after reload. Paid pickup 52 showed Complete and a disabled refund, with no Cancel. Ramu purchases showed order 53 CANCELLED and Store pickup · Cancelled after reload. Order 53 remains cancelled. Order 52 remains paid and reserved. See [checks](TESTING.md#pickup-cancellation).
+
+Paid pickup refund is still blocked on live Kavya. Chrome placed customer pickup 52 for Hair Rubber Bands at ₹25.00, the owner recorded cash, and Orders showed PAID BLOCKED. Refund cash and cancel stayed disabled with `You do not have permission for this action`. The owner permission list has no `order.refund`. Live Kavya roles are BUSINESS_OWNER, CASHIER and STORE_MANAGER. Seeded `order.refund` is on SYSTEM_ADMIN and CUSTOMER_SERVICE_REP, and no CSR account exists. Customer purchases showed order 52 Reserved, Store pickup · PAID. Refund confirmation and the cancelled refunded customer row remain unverified. Order 52 is still paid and reserved. See [checks](TESTING.md#paid-pickup-refund).
+
+Walk-in pay-at-booking is available beside pay-after-completion. Local Chrome on Kavya collected cash when booking 25 was created, completed that booking on the same order with Invoice #19, refunded cancelled prepaid booking 26, and still charged booking 27 only on completion. Booking cash, completion, invoice and prepaid refund accept `booking.update`, so a customer service rep can finish a walk-in without POS `payment.create` or `invoice.create`. No live CSR account exists on Kavya. Temporary bookings 25-28 and their orders, invoices and inbox rows were removed. Bookings returned to 11. See [checks](TESTING.md#walk-in-pay-at-booking). `/audit-events` lists durable audit rows for accounts with `user.read`. Chrome on Kavya showed the owner login and the temporary booking writes. See [audit checks](TESTING.md#dashboard-audit-view).
+
+Persistent seller inbox dashboard verified in local Chrome on Kavya. The bell reads `/api/me/seller-notifications`, unread and cleared state survived reload, and the temporary booking and inbox rows were removed. See [checks](TESTING.md#seller-inbox). Business capabilities remain uncommitted. Local Flyway V55 and V56 successful. Chrome on Kavya verified `/capabilities` on desktop and a 390px viewport, including lot disable, inherit restore and a temporary duration override. See [configuration](CAPABILITIES.md) and [capability checks](TESTING.md#business-capabilities).
 
 Native seller push deferred by user before implementation. No native delivery test or test records.
 
@@ -14,9 +30,9 @@ Active subscription verified in desktop Chrome and a 390px viewport. All 11 chec
 
 [Responsive marketplace](TESTING.md#responsive-marketplace) completed by Codex. Responsive Clapp marketplace verified in desktop Chrome and a 390px Chrome viewport. Test records removed and 24 tables matched their pre-test contents. Local V53 applied. Physical phone untested.
 
-[Paid pickup refund](TESTING.md#paid-pickup-refund) implemented by Codex. API and component checks passed, test records removed. Next verify staff and customer screens in a live browser when desktop focus is available.
+[Paid pickup refund](TESTING.md#paid-pickup-refund) implemented by Codex. API and component checks passed. Live Chrome paid pickup 52; owner refund stayed disabled without `order.refund`. Refund confirmation and the customer refunded row remain open.
 
-[Pickup cancellation](TESTING.md#pickup-cancellation) verified partly in Chrome and via API. Paid reversal superseded by V52. Cleanup verified.
+[Pickup cancellation](TESTING.md#pickup-cancellation) passed in local Chrome on Kavya for unpaid order 53. Paid pickup 52 still has no Cancel.
 
 [Staff pickup](TESTING.md#staff-pickup) passed in Chrome with separate cashier and customer logins. Cleanup verified.
 
@@ -50,7 +66,7 @@ The setup script also creates and verifies 54 catalog services and 54 active ser
 Local provisioning complete for business 151 and stores 51 and 52. See [database checks](TESTING.md#express-saloons-local-import). Keep eight packages pending per user. Public catalog configuration remains unchanged. Branch managers still need to configure stock, pricing, durations, hours and contact details. The public catalog is an initial slice. Ordinary customer appointment booking, customer cart and history, other website sections, and remaining reporting are open. The existing customer app requires a subscription seat for self-service booking.
 
 
-Codex completed [Mixed currency reports](TESTING.md#mixed-currency-reports) and verified cleanup. Browser follow-up remains for expanded lot receipts and corrected customer counts.
+Codex completed [Mixed currency reports](TESTING.md#mixed-currency-reports) and verified cleanup. Local Chrome later confirmed expanded lot receipts. Store customer counts used completed orders. `/customers` Total Orders now uses the same completed-order count.
 
 Codex verified [mixed-currency store metrics](TESTING.md#mixed-currency-store-metrics) in Chrome. Temporary orders removed and original Kavya figures confirmed.
 
@@ -124,7 +140,7 @@ Cash-first role grants are aligned in `RbacSeedData` and applied on backend star
 
 Live RBAC review listed 206 permissions and 36 roles. Live grants match `RbacSeedData`. STORE_ADMIN is absent. Cashier lacks `store_service.read` and `inventory.read`. Store owner holds catalog delete, store delete and coupon writes that business owner lacks. Cashier still has `payment.refund` and `invoice.create`. [Testing](TESTING.md#permission-catalog-and-role-scope-review)
 
-Durable audit now records authentication, permission and scope denials, and mutating API actions in `audit_event`. `GET /api/audit-events` returns those rows to accounts with `user.read`. Live Thorough Test Business checks recorded login success and failure, logout, customer create, lot price update, cashier order, cash, completion, invoice generate, permission denials and store-scope denials. Cashier lot BLOCK, UNBLOCK and SOLD rows for order 40 stored `performedBy` 214. Request bodies are not stored. There is no dashboard audit screen. STORE_ADMIN remains unseeded. Deploy the backend so Flyway can apply V39. [Testing](TESTING.md#durable-mutation-audit)
+Durable audit now records authentication, permission and scope denials, and mutating API actions in `audit_event`. `GET /api/audit-events` returns those rows to accounts with `user.read`. `/audit-events` lists them. Live Thorough Test Business checks recorded login success and failure, logout, customer create, lot price update, cashier order, cash, completion, invoice generate, permission denials and store-scope denials. Cashier lot BLOCK, UNBLOCK and SOLD rows for order 40 stored `performedBy` 214. Request bodies are not stored. STORE_ADMIN remains unseeded. Deploy the backend so Flyway can apply V39. [Testing](TESTING.md#dashboard-audit-view)
 
 Live role validation on Thorough Test Business covered business owner, business admin, store owner, store manager, cashier and business manager. STORE_ADMIN is not a seeded role. Permission denials, store scope and a cashier cash sale matched the seed. That pass found the earlier audit gaps that the durable log now covers. [Testing](TESTING.md#role-permission-and-audit-validation)
 
@@ -138,7 +154,7 @@ Catalog multi-select is implemented on Manage Products and Manage Services. Prod
 
 Codex fixed the [store edit route](TESTING.md#store-edit-route). Dashboard tests, typecheck, lint and build passed. Local Chrome confirmed the prefilled edit route for store 953 against its detail page. No save performed.
 
-Codex implemented [POS session recovery](TESTING.md#pos-session-recovery). The next verification is an isolated live store switch during billing and pending cash. Earlier loss reports below predate this fix.
+Codex implemented [POS session recovery](TESTING.md#pos-session-recovery). Local Chrome later switched Kavya to temporary store 53 during cart, billing and unpaid cash, then restored the Kavya sale. Isolated store-deactivation was not repeated.
 
 Codex verified [POS store switching](TESTING.md#pos-store-switch-after-deactivation). Unsaved cart and billing input disappear without a draft. Placed orders remain recoverable through Orders with fresh cash entry. The isolated fixture now has two paid orders awaiting fulfillment. See GAP_ANALYSIS.md.
 
@@ -967,3 +983,7 @@ Next action after approval of `ASSESS-402`: refresh the backend Git state and tr
 - Open issues: obtain authoritative MVP criteria, confirm intended paired application revisions and identify a safe verification environment. Behavioral analysis and implementation remain pending.
 - Blocker: phase 4 requires owner approval.
 - Next exact action after approval: claim `ASSESS-401` from the [analysis plan](ANALYSIS_PLAN.md), compare current ClappN changes to its [baseline](CONTEXT_MANIFEST.json), then trace an active business/store read from controller through authorization and tenant-scoped persistence.
+All eight settings verified on isolated V56 including resets, direct dashboard routes and representative transaction APIs. See TESTING.md. Cleanup complete.
+Four-role capability access checks passed in Chrome and isolated API. Staff represented by cashier. Cleanup verified.
+Live capability switches verified. Unsaved New Booking editor state lost after disable and re-enable. POS cart restored.
+Booking draft test environment cleanup completed after database connection recovered. No test copy or dump remains.

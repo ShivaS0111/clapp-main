@@ -1,12 +1,20 @@
 # Feature coverage
 
+### Lifecycle and payment statuses
+
+Orders, bookings and payments now keep independent status lists. Pickup, in-store POS, in-store booking and home booking use the requested lifecycle names. Payment uses PAYMENT_* names. Chrome on Kavya showed paid pickup 52 as READY_FOR_PICKUP and PAYMENT_COMPLETED, and unpaid pickups as READY_FOR_PICKUP and PAYMENT_PENDING. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+
+### Business capabilities
+
+[Business capabilities](CAPABILITIES.md) covers type, business and store settings, per-operation checks, audited resets, workspace navigation and direct route gating. Chrome on Kavya verified `/capabilities` on desktop and a 390px viewport. Other modules retain existing behavior.
+
 ### Seller Web Push
 
 V54 and persistent local development signing keys active. Chrome recorded order and booking notifications with the dashboard backgrounded and closed on localhost port 5174 using the main backend. Port 5173 retains its own permission. Temporary data removed. Tests cover registration, opt-out on logout, worker notification rendering and click routing with mocked browser APIs, fresh permission checks and expired endpoint removal.
 
 ### Seller alerts and subscription visits
 
-Seller bell, count, dismissible alert and links to updated lists verified for a new order, new bookings, completion and cancellation. Scope and permission changes tested in SellerAlerts.test.tsx. Completed visits consumed once and customer cancellation released a reserved benefit.
+Seller bell now uses the saved inbox. Chrome on Kavya showed a new booking alert, kept it after reload, marked it read on open, and hid it after Clear all and another reload. SellerAlerts.test.tsx covers saved unread rows, store filtering, disabled bookings, read, clear and later toasts. Earlier list-polling checks covered order and booking updates plus subscription visits.
 
 ### Responsive marketplace
 
@@ -22,7 +30,7 @@ Full cash refunds on paid, reserved customer pickups release stock and reverse r
 
 ## Customer dashboard
 
-CustomerAppPage and CustomerShop provide linked store search, wishlist, purchases and booking summaries. CustomerCatalog and CustomerPickupService enforce the customer links. OrderManagementPage supports pickup cash collection.
+CustomerAppPage and CustomerShop provide linked store search, wishlist, purchases and booking summaries. CustomerCatalog and CustomerPickupService enforce the customer links. OrderManagementPage supports pickup cash collection, date and status filters, and latest-first sorting.
 
 [Store product selling price](TESTING.md#store-product-selling-price) can be entered in Edit Product when no priced lot takes priority. Lot prices remain editable in Manage Lots.
 
@@ -32,7 +40,7 @@ Catalog error icons explain missing or invalid fields only on store offerings an
 
 [Express Saloons](TESTING.md#express-saloons-local-import) has 54 active in-store services per local branch. Pricing and package sales remain pending.
 
-[Mixed currency reports](TESTING.md#mixed-currency-reports) separate revenue and averages by transaction currency. Unlabelled business revenue removed.
+[Mixed currency reports](TESTING.md#mixed-currency-reports) separate revenue and averages by transaction currency. Unlabelled business revenue removed. Local Chrome confirmed expanded lot receipts and completed-order customer counts.
 
 [Mixed currency store metrics](TESTING.md#mixed-currency-store-metrics) verified in Chrome with separate INR and GBP totals and averages. Temporary data removed.
 
@@ -55,6 +63,8 @@ Catalog error icons explain missing or invalid fields only on store offerings an
 - One booking can request more than one service. Walk-in completion invoices every selected service. A subscription booking reserves and consumes one visit per selected service. [Testing](TESTING.md#booking-multiple-services)
 
 - Completing a booking attaches an invoice. A subscription visit reuses the subscription sale invoice. A walk-in visit creates a cash service invoice. [Testing](TESTING.md#booking-invoice-after-completion)
+
+- A walk-in booking can collect cash at create or at completion. Cancel of a paid unfinished walk-in refunds that cash. Booking completion uses `booking.update` for cash, order completion and invoice. [Testing](TESTING.md#walk-in-pay-at-booking)
 
 - Booking lists and details show customer name, service name and assigned staff name. Thumbnails are deferred. [Testing](TESTING.md#booking-customer-service-and-staff-names)
 
@@ -82,7 +92,7 @@ Catalog error icons explain missing or invalid fields only on store offerings an
 
 - Cash-first role grants now give cashier POS service and inventory reads, owner coupon management, store-manager catalog and first-price writes, and a seeded `STORE_ADMIN` role. Refund and invoice create stay off the cashier role. [Testing](TESTING.md#cash-first-role-grant-alignment)
 
-- Durable audit records authentication, permission and scope denials, and mutating API actions. Accounts with `user.read` can list those events. Live Thorough Test Business checks covered login, logout, customer create, lot price, cashier sale, invoice, denials and lot `performedBy`. STORE_ADMIN is not seeded. [Testing](TESTING.md#durable-mutation-audit)
+- Durable audit records authentication, permission and scope denials, and mutating API actions. Accounts with `user.read` can list those events on `/audit-events`. Live Thorough Test Business checks covered login, logout, customer create, lot price, cashier sale, invoice, denials and lot `performedBy`. Chrome on Kavya listed the owner login and booking writes. STORE_ADMIN is not seeded. [Testing](TESTING.md#dashboard-audit-view)
 
 - Live role validation covered business owner, business admin, store owner, store manager, cashier and business manager on Thorough Test Business. STORE_ADMIN is not seeded. [Testing](TESTING.md#role-permission-and-audit-validation)
 

@@ -1,0 +1,30 @@
+# Business capabilities
+
+## Rollout
+
+Use a database backup and run the normal Flyway upgrade before serving the new backend. A V54 installation also picks up the separate V55 seller inbox migration. V56 adds an empty capability_setting table. No existing role, permission, store or business is rewritten. Deploy the updated dashboard with the updated server. Leave overrides empty until an administrator chooses to change behavior.
+
+## Configuration
+
+Open Organization → Business capabilities. System administrators can set defaults for a business type across tenants. A business owner or business administrator must have business.update and business-wide store access for the selected business. Select a branch in the workspace to edit that branch. System administrators can also manage the selected business or branch. Business type belongs to the store in the current schema.
+
+Choose Enabled, Disabled or Inherit and save the row. Store overrides take priority over business overrides, then the store's type, then platform defaults. Inherit deletes one override. Business inheritance may vary by branch. The initial seven switches are enabled. Maximum booking duration accepts 0 through 1440 minutes. Zero removes this additional cap. Existing scheduling constraints still apply. Home visits require bookings even if the home visit switch is enabled.
+
+| Key | Server behavior |
+| --- | --- |
+| POS | Staff order placement through POST /api/orders/new |
+| BOOKINGS | Staff and customer booking validation, including edits, slot search and rescheduling |
+| HOME_VISITS | Home booking validation and customer catalog location choices |
+| PICKUP | Customer product offers and pickup checkout |
+| PACKAGES | Store package creation, updates, deletion and new POS package sales |
+| SUBSCRIPTIONS | Plan changes, sales, renewals, seat changes and POS subscription lines |
+| LOT_MANAGEMENT | Creating, editing or deleting lots. Existing stock allocation continues |
+| MAX_BOOKING_MINUTES | Additional duration ceiling for booking validation and slot search |
+
+Existing history, cancellation, status processing and unrelated invoicing remain available through their authorized APIs. Consider pending work and sold subscription obligations before disabling a destination. Mixed-store navigation keeps a link if any accessible active branch enables it. New transactions use the target store. Existing permission checks still apply.
+
+## API and extension points
+
+GET /api/me/context includes disabledPaths and manageCapabilities. GET /api/capabilities/types is system-only. GET /api/capabilities/{level}/{id} returns settings and inherited values. Select TYPE, BUSINESS or STORE. PUT /api/capabilities/{level}/{id}/{key} accepts {"mode":"SET","value":0} or {"mode":"INHERIT"}. Switches use 0 or 1. Each change records CAPABILITY_CHANGE with old and new values in audit_event. A change and its audit row commit together.
+
+Register another supported setting in feature/capability/Capability.java, implement its rules through CapabilityEngine and enforce them at all relevant transaction entry points. Include matching navigation paths for seller destinations. Add tests for legacy defaults, unauthorized writes and target-store selection. New industry rules require implementation before administrators can enable them.

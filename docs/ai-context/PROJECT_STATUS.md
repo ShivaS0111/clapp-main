@@ -1,12 +1,32 @@
 # Project status
 
+### Lifecycle and payment statuses
+
+Order, booking and payment now use separate ClApp status lists. POS placement writes ORDER_ACCEPTED, pickup placement writes READY_FOR_PICKUP, and payment writes PAYMENT_PENDING or PAYMENT_COMPLETED. Local Flyway V57 remapped existing Kavya rows. Chrome verified Orders, POS Orders and Bookings. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+
+### Orders list filters
+
+`/orders` filters by Today, Yesterday, Last week, Last 7 days, Last month, This month, This year and a custom range, with Pending, Blocked, Completed, Cancelled and other status tabs. The list is sorted latest first. Chrome on Kavya verified those filters on desktop and a 390px viewport. [Testing](TESTING.md#orders-list-filters)
+
+### Walk-in pay-at-booking
+
+Walk-in New Booking can collect cash now or after completion. Local Chrome on Kavya paid booking 25 at create, completed it on the same order with Invoice #19, refunded cancelled prepaid booking 26, and charged booking 27 only on completion. Booking completion accepts `booking.update`. No live customer service rep account was available. Temporary rows were removed. [Testing](TESTING.md#walk-in-pay-at-booking)
+
+### Dashboard audit view
+
+`/audit-events` lists durable audit rows for `user.read`. Chrome on Kavya showed the owner login and booking writes. [Testing](TESTING.md#dashboard-audit-view)
+
+### Business capabilities
+
+[Capability engine](CAPABILITIES.md) implemented for seven switches and one duration setting. Isolated MySQL and API checks passed. Local Flyway V55 and V56 applied. Chrome on Kavya verified `/capabilities` on desktop and a 390px viewport, including lot disable, inherit restore and a temporary duration override. [Testing](TESTING.md#business-capabilities)
+
 ### Seller Web Push
 
 V54 and persistent local development signing keys active. Chrome recorded order and booking notifications with the dashboard backgrounded and closed on localhost port 5174 using the main backend. Port 5173 retains its own permission. Temporary data removed. [Configuration and rollout](../../ClappN/docs/SELLER_WEB_PUSH.md).
 
 ### Seller alerts and subscription visits
 
-Seller alerts and subscription redemption checked in local Chrome. All 21 checked tables matched after cleanup. Dashboard 7c69fd5 plus local changes. Visible tabs check every 10 seconds and on focus.
+Seller bell reads the saved V55 inbox. Chrome on Kavya verified persistence, read and clear. Temporary booking and inbox rows were removed. Visible tabs still refresh every 10 seconds and on focus.
 
 ### Responsive marketplace
 
@@ -18,7 +38,7 @@ Local V53 applied, seller ratings and cart checkout verified via API. Dashboard 
 
 ## Customer dashboard
 
-[Customer browser verification](TESTING.md#customer-browser-verification) passed after correcting appointment dates. Temporary records removed. [Pickup cancellation](TESTING.md#pickup-cancellation) passed via API before payment. [V52 cash pickup refunds](TESTING.md#paid-pickup-refund) verified via API and component tests. Final browser check pending. [Staff pickup](TESTING.md#staff-pickup) passed in Chrome with separate cashier and customer logins. Cleanup verified.
+[Customer browser verification](TESTING.md#customer-browser-verification) passed after correcting appointment dates. Temporary records removed. [Pickup cancellation](TESTING.md#pickup-cancellation) passed in local Chrome: the owner cancelled unpaid pickup 53, and the customer saw Cancelled after reload. [V52 cash pickup refunds](TESTING.md#paid-pickup-refund) verified via API and component tests. Local Chrome placed and paid pickup 52. The owner refund button stayed disabled without `order.refund`. Refund confirmation and the customer refunded row remain pending. [Staff pickup](TESTING.md#staff-pickup) passed in Chrome with separate cashier and customer logins. Cleanup verified.
 
 [Maven resource copying](TESTING.md#maven-resource-copying) recovered locally. Port 9090 released.
 
@@ -38,7 +58,7 @@ Store Offered Products, Store Offered Services and Packages show configuration i
 
 Express Saloons is provisioned locally. [Import checks](TESTING.md#express-saloons-local-import) cover the owner and both stores. Eight packages await terms.
 
-[Mixed currency reports](TESTING.md#mixed-currency-reports) verified in Chrome on active dashboard, POS and store reporting views. See verification limits in Testing.
+[Mixed currency reports](TESTING.md#mixed-currency-reports) verified in Chrome on active dashboard, POS and store reporting views. Local Chrome later confirmed expanded lot receipts. `/customers` Total Orders now matches completed-order spend.
 
 [Mixed currency store metrics](TESTING.md#mixed-currency-store-metrics) verified in Chrome with separate INR and GBP totals and averages. Temporary data removed.
 
@@ -60,7 +80,7 @@ Staff can book home visits. Services can be in-store, home, or both. Local Chrom
 
 Phase 1 extra seats, renewal and booking quota errors are verified. Local Chrome on Kavya added Ramu to Flexible Package #2, showed the exhausted Alterations error on New Booking, and renewed Kavya Care Monthly into subscription #3 with a ₹2,000.00 invoice. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
 
-One booking can request more than one service, with or without a subscription. Local Chrome on Kavya completed walk-in booking #7 for Alterations and Saree Pico with Invoice #4 for ₹230.00, and completed subscription booking #8 for Dress Stitching and Alterations with the Flexible Package sale invoice. Walk-in cash is recorded after completion. [Testing](TESTING.md#booking-multiple-services)
+One booking can request more than one service, with or without a subscription. Local Chrome on Kavya completed walk-in booking #7 for Alterations and Saree Pico with Invoice #4 for ₹230.00, and completed subscription booking #8 for Dress Stitching and Alterations with the Flexible Package sale invoice. Walk-in cash can be recorded at booking or after completion. [Testing](TESTING.md#walk-in-pay-at-booking)
 
 Completing a booking now attaches an invoice. Subscription visits reuse the subscription sale invoice. Walk-in visits create a cash service invoice. Local Chrome on Kavya completed booking #5 with Invoice #2 and booking #6 with Invoice #3 for ₹80.00. [Testing](TESTING.md#booking-invoice-after-completion)
 
@@ -104,7 +124,7 @@ Catalog products, catalog services and product lots can store an optional MRP. P
 
 The dashboard sidebar shows only menu items the signed-in account can open. Manage Products and Manage Services preselect the business types of the signed-in user’s assigned stores. Catalog multi-select for business types, categories and brands is implemented on those screens. Local Chrome verified create, edit, filters and the Retail Store default for Kavya Traders. [Testing](TESTING.md#assigned-store-business-type-defaults)
 
-Dashboard POS recovery implemented with [automated coverage](TESTING.md#pos-session-recovery). Live retest pending.
+Dashboard POS recovery implemented with [automated coverage](TESTING.md#pos-session-recovery). Local Chrome on Kavya restored cart, billing and unpaid cash after a live store switch.
 
 ## ASSESS-701 · Readiness assessment · 2026-12-09
 

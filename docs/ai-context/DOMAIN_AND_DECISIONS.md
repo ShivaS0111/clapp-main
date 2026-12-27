@@ -1,5 +1,13 @@
 # Domain and decisions
 
+## Lifecycle and payment statuses (requested 2026-12-27)
+
+- Order lifecycle, booking lifecycle and payment status are independent. Payment never uses order names such as BLOCKED or COMPLETED, and order or booking rows never use PAID.
+- Product pickup uses ORDER_PLACED, ORDER_ACCEPTED, ORDER_INITIATED, ORDER_PACKED, READY_FOR_PICKUP, PICKUP_INITIATED and PICKUP_COMPLETED. Product delivery uses ORDER_PLACED through DELIVERED. In-store POS sales still complete as COMPLETED.
+- In-store booking uses BOOKING_PLACED, BOOKING_ACCEPTED, BOOKING_CONFIRMED, CUSTOMER_ARRIVED, SERVICE_INITIATED, SERVICE_COMPLETED and BOOKING_CLOSED. Home booking inserts STAFF_ASSIGNED, STAFF_DISPATCHED and STAFF_ARRIVED. Online/remote names exist for SESSION_INITIATED, SESSION_IN_PROGRESS and SESSION_COMPLETED.
+- Payment uses PAYMENT_PENDING, PAYMENT_INITIATED, PAYMENT_PARTIALLY_PAID, PAYMENT_COMPLETED, PAYMENT_FAILED, PAYMENT_REFUND_INITIATED, PAYMENT_PARTIALLY_REFUNDED and PAYMENT_REFUNDED. Gateway transaction rows keep provider COMPLETED and sync PAYMENT_* onto payment_info.
+- Live cash-first writes: POS place ORDER_ACCEPTED, pickup place READY_FOR_PICKUP, booking create BOOKING_PLACED, cash receipt PAYMENT_COMPLETED. Legacy CREATED, BLOCKED, PAID, PENDING, CONFIRMED and IN_PROGRESS remain readable aliases. V57 remaps stored rows. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+
 ## Customer dashboard
 
 V51__customer_wishlist.sql keys entries by user, store, kind and offering. Explicit customer store links take precedence over business-wide links. Pickup reserves stock for one product per order with cash due at collection. Ordinary visits use configured duration and locations. Home visits require phone and address.
@@ -20,7 +28,7 @@ Use the assigned ISO country and Java currency mapping. Unassigned stores and hi
 - Package create offers Monthly Care, Unlimited Care, Family Care and Flexible Package. Flexible Package leaves services, quotas, seats, terms and prices editable before save. The saved package list is the pick list for selling. [Verification](TESTING.md#subscription-package-create-options)
 - Sale writes order item type 5 with `termMonths`, records cash, completes the order and generates an invoice. Booking create reserves a visit. Cancel or delete restores it. Complete or no-show consumes a limited visit. [Verification](TESTING.md#store-subscription-packages)
 - Completing a booking attaches an invoice. A subscription visit reuses the subscription sale invoice and does not charge the visit again. A walk-in visit places a cash service order at the current selling price, records that cash, completes the order and generates a new invoice. V45 stores `booking_details.invoice_id`. [Verification](TESTING.md#booking-invoice-after-completion)
-- One booking can request more than one store service. V46 stores those services in `booking_service` and keeps `booking_details.service_id` as the first service. A subscription booking reserves one visit per selected service. Completing a walk-in booking invoices every selected service. Walk-in cash is recorded when the booking is completed. A subscription customer already paid at sale. Pay-at-booking was not added. [Verification](TESTING.md#booking-multiple-services)
+- One booking can request more than one store service. V46 stores those services in `booking_service` and keeps `booking_details.service_id` as the first service. A subscription booking reserves one visit per selected service. Completing a walk-in booking invoices every selected service. A walk-in can collect cash at booking or when the booking is completed. Cancel of a paid unfinished walk-in refunds that cash. A subscription customer already paid at sale. Invoice is still generated on completion. [Verification](TESTING.md#walk-in-pay-at-booking)
 - Manual renewal records a new cash sale, marks the previous subscription RENEWED, and starts the new term the day after the previous end date. Remaining seats can be assigned later. New Booking shows remaining visits after reserved bookings and the backend create error. [Verification](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
 
 ## Store packages (requested 2026-12-24)

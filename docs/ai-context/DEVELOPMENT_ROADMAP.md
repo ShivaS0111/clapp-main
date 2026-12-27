@@ -1,12 +1,28 @@
 # Development roadmap
 
+### Orders list filters
+
+The orders screen now has date presets, a custom range, status tabs and latest-first sorting. Follow up only if server-side paging is needed for larger stores. Order lifecycle and payment status are now separate ClApp lists; remaining work is live home delivery and online/remote booking products.
+
+### Walk-in pay-at-booking
+
+Walk-in pay-at-booking and pay-after-completion are both available. Follow up with a live customer service rep completion when that account exists.
+
+### Dashboard audit view
+
+The dashboard audit list is in place. Isolated V39 upgrade remains open.
+
+### Business capabilities
+
+[Capability engine](CAPABILITIES.md) initial scope implemented. Local Flyway V55 and V56 applied. Chrome on Kavya verified `/capabilities` on desktop and a 390px viewport. Follow up with hosted CI, staging and production rollout, and additional policies as business workflows require them.
+
 ### Seller Web Push
 
 Chrome background and closed-tab delivery verified locally. Production requires its own signing settings per [push setup](../../ClappN/docs/SELLER_WEB_PUSH.md).
 
 ### Seller alerts and subscription visits
 
-Assess a compact server event feed for large stores. Current visible-tab polling reads full authorized lists and can miss intermediate states. Closed-browser notifications and cross-session history are outside the current implementation.
+The dashboard bell now reads the saved seller inbox. Remaining follow-up is native seller push, which the user deferred, and production rollout of V55 with the updated dashboard.
 
 ### [Customer marketplace](TESTING.md#customer-marketplace)
 
@@ -14,7 +30,7 @@ Mobile Chrome viewport checked. Active subscription checked. Follow up on a phys
 
 ### [Paid pickup refund](TESTING.md#paid-pickup-refund)
 
-Pending live Chrome check of the refund confirmation and customer purchase after reload. Review any pre-V52 pickups individually before enabling refunds on them.
+Local Chrome placed and paid pickup 52. The Kavya owner refund button stayed disabled without `order.refund`. Next sign in a `CUSTOMER_SERVICE_REP` or another account that holds `order.refund`, then confirm cash returned and reload the customer purchase. Review any pre-V52 pickups individually before enabling refunds on them.
 
 ## Customer dashboard
 

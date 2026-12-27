@@ -1,20 +1,24 @@
 # Gap analysis
 
+## Lifecycle and payment statuses
+
+Order lifecycle and payment status are now separate, and the requested pickup, delivery, in-store booking, home booking, exception and PAYMENT_* names are implemented. Local Chrome on Kavya verified Orders, POS Orders and Bookings after V57. Home delivery and online/remote booking products are still not live. Customer purchase history was not rechecked after the remap. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+
 ## Booking multiple services and walk-in payment timing
 
-One booking can now request more than one service. Local Chrome on Kavya completed walk-in booking #7 for two services at ₹230.00 and subscription booking #8 for two entitled services without a second charge. Walk-in cash is recorded when the booking is completed. Pay-at-booking is not implemented. Customer service reps can update bookings but lack `payment.create` and `invoice.create`, so a walk-in completion by that role would still fail. [Testing](TESTING.md#booking-multiple-services)
+One booking can now request more than one service. Local Chrome on Kavya completed walk-in booking #7 for two services at ₹230.00 and subscription booking #8 for two entitled services without a second charge. A walk-in can be paid when it is created or when it is completed. Booking cash, completion, invoice and prepaid refund accept `booking.update`. No live customer service rep account was available to finish a walk-in in Chrome. [Testing](TESTING.md#walk-in-pay-at-booking)
 
 ## Booking invoice after completion
 
-Completing a booking now attaches an invoice. Local Chrome on Kavya reused Invoice #2 for subscription booking #5 and created Invoice #3 for walk-in booking #6. A walk-in completion records cash for the current service selling price. Customer service reps can update bookings but lack `payment.create` and `invoice.create`, so a walk-in completion by that role would fail until those grants or a dedicated completion path are decided. [Testing](TESTING.md#booking-invoice-after-completion)
+Completing a booking now attaches an invoice. Local Chrome on Kavya reused Invoice #2 for subscription booking #5 and created Invoice #3 for walk-in booking #6. A walk-in completion records cash for the current service selling price unless that cash was already collected at booking. Booking completion uses a dedicated cash, complete and invoice path under `booking.update`. [Testing](TESTING.md#walk-in-pay-at-booking)
 
 ## Staff home visits
 
-Phase 2 staff home visits are implemented. Local Chrome on Kavya booked a walk-in home visit, blocked an overlapping employee slot, completed a subscription home visit, and still created an in-store subscription booking. Later phases still cover the customer app, employee choice by the customer, delivery and B2B lots. Gateway checkout stays parked. Walk-in cash is still recorded after the visit is completed. Booking create still requires the subscription term to include today, so a renewed term that starts later cannot be booked yet. [Testing](TESTING.md#staff-home-visits)
+Phase 2 staff home visits are implemented. Local Chrome on Kavya booked a walk-in home visit, blocked an overlapping employee slot, completed a subscription home visit, and still created an in-store subscription booking. Later phases still cover the customer app, employee choice by the customer, delivery and B2B lots. Gateway checkout stays parked. Walk-in cash can be collected at booking or after completion. Booking create still requires the subscription term to include today, so a renewed term that starts later cannot be booked yet. [Testing](TESTING.md#staff-home-visits)
 
 ## Store subscription follow-up
 
-Phase 1 store subscriptions are implemented for in-store cash sale and booking quota. Local Chrome on Kavya verified package list, sold subscription, complete, cancel restore, no-show consume, exhausted quota, unlimited visits, extra-seat assignment, renewal and the booking form quota error. Package create options and direct sell pick were verified on Kavya. Home visits were later verified on Kavya. Later phases still cover customer-app sale, employee choice by the customer, and B2B lots. Gateway checkout stays parked. Walk-in cash is still recorded after the visit is completed. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
+Phase 1 store subscriptions are implemented for in-store cash sale and booking quota. Local Chrome on Kavya verified package list, sold subscription, complete, cancel restore, no-show consume, exhausted quota, unlimited visits, extra-seat assignment, renewal and the booking form quota error. Package create options and direct sell pick were verified on Kavya. Home visits were later verified on Kavya. Later phases still cover customer-app sale, employee choice by the customer, and B2B lots. Gateway checkout stays parked. Walk-in cash can be collected at booking or after completion. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
 
 ## Store offered product and lot stock screens
 
@@ -34,7 +38,7 @@ V40 and the GST screens are implemented. Signed-in verification of platform sett
 
 ## POS recovery live retest
 
-The [previous loss on store change](TESTING.md#pos-store-switch-after-deactivation) is covered by the [session recovery fix](TESTING.md#pos-session-recovery). Repeat the isolated browser sequence with a cart, incomplete billing and an unpaid order before rollout.
+The [previous loss on store change](TESTING.md#pos-store-switch-after-deactivation) is covered by the [session recovery fix](TESTING.md#pos-session-recovery). Local Chrome on Kavya restored cart, billing and unpaid cash after a live store switch. Isolated SQL deactivation was not repeated.
 
 ## Scoped POS order
 
@@ -70,6 +74,6 @@ Business, store, employee and membership writes bind action permissions to the r
 
 ## Account and permission administration
 
-- **GAP-ROLE-AUDIT · P1 · Mutation audit trail.** V39 stores authentication, denial and mutating API events. Live Thorough Test Business checks retrieved login, logout, customer, price, cash, completion, invoice, permission-deny and scope-deny rows through `GET /api/audit-events`. Lot sale `performedBy` now uses the current user. Remaining work: dashboard audit view and isolated V39 upgrade. `STORE_ADMIN` is now seeded; the thorough fixture account is still unprovisioned. [Testing](TESTING.md#durable-mutation-audit) · [Grant alignment](TESTING.md#cash-first-role-grant-alignment)
+- **GAP-ROLE-AUDIT · P1 · Mutation audit trail.** V39 stores authentication, denial and mutating API events. Live Thorough Test Business checks retrieved login, logout, customer, price, cash, completion, invoice, permission-deny and scope-deny rows through `GET /api/audit-events`. Lot sale `performedBy` now uses the current user. `/audit-events` lists those rows for accounts with `user.read`. Isolated V39 upgrade remains open. `STORE_ADMIN` is now seeded; the thorough fixture account is still unprovisioned. [Testing](TESTING.md#dashboard-audit-view) · [Grant alignment](TESTING.md#cash-first-role-grant-alignment)
 - **GAP-601-13 · P1 · Account and role mutation contracts.** Replace the UI's status and role/permissions assumptions with the approved backend actions and request fields. Verify each mutation by reloading server state and checking resulting access. Decide whether individual override writes belong in MVP. [User administration trace](API_UI_MAPPING.md#iam-001--maintain-scoped-user-accounts) · [User role trace](API_UI_MAPPING.md#iam-003--assign-user-roles-and-individual-permissions)
 - **GAP-601-14 · P1 · Recovery completion and revocation.** Confirm whether the dashboard must own the reset-completion screen, and verify the full recovery and session invalidation lifecycle in an authorized test environment. [Account lifecycle trace](API_UI_MAPPING.md#iam-004--change-or-recover-credentials-and-end-sessions)

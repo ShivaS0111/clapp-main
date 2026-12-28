@@ -1,5 +1,11 @@
 # Handover
 
+## Store orders layout · 2026-12-28
+
+Dashboard `6da2b30`. The store Orders tab now uses the same expandable `OrderCard` as the customer page, with the customer name, real lifecycle and payment statuses, items and payment details. See [checks](TESTING.md#store-orders-layout).
+
+Open: a live signed-in browser pass.
+
 ## Customer coupon and promotion assignment · 2026-12-28
 
 Backend `c429695` and dashboard `55cd694`. The customer page Coupons & offers tab and the store Customers tab can assign an existing coupon or promotion to a customer for one store. Assignment creates a personal copy limited to that customer and store, and the original promotion stays unchanged. `coupon.assign` is granted to `BUSINESS_OWNER`, `BUSINESS_ADMIN`, `STORE_OWNER`, `STORE_ADMIN` and `STORE_MANAGER`. Draft promotions can be assigned only with `coupon.update`, and creating a custom coupon still needs `coupon.create`. POS preview now always sends the selected customer so automatic personal promotions are included. See [checks](TESTING.md#customer-coupon-and-promotion-assignment).

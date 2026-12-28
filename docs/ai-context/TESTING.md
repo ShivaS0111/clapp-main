@@ -1,5 +1,9 @@
 # Testing
 
+### Store orders layout
+
+2026-12-28. Dashboard `6da2b30`. Typecheck, scoped lint and 56 store, customer and order tests passed. Chrome checked `StoreOrders` with sample data on desktop and at 390px, including expansion, date filtering and cancellation. Live data was not checked because no signed-in session was available.
+
 ### Customer coupon and promotion assignment
 
 2026-12-28. Backend `c429695`, dashboard `55cd694`. `CustomerRelationshipServiceTest` and `RbacSeedDataConsistencyTest` passed, and the local backend restarted with the new permission. Dashboard typecheck, scoped lint and 84 customer, store, customer app and POS tests passed. Chrome checked the store customer shortcut, store switching, the empty state, assignment and custom coupon creation with mocked API responses on desktop and at 390px. Live data was not checked because no signed-in session was available.

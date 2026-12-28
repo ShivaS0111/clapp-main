@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing is verified. The next code slice is service add-ons.
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Assign different professionals per package service within one shared appointment window. Validate eligibility, availability and conflicts for every assigned professional.
 
 ### Follow-ups from the 2026-12-28 context refresh
 

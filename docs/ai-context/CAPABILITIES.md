@@ -12,6 +12,7 @@ Choose Enabled, Disabled or Inherit and save the row. Store overrides take prior
 
 | Key | Server behavior |
 | --- | --- |
+| SERVICE_ADD_ONS | Enabled by default. Disabled stores hide extras and reject changes and new selections. Previously booked prices remain billable. |
 | PROFESSIONAL_PRICING | Disabling hides rate controls, blocks edits and uses regular prices for new bookings. Saved rates and booking price snapshots are retained. |
 | POS | Staff order placement through POST /api/orders/new |
 | BOOKINGS | Staff and customer booking validation, including ONLINE sessions, edits, slot search and rescheduling |

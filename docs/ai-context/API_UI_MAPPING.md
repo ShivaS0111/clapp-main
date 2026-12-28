@@ -1,5 +1,7 @@
 # API to UI mapping
 
+Scheduling uses GET and POST /api/shared/stores/{storeId}/add-ons with booking.read and pricing.update respectively. CustomerShop uses GET /api/customer-app/add-ons by storeId and serviceId. Paid booking requests send addOnIds alongside one base service. V67 stores pairs in service_add_on. Each extra becomes a booking_service row with its agreed price in staff_price for separate invoice lines.
+
 PROFESSIONAL_PRICING controls professional rate editing and new booking quotes. Chrome verified INR 375 enabled and INR 200 disabled for the same service and professional, including invoices. See CAPABILITIES.md. GET /api/me/context exposes disabledCapabilities for scheduling and booking previews.
 
 ### Store offering filters and insights

@@ -1,5 +1,7 @@
 # Handover
 
+2026-12-28 · Codex completed service add-ons. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Test database removed. Next up per user preference, use a shared window. Assign different professionals per package service within one shared appointment window. Validate eligibility, availability and conflicts for every assigned professional.
+
 2026-12-28 · Backend 5852d79 and dashboard 9e763c9 verified on an isolated restore. V66 already applied before backup. Walk-in completion fixed. Test database removed. Main backend restarted on 9090. Next up is service add-ons.
 
 PROFESSIONAL_PRICING controls professional rate editing and new booking quotes. Chrome verified INR 375 enabled and INR 200 disabled for the same service and professional, including invoices. See CAPABILITIES.md. GET /api/me/context exposes disabledCapabilities for scheduling and booking previews.

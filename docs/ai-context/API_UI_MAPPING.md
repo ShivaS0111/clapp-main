@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Audit event date range
+
+`AuditEventsPage` sends optional `from` and `to` ISO dates to `GET /api/audit-events`. The backend applies that inclusive range before the limit, within the caller's existing visibility scope.
+
 ### Store Personnel and Customers tabs
 
 `StorePersonnel` reads `GET /api/employees/store/{storeId}` (`user.read`), which now returns `roleNames`, `roleIds`, `storeIds` and `businessWide`. It writes through `POST /api/employees`, `PUT /api/employees/{id}` and the activate and deactivate endpoints. `StoreCustomers` reads `GET /api/customers/store/{storeId}` and writes through the customer create, update and delete endpoints.

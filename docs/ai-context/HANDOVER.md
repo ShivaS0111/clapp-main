@@ -1,5 +1,11 @@
 # Handover
 
+## Shared date filter and readable statuses · 2026-12-28
+
+Backend `1a0b4a9` and dashboard `2d42967`. The shared `DateFilter` now appears on Bookings, Home Visits, Invoices, sales reports, POS orders, product orders, audit events, sold subscriptions, the store Appointments, Orders and Invoices tabs, and customer purchases and bookings. Booking screens use `scheduleDateFilter`, which adds Tomorrow and Next 7 days and covers the whole month or year. `statusLabel` turns codes such as `SERVICE_COMPLETED` into "Service completed". See [checks](TESTING.md#shared-date-filter-and-readable-statuses).
+
+Open: a live signed-in browser pass.
+
 ## Store Personnel and Customers tabs · 2026-12-28
 
 Backend `da19a8f` and dashboard `0fe1afb`. Employee responses now include `roleNames`, and `GET /api/employees/store/{storeId}` returns the same scoped assignment fields as the main list. The store page Personnel tab shows roles, status, contact details and open bookings, and adds, edits and activates employees in place. The Customers tab shows live orders, spend and last order, opens the customer profile and chat, and adds and edits customers through the shared `CustomerFormModal`. See [checks](TESTING.md#store-personnel-and-customers-tabs).

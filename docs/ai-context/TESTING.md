@@ -1,5 +1,9 @@
 # Testing
 
+### Shared date filter and readable statuses
+
+2026-12-28. Backend `1a0b4a9`, dashboard `2d42967`. `AuditEventServiceTest` and `AuditCaptureFilterTest` passed, and the local backend restarted with the new audit queries. Dashboard typecheck, project-wide lint and 207 tests passed, including `BookingManagementPage.test.tsx`. Chrome checked the filtered screens with mocked API responses, including custom ranges and a 390px booking layout. Live data was not checked because no signed-in session was available.
+
 ### Store Personnel and Customers tabs
 
 2026-12-28. Backend `da19a8f`, dashboard `0fe1afb`. 43 employee backend tests passed, including `EmployeeMapperTest`. Dashboard typecheck, project-wide lint and 204 tests passed, including `StorePeopleTabs.test.tsx`. Chrome checked `StorePage` with mocked API responses: employee editing kept unchanged assignments, customer creation used the store, unread messages opened `/customers/1?chat=1`, and both tabs fit 390px. The shared form also saved from `/customers`. Live data was not checked because no signed-in session was available.

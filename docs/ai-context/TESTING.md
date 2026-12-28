@@ -1,5 +1,9 @@
 # Testing
 
+### Shared date filter
+
+2026-12-28. Dashboard `3f2f4fb`. `npx vitest run src/features/orders` passed 14 tests. Typecheck and scoped ESLint passed. Chrome opened `/deliveries` on Today with 3 deliveries. Yesterday and a custom range before today showed none. `/orders` still opened on All time and Today showed 3 of 24 orders.
+
 ### Lot stock value
 
 2026-12-28. Dashboard `280a442`. `npx vitest run src/features/lots src/features/storeOfferedProduct` passed 14 tests. Typecheck and scoped ESLint passed. Chrome showed Hair Clutches with 22 remaining at ₹682.00 cost and ₹990.00 selling value, and 2 blocked at ₹62.00 and ₹90.00. The Designer Hair Clips group matched the sum of its two lots, and the product detail page showed the same lot values.

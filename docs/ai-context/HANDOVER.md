@@ -1,5 +1,9 @@
 # Handover
 
+## Shared date filter · 2026-12-28
+
+Dashboard `3f2f4fb` moves the date presets into `src/common/dateFilter.ts` and `src/common/components/DateFilter.tsx`. `/deliveries` filters by order date and opens on Today. `/orders` uses the same filter and still opens on All time. See [checks](TESTING.md#shared-date-filter).
+
 ## Lot stock value · 2026-12-28
 
 Dashboard `280a442` changes `LotPurchaseInfo.tsx`, `lotGroupSummary.ts`, `LotManagementPage.tsx` and `ProductDetailPage.tsx`. The Cost and sales dialog now shows remaining and blocked quantities with their purchase cost and selling value. Selling value uses each lot's selling price, falls back to the product's current selling price, and is shown only with `pricing.read`. See [checks](TESTING.md#lot-stock-value).

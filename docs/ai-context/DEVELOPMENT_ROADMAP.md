@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66.
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66. Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03.
 
 ### Follow-ups from the 2026-12-28 context refresh
 
@@ -8,7 +8,7 @@ Implemented and committed. Lot receipts count all settled sales and split packag
 
 ### Salon staff availability
 
-Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Professional selection on catalog booking is done. Follow up with add-ons, rebooking, membership history or visit feedback. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
+Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Professional selection on catalog booking is done. Follow up with membership history or visit feedback. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
 
 ### Shared modules
 

@@ -1,5 +1,7 @@
 # Feature coverage
 
+Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03. Completed visits support new dates, times and available professionals. Subscription visits retain their seat. See TESTING.md.
+
 Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66. Staff can create and update package assignments. Each selected professional is reserved for the full window. See TESTING.md.
 
 Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Paid bookings support optional service pairs within the base appointment. Subscription redemptions exclude extras.

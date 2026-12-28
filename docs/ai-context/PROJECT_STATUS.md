@@ -19,7 +19,7 @@
 - Committed fixes: GST validation messages, store-scoped HSN/SAC lookup and offering-first service pricing. [Checks](TESTING.md#owner-gst-screens-and-service-pricing)
 - Committed fixes: lot receipt status filtering, package pricing in lot receipts, and customer cancellation of a prepaid walk-in booking. 67 focused backend tests and dashboard typecheck and lint passed. [Gap analysis](GAP_ANALYSIS.md#source-findings-from-the-2026-12-28-context-refresh)
 
-Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66.
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66. Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03.
 
 ### Salon staff availability
 

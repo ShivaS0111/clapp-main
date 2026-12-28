@@ -1,6 +1,8 @@
 # Handover
 
-2026-12-28 · Codex completed package staff assignment. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66. The test database and servers were removed. Apply V67 and V68 before using the new features on the main backend. Next up is rebooking from a past visit.
+2026-12-28 · Codex completed Book again. Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03. Removed the temporary servers and database. The main backend remains on V66 and needs V67, V68 and a restart with the current build. Next up is membership history.
+
+2026-12-28 · Codex completed package staff assignment. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66. The test database and servers were removed. Apply V67 and V68 before using the new features on the main backend.
 
 
 2026-12-28 · Codex completed service add-ons. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Test database removed.

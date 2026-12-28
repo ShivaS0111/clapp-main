@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-28
 
-- Revisions: root `e93b0b6` on `main`, backend `1a0b4a9` on `dec26-dev`, dashboard `2d42967` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
+- Revisions: root `73d5f82` on `main`, backend `4e41a7c` on `dec26-dev`, dashboard `1c54676` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
 - Schema: Flyway V1 through V59. The local `clapp` database was last recorded at V59.
 - Latest recorded checks, from 2026-12-27 before those commits: 110 focused backend tests, 167 dashboard tests and dashboard typecheck passed. The latest lifecycle pass used scoped ESLint. The last recorded production build was the 2026-12-27 capabilities pass, and the last recorded project-wide lint was on dashboard `4867f9c` plus catalog edits.
 - Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.

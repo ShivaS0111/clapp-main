@@ -1,5 +1,11 @@
 # Handover
 
+## Customer bookings, subscriptions and payments · 2026-12-28
+
+Backend `4e41a7c` and dashboard `1c54676`. The customer page and the customer's seller page now have Bookings and Subscriptions tabs. Bookings show the service, staff, location and linked order. Subscriptions show remaining visits and members, and staff need `subscription.read` to see them. Each order shows its payment status and method, and expanding it shows the payment details. See [checks](TESTING.md#customer-bookings-subscriptions-and-payments).
+
+Open: a live signed-in browser pass.
+
 ## Shared date filter and readable statuses · 2026-12-28
 
 Backend `1a0b4a9` and dashboard `2d42967`. The shared `DateFilter` now appears on Bookings, Home Visits, Invoices, sales reports, POS orders, product orders, audit events, sold subscriptions, the store Appointments, Orders and Invoices tabs, and customer purchases and bookings. Booking screens use `scheduleDateFilter`, which adds Tomorrow and Next 7 days and covers the whole month or year. `statusLabel` turns codes such as `SERVICE_COMPLETED` into "Service completed". See [checks](TESTING.md#shared-date-filter-and-readable-statuses).

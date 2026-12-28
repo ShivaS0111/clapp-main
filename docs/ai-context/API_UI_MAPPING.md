@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Customer overview bookings, subscriptions and payments
+
+`GET /api/customers/{id}/overview` and `GET /api/customer-app/sellers/{storeId}/overview` return named bookings with an ISO `date`, a `subscriptions` list (null for staff without `subscription.read`) and `paymentInfo` on each order. `ServiceActivity` renders them.
+
 ### Audit event date range
 
 `AuditEventsPage` sends optional `from` and `to` ISO dates to `GET /api/audit-events`. The backend applies that inclusive range before the limit, within the caller's existing visibility scope.

@@ -1,5 +1,9 @@
 # Testing
 
+### Customer bookings, subscriptions and payments
+
+2026-12-28. Backend `4e41a7c`, dashboard `1c54676`. `CustomerRelationshipServiceTest` and `RelationshipActivityTest` passed, and the local backend restarted. Dashboard typecheck, project-wide lint and 208 tests passed. Chrome checked `RelationshipOverview` with sample data on desktop and at 390px. Live data was not checked because no signed-in session was available.
+
 ### Shared date filter and readable statuses
 
 2026-12-28. Backend `1a0b4a9`, dashboard `2d42967`. `AuditEventServiceTest` and `AuditCaptureFilterTest` passed, and the local backend restarted with the new audit queries. Dashboard typecheck, project-wide lint and 207 tests passed, including `BookingManagementPage.test.tsx`. Chrome checked the filtered screens with mocked API responses, including custom ranges and a 390px booking layout. Live data was not checked because no signed-in session was available.

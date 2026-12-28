@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Service coverage
+
+`ServiceCoverageFields` in `ServiceModal` and `StoreOfferedServiceModal` sends `coverage` on `POST /api/business-service`, `PUT /api/business-service/{id}`, `POST /api/store-service/save` and `PUT /api/store-service/{id}`. Omitting it keeps the stored value, and store offerings send `INHERIT` to follow the catalog service. `ServiceSearchPreferences` passes `city`, `area`, `latitude`, `longitude` and `maxDistanceKm` to `GET /api/customer-app/shop`, whose offers include `coverage` and `distanceKm`. `RequestForm` sends the same preferences as `search` on `POST /api/customer-app/bookings` for unlinked services. `GET /api/customer-app/slots` and `/employees` accept an unlinked store when `serviceId` names a discoverable service.
+
 ### Store orders tab
 
 `StoreOrders` renders `GET /api/orders/store/{storeId}` with the shared `OrderCard` and cancels through `POST /api/orders/{id}/cancel`.

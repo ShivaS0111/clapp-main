@@ -4,9 +4,9 @@ Recorded 2026-12-28 after salon staff availability. Salon staff availability is 
 
 ## Immediate
 
-- Backend 9090 and Vite 5173 were left running after the upstream merge.
+- Backend 9090 and Vite 5173 were left running after the service coverage work.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
-- After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Backend `43df316` and dashboard `bf443fa` are committed locally. Commit completed changes locally and push only when asked.
+- After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Backend `3e86a60` and dashboard `4fd812b` are committed locally. Commit completed changes locally and push only when asked.
 
 ## Next salon implementations
 
@@ -22,6 +22,7 @@ Documented successor after the staff-availability slice:
 ## Other product follow-ups
 
 - Delivery fees, delivery areas and refunds for paid deliveries
+- Map or geocoded locations for service coverage, and checking home visit addresses against coverage
 - Web push for customer messages
 - Standalone seller website for one business or store
 
@@ -48,7 +49,7 @@ After salon, the original checklist still has open work in:
 - Live CSR walk-in completion
 - Gateway capture with real sandbox keys
 - Platform GST settings and a taxed GST sale
-- Live signed-in checks for seller activity, two-way chat, coupon assignment, customer delivery through the delivery steps, store staff navigation and the store tabs
+- Live signed-in checks for seller activity, two-way chat, coupon assignment, customer delivery through the delivery steps, service coverage discovery, store staff navigation and the store tabs
 - Express Saloons: eight packages still pending terms; branch stock, prices, durations, hours and contact details
 - Native seller push, deferred
 - Cash-first release gate: paired CI, staging and isolated tenant verification

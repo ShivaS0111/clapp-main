@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-28
 
-Committed through dashboard `6da2b30`.
+Committed through dashboard `4fd812b`.
 
+- **Service coverage and seller filter.** `ServiceCoverageFields` edits coverage, `ServiceSearchPreferences` collects the customer's location, and `CustomerShop` has a searchable multi-select seller filter. [Testing](TESTING.md#service-coverage-and-seller-filter)
 - **Customer activity.** `RelationshipOverview` adds `ServiceActivity` for bookings, subscriptions and payments, `CouponPanel` assignment, chat unread counts and the shared `OrderCard`. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment) · [Chat](TESTING.md#chat-notifications-and-unread-counts)
 - **Store page.** `StorePage` and the tabs in `src/components/store/tabs` render live data. `StoreOrders` reuses `OrderCard`. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout)
 - **Store staff scope.** `src/features/auth/utils/singleStore.ts` controls management navigation and automatic single-store scope. [Testing](TESTING.md#store-staff-navigation-and-single-store-scope)

@@ -1,5 +1,13 @@
 # Domain and decisions
 
+## Service coverage (2026-12-28)
+
+- Coverage is set on the catalog service. A store offering inherits it unless it has its own. No coverage means linked customers only.
+- `CITY` matches the customer's city. `AREA` matches one listed area or pincode, and the city when one is set. `DISTANCE` matches within the service radius, up to 500 km, and within the customer's maximum distance.
+- Place names match ignoring case and extra spaces. Distance uses coordinates.
+- Linked-store services are always listed. Other stores need active bookings, and the shopper needs an active customer record elsewhere and none at that store.
+- Booking a discovered service rechecks coverage and creates a customer record at that store.
+
 ## Customer coupon assignment (2026-12-28)
 
 - Assigning an existing coupon or promotion creates a personal copy for one customer and one store. The original promotion is unchanged.
@@ -70,7 +78,7 @@
 ## Online/remote booking (requested 2026-12-28)
 
 - First slice adds booking location ONLINE and service visit location ONLINE. Existing STORE, HOME and BOTH stay unchanged. BOTH remains store or home.
-- Customer self-service and staff walk-in can both place an ONLINE booking. Customer catalog still lists services only for linked stores.
+- Customer self-service and staff walk-in can both place an ONLINE booking. Services from unlinked stores appear only when their coverage matches the customer's search location.
 - ONLINE needs no address. Existing slot search, duration cap and staff overlap rules apply. BOOKINGS must be enabled. HOME_VISITS is not required.
 - Walk-in remote sessions use the same cash rules as store and home: pay now or pay after completion. Subscription visits stay prepaid and consume quota the same way.
 - Staff lifecycle for ONLINE is BOOKING_PLACED, BOOKING_ACCEPTED, BOOKING_CONFIRMED, SESSION_INITIATED, SESSION_IN_PROGRESS, SESSION_COMPLETED, then BOOKING_CLOSED.

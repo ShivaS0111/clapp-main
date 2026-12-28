@@ -9,7 +9,7 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `43df316`, dashboard `bf443fa`. Application source is committed. Counts below cover 85 product features and 173 vertical capabilities: **98 completed**, **53 partial**, **106 pending**, **1 deferred**.
+Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `3e86a60`, dashboard `4fd812b`. Application source is committed. Counts below cover 86 product features and 173 vertical capabilities: **99 completed**, **54 partial**, **105 pending**, **1 deferred**.
 
 The next implementation is professional selection on catalog booking. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
@@ -60,7 +60,6 @@ After any feature work:
 | Boutique, Tailoring & Alterations | Pickup tracking | Product pickup orders exist. Tailoring pickup tracking does not. |
 | Boutique, Tailoring & Alterations | Custom-order billing | POS bills catalog items. No custom-order bill. |
 | Boutique, Tailoring & Alterations | Job-specific pricing | Prices are catalog, store, or lot prices. |
-| Home Cleaning & Appliance Servicing | Service area management | Home visits store an address. No service-area map or pincode rules. |
 | Home Cleaning & Appliance Servicing | Travel time buffers | Conflict checks use booking duration only. |
 | Home Cleaning & Appliance Servicing | Service checklists | No checklist on a visit. |
 | Home Cleaning & Appliance Servicing | Job photos | No job photo capture. |
@@ -175,6 +174,7 @@ After any feature work:
 | Fashion & Imitation Jewellery | Branch transfer history | Serialized items can transfer between same-business stores, and history stays readable after the move. Fashion piece transfer is not a dedicated workflow. |
 | Fashion & Imitation Jewellery | Repair management | Generic job cards cover intake through handover. There is no jewellery repair workflow. |
 | Fashion & Imitation Jewellery | Resizing job management | Generic job cards cover intake through handover. There is no resizing-specific job. |
+| Home Cleaning & Appliance Servicing | Service area management | Services define city, area or pincode, and distance coverage for customer discovery. There is no map, and home visit addresses are not checked against coverage. |
 | Home Cleaning & Appliance Servicing | Technician dispatch | Home bookings advance Assign staff, Dispatch staff, and Staff arrived. There is no routing or travel plan. |
 | Home Cleaning & Appliance Servicing | Field service job cards | Generic job cards cover intake, estimate, approval, status history and handover. Field checklists, photos and sign-off remain absent. |
 | Gym, Yoga & Coaching Centre | Waitlists | Booking waitlist rows move from WAITING to OFFERED. There is no class waitlist. |
@@ -277,7 +277,8 @@ After any feature work:
 | Customers | Loyalty points | Partial | Customer records store loyaltyPoints and /api/customers/{id}/loyalty-points can update them. POS wallet tender is not the active checkout path. |
 | Customers | Linked address directory | Partial | /api/addresses supports CRUD and search. Customer and booking forms use inline address fields. |
 | Customer-facing | Signed-in customer marketplace | Completed | CUSTOMER or GUEST accounts render CustomerAppPage with Products, Services, Sellers, cart, wishlist, purchases, bookings, and subscriptions. |
-| Customer-facing | Customer catalog discovery | Completed | Linked stores expose pickup products and services. Other active DELIVERY stores expose delivery products. Services stay linked-store only. |
+| Customer-facing | Customer catalog discovery | Completed | Linked stores expose pickup products and services. Other active DELIVERY stores expose delivery products. Services from other stores appear when their coverage matches the customer's location. The seller filter supports search and multiple selection. |
+| Customer-facing | Service coverage and location search | Completed | Catalog and store services set city, area or distance coverage (V65). The Services tab collects customer location preferences, and booking a matching service links the customer to that store. |
 | Customer-facing | Cart, wishlist, and seller ratings | Completed | Cart is per user in session storage. Wishlist and seller star ratings persist through /api/customer-app. |
 | Customer-facing | Customer pickup and delivery checkout | Completed | Single-item and cart checkout place pickup or cash-on-delivery orders, carts accept coupon codes, and purchase history is shown. |
 | Customer-facing | Seller activity page | Completed | My activity shows the customer's orders, bookings, subscriptions, coupons, ratings and chat for one linked seller. |
@@ -372,7 +373,7 @@ After any feature work:
 
 | Capability | Status | Evidence |
 | --- | --- | --- |
-| Service area management | Pending | Home visits store an address. No service-area map or pincode rules. |
+| Service area management | Partial | Services define city, area or pincode, and distance coverage for customer discovery. There is no map, and home visit addresses are not checked against coverage. |
 | Technician dispatch | Partial | Home bookings advance Assign staff, Dispatch staff, and Staff arrived. There is no routing or travel plan. |
 | Travel time buffers | Pending | Conflict checks use booking duration only. |
 | Technician assignment | Completed | Staff New Booking and home visits assign a store employee, and overlap is blocked. |
@@ -539,7 +540,7 @@ After any feature work:
 
 | Capability | Status | Evidence |
 | --- | --- | --- |
-| Public storefront | Completed | Signed-in customers browse branch catalogs, availability, cart, and history. Express Saloons also has a read-only public catalog. Customer services stay linked-store only. |
+| Public storefront | Completed | Signed-in customers browse branch catalogs, availability, cart, and history. Express Saloons also has a read-only public catalog. Services from unlinked stores appear when their coverage matches the customer's location. |
 | Scheduling and capacity | Completed | Customer slots use store hours, 15-minute holds and a waitlist. /scheduling lists hours, holds, waitlist offers and the staff rota. |
 | Quotes and payments | Completed | Cash quotes keep versions, expiry, deposit, paid amount and balance. Local Chrome verified Q-1-1 through deposit. |
 | Serialized inventory | Completed | Serials sit beside lot stock with register, reserve, sell, transfer and history. Local Chrome transferred SN-TRANSFER-1 between NVC stores. |
@@ -559,4 +560,5 @@ After any feature work:
 | Native seller push | Deferred | User deferred native seller push before implementation. |
 | Cash-first release gate | Pending | Paired CI, staging and isolated tenant verification remain open. |
 | Customer relationship and delivery live pass | Partial | Seller activity, two-way chat, coupon assignment and customer delivery through the delivery steps still need a live signed-in check. |
+| Service coverage live pass | Partial | Coverage setup and discovery were checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Store staff and store tab live pass | Partial | Store staff navigation and the store Orders, Personnel and Customers tabs still need a live signed-in check. |

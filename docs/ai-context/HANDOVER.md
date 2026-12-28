@@ -1,5 +1,17 @@
 # Handover
 
+## Service coverage and seller filter · 2026-12-28
+
+Backend `3e86a60` and dashboard `4fd812b`.
+
+- Catalog services can set coverage: linked customers only, a city, operating areas or pincodes, or an operating distance from a location. Store offerings follow the catalog service or override it. V65 adds the `coverage` JSON columns. Existing services stay linked-only until coverage is set.
+- The customer Services tab asks for city, area or pincode, location and maximum distance, and remembers them per user in the browser. Matching services from other stores with bookings enabled appear beside linked-store services.
+- Booking one of those services checks coverage on the server and links the customer to that store. These bookings skip the 15-minute hold.
+- The seller filter on Products, Services and Wishlist searches by store or business name and selects several sellers.
+- See [checks](TESTING.md#service-coverage-and-seller-filter).
+
+Open: a live signed-in pass. Distance search uses coordinates from the browser or manual entry because there is no geocoder.
+
 ## Upstream merge · 2026-12-28
 
 Backend `43df316` merges upstream `92acd9b`, dashboard `bf443fa` merges upstream `2bbe633`, and root merges upstream `3ab9f79`. Feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) and the next work is in [NEXT_PLAN.md](NEXT_PLAN.md).

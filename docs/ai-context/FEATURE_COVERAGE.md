@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Service coverage and seller filter
+
+Services can be offered to customers across a city, operating areas or a distance. Customers enter location preferences on the Services tab to find and book matching services from other stores. The catalog seller filter supports search and multiple selection. [Testing](TESTING.md#service-coverage-and-seller-filter)
+
 ### Store page tabs
 
 The store page uses live data for Products, Services, Inventory, Personnel, Customers, Appointments, Orders, Promotions and Alerts. Orders use the same expandable order card as the customer page. Expenses and Suppliers stay hidden until they have a backend. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout)

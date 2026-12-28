@@ -1,5 +1,9 @@
 # Testing
 
+### Service coverage and seller filter
+
+2026-12-28. Backend `3e86a60`, dashboard `4fd812b`. `ServiceCoverageTest`, `CustomerServiceDiscoveryTest`, `CustomerCatalogTest`, `CustomerAppServiceTest`, `BusinessServicesServiceImplTest` and `ServicesOfferedByStoreServiceImplTest` passed. `ServerApplicationTests` applied V65 to the local database and the backend restarted. `CustomerShoppingIT` could not run because `clapp_customer_shop_test` does not exist locally. Dashboard typecheck, scoped ESLint, 221 tests and the production build passed. A sample-data browser preview checked coverage entry in the service form, the location preferences, discovered services, the unlinked seller page, booking from the cart and the seller search and multi-select, on desktop and at 390px. Live data was not checked because no signed-in session was available.
+
 ### Upstream merge
 
 2026-12-28. Backend `43df316` and dashboard `bf443fa`. The full backend suite ran 937 tests. 936 passed, and `ServerApplicationTests` passed on rerun after stale build migrations were removed and the local Flyway history was renumbered. Startup validated 64 migrations. Dashboard typecheck, scoped ESLint and 216 tests passed, including a new test for a coupon on a delivery cart from an unlinked seller. A sample-data browser preview showed the delivery cart with the coupon field and hid My activity for an unlinked seller. A live signed-in pass remains open.

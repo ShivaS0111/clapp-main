@@ -1,5 +1,7 @@
 # API to UI mapping
 
+PROFESSIONAL_PRICING controls professional rate editing and new booking quotes. Chrome verified INR 375 enabled and INR 200 disabled for the same service and professional, including invoices. See CAPABILITIES.md. GET /api/me/context exposes disabledCapabilities for scheduling and booking previews.
+
 ### Store offering filters and insights
 
 `useOfferingInsights` on `StoreOfferedProductPage` and `StoreOfferedServicePage` loads `GET /api/offering-insights/products` or `/services` with `storeIds`, `from`, `to` and `today`. `ServiceManagementPageNew` uses the services endpoint for booking and rating totals. `ProductManagementPage` sums stock from the store product and inventory lists.

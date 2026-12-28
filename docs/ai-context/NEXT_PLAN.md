@@ -1,6 +1,6 @@
 # Pending tasks and next implementations
 
-Recorded 2026-12-28 after professional selection on catalog booking. Salon staff availability and professional selection are done. The next code slice is professional-specific service pricing. Current completed, partial, pending and deferred status lives in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Capability canvases are stale relative to later delivery, online booking, shared-module, serial, reminder and salon staff work.
+Recorded 2026-12-28 after professional selection on catalog booking. Salon staff availability and professional selection are done. Professional pricing is verified. The next code slice is service add-ons. Current completed, partial, pending and deferred status lives in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Capability canvases are stale relative to later delivery, online booking, shared-module, serial, reminder and salon staff work.
 
 ## Immediate
 
@@ -12,11 +12,10 @@ Recorded 2026-12-28 after professional selection on catalog booking. Salon staff
 
 Remaining salon slices:
 
-1. **Professional-specific service pricing.** Price still comes from the store or catalog amount, not the assigned professional.
-2. **Service add-ons.** Multi-service booking and packages exist. There is no add-on catalog.
-3. **Rebooking** from a past visit. A customer can book again from the catalog or Request Booking.
-4. **Membership history** as a customer timeline. Sold subscriptions, seats, renewals and visit quota already exist.
-5. **Visit feedback.** Customers can rate a seller and services from completed orders. There is no feedback tied to one visit.
+1. **Service add-ons.** Multi-service booking and packages exist. There is no add-on catalog.
+2. **Rebooking** from a past visit. A customer can book again from the catalog or Request Booking.
+3. **Membership history** as a customer timeline. Sold subscriptions, seats, renewals and visit quota already exist.
+4. **Visit feedback.** Customers can rate a seller and services from completed orders. There is no feedback tied to one visit.
 
 ## Other product follow-ups
 
@@ -55,4 +54,4 @@ After salon, the original checklist still has open work in:
 
 ## Next exact action
 
-Implement professional-specific service pricing: let a store set a price for an employee on a service, fall back to the store service price, show it when a customer chooses a professional, and use it when the booking is billed.
+Implement service add-ons with booking and invoice pricing.

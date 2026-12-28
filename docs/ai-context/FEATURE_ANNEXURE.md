@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `270417f`, dashboard `54987e0`. Application source is committed. Counts below cover 88 product features and 173 vertical capabilities: **103 completed**, **51 partial**, **106 pending**, **1 deferred**.
+Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `270417f`, dashboard `54987e0`. Professional pricing verified at backend 5852d79 and dashboard 9e763c9. Counts below cover 88 product features and 173 vertical capabilities: **104 completed**, **51 partial**, **105 pending**, **1 deferred**.
 
-The next implementation is professional-specific service pricing. See [NEXT_PLAN.md](NEXT_PLAN.md).
+Professional pricing is in progress. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -27,7 +27,6 @@ After any feature work:
 
 | Item | Status | Evidence |
 | --- | --- | --- |
-| Professional-specific service pricing | Pending | Price still comes from the store or catalog amount. |
 | Service add-ons | Partial | Multi-service booking and packages exist. There is no add-on catalog. |
 | Rebooking from a past visit | Partial | A customer can book again from the catalog or Request Booking. |
 | Membership history timeline | Partial | Sold subscriptions, seats, renewals and visit quota exist, and customer activity lists subscriptions. There is no membership timeline. |
@@ -41,7 +40,6 @@ After any feature work:
 | Customer-facing | Standalone seller website | Future work to host one business or store as its own customer website. |
 | Reporting | Traffic and conversion analytics | Visitor tracking, conversion rate and most-viewed products need event tracking. A returns workflow and a card, UPI and wallet split are also open. |
 | Notifications | Web push for customer messages | Customer messages reach the seller inbox only. |
-| Salon, Spa & Barber | Professional-specific service pricing | Price comes from store service, lot, or catalog amount, not from the assigned professional. |
 | Kirana & Supermarket | Loose-goods billing | POS sells whole catalog quantities. |
 | Kirana & Supermarket | Fractional quantity support | Order items and lots store integer quantity. |
 | Kirana & Supermarket | Unit conversions | No kg, gram, or litre conversion model. |
@@ -314,7 +312,7 @@ After any feature work:
 | Rescheduling and cancellation | Completed | Customers can cancel or reschedule before the store cancel-hours cutoff. Staff can cancel and change status. |
 | Customer check-in | Completed | In-store bookings advance from confirmed to Customer arrived, then Start service. |
 | No-show management | Completed | Staff can mark CUSTOMER_NO_SHOW. A subscription no-show consumes the visit. |
-| Professional-specific service pricing | Pending | Price comes from store service, lot, or catalog amount, not from the assigned professional. |
+| Professional-specific service pricing | Completed | PROFESSIONAL_PRICING controls professional rate editing and new booking quotes. Chrome verified INR 375 enabled and INR 200 disabled for the same service and professional, including invoices. |
 | Service add-ons | Partial | A booking can include more than one service, and packages exist. There is no add-on catalog. |
 | Customer self-service portal | Completed | Signed-in customers have catalog, cart, purchases, bookings, wishlist, and subscriptions. |
 | Rebooking | Partial | A customer can book again from the catalog or Request Booking. There is no rebook action on a past visit. |

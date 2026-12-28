@@ -1,5 +1,7 @@
 # Feature coverage
 
+PROFESSIONAL_PRICING controls professional rate editing and new booking quotes. Chrome verified INR 375 enabled and INR 200 disabled for the same service and professional, including invoices. See CAPABILITIES.md. GET /api/me/context exposes disabledCapabilities for scheduling and booking previews.
+
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
 ### Store offering filters and insights

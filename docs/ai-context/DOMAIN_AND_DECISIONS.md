@@ -7,6 +7,7 @@
 - The customer view covers one seller store and only the signed-in customer's records.
 - Personal coupons are store-scoped CART promotions with a `CUSTOMER` target. Only staff checkout and the customer's own pickup checkout can redeem them.
 - Customers rate products, services, packages and deliveries from completed orders. Store ratings reuse `customer_seller_rating`.
+- Chat read state is shared by all staff of a store. Only customer-sent messages create seller inbox alerts.
 - Chat is one thread per customer and store. Spend and savings count completed orders only.
 
 ## Staff home delivery (2026-12-28)

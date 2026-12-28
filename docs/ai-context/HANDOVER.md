@@ -1,5 +1,11 @@
 # Handover
 
+## Chat notifications and unread counts · 2026-12-28
+
+Backend `cf75af9` and dashboard `ad6f830`. V59 adds `customer_message.read_at` and a trigger that puts customer messages in the seller inbox as `message` alerts. The bell opens `/customers/:id?chat=<storeId>`. Opening a conversation marks incoming messages read, and sent messages show Seen. Unread counts appear on the Customers list, the Chat tab and the customer app's Sellers and My activity buttons. Open chats refresh every 15 seconds. See [checks](TESTING.md#chat-notifications-and-unread-counts).
+
+Open: a live two-way chat with a signed-in customer, web push for messages, and the remaining customer relationship checks below.
+
 ## Customer relationship pages · 2026-12-28
 
 Backend `31fa98c` and dashboard `4215539` add a vendor customer profile at `/customers/:customerId` and a customer-side **My activity** view for each seller. Both show order analytics, savings, order and booking history, personal coupons, ratings and chat. V58 adds `customer_rating` and `customer_message`. Personal coupons are promotions with a `CUSTOMER` target and work at POS and in the customer pickup cart. See [checks](TESTING.md#customer-relationship-pages).

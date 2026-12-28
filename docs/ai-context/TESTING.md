@@ -1,5 +1,9 @@
 # Testing
 
+### Chat notifications and unread counts
+
+2026-12-28. Backend `cf75af9`, dashboard `ad6f830`. `CustomerRelationshipServiceTest` and seller tests passed. Dashboard typecheck, scoped ESLint and 26 customer, customer-app and shell tests passed. Local V59 applied. Chrome opened `/customers/1?chat=1` on the Chat tab, and the vendor unread and mark-read endpoints responded. A customer-sent message, its bell alert and the customer-side counts were not exercised live because no customer session was available.
+
 ### Customer relationship pages
 
 2026-12-28. Backend `31fa98c`, dashboard `4215539`. Focused backend tests for promotions, orders, customers and pickup passed, including `CustomerRelationshipServiceTest`. Dashboard typecheck, scoped ESLint and 60 customer, customer-app and POS tests passed.

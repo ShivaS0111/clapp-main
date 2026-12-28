@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Chat notifications and unread counts
+
+`useUnreadMessages` reads `GET /api/customer-messages/unread` for staff and `GET /api/customer-app/messages/unread` for customers. `ChatPanel` marks messages read with `POST /api/customers/{id}/messages/read` or `POST /api/customer-app/sellers/{storeId}/messages/read` using `{ storeId, upTo }`. `SellerAlerts` shows `message` entries from `/api/me/seller-notifications`.
+
 ### Customer relationship pages
 
 `/customers/:customerId` uses `GET /api/customers/{id}/overview` (`customer.read` and `order.read`), `POST /api/customers/{id}/coupons` (`coupon.create`) and `POST /api/customers/{id}/messages` (`customer.update`). The customer app's seller **My activity** view uses `GET /api/customer-app/sellers/{storeId}/overview`, `POST .../messages` and `PUT .../ratings`. POS preview sends `customerId` to `POST /api/promotions/preview`, and `POST /api/customer-app/pickup/cart` accepts `couponCode`.

@@ -10,7 +10,7 @@ Observed by reading backend `165774b` and fixed in backend `1b1b21e` and `42cf89
 
 ## Customer relationship pages
 
-The vendor profile is browser-verified on one business. The customer-side seller activity view and multi-business scoping have only automated coverage. Chat has no notifications. [Testing](TESTING.md#customer-relationship-pages)
+The vendor profile is browser-verified on one business. The customer-side seller activity view and multi-business scoping have only automated coverage. Chat notifications and unread counts are in place and still need a live two-way check. [Testing](TESTING.md#customer-relationship-pages)
 
 ## Lifecycle and payment statuses
 

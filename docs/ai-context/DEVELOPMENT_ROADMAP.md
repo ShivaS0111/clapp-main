@@ -42,7 +42,7 @@ Future work requested 2026-12-28. Host a seller page as its own website, restric
 
 ## Customer relationship pages
 
-Implemented. Follow-ups: browser-verify the customer-side view, add chat notifications and unread counts, and consider paging for long histories.
+Implemented, including chat notifications and unread counts. Follow-ups: browser-verify the customer-side view and a live two-way chat, and consider paging for long histories.
 
 ## Customer dashboard
 

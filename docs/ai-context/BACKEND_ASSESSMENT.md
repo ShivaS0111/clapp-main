@@ -4,6 +4,7 @@
 
 Inspected committed backend `165774b` on `dec26-dev`. The entries below summarize the modules added since V43. Runtime evidence remains in the linked testing notes.
 
+- **Staff home delivery.** Backend `5ced912` adds `DeliveryWorkflow` and the order-scoped delivery endpoints. `OrderEntityMapper.toDomain` now includes delivery details. [Testing](TESTING.md#staff-home-delivery)
 - **Lifecycle and payment statuses.** `LifecycleStatuses` and `PaymentStatuses` normalize legacy names. V57 rewrites stored order, booking and `payment_info` values. POS placement writes `ORDER_ACCEPTED`, pickup placement writes `READY_FOR_PICKUP`, and completion writes `PICKUP_COMPLETED` for pickups, `DELIVERED` when delivery info is present, and otherwise `COMPLETED`. `POST /api/orders/{id}/status` accepts canonical names under `order.update`. Store metrics count settled sales through `LifecycleStatuses.isSettledSale`. [Testing](TESTING.md#lifecycle-and-payment-statuses)
 - **Capabilities.** `feature/capability` stores V56 overrides and enforces them at order placement, booking validation, pickup, package, subscription and lot writes. [Capabilities](CAPABILITIES.md)
 - **Seller notifications.** `feature/sellerpush` serves web push and the saved inbox. V54 and V55 create MySQL triggers on order, booking and payment changes. [Testing](TESTING.md#seller-web-push) · [Inbox](TESTING.md#seller-inbox)

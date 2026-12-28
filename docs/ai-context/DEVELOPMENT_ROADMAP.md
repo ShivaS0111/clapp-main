@@ -6,7 +6,7 @@ Implemented and committed. Lot receipts count all settled sales and split packag
 
 ### Orders list filters
 
-The orders screen now has date presets, a custom range, status tabs and latest-first sorting. Follow up only if server-side paging is needed for larger stores. Order lifecycle and payment status are now separate ClApp lists; remaining work is live home delivery and online/remote booking products.
+The orders screen now has date presets, a custom range, status tabs and latest-first sorting. Follow up only if server-side paging is needed for larger stores. Order lifecycle and payment status are now separate ClApp lists; staff home delivery is live. Remaining work is customer-app delivery and online/remote booking products.
 
 ### Walk-in pay-at-booking
 
@@ -38,7 +38,7 @@ Local Chrome placed and paid pickup 52. The Kavya owner refund button stayed dis
 
 ## Customer dashboard
 
-Pickup implemented. Product delivery remains future work. Confirm discovery beyond linked stores and uncollected reservation policy before expanding availability.
+Pickup implemented. Staff-managed product delivery is implemented. Customer-app delivery needs decisions on fees, delivery areas and capability policy. Confirm discovery beyond linked stores and uncollected reservation policy before expanding availability.
 
 Proposed sequence from ASSESS-701. Tasks without an explicit status are unassigned, with implementation pending approval and verification pending. Priorities reflect customer data, payment integrity, and workflow dependencies. DEV-001 records the proposed first-release scope for owner review.
 

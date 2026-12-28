@@ -1,5 +1,11 @@
 # Testing
 
+### Staff home delivery
+
+2026-12-28. Backend `5ced912` and dashboard `92381f0`. `.\mvnw.cmd "-Dtest=DeliveryWorkflowTest,OrderServiceImplTest,OrderControllerTest" test` with the Byte Buddy agent passed 54 tests. `npx vitest run src/features/orders src/features/pos src/components/shell src/routes` passed 71 tests, and the checkout tests passed again after the last edit. `npm run typecheck` and scoped ESLint passed.
+
+Chrome on Kavya placed delivery order 58 from POS, edited its address, packed it, assigned Ravi, sent it out, recorded ₹20 cash and marked it delivered. The order details page showed the courier, tracking and dates. Order 59 had delivery attached from `/orders` and was cancelled after packing. Order 60 confirmed the delivery note after checkout and was cancelled from `/deliveries`. The queue fit a 390px viewport. Gateway-paid deliveries and the Return to store action were not exercised in the browser.
+
 ### Manage Lots sorting and filters
 
 2026-12-28. Dashboard `eaf3498` plus the changes later committed on 2026-12-28. `npx vitest run src/features/lots` passed 11 tests, including `lotSort.test.ts`. `npm run typecheck` and scoped ESLint passed.

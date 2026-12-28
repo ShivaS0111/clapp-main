@@ -1,5 +1,9 @@
 # Feature coverage
 
+### Staff home delivery
+
+Staff can create home deliveries at POS or from an open order and manage them through delivery in the `/deliveries` queue, including cash on delivery. Customer-app delivery checkout is not available. [Testing](TESTING.md#staff-home-delivery)
+
 ### Lifecycle and payment statuses
 
 Orders, bookings and payments now keep independent status lists. Pickup, in-store POS, in-store booking and home booking use the requested lifecycle names. Payment uses PAYMENT_* names. Chrome on Kavya showed paid pickup 52 as READY_FOR_PICKUP and PAYMENT_COMPLETED, and unpaid pickups as READY_FOR_PICKUP and PAYMENT_PENDING. [Testing](TESTING.md#lifecycle-and-payment-statuses)

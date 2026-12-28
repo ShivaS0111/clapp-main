@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Staff home delivery
+
+POS checkout sends `deliveryInfo.address` with `POST /api/orders/new`. `DeliveryPanel` on `/orders` and `/deliveries` uses `PUT /api/orders/{id}/delivery` for the address and `POST /api/orders/{id}/delivery/status` with `status`, `courierService` and `trackingNumber`. Both require `order.update`. Cash and completion use the existing `cash-receipt` and `complete` endpoints.
+
 ### Lifecycle and payment statuses
 
 Order reads return canonical lifecycle names such as ORDER_ACCEPTED, READY_FOR_PICKUP, PICKUP_COMPLETED, COMPLETED and DELIVERED. Payment reads return PAYMENT_PENDING, PAYMENT_COMPLETED, PAYMENT_FAILED and PAYMENT_REFUNDED independently of the order or booking lifecycle. Booking reads return BOOKING_PLACED through BOOKING_CLOSED, with home visits using STAFF_ASSIGNED, STAFF_DISPATCHED and STAFF_ARRIVED. `/orders`, POS Orders and `/bookings` display those names. V57 remaps stored CREATED, BLOCKED, PAID, PENDING and older booking names. `POST /api/orders/{id}/status?status=` and `POST /api/booking-details/{id}/status?status=` accept the canonical names and legacy aliases. Backend `LifecycleStatuses` and `PaymentStatuses` and dashboard `src/common/lifecycleStatus.ts` hold the mappings. [Testing](TESTING.md#lifecycle-and-payment-statuses)

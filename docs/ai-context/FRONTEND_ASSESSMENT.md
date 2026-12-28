@@ -4,6 +4,7 @@
 
 Inspected committed dashboard `eaf3498` on `2026-08-09-8tt0`. The entries below summarize the screens added since the package work. Runtime evidence remains in the linked testing notes.
 
+- **Deliveries.** Dashboard `92381f0` adds `/deliveries` under `order.read`, `DeliveryPanel` on orders and a Home delivery option at POS checkout. [Testing](TESTING.md#staff-home-delivery)
 - **Lifecycle statuses.** `src/common/lifecycleStatus.ts` normalizes order, booking and payment names and defines the next booking action for store and home visits. Orders, POS Orders, Bookings, receipts and sales reports use these helpers. [Testing](TESTING.md#lifecycle-and-payment-statuses)
 - **Orders.** `src/features/orders/orderListFilters.ts` filters by date preset or custom range and lifecycle status tab, then sorts latest first. The page also handles pickup cash collection and pickup refunds. [Testing](TESTING.md#orders-list-filters)
 - **Bookings and subscriptions.** `/bookings` and `/home-visits` cover multi-service bookings, walk-in payment timing and completion invoices. `/subscriptions` covers packages, sales, renewals, seats and customer app settings. [Testing](TESTING.md#walk-in-pay-at-booking)

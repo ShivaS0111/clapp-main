@@ -1,5 +1,13 @@
 # Domain and decisions
 
+## Staff home delivery (2026-12-28)
+
+- A home delivery is a non-pickup staff checkout order with delivery details. It needs a registered customer with a phone number, an address of up to 255 characters and at least one product or package.
+- Staff move it through ORDER_ACCEPTED, ORDER_PACKED, READY_FOR_DISPATCH, DELIVERY_ASSIGNED, OUT_FOR_DELIVERY and DELIVERED. Assignment requires a delivery person or courier. An order out for delivery can return to READY_FOR_DISPATCH.
+- Cash can be collected at any open delivery step. DELIVERED requires full payment and OUT_FOR_DELIVERY.
+- Unpaid deliveries can be cancelled before dispatch. The address can be changed before dispatch.
+- The delivery address is hidden from users without `customer.read`. No delivery fee is charged.
+
 ## Lifecycle and payment statuses (requested 2026-12-27)
 
 - Order lifecycle, booking lifecycle and payment status are independent. Payment never uses order names such as BLOCKED or COMPLETED, and order or booking rows never use PAID.

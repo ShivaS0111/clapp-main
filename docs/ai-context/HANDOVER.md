@@ -1,5 +1,15 @@
 # Handover
 
+## Staff home delivery · 2026-12-28
+
+Backend `5ced912` and dashboard `92381f0`. No migration was added.
+
+- Backend `DeliveryWorkflow`, `OrderServiceImpl`, `OrderController`, `OrderDTOMapper` and `OrderEntityMapper` validate delivery details, save the address, advance delivery steps and return courier, tracking and dispatch dates.
+- Dashboard `AdvancedPOSPaymentModal.tsx` offers Home delivery at checkout. `DeliveryPanel.tsx` manages delivery on `/orders` and the new `/deliveries` queue in `DeliveriesPage.tsx`. `delivery.ts` and `cashReceipt.ts` mirror the backend rules.
+- Customer-app delivery checkout, delivery fees, delivery areas and refunds for paid deliveries remain open.
+
+See [checks](TESTING.md#staff-home-delivery).
+
 ## Manage Lots sorting and filters · 2026-12-28
 
 Dashboard `7d25360` changes `lotSort.ts` and `LotManagementPage.tsx`. Column sorting now reorders product groups by their summary values and the lots inside them. Remaining and MRP are sortable, and missing values stay last. The filters open on the workspace business and store, and Clear all filters returns there. See [checks](TESTING.md#manage-lots-sorting-and-filters).

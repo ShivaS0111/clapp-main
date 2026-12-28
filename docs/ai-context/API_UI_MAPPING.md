@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Customer coupon and promotion assignment
+
+`CouponPanel` lists offers from `GET /api/customers/{id}/coupons/available?storeId=` and assigns one with `POST /api/customers/{id}/coupons/assign`. Both need `coupon.assign`. Overview places include `canAssignCoupon`, and `/customers/{id}?coupon={storeId}` opens the form for that store.
+
 ### Customer overview bookings, subscriptions and payments
 
 `GET /api/customers/{id}/overview` and `GET /api/customer-app/sellers/{storeId}/overview` return named bookings with an ISO `date`, a `subscriptions` list (null for staff without `subscription.read`) and `paymentInfo` on each order. `ServiceActivity` renders them.

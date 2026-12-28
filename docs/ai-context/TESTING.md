@@ -1,5 +1,9 @@
 # Testing
 
+### Customer coupon and promotion assignment
+
+2026-12-28. Backend `c429695`, dashboard `55cd694`. `CustomerRelationshipServiceTest` and `RbacSeedDataConsistencyTest` passed, and the local backend restarted with the new permission. Dashboard typecheck, scoped lint and 84 customer, store, customer app and POS tests passed. Chrome checked the store customer shortcut, store switching, the empty state, assignment and custom coupon creation with mocked API responses on desktop and at 390px. Live data was not checked because no signed-in session was available.
+
 ### Customer bookings, subscriptions and payments
 
 2026-12-28. Backend `4e41a7c`, dashboard `1c54676`. `CustomerRelationshipServiceTest` and `RelationshipActivityTest` passed, and the local backend restarted. Dashboard typecheck, project-wide lint and 208 tests passed. Chrome checked `RelationshipOverview` with sample data on desktop and at 390px. Live data was not checked because no signed-in session was available.

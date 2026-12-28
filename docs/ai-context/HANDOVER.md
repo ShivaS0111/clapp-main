@@ -1,5 +1,11 @@
 # Handover
 
+## Customer coupon and promotion assignment · 2026-12-28
+
+Backend `c429695` and dashboard `55cd694`. The customer page Coupons & offers tab and the store Customers tab can assign an existing coupon or promotion to a customer for one store. Assignment creates a personal copy limited to that customer and store, and the original promotion stays unchanged. `coupon.assign` is granted to `BUSINESS_OWNER`, `BUSINESS_ADMIN`, `STORE_OWNER`, `STORE_ADMIN` and `STORE_MANAGER`. Draft promotions can be assigned only with `coupon.update`, and creating a custom coupon still needs `coupon.create`. POS preview now always sends the selected customer so automatic personal promotions are included. See [checks](TESTING.md#customer-coupon-and-promotion-assignment).
+
+Open: a live signed-in browser pass and a live redemption of an assigned offer.
+
 ## Customer bookings, subscriptions and payments · 2026-12-28
 
 Backend `4e41a7c` and dashboard `1c54676`. The customer page and the customer's seller page now have Bookings and Subscriptions tabs. Bookings show the service, staff, location and linked order. Subscriptions show remaining visits and members, and staff need `subscription.read` to see them. Each order shows its payment status and method, and expanding it shows the payment details. See [checks](TESTING.md#customer-bookings-subscriptions-and-payments).

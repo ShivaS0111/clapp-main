@@ -305,7 +305,7 @@ After any feature work:
 | Staff service eligibility | Completed | Eligibility maps employees to store services. Mapping only the owner to Meat Cutting Service hid the cashier afternoon slots. |
 | Online customer booking | Completed | Customer shop and subscription booking place STORE, HOME, and ONLINE visits. |
 | Live slot availability | Completed | Customer slots follow store hours, with a 09:00-18:00 fallback, and hide occupied, held, leave, off-shift and ineligible times. |
-| Professional selection | Completed | Staff can assign an employee, and customers can choose an available professional on catalog and subscription bookings when the store setting is on. |
+| Professional selection | Completed | Staff can assign or reassign a professional per package service with shared-window conflict prevention (V68, see TESTING.md). Customers can choose an available professional on catalog and subscription bookings when the store setting is on. |
 | Booking confirmations | Completed | Staff Accept and Confirm a booking. Seller inbox alerts fire on booking writes. Customer Updates lists booking notices and the next-day reminder. |
 | Rescheduling and cancellation | Completed | Customers can cancel or reschedule before the store cancel-hours cutoff. Staff can cancel and change status. |
 | Customer check-in | Completed | In-store bookings advance from confirmed to Customer arrived, then Start service. |

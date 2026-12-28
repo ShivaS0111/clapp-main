@@ -1,6 +1,6 @@
 # Pending tasks and next implementations
 
-Recorded 2026-12-28 after professional selection on catalog booking. Salon staff availability and professional selection are done. Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Assign different professionals per package service within one shared appointment window. Validate eligibility, availability and conflicts for every assigned professional. Current completed, partial, pending and deferred status lives in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Capability canvases are stale relative to later delivery, online booking, shared-module, serial, reminder and salon staff work.
+Recorded 2026-12-28 after professional selection on catalog booking. Salon staff availability and professional selection are done. Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66. Current completed, partial, pending and deferred status lives in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Capability canvases are stale relative to later delivery, online booking, shared-module, serial, reminder and salon staff work.
 
 ## Immediate
 
@@ -12,10 +12,9 @@ Recorded 2026-12-28 after professional selection on catalog booking. Salon staff
 
 Remaining salon slices:
 
-1. **Package staffing.** Assign different professionals per package service within one shared appointment window. Validate eligibility, availability and conflicts for every assigned professional.
-2. **Rebooking** from a past visit. A customer can book again from the catalog or Request Booking.
-3. **Membership history** as a customer timeline. Sold subscriptions, seats, renewals and visit quota already exist.
-4. **Visit feedback.** Customers can rate a seller and services from completed orders. There is no feedback tied to one visit.
+1. **Rebooking** from a past visit. A customer can book again from the catalog or Request Booking.
+2. **Membership history** as a customer timeline. Sold subscriptions, seats, renewals and visit quota already exist.
+3. **Visit feedback.** Customers can rate a seller and services from completed orders. There is no feedback tied to one visit.
 
 ## Other product follow-ups
 
@@ -54,4 +53,4 @@ After salon, the original checklist still has open work in:
 
 ## Next exact action
 
-Assign different professionals per package service within one shared appointment window. Validate eligibility, availability and conflicts for every assigned professional.
+Implement rebooking from a past visit.

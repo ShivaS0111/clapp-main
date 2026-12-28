@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Store offering filters and insights
+
+Store product and service pages filter by catalog category, brand and business type and show stat cards, today's activity and top sellers and bookings. [Testing](TESTING.md#store-offering-filters-and-insights)
+
 ### Business analytics
 
 Managers with `store.metrics` see sales, orders, catalog, customer, payment, booking, geography and branch analytics on the dashboard, `/reports` and the Business and Store pages, and can export CSV or PDF. [Testing](TESTING.md#business-analytics)

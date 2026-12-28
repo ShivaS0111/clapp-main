@@ -1,5 +1,15 @@
 # Handover
 
+## Store offering filters and insights · 2026-12-28
+
+Backend `270417f` and dashboard `54987e0`.
+
+- `GET /api/offering-insights/products` and `/services` return catalog facets for each linked `businessProductId` or `businessServiceId`, per-offering sales, bookings and ratings, and today's orders and bookings.
+- `/store-offered-products` and `/store-offered-services` filter by category, brand, business type, status, stock or visit location, price and activity. They show stat cards and an activity panel with top selling products, top booked services and top selling services.
+- Catalog Product Management now computes average price and stock counts, and Service Management computes average price, bookings and rating.
+
+See [checks](TESTING.md#store-offering-filters-and-insights). Open: a live signed-in pass. Next: professional-specific service pricing in [NEXT_PLAN.md](NEXT_PLAN.md).
+
 ## Business analytics · 2026-12-28
 
 Backend `a8d1f0b` and dashboard `1e626eb`.

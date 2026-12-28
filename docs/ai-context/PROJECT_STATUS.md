@@ -2,9 +2,10 @@
 
 ## Current checkpoint · 2026-12-28
 
-- Revisions: root `main` merged with upstream `3ab9f79`, backend `a8d1f0b` on `dec26-dev`, dashboard `1e626eb` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
+- Revisions: root `main` merged with upstream `3ab9f79`, backend `270417f` on `dec26-dev`, dashboard `54987e0` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
 - Schema: Flyway V1 through V65. The local `clapp` database is at V65.
-- Latest recorded checks: focused backend analytics, customer and store tests and 232 dashboard tests. The last dashboard production build was at `4fd812b`, and the last full backend suite was 937 tests after the upstream merge. [Testing](TESTING.md#business-analytics)
+- Latest recorded checks: focused backend offering insights tests and 235 dashboard tests. The last dashboard production build was at `4fd812b`, and the last full backend suite was 937 tests after the upstream merge. [Testing](TESTING.md#store-offering-filters-and-insights)
+- Committed: catalog filters and activity insights on the store offering pages. [Testing](TESTING.md#store-offering-filters-and-insights)
 - Committed: business analytics on the dashboard, `/reports` and the Business and Store pages. [Testing](TESTING.md#business-analytics)
 - Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.
 - Committed: customer relationship pages with bookings, subscriptions, payments, chat alerts and coupon assignment. [Pages](TESTING.md#customer-relationship-pages) · [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Chat](TESTING.md#chat-notifications-and-unread-counts) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment)

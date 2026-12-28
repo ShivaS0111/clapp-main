@@ -9,7 +9,7 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `a8d1f0b`, dashboard `1e626eb`. Application source is committed. Counts below cover 87 product features and 173 vertical capabilities: **102 completed**, **51 partial**, **106 pending**, **1 deferred**.
+Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `270417f`, dashboard `54987e0`. Application source is committed. Counts below cover 88 product features and 173 vertical capabilities: **103 completed**, **51 partial**, **106 pending**, **1 deferred**.
 
 The next implementation is professional-specific service pricing. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
@@ -283,12 +283,12 @@ After any feature work:
 | Customer-facing | Express Saloons public catalog | Partial | /express-saloons reads a configured tenant catalog without login. Booking and cart stay on the signed-in customer app. |
 | Notifications | Seller inbox | Completed | The dashboard bell reads /api/me/seller-notifications, keeps unread and cleared state, and opens the related order, booking or customer chat. |
 | Notifications | Seller web push | Completed | Chrome can register /api/me/seller-push and receive order and booking alerts while the dashboard is backgrounded or closed. |
-| Reporting | Traffic and conversion analytics | Visitor tracking, conversion rate and most-viewed products need event tracking. A returns workflow and a card, UPI and wallet split are also open. |
 | Notifications | Web push for customer messages | Pending | Customer messages reach the seller inbox only. |
 | Notifications | Customer confirmations and reminders | Completed | Customer Updates lists booking notices. A reminder job wrote Appointment reminder for tomorrow's confirmed booking. |
 | Reporting | Store sales, invoices, and metrics | Completed | Store details, POS metrics, invoices, and /api/stores/{storeId}/metrics show store-scoped sales by currency. |
 | Reporting | Shared date filter and readable statuses | Completed | Dated lists share DateFilter, and statusLabel shows readable status names. |
 | Reporting | Dedicated reports route | Completed | /reports, the dashboard and the Business and Store Analytics tabs share AnalyticsView over /api/analytics, with CSV and PDF export. |
+| Reporting | Store offering filters and insights | Completed | /store-offered-products and /store-offered-services filter by catalog category, brand and business type and show stat cards, today's orders and bookings, and top sellers and bookings. |
 | Reporting | Traffic and conversion analytics | Pending | Visitor tracking, conversion rate and most-viewed products need event tracking. A returns workflow and a card, UPI and wallet split are also open. |
 | Bookings | Staff shifts, leave and service eligibility | Completed | /scheduling saves weekday shifts, dated leave and service mapping. Until a store saves any shift, employees stay available during store hours. |
 | Bookings | Slot holds and waitlist | Completed | Holds last 15 minutes. Waitlist rows move from WAITING to OFFERED. /scheduling lists both. |
@@ -559,6 +559,7 @@ After any feature work:
 | Native seller push | Deferred | User deferred native seller push before implementation. |
 | Cash-first release gate | Pending | Paired CI, staging and isolated tenant verification remain open. |
 | Customer relationship and delivery live pass | Partial | Seller activity, two-way chat, coupon assignment and customer delivery through the delivery steps still need a live signed-in check. |
+| Store offering insights live pass | Partial | Offering insights queries ran against the local database and both pages were checked in a sample-data preview. A live signed-in check remains open. |
 | Business analytics live pass | Partial | Analytics queries ran against the local database and the screens were checked in a sample-data preview. A live signed-in check remains open. |
 | Professional selection live pass | Partial | Catalog professional selection was checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Service coverage live pass | Partial | Coverage setup and discovery were checked with unit tests and a sample-data preview. A live signed-in check remains open. |

@@ -1,5 +1,9 @@
 # Testing
 
+### Store offering filters and insights
+
+2026-12-28. Backend `270417f`, dashboard `54987e0`. `OfferingInsightsServiceTest` passed, covering sales, today's orders, bookings and store scope. A temporary read-only run against the local `clapp` database executed the product and service queries. Dashboard typecheck, scoped ESLint and the test suite of 235 tests passed after updating the single-store filter assertion. A sample-data browser preview checked both offering pages, category and brand filters, the empty state, clearing filters, the period change, the grid view, the catalog product and service stat cards and a 390px layout. Live data was not checked because no signed-in session was available.
+
 ### Business analytics
 
 2026-12-28. Backend `a8d1f0b`, dashboard `1e626eb`. `AnalyticsCalculatorTest` and `AnalyticsServiceTest` passed with the customer and store test classes. A temporary read-only run against the local `clapp` database executed every analytics query and rendered the PDF. The local backend restarted. Dashboard typecheck, scoped ESLint and 232 tests passed. A sample-data browser preview checked the dashboard summary, every analytics tab, the period, grouping and store filters, CSV and PDF downloads, the Business and Store tabs, customer insights and product performance, on desktop and at 390px. Live data was not checked because no signed-in session was available.

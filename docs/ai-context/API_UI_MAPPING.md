@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Store offering filters and insights
+
+`useOfferingInsights` on `StoreOfferedProductPage` and `StoreOfferedServicePage` loads `GET /api/offering-insights/products` or `/services` with `storeIds`, `from`, `to` and `today`. `ServiceManagementPageNew` uses the services endpoint for booking and rating totals. `ProductManagementPage` sums stock from the store product and inventory lists.
+
 ### Business analytics
 
 `AnalyticsView` and `AnalyticsSummary` load `GET /api/analytics` with `businessId`, `storeId`, `from`, `to`, `granularity` and `currency`. The PDF button downloads `GET /api/analytics/pdf` with the same parameters, and CSV is built in the browser.

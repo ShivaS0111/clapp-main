@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-28
 
-Committed through backend `a8d1f0b`.
+Committed through backend `270417f`.
 
+- **Store offering insights.** `OfferingInsightsService` resolves catalog facets through `business_product_id` and `business_service_id` and aggregates sales, bookings and ratings per offering. [Testing](TESTING.md#store-offering-filters-and-insights)
 - **Business analytics.** `feature/analytics` reads scoped rows and aggregates them in memory. Store metrics compute month-to-date growth. [Testing](TESTING.md#business-analytics)
 - **Professional selection.** Service offers include `chooseEmployee`, and `CustomerAppService.reschedule` keeps a free employee. [Testing](TESTING.md#professional-selection-on-catalog-booking)
 - **Service coverage.** `ServiceCoverage` and V65 store coverage on catalog and store services. `CustomerCatalog.shop` discovers matching services and `requireServiceCustomer` links the customer when booking. Discovery scans every active store. [Testing](TESTING.md#service-coverage-and-seller-filter)

@@ -1,5 +1,13 @@
 # Domain and decisions
 
+## Store offering insights (2026-12-28)
+
+- Offering category, brand and business type come from the linked catalog product or service and are served under `store_product.read` or `store_service.read`.
+- Sales figures need `order.read` and booking figures need `booking.read`.
+- Period sales count settled orders. Today's orders include open orders and exclude cancelled, rejected, expired, failed and returned ones.
+- Cancelled and rejected bookings are excluded. Upcoming bookings are open bookings after today.
+- Activity figures and rankings follow the filters applied to the list.
+
 ## Business analytics (2026-12-28)
 
 - Reports are computed on the server for one currency at a time. Revenue and average order value use settled orders.

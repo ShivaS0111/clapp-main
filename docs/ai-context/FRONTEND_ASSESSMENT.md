@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-28
 
-Committed through dashboard `1e626eb`.
+Committed through dashboard `54987e0`.
 
+- **Store offering insights.** `src/features/offeringInsights` adds filters, stat cards and activity rankings to both store offering pages and fills the catalog stat cards. [Testing](TESTING.md#store-offering-filters-and-insights)
 - **Business analytics.** `src/features/analytics` provides the shared report on `/reports`, `/home`, `BusinessPage` and `StorePage`. [Testing](TESTING.md#business-analytics)
 - **Professional selection.** `RequestForm` in `CustomerShop` lists available professionals for the chosen time and service duration. [Testing](TESTING.md#professional-selection-on-catalog-booking)
 - **Service coverage and seller filter.** `ServiceCoverageFields` edits coverage, `ServiceSearchPreferences` collects the customer's location, and `CustomerShop` has a searchable multi-select seller filter. [Testing](TESTING.md#service-coverage-and-seller-filter)

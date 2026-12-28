@@ -4,6 +4,7 @@ Start with [context policy](CONTEXT_POLICY.md), [handover](HANDOVER.md), and the
 
 - [Project status](PROJECT_STATUS.md) summarizes the evidence and open questions.
 - [Development roadmap](DEVELOPMENT_ROADMAP.md) lists prioritized work and release acceptance criteria.
+- [Pending tasks and next implementations](NEXT_PLAN.md) records the current follow-up after salon staff availability.
 - [Cash-first MVP scope](MVP_SCOPE.md) records the approved launch boundaries and open environment checks.
 - [Project map](PROJECT_MAP.md) covers architecture, repository boundaries, backend, frontend and existing references.
 - [Backend assessment](BACKEND_ASSESSMENT.md) records the authorization and tenant scope trace.

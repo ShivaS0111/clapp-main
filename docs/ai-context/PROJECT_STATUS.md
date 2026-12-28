@@ -1,5 +1,7 @@
 # Project status
 
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). The next code slice is professional selection on catalog booking.
+
 ### Salon staff availability
 
 Shifts, leave and service eligibility are implemented for store employees. Local Flyway V62 applied. Local Chrome verified `/scheduling` rota edits and customer Meat Cutting slots that respected the owner morning shift and eligibility. [Testing](TESTING.md#salon-staff-availability)

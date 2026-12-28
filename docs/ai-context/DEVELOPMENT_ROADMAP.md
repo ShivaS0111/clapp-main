@@ -1,8 +1,10 @@
 # Development roadmap
 
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). The next code slice is professional selection on catalog booking.
+
 ### Salon staff availability
 
-Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Follow up with professional-specific pricing, add-ons, rebooking, membership history or visit feedback. [Testing](TESTING.md#salon-staff-availability)
+Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Follow up with professional selection on catalog booking, then professional-specific pricing, add-ons, rebooking, membership history or visit feedback. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
 
 ### Shared modules
 

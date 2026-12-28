@@ -1,5 +1,12 @@
 # Domain and decisions
 
+## Store staff access (2026-12-28)
+
+- Store staff are restricted users with assigned stores and none of `SYSTEM_ADMIN`, `BUSINESS_OWNER`, `BUSINESS_ADMIN` or `BUSINESS_MANAGER`. Business-level roles keep their existing navigation.
+- For store staff, Categories, Business, Stores and the product and service catalogs require a create, update or other management permission for that area. Existing permissions are reused.
+- `store.read` stays on floor roles because it supplies store names. `category.read` stays on catalog managers for catalog filters. `product.read` is granted only to staff roles that manage the catalog or add store products.
+- Store staff with exactly one business and one store have that scope applied automatically and do not see business or store pickers.
+
 ## Customer relationships (2026-12-28)
 
 - Customer records are treated as the same person only when they share a login (`customers.user_id`).

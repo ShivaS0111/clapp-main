@@ -1,5 +1,11 @@
 # Handover
 
+## Store staff navigation and single-store scope · 2026-12-28
+
+Backend `a7c3197` and dashboard `7c0c8f7`. Store staff see Categories, Business, Stores and the product and service catalogs only when they hold a matching management permission. `src/features/auth/utils/singleStore.ts` holds these rules. Staff with one store get **My store** in place of the store list, and the offering lists, offering dialogs, Lots and employee screens apply their business and store automatically. Floor staff roles no longer have `product.read`. See [checks](TESTING.md#store-staff-navigation-and-single-store-scope).
+
+Open: a live browser pass with signed-in cashier and store manager accounts.
+
 ## Chat notifications and unread counts · 2026-12-28
 
 Backend `cf75af9` and dashboard `ad6f830`. V59 adds `customer_message.read_at` and a trigger that puts customer messages in the seller inbox as `message` alerts. The bell opens `/customers/:id?chat=<storeId>`. Opening a conversation marks incoming messages read, and sent messages show Seen. Unread counts appear on the Customers list, the Chat tab and the customer app's Sellers and My activity buttons. Open chats refresh every 15 seconds. See [checks](TESTING.md#chat-notifications-and-unread-counts).

@@ -1,5 +1,9 @@
 # Testing
 
+### Store staff navigation and single-store scope
+
+2026-12-28. Backend `a7c3197`, dashboard `7c0c8f7`. `RbacSeedDataConsistencyTest` and `RolePermissionMatrixAspectTest` passed 186 tests. Local backend startup synced `CASHIER` to 14 permissions. Dashboard typecheck, project-wide lint and 191 tests passed, followed by 7 new tests in `singleStorePages.test.tsx` covering redirects, offering lists and dialogs, Lots and employee assignment. Live browser checks were not run: the owner session had expired and the Thorough fixture logins returned 401.
+
 ### Chat notifications and unread counts
 
 2026-12-28. Backend `cf75af9`, dashboard `ad6f830`. `CustomerRelationshipServiceTest` and seller tests passed. Dashboard typecheck, scoped ESLint and 26 customer, customer-app and shell tests passed. Local V59 applied. Chrome opened `/customers/1?chat=1` on the Chat tab, and the vendor unread and mark-read endpoints responded. A customer-sent message, its bell alert and the customer-side counts were not exercised live because no customer session was available.

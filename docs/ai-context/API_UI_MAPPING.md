@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Store Personnel and Customers tabs
+
+`StorePersonnel` reads `GET /api/employees/store/{storeId}` (`user.read`), which now returns `roleNames`, `roleIds`, `storeIds` and `businessWide`. It writes through `POST /api/employees`, `PUT /api/employees/{id}` and the activate and deactivate endpoints. `StoreCustomers` reads `GET /api/customers/store/{storeId}` and writes through the customer create, update and delete endpoints.
+
 ### Chat notifications and unread counts
 
 `useUnreadMessages` reads `GET /api/customer-messages/unread` for staff and `GET /api/customer-app/messages/unread` for customers. `ChatPanel` marks messages read with `POST /api/customers/{id}/messages/read` or `POST /api/customer-app/sellers/{storeId}/messages/read` using `{ storeId, upTo }`. `SellerAlerts` shows `message` entries from `/api/me/seller-notifications`.

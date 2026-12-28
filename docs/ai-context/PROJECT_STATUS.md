@@ -2,12 +2,12 @@
 
 ## Current checkpoint · 2026-12-28
 
-- Revisions: root `df1e93b` on `main`, backend `a7c3197` on `dec26-dev`, dashboard `7c0c8f7` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
+- Revisions: root `6d538bd` on `main`, backend `da19a8f` on `dec26-dev`, dashboard `0fe1afb` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
 - Schema: Flyway V1 through V59. The local `clapp` database was last recorded at V59.
 - Latest recorded checks, from 2026-12-27 before those commits: 110 focused backend tests, 167 dashboard tests and dashboard typecheck passed. The latest lifecycle pass used scoped ESLint. The last recorded production build was the 2026-12-27 capabilities pass, and the last recorded project-wide lint was on dashboard `4867f9c` plus catalog edits.
 - Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.
 - Committed: Manage Lots group summaries, combined cost and sales dialog, sorting and filter fixes, and product lot counts. [Lots](TESTING.md#manage-lots-group-summary) · [Lot count](TESTING.md#product-lot-count)
-- Committed fix: store page Products, Services and Inventory use live data. Personnel and Customers still have placeholders. [Checks](TESTING.md#store-catalog-and-inventory-tabs)
+- Committed fix: store page Products, Services and Inventory use live data. Personnel and Customers now use live data too. [Checks](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs)
 - Committed fix: store page Promotions and Alerts use live data, and mock Expenses and Suppliers tabs are hidden. [Checks](TESTING.md#live-store-page-tabs)
 - Committed fix: the store Appointments tab follows the booking lifecycle. [Checks](TESTING.md#store-appointments-tab)
 - Committed fix: gateway payments can be completed only through provider verification, and late webhooks cannot reverse a settled payment. [Checks](TESTING.md#gateway-confirmation-guard) · [Webhooks](TESTING.md#webhook-status-ordering)

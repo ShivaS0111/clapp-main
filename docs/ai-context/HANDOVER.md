@@ -1,5 +1,11 @@
 # Handover
 
+## Store Personnel and Customers tabs · 2026-12-28
+
+Backend `da19a8f` and dashboard `0fe1afb`. Employee responses now include `roleNames`, and `GET /api/employees/store/{storeId}` returns the same scoped assignment fields as the main list. The store page Personnel tab shows roles, status, contact details and open bookings, and adds, edits and activates employees in place. The Customers tab shows live orders, spend and last order, opens the customer profile and chat, and adds and edits customers through the shared `CustomerFormModal`. See [checks](TESTING.md#store-personnel-and-customers-tabs).
+
+Open: a live signed-in browser pass.
+
 ## Store staff navigation and single-store scope · 2026-12-28
 
 Backend `a7c3197` and dashboard `7c0c8f7`. Store staff see Categories, Business, Stores and the product and service catalogs only when they hold a matching management permission. `src/features/auth/utils/singleStore.ts` holds these rules. Staff with one store get **My store** in place of the store list, and the offering lists, offering dialogs, Lots and employee screens apply their business and store automatically. Floor staff roles no longer have `product.read`. See [checks](TESTING.md#store-staff-navigation-and-single-store-scope).

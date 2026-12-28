@@ -1,11 +1,19 @@
 # Technical debt
 
+## Lifecycle status rules
+
+- **DEBT-LIFECYCLE-01 · Duplicated status rules.** Backend `LifecycleStatuses` and `PaymentStatuses` and dashboard `src/common/lifecycleStatus.ts` each hold aliases and status sets. The backend open-order set also includes `RESCHEDULE_REQUESTED` and `RESCHEDULED`, and its settled set also includes `SERVICE_COMPLETED` and `BOOKING_CLOSED`. Update both sides together when a status rule changes.
+
+## Migration documentation
+
+- **DEBT-MIGRATION-01 · Migration README and checksum guard.** `ClappN/src/main/resources/db/migration/README.md` stops at V48 while migrations reach V57. `FlywayMigrationHistoryTest` pins checksums only for the earliest migrations. V54 and V55 add MySQL triggers, so database restores and test fixtures need to account for them.
+
 ## Scoped POS order
 
 - **DEBT-601-01 · Contract drift.** Order detail has an unmatched payment lookup and a legacy invoice view shape. Align client models with the active contracts when the relevant workflow changes are approved. [API to UI mapping](API_UI_MAPPING.md)
 - **DEBT-601-02 · Duplicate checkout abstractions.** The active POS page, its modal, the POS client, and standalone order, payment and invoice clients use parallel representations. Capture the active DTO boundaries and constrain future changes to the active path. [Frontend assessment](FRONTEND_ASSESSMENT.md)
 - **DEBT-601-03 · Missing workflow verification.** Existing unit tests cover discount parsing, service logic and selected permission checks. Add database and browser acceptance evidence when runtime scope and test isolation are agreed. Cover rollback, settlement, lifecycle accounting and duplicate submissions. [Testing](TESTING.md)
-- **DEBT-601-04 · Narrow test baseline.** Legacy JSX syntax blocks project-wide frontend type checking, and earlier backend targeted suites found fixture mismatches. Keep those failures visible when comparing future results. [Testing](TESTING.md)
+- **DEBT-601-04 · Narrow test baseline.** The earlier project-wide frontend type-check failure was fixed. Recent passes mostly run focused backend suites and scoped ESLint. The latest recorded project-wide lint predates the customer app and lifecycle changes. [Testing](TESTING.md)
 
 ## Role permission audit
 
@@ -19,7 +27,7 @@
 ## Catalog-to-stock and promotions
 
 - **DEBT-601-07 · Overlapping inventory mutation paths.** Lot create, lot replacement/deletion, manual transactions and aggregate-only stock adjustments have different persistence behavior. Maintain an explicit reconciliation model and add end-to-end integrity evidence when verification is approved. [Stock trace](API_UI_MAPPING.md#cat-003--price-and-stock-a-store-offering)
-- **DEBT-601-08 · Live and mock promotion surfaces.** The active management page and mock store tab can communicate different state. Record the intended authoritative surface and avoid presenting mock status as live data. [Promotion trace](API_UI_MAPPING.md#cat-004--create-and-activate-a-promotion)
+- **DEBT-601-08 · Promotion surfaces.** The store Promotions tab now reuses the live promotion management view. Unused mock store tab components remain in `src/components/store/tabs`. [Promotion trace](API_UI_MAPPING.md#cat-004--create-and-activate-a-promotion)
 
 ## Customer registration and bookings
 

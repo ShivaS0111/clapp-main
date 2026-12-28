@@ -1,5 +1,13 @@
 # Gap analysis
 
+## Source findings from the 2026-12-28 context refresh
+
+Observed by reading backend `165774b` and fixed in backend `1b1b21e` and `42cf890`. [Testing](TESTING.md#lot-receipts-and-prepaid-booking-cancellation)
+
+- **Lot receipts after V57.** Fixed. `LotSalesQuery` now counts all settled sales, including `PICKUP_COMPLETED` and `DELIVERED`.
+- **Package prices in lot receipts.** Fixed. Each component unit receives its value-weighted share of the package price and discount. Package sales made before this change are split using current component prices, so those older receipts can move when component prices change.
+- **Customer cancellation of a prepaid walk-in.** Fixed. `CustomerAppService.cancel` rejects a prepaid walk-in, and staff cancel it to refund the cash.
+
 ## Lifecycle and payment statuses
 
 Order lifecycle and payment status are now separate, and the requested pickup, delivery, in-store booking, home booking, exception and PAYMENT_* names are implemented. Local Chrome on Kavya verified Orders, POS Orders and Bookings after V57. Home delivery and online/remote booking products are still not live. Customer purchase history was not rechecked after the remap. [Testing](TESTING.md#lifecycle-and-payment-statuses)
@@ -14,27 +22,27 @@ Completing a booking now attaches an invoice. Local Chrome on Kavya reused Invoi
 
 ## Staff home visits
 
-Phase 2 staff home visits are implemented. Local Chrome on Kavya booked a walk-in home visit, blocked an overlapping employee slot, completed a subscription home visit, and still created an in-store subscription booking. Later phases still cover the customer app, employee choice by the customer, delivery and B2B lots. Gateway checkout stays parked. Walk-in cash can be collected at booking or after completion. Booking create still requires the subscription term to include today, so a renewed term that starts later cannot be booked yet. [Testing](TESTING.md#staff-home-visits)
+Phase 2 staff home visits are implemented. Local Chrome on Kavya booked a walk-in home visit, blocked an overlapping employee slot, completed a subscription home visit, and still created an in-store subscription booking. The customer app and optional customer employee choice were added later. Later phases still cover delivery and B2B lots. Gateway checkout stays parked. Walk-in cash can be collected at booking or after completion. Booking create still requires the subscription term to include today, so a renewed term that starts later cannot be booked yet. [Testing](TESTING.md#staff-home-visits)
 
 ## Store subscription follow-up
 
-Phase 1 store subscriptions are implemented for in-store cash sale and booking quota. Local Chrome on Kavya verified package list, sold subscription, complete, cancel restore, no-show consume, exhausted quota, unlimited visits, extra-seat assignment, renewal and the booking form quota error. Package create options and direct sell pick were verified on Kavya. Home visits were later verified on Kavya. Later phases still cover customer-app sale, employee choice by the customer, and B2B lots. Gateway checkout stays parked. Walk-in cash can be collected at booking or after completion. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
+Phase 1 store subscriptions are implemented for in-store cash sale and booking quota. Local Chrome on Kavya verified package list, sold subscription, complete, cancel restore, no-show consume, exhausted quota, unlimited visits, extra-seat assignment, renewal and the booking form quota error. Package create options and direct sell pick were verified on Kavya. Home visits were later verified on Kavya. Optional customer employee choice was added with the customer app. Later phases still cover customer-app subscription sale and B2B lots. Gateway checkout stays parked. Walk-in cash can be collected at booking or after completion. [Testing](TESTING.md#subscription-renewal-extra-seats-and-booking-quota-errors)
 
 ## Store offered product and lot stock screens
 
-Stock columns for total, blocked, sold and remaining are implemented. Browser verification remains open because the dashboard is on the sign-in page after the earlier local admin login failure. [Testing](TESTING.md#store-offered-product-and-lot-stock)
+Stock columns for total, blocked, sold and remaining are implemented and were later confirmed in local Chrome on Kavya. [Testing](TESTING.md#store-offered-product-and-lot-stock)
 
 ## Lot purchase cost and sales receipt screens
 
-The lot list, Add Lot price linking and completed-sales receipt dialog are implemented. Browser verification of those screens remains open because local admin sign-in failed. [Testing](TESTING.md#lot-purchase-cost-and-sales-received)
+The lot list, Add Lot price linking and completed-sales receipt dialog are implemented. Local Chrome on Kavya later confirmed the lot columns and receipt dialog. [Testing](TESTING.md#lot-purchase-cost-and-sales-received)
 
 ## Gateway capture and provider keys
 
-POS can place a pending Razorpay or Stripe order. Local keys are placeholders, so a captured provider payment was not run. Configure real sandbox keys before treating gateway settlement as live-verified. Order 2 on Kavya remains pending after the missing-key check. [Testing](TESTING.md#cash-and-gateway-checkout)
+POS can place a pending Razorpay or Stripe order. Local keys are placeholders, so a captured provider payment was not run. Configure real sandbox keys before treating gateway settlement as live-verified. Order 2 on Kavya was later shown as cancelled with its Razorpay payment still pending. [Testing](TESTING.md#cash-and-gateway-checkout)
 
 ## GST compliance live verification
 
-V40 and the GST screens are implemented. Signed-in verification of platform settings, Kavya seller configuration, checkout and invoice PDF remains open because local admin sign-in failed. Kavya still has no GSTIN, HSN/SAC or GST rates. GSTR-8 filing, TCS adjustment on returns, and section 9(5) notified services are not implemented. In-store place of supply uses the store or business state because POS billing has no customer state code. [Testing](TESTING.md#gst-compliance-flow)
+V40 and the GST screens are implemented. The Kavya owner verified seller GST validation, catalog HSN/SAC fields and an untaxed checkout preview. [Owner checks](TESTING.md#owner-gst-screens-and-service-pricing) Platform settings as SYSTEM_ADMIN and a taxed sale with its invoice PDF remain open. Kavya still has no GSTIN, HSN/SAC or GST rates. GSTR-8 filing, TCS adjustment on returns, and section 9(5) notified services are not implemented. In-store place of supply uses the store or business state because POS billing has no customer state code. [Testing](TESTING.md#gst-compliance-flow)
 
 ## POS recovery live retest
 
@@ -44,7 +52,7 @@ The [previous loss on store change](TESTING.md#pos-store-switch-after-deactivati
 
 Priority is provisional and reflects payment integrity and cashier workflow. The linked trace records source and verification boundaries.
 
-- **GAP-601-01 · P0 · Tender state and provider evidence.** Gateway POS settlement now requires Razorpay signature and capture, or a paid Stripe session. Live capture still needs sandbox keys. The unused confirm endpoint can still mark a payment paid without provider evidence. [Payment trace](API_UI_MAPPING.md#pos-003--settle-tender-and-show-payment-status)
+- **GAP-601-01 · P0 · Tender state and provider evidence.** Gateway POS settlement now requires Razorpay signature and capture, or a paid Stripe session. Live capture still needs sandbox keys. The confirm endpoint now returns only an already completed payment and rejects pending ones. Razorpay and Stripe verification no longer reopen refunded payments. [Checks](TESTING.md#gateway-confirmation-guard) Webhooks now ignore late events that would move a settled payment backwards. [Webhook checks](TESTING.md#webhook-status-ordering) Outside the `prod` profile, webhook signatures are skipped when the webhook secret is a placeholder. [Payment trace](API_UI_MAPPING.md#pos-003--settle-tender-and-show-payment-status)
 - **GAP-601-02 · P1 · Payment lookup and refund feedback.** POS-003/004 need the scoped backend transaction list contract, a transaction selection rule and accurate cancellation messaging. Depends on refund policy and transaction state. [Lifecycle trace](API_UI_MAPPING.md#pos-004--complete-cancel-or-refund)
 - **GAP-601-03 · P1 · Invoice refresh and response fields.** POS-005 needs consistent invoice data after generation and a valid view model. Confirm invoice timing and the handling of discounted lines. [Invoice trace](API_UI_MAPPING.md#pos-005--generate-and-view-an-invoice)
 - **GAP-601-04 · P1 · Cashier permission and status journey.** `/pos` requires `order.create`, while discount preview, order views, completion, refunds and invoicing require additional permissions. Confirm the intended operator roles and verify both authorized and denied paths. Cashier and finance responsibilities are pending approval. [Feature coverage](FEATURE_COVERAGE.md)

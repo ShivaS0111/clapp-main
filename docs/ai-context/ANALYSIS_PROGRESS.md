@@ -1,5 +1,9 @@
 # Analysis progress
 
+## Context refresh · 2026-12-28
+
+- Refreshed the shared context against root `92d66df`, backend `165774b` and dashboard `eaf3498`. Updated the project map, assessment inventories, API mapping, status notes and manifest. This was an inventory and source spot-check. The original ASSESS analysis commits were left in place. [Testing](TESTING.md#context-refresh)
+
 ## Cash-first role grant alignment
 
 - Seeded grants now match the cash-first role jobs: cashier POS reads, owner promotions, manager catalog and first price, store admin, and removal of refund, catalog-delete and privilege-admin grants that sat outside those scopes. Focused backend tests, dashboard checks, live Thorough Test Business probes and local Chrome checks passed. The store-admin fixture account was not created. [Testing](TESTING.md#cash-first-role-grant-alignment)

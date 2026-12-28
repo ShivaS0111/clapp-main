@@ -1,8 +1,72 @@
 # Handover
 
+## Manage Lots sorting and filters · 2026-12-28
+
+Dashboard `7d25360` changes `lotSort.ts` and `LotManagementPage.tsx`. Column sorting now reorders product groups by their summary values and the lots inside them. Remaining and MRP are sortable, and missing values stay last. The filters open on the workspace business and store, and Clear all filters returns there. See [checks](TESTING.md#manage-lots-sorting-and-filters).
+
+## Manage Lots product link · 2026-12-28
+
+Dashboard `7d25360` changes `LotManagementPage.tsx`. `/manage-lots?product=<id>` now selects that product in the product filter and expands its lots. See [checks](TESTING.md#manage-lots-product-link).
+
+## Store catalog and inventory tabs · 2026-12-28
+
+Dashboard `658b2ab` rewrites `StoreProducts.tsx`, `StoreServices.tsx` and `StoreInventory.tsx` on live data, with helpers in `storeCatalog.ts` and `StoreTabParts.tsx`. Products show price, MRP and inventory stock and open `/product/:id`. Services show price, location and booking counts. Inventory shows stock counts and opens the product's lots. Low stock uses only a configured reorder point or minimum level. Placeholder fields and the no-op delete, toggle, export and stock actions were removed. Personnel and Customers still link to routes that do not exist and keep placeholder values. See [checks](TESTING.md#store-catalog-and-inventory-tabs).
+
+## Product lot count · 2026-12-28
+
+Dashboard `7d25360` changes `useStoreStock.ts`, `StoreOfferedProductPage.tsx` and `ProductDetailPage.tsx`. Store Offered Products shows each product's lot count in table and grid views for users with `inventory.read`, and the count opens that product in Manage Lots. The product detail page shows the count under Remaining Stock and on the Lots tab. See [checks](TESTING.md#product-lot-count).
+
+## Manage Lots group summary · 2026-12-28
+
+Dashboard `7d25360` changes `LotManagementPage.tsx`, `lotGroupSummary.ts`, `LotPurchaseInfo.tsx` and `LotSellingPrice.tsx`. Each product group row now shows combined stock, an MRP range, the product's current selling price, the oldest manufacture date, the earliest expiry of in-stock lots and a stock status. The Purchase cost column is now Cost & sales: one info icon opens a dialog with purchase cost and sales received for a group or a single lot. The separate received amount under Sold was removed. The lot selling price cell is one line with edit and history icons, also used on the product detail page. Saving, deleting or repricing a lot reloads the store products so the group price stays current. See [checks](TESTING.md#manage-lots-group-summary).
+
+## Live store page tabs · 2026-12-28
+
+Dashboard `658b2ab` removes mock data from `StorePage`. Promotions embeds `PromotionManagementContent` for that store and follows the `/promotions` access rule. Alerts come from out-of-stock or low-stock inventory, unpaid or failed open orders and bookings awaiting acceptance. Expenses and Suppliers are hidden because they have no backend. Other store tabs still contain placeholder values and no-op actions. See [checks](TESTING.md#live-store-page-tabs).
+
+## Store appointments tab · 2026-12-28
+
+Dashboard `658b2ab` and backend `6cb082c`. Dashboard changes are in `StoreAppointments.tsx`, `storeAppointmentStatus.ts` and `StorePage.tsx`. The store Appointments tab now shows each booking's lifecycle status and offers the same next step and Cancel actions as `/bookings`, with errors shown on the page. Dates use the scheduling day. The placeholder ₹0.00 prices, Send Reminder, Calendar View, View and Edit controls were removed. `BookingDetailsServiceImpl.getBookingsByStoreAndStatus` accepts legacy status names. See [checks](TESTING.md#store-appointments-tab).
+
+## Webhook status ordering · 2026-12-28
+
+Backend `f11d98c` changes `WebhookController` and `PaymentOrderSyncService`. Late webhook events no longer move a settled payment backwards or replace its provider payment ID. Failed refunds are ignored, partial Razorpay refunds are recorded as partial, and in-progress payments sync as `PAYMENT_INITIATED`. 34 payment tests passed. See [checks](TESTING.md#webhook-status-ordering).
+
+## Gateway confirmation guard · 2026-12-28
+
+Backend `3b15284` changes `PaymentServiceImpl`. `POST /api/payments/{providerPaymentId}/confirm` no longer marks a pending payment paid. Razorpay and Stripe verification reject refunded payments. 74 payment and order tests passed. Webhook event ordering was handled in the next change. See [checks](TESTING.md#gateway-confirmation-guard).
+
+## Owner GST screens and service pricing · 2026-12-28
+
+Backend `0f49c12` and `27d1646`, dashboard `282a366`.
+
+- GST settings forms now show the backend validation message.
+- `GstComplianceService` reads HSN/SAC only from offerings in the selling store and rejects a foreign store before saving GST settings.
+- `OrderCatalogPriceResolver` now treats a service line ID as the store offering ID first, matching POS and booking invoices. `CustomerCatalog` passes the offering ID when pricing services.
+
+Chrome verified the owner's GST tab validation, catalog HSN/SAC fields and a mixed POS preview. Platform GST settings, a taxed sale and customer purchase history remain unverified. See [checks](TESTING.md#owner-gst-screens-and-service-pricing).
+
+## Lot receipts and prepaid booking cancellation · 2026-12-28
+
+Backend `1b1b21e` and `42cf890` and dashboard `27cc297` fix the three findings from the context refresh. No migration was added.
+
+- `LotSalesQuery` counts every settled sale through `LifecycleStatuses.isSettledSale`, including `PICKUP_COMPLETED` and `DELIVERED`.
+- Package revenue and discounts are split across components in proportion to each component's selling price times quantity. New package sales store that price as `unitPrice` in the package contents snapshot. Older sales use current component prices, and sales without a snapshot use the current package definition. If no component is priced, the split is even by quantity.
+- Customers cannot cancel a prepaid walk-in booking. The customer app tells them to contact the store, and staff cancellation still refunds the cash. Rescheduling remains available.
+
+Chrome on Kavya showed Hair Rubber Bands received ₹165.00 and Tic-Tac Hair Clips received ₹280.96. Backend 9090 and dashboard 5173 were left running. See [checks](TESTING.md#lot-receipts-and-prepaid-booking-cancellation).
+
+## Context refresh · 2026-12-28
+
+All application work described below is committed. Root `main` was at `92d66df`, backend `dec26-dev` at `165774b` and dashboard `2026-08-09-8tt0` at `eaf3498`, each level with its upstream branch. The only local backend change was `logs/app.log`. Earlier notes that say "pending", "working tree" or "uncommitted" describe the state when those checks ran.
+
+Flyway now ends at V57, so the next migration is V58. Order, booking and payment statuses use the independent ClApp names in [Domain and decisions](DOMAIN_AND_DECISIONS.md#lifecycle-and-payment-statuses-requested-2026-12-27). Older testing notes still quote the pre-V57 names. Local MySQL was listening on 3306. The backend on 9090 and the dashboard on 5173 were stopped.
+
+This refresh updated the shared context from source inspection. No application code changed and no tests or browser checks were rerun. Source inspection found three follow-ups in [Gap analysis](GAP_ANALYSIS.md#source-findings-from-the-2026-12-28-context-refresh): lot receipts omit `PICKUP_COMPLETED` and `DELIVERED` sales, lot receipts charge the full package price to each package component unit, and a customer cancellation of a staff-prepaid walk-in booking skips the prepaid refund.
+
 Order lifecycle and payment status are now separate. Local Flyway V57 remapped Kavya rows. Chrome on `/orders` showed Ready for pickup 4, including paid pickup 52 as `READY_FOR_PICKUP` with `PAYMENT_COMPLETED`, and unpaid pickups 33/42/43 as `READY_FOR_PICKUP` with `PAYMENT_PENDING`. POS Orders listed the same split. `/bookings` showed `BOOKING_PLACED` on booking 11 with Accept, and `SERVICE_COMPLETED` rows with Close booking and View invoice. See [checks](TESTING.md#lifecycle-and-payment-statuses).
 
-Orders now filters by date and status and lists the latest order first. Local Chrome on Kavya showed All time 21 orders starting at #57, Today 9 orders, Yesterday and Last week empty, Last 7 days 21, Last month empty, This month and This year 21, and a custom 24-25 Dec range with 12 orders. Status tabs showed Pending 0, Blocked 5, Completed 13 and Cancelled 3. Pending maps to CREATED. Order 52 still expanded with Complete and a disabled refund. See [checks](TESTING.md#orders-list-filters).
+Orders now filters by date and status and lists the latest order first. Local Chrome on Kavya showed All time 21 orders starting at #57, Today 9 orders, Yesterday and Last week empty, Last 7 days 21, Last month empty, This month and This year 21, and a custom 24-25 Dec range with 12 orders. That pass used the earlier Pending, Blocked, Completed and Cancelled tabs. The current tabs are Order placed, Order accepted, Ready for pickup, Pickup completed, Completed, Delivered and Cancelled, plus any other lifecycle status present. Order 52 still expanded with Complete and a disabled refund. See [checks](TESTING.md#orders-list-filters).
 
 Business capabilities passed in local Chrome on Kavya at desktop and a 390px viewport. `/capabilities` listed the seven switches as Inheriting Enabled and duration as Inheriting No additional limit. Disabling store Lot management hid Lots and blocked `/manage-lots` with `This feature is disabled in this workspace. Select another store to continue.` Inherit restored Lots. A temporary 30 minute duration override saved and then returned to inherit. Reload kept the restored defaults. See [checks](TESTING.md#business-capabilities).
 
@@ -16,7 +80,7 @@ Paid pickup refund is still blocked on live Kavya. Chrome placed customer pickup
 
 Walk-in pay-at-booking is available beside pay-after-completion. Local Chrome on Kavya collected cash when booking 25 was created, completed that booking on the same order with Invoice #19, refunded cancelled prepaid booking 26, and still charged booking 27 only on completion. Booking cash, completion, invoice and prepaid refund accept `booking.update`, so a customer service rep can finish a walk-in without POS `payment.create` or `invoice.create`. No live CSR account exists on Kavya. Temporary bookings 25-28 and their orders, invoices and inbox rows were removed. Bookings returned to 11. See [checks](TESTING.md#walk-in-pay-at-booking). `/audit-events` lists durable audit rows for accounts with `user.read`. Chrome on Kavya showed the owner login and the temporary booking writes. See [audit checks](TESTING.md#dashboard-audit-view).
 
-Persistent seller inbox dashboard verified in local Chrome on Kavya. The bell reads `/api/me/seller-notifications`, unread and cleared state survived reload, and the temporary booking and inbox rows were removed. See [checks](TESTING.md#seller-inbox). Business capabilities remain uncommitted. Local Flyway V55 and V56 successful. Chrome on Kavya verified `/capabilities` on desktop and a 390px viewport, including lot disable, inherit restore and a temporary duration override. See [configuration](CAPABILITIES.md) and [capability checks](TESTING.md#business-capabilities).
+Persistent seller inbox dashboard verified in local Chrome on Kavya. The bell reads `/api/me/seller-notifications`, unread and cleared state survived reload, and the temporary booking and inbox rows were removed. See [checks](TESTING.md#seller-inbox). Business capabilities are committed in backend `165774b` and dashboard `eaf3498`. Local Flyway V55 and V56 successful. Chrome on Kavya verified `/capabilities` on desktop and a 390px viewport, including lot disable, inherit restore and a temporary duration override. See [configuration](CAPABILITIES.md) and [capability checks](TESTING.md#business-capabilities).
 
 Native seller push deferred by user before implementation. No native delivery test or test records.
 
@@ -63,7 +127,7 @@ Codex added a configured-tenant public catalog for branch stock, current prices 
 
 The setup script also creates and verifies 54 catalog services and 54 active service offerings per branch, without creating prices or durations. Simulated authenticated API calls passed on initial import and rerun. The eight requested packages are pending their inclusions and selling terms. Clapp rejects retail packages without at least one service or product. The pending names are Haircut and styling packages, Hair spa packages, Facial and cleanup packages, Grooming packages, Complete makeover packages, Bridal and occasion packages, Monthly grooming packages, and Membership packages.
 
-Local provisioning complete for business 151 and stores 51 and 52. See [database checks](TESTING.md#express-saloons-local-import). Keep eight packages pending per user. Public catalog configuration remains unchanged. Branch managers still need to configure stock, pricing, durations, hours and contact details. The public catalog is an initial slice. Ordinary customer appointment booking, customer cart and history, other website sections, and remaining reporting are open. The existing customer app requires a subscription seat for self-service booking.
+Local provisioning complete for business 151 and stores 51 and 52. See [database checks](TESTING.md#express-saloons-local-import). Keep eight packages pending per user. Public catalog configuration remains unchanged. Branch managers still need to configure stock, pricing, durations, hours and contact details. The public catalog is an initial slice. Other website sections and remaining reporting are open. The signed-in customer app now supports ordinary appointment booking, a pickup cart and purchase history for linked customers.
 
 
 Codex completed [Mixed currency reports](TESTING.md#mixed-currency-reports) and verified cleanup. Local Chrome later confirmed expanded lot receipts. Store customer counts used completed orders. `/customers` Total Orders now uses the same completed-order count.

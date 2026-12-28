@@ -1,5 +1,16 @@
 # Frontend assessment
 
+## Source inventory · 2026-12-28
+
+Inspected committed dashboard `eaf3498` on `2026-08-09-8tt0`. The entries below summarize the screens added since the package work. Runtime evidence remains in the linked testing notes.
+
+- **Lifecycle statuses.** `src/common/lifecycleStatus.ts` normalizes order, booking and payment names and defines the next booking action for store and home visits. Orders, POS Orders, Bookings, receipts and sales reports use these helpers. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+- **Orders.** `src/features/orders/orderListFilters.ts` filters by date preset or custom range and lifecycle status tab, then sorts latest first. The page also handles pickup cash collection and pickup refunds. [Testing](TESTING.md#orders-list-filters)
+- **Bookings and subscriptions.** `/bookings` and `/home-visits` cover multi-service bookings, walk-in payment timing and completion invoices. `/subscriptions` covers packages, sales, renewals, seats and customer app settings. [Testing](TESTING.md#walk-in-pay-at-booking)
+- **Customer app.** Accounts with only CUSTOMER or GUEST roles open `src/features/customerApp`, which provides the marketplace, wishlist, pickup cart, purchases and bookings. [Testing](TESTING.md#responsive-marketplace)
+- **Capabilities, audit and notifications.** `/capabilities` edits feature switches, `/audit-events` lists audit rows, and the shell bell reads the seller inbox and registers web push. [Capabilities](CAPABILITIES.md) · [Audit](TESTING.md#dashboard-audit-view) · [Inbox](TESTING.md#seller-inbox)
+- **Catalog and currency.** Store country selection drives currency display, reports group by saved currency, and catalog issue icons appear on store offerings and packages. `/express-saloons` is a public catalog page. [Testing](TESTING.md#mixed-currency-reports)
+
 ## Cash and gateway checkout
 
 POS checkout keeps Cash selected by default and also offers Razorpay and Stripe. After a gateway order is placed, the cashier pays with Razorpay Checkout or is redirected to Stripe. `/payment/callback` verifies the Stripe session. Orders shows Collect payment for a pending gateway order. [Testing](TESTING.md#cash-and-gateway-checkout)

@@ -7,10 +7,19 @@
 - In-store booking uses BOOKING_PLACED, BOOKING_ACCEPTED, BOOKING_CONFIRMED, CUSTOMER_ARRIVED, SERVICE_INITIATED, SERVICE_COMPLETED and BOOKING_CLOSED. Home booking inserts STAFF_ASSIGNED, STAFF_DISPATCHED and STAFF_ARRIVED. Online/remote names exist for SESSION_INITIATED, SESSION_IN_PROGRESS and SESSION_COMPLETED.
 - Payment uses PAYMENT_PENDING, PAYMENT_INITIATED, PAYMENT_PARTIALLY_PAID, PAYMENT_COMPLETED, PAYMENT_FAILED, PAYMENT_REFUND_INITIATED, PAYMENT_PARTIALLY_REFUNDED and PAYMENT_REFUNDED. Gateway transaction rows keep provider COMPLETED and sync PAYMENT_* onto payment_info.
 - Live cash-first writes: POS place ORDER_ACCEPTED, pickup place READY_FOR_PICKUP, booking create BOOKING_PLACED, cash receipt PAYMENT_COMPLETED. Legacy CREATED, BLOCKED, PAID, PENDING, CONFIRMED and IN_PROGRESS remain readable aliases. V57 remaps stored rows. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+- Completion writes `PICKUP_COMPLETED` for a customer pickup, `DELIVERED` when the order has delivery info, and `COMPLETED` otherwise. Store metrics and customer rating eligibility count those three as settled sales.
+- Cash receipt is accepted on `ORDER_PLACED`, `ORDER_ACCEPTED`, `ORDER_INITIATED`, `ORDER_PACKED`, `READY_FOR_PICKUP`, `PICKUP_INITIATED` and `READY_FOR_DISPATCH`. Cancellation is allowed on `ORDER_PLACED`, `ORDER_ACCEPTED`, `ORDER_INITIATED`, `READY_FOR_PICKUP` and `ON_HOLD`, subject to the paid-order rule.
+- Every open booking status blocks the assigned staff slot. `SERVICE_COMPLETED`, `SESSION_COMPLETED`, `BOOKING_CLOSED` and `CUSTOMER_NO_SHOW` consume a subscription visit. Customers may cancel or reschedule only `BOOKING_PLACED`, `BOOKING_ACCEPTED`, `BOOKING_CONFIRMED` and `RESCHEDULED` bookings.
 
 ## Customer dashboard
 
-V51__customer_wishlist.sql keys entries by user, store, kind and offering. Explicit customer store links take precedence over business-wide links. Pickup reserves stock for one product per order with cash due at collection. Ordinary visits use configured duration and locations. Home visits require phone and address.
+V51__customer_wishlist.sql keys entries by user, store, kind and offering. Explicit customer store links take precedence over business-wide links. Pickup reserves stock with cash due at collection. `POST /pickup` takes one product, and `POST /pickup/cart` takes 1–100 distinct lines from one store. Ordinary visits use configured duration and locations. Home visits require phone and address.
+
+Customer appointment slots run from 09:00 to 18:00 in 30-minute steps. A store decides whether customers may choose an employee (off by default) and how many hours before the appointment a customer may still cancel or reschedule (2 by default). A customer reschedule sets `RESCHEDULED`. A prepaid walk-in booking (an order item with no invoice) can be cancelled only by staff, who refund the cash.
+
+Lot receipts count settled sales. For a package line, each component unit earns `package price × component selling price ÷ total component value`, and the line's discounts follow the same share. The component selling price is stored as `unitPrice` in the package contents snapshot at sale time.
+
+Product and service order line IDs are read as store offering IDs in the selling store, falling back to the business catalog ID. Pricing and GST lookup use the same order.
 
 ProductSellingPriceResolver uses the first available priced lot in FEFO order, then the store offering price (store_item_price type 3), then the business catalog amount. A priced offering cannot be reassigned to a different store or base product.
 
@@ -22,7 +31,7 @@ Use the assigned ISO country and Java currency mapping. Unassigned stores and hi
 
 - A store subscription package is separate from a one-time POS package. Existing package item type 4, catalog services and staff bookings stay unchanged.
 - Phase 1 is cash-first and uses existing `subscription.create`, `subscription.read`, `subscription.manage` and `subscription.cancel` grants for business owner, store owner, store admin and store manager. Phase 2 lets staff book HOME visits when the store service supports home.
-- Catalog and store services store `visitLocation` STORE, HOME or BOTH. Existing rows default to STORE. A booking location is STORE or HOME. HOME requires an address and a customer phone. The assigned employee cannot overlap another PENDING, CONFIRMED or IN_PROGRESS booking; duration defaults to 30 minutes. Subscription quotas apply to home visits the same way as in-store visits. [Verification](TESTING.md#staff-home-visits)
+- Catalog and store services store `visitLocation` STORE, HOME or BOTH. Existing rows default to STORE. A booking location is STORE or HOME. HOME requires an address and a customer phone. The assigned employee cannot overlap another open booking; duration defaults to 30 minutes. Subscription quotas apply to home visits the same way as in-store visits. [Verification](TESTING.md#staff-home-visits)
 - Locked defaults: cash sale, manual renewal, shared visit quotas across seats, cancel restores a reserved visit, no-show uses a visit, unused visits expire with the term, the buyer is seat 1, and the store assigns the employee on the booking.
 - Flexible later: package-editable services, unlimited or quota visits, term prices, seat count, terms text, later employee choice, and later visit location.
 - Package create offers Monthly Care, Unlimited Care, Family Care and Flexible Package. Flexible Package leaves services, quotas, seats, terms and prices editable before save. The saved package list is the pick list for selling. [Verification](TESTING.md#subscription-package-create-options)
@@ -34,7 +43,7 @@ Use the assigned ISO country and Java currency mapping. Unassigned stores and hi
 ## Store packages (requested 2026-12-24)
 
 - A package is a collection of store products, services, or both. Each line has its own quantity.
-- Suggested package price is the sum of current item selling prices times quantity. Product selling price and purchase cost follow the first available priced FEFO lot. Service minimum cost is the package analog of product purchase cost. Package purchase cost is quantity times product purchase cost plus quantity times service minimum cost.
+- Suggested package price is the sum of current item selling prices times quantity. Product selling price follows `ProductSellingPriceResolver`, and purchase cost follows the first available priced FEFO lot. Service minimum cost is the package analog of product purchase cost. Package purchase cost is quantity times product purchase cost plus quantity times service minimum cost.
 - Catalog services store minimum cost, MRP and selling price. Selling price cannot be below minimum cost.
 - Package totals are purchase cost, MRP, selling price and discount against the package price. Discount is MRP total minus package price, not below zero.
 - Package price can be edited. If a component price changes and the package price still equals the previous suggested price, the package price follows the new suggested price. The business is asked to review or edit the price.
@@ -85,7 +94,7 @@ For future decisions capture the task ID, date, decision owner, approval status,
 ## Cash and gateway checkout (requested 2026-12-24)
 
 - POS checkout keeps cash as the default tender and also offers Razorpay and Stripe. Cash still records an explicit receipt. Gateway orders stay pending until provider evidence is verified: Razorpay checkout signature plus a captured or authorized payment of the saved amount, or a Stripe Checkout session whose payment status is paid.
-- The local confirm endpoint is not used by POS. Placeholder Razorpay or Stripe keys fail initiation and leave the order unpaid. Paid cash and paid gateway orders cannot be cancelled without a refund flow. Enabling gateway checkout does not by itself mark the platform as collecting consideration for TCS. [Verification](TESTING.md#cash-and-gateway-checkout)
+- The confirm endpoint is not used by POS and cannot mark a payment paid. It returns an already completed payment and rejects any other status. Provider verification cannot reopen a refunded payment. Webhooks move a payment forward only: a completed payment accepts only refunds, a partial refund accepts only a full refund, and a full refund is final. A failed attempt can still be followed by a successful capture. An unpaid Stripe checkout session stays in progress. Placeholder Razorpay or Stripe keys fail initiation and leave the order unpaid. Paid cash and paid gateway orders cannot be cancelled without a refund flow. Enabling gateway checkout does not by itself mark the platform as collecting consideration for TCS. [Verification](TESTING.md#cash-and-gateway-checkout)
 
 ## GST compliance flow (requested 2026-12-24)
 

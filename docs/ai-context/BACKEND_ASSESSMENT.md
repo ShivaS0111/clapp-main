@@ -1,5 +1,17 @@
 # Backend assessment
 
+## Source inventory · 2026-12-28
+
+Inspected committed backend `165774b` on `dec26-dev`. The entries below summarize the modules added since V43. Runtime evidence remains in the linked testing notes.
+
+- **Lifecycle and payment statuses.** `LifecycleStatuses` and `PaymentStatuses` normalize legacy names. V57 rewrites stored order, booking and `payment_info` values. POS placement writes `ORDER_ACCEPTED`, pickup placement writes `READY_FOR_PICKUP`, and completion writes `PICKUP_COMPLETED` for pickups, `DELIVERED` when delivery info is present, and otherwise `COMPLETED`. `POST /api/orders/{id}/status` accepts canonical names under `order.update`. Store metrics count settled sales through `LifecycleStatuses.isSettledSale`. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+- **Capabilities.** `feature/capability` stores V56 overrides and enforces them at order placement, booking validation, pickup, package, subscription and lot writes. [Capabilities](CAPABILITIES.md)
+- **Seller notifications.** `feature/sellerpush` serves web push and the saved inbox. V54 and V55 create MySQL triggers on order, booking and payment changes. [Testing](TESTING.md#seller-web-push) · [Inbox](TESTING.md#seller-inbox)
+- **Customer app.** `feature/customerapp` links logins to customers and subscription seats (V48) and serves the shop, wishlist (V51), pickup checkout (V52 refund fields), seller ratings (V53), slots, employee choice, booking, cancellation and rescheduling. [Testing](TESTING.md#customer-marketplace)
+- **Express Saloons.** `feature/expresssaloons` exposes `GET /api/express-saloons/catalog` for the business configured by `app.express-saloons.business-id`. [Testing](TESTING.md#express-saloons-local-import)
+- **Currency and catalog.** V49 adds service brands. V50 adds store country and saved order and invoice currency. [Testing](TESTING.md#store-currency)
+- **Subscriptions and bookings.** V44 through V47 add store subscriptions, booking invoices, multiple booking services and visit location. `BookingCompletionInvoiceService` handles pay-at-booking cash, prepaid refunds and completion invoices. [Testing](TESTING.md#walk-in-pay-at-booking)
+
 ## Order and invoice package contents
 
 V43 adds nullable `package_contents` on `order_items` and `invoice_item`. Place-order snapshots the sold package products, services and quantities as JSON. Invoice generation copies that snapshot. Client-supplied package contents are ignored. [V43](../../ClappN/src/main/resources/db/migration/V43__order_invoice_package_contents.sql) · [Testing](TESTING.md#order-and-invoice-package-contents)

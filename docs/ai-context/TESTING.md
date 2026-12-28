@@ -1,5 +1,75 @@
 # Testing
 
+### Manage Lots sorting and filters
+
+2026-12-28. Dashboard `eaf3498` plus the changes later committed on 2026-12-28. `npx vitest run src/features/lots` passed 11 tests, including `lotSort.test.ts`. `npm run typecheck` and scoped ESLint passed.
+
+Chrome on `/manage-lots` reordered groups in both directions for every sortable column, and lots inside Designer Hair Clips followed the Total sort. The filters opened on Kavya Retail Business and Kavya. Search, clearing and reselecting the store, and Clear all filters from `/manage-lots?product=58` worked.
+
+### Manage Lots product link
+
+2026-12-28. Dashboard `eaf3498` plus the changes later committed on 2026-12-28. `npm run typecheck` and scoped ESLint passed. Chrome on `/manage-lots?product=58` selected Black Bead Chains and showed only its lot. Choosing All products restored all 77 groups.
+
+### Store catalog and inventory tabs
+
+2026-12-28. Dashboard `eaf3498` plus the changes later committed on 2026-12-28. `npx vitest run src/components/store/tabs src/features/store` passed 15 tests. `npm run typecheck` and scoped ESLint passed.
+
+Chrome on `/store/1` showed 77 products with live stock, 6 services with 11 bookings, and 77 inventory rows totaling 2,016 units. Inventory filtering and sorting worked. View opened `/product/1`, service Edit opened the Edit Store Service form, and View lots opened the matching product in Manage Lots. All three tabs fit a 390px viewport.
+
+### Product lot count
+
+2026-12-28. Dashboard `eaf3498` plus the changes later committed on 2026-12-28. `npm run typecheck` and scoped ESLint passed. Chrome on `/store-offered-products` showed counts for 77 products totaling 79 lots, matching Manage Lots. Designer Hair Clips showed 2 in table and grid views, the count opened `/manage-lots?product=4`, and `/product/4` showed 2 lots.
+
+### Manage Lots group summary
+
+2026-12-28. Dashboard `eaf3498` plus the changes later committed on 2026-12-28. `npx vitest run src/features/lots src/features/storeOfferedProduct` passed 10 tests, including `lotGroupSummary.test.ts`. `npm run typecheck` and scoped ESLint passed.
+
+Chrome on `/manage-lots` showed Designer Hair Clips with 124 total, 1 sold, 123 remaining, MRP 74.99 – 120.00 and selling price 50.00, matching its two lots and `/product/4`. The group purchase cost icon opened its dialog without expanding the row. The edit price and price history icons opened their dialogs. The product detail Lots tab showed the same compact price cell, and a 390px viewport kept the table horizontally scrollable. No price was saved, so the group price refresh after a save was not run live. No empty or out-of-stock group existed in the Kavya data.
+
+The combined Cost & sales dialog showed Black Hair Pins at ₹336.00 purchase cost and ₹32.00 received. Designer Hair Clips listed both lots' costs and ₹64.00 received, and a lot without sales showed ₹0.00. `/product/4` opened the same dialog. The focused lot tests then passed 11.
+
+### Live store page tabs
+
+2026-12-28. Dashboard `eaf3498` plus the changes later committed on 2026-12-28. `npx vitest run src/components/store/tabs src/features/store src/features/promotions` passed 10 tests. `npm run typecheck` and scoped ESLint passed.
+
+Chrome on `/store/1` no longer showed Expenses or Suppliers. Alerts showed 4 items: unpaid pickups 33, 42 and 43 and booking 11 awaiting acceptance. View appointments opened the full appointment list with booking 11. Promotions listed `PONGAL20` as DRAFT, matching `/promotions`, and the New and Edit forms opened and cancelled. No promotion was saved.
+
+### Store appointments tab
+
+2026-12-28. Backend `165774b` and dashboard `eaf3498` plus the changes later committed on 2026-12-28. `npx vitest run src/components/store/tabs/StoreAppointments.test.tsx` passed 3 tests. `npm run typecheck` and scoped ESLint on the changed store files passed. Backend `Booking*Test` passed 9 tests.
+
+Chrome on `/store/1` previously showed no-show booking 3 as scheduled with Approve and Cancel. After the change it showed `CUSTOMER_NO_SHOW` with no actions, and today's counts were 1 appointment and 1 no-show. All Dates listed the 11 bookings with the same dates and statuses as `/bookings`. Booking 11 offered Accept and Cancel, and the Scheduled filter left only booking 11. The list fit a 390px viewport, and Open Bookings opened `/bookings`. No booking status was changed live.
+
+### Webhook status ordering
+
+2026-12-28. Backend `165774b` plus the changes later committed on 2026-12-28. `.\mvnw.cmd -q "-Dtest=biz.craftline.server.feature.paymentmanagement.**.*Test" "-DargLine=-javaagent:C:/Users/Shiva/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.8/byte-buddy-agent-1.14.8.jar" test` passed 34 tests. `WebhookControllerTest` covers ignored late failure, authorization and failed-refund events, refund progression, an unpaid Stripe session and a capture after a failure. `PaymentOrderSyncServiceTest` covers a failed attempt leaving a paid order paid. The local backend reported UP. An unsigned local webhook was accepted because development skips verification when the secret is a placeholder. No provider-signed webhook was run.
+
+### Gateway confirmation guard
+
+2026-12-28. Backend `165774b` plus the changes later committed on 2026-12-28. `.\mvnw.cmd -q "-Dtest=biz.craftline.server.feature.paymentmanagement.**.*Test,OrderServiceImplTest" "-DargLine=-javaagent:C:/Users/Shiva/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.8/byte-buddy-agent-1.14.8.jar" test` passed 74 tests. `PaymentServiceImplTest` covers a pending confirm leaving the payment pending and Razorpay and Stripe verification refusing refunded payments. The local backend restarted and reported UP. An unauthenticated confirm request returned 401. No live gateway payment was run.
+
+### Owner GST screens and service pricing
+
+2026-12-28. Root `92d66df`, backend `165774b` and dashboard `eaf3498` plus the changes later committed on 2026-12-28. `.\mvnw.cmd -q "-Dtest=GstComplianceServiceTest,GstRulesTest,OrderCatalogPriceResolverTest,OrderServiceImplTest,PromotionControllerManualPermissionTest,CustomerCatalogTest,BookingCompletionInvoiceServiceTest,InvoiceServiceImplUnitTest,InvoicePdfServiceTest" "-DargLine=-javaagent:C:/Users/Shiva/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.8/byte-buddy-agent-1.14.8.jar" test` passed 83 tests. Dashboard `npm run typecheck` and `npx eslint src/features/gst` passed.
+
+Chrome as the Kavya owner opened the GST tab on `/business/101`. Saving Regular without a GSTIN first showed `Request failed with status code 400`. After the fix it showed `A regular taxpayer needs a GSTIN`. An invalid GSTIN showed `Enter a valid 15-character GSTIN`, and Unregistered without an enrolment number showed `An unregistered seller needs a GST enrolment number`. `/gst-settings` denied the owner because it requires SYSTEM_ADMIN. The product and service forms showed HSN or SAC, tax classification and default GST treatment. A POS cart with one product, four services and Hair Care Combo reached a server preview of ₹1,294.00 with ₹0.00 GST, matching the cart. The cart was cleared and no order was placed. `/invoices` listed 7 invoices. No GST values were saved.
+
+Not checked: platform GST settings as SYSTEM_ADMIN, a taxed sale and its invoice PDF, and customer purchase history after V57. The available customer test password was rejected.
+
+### Lot receipts and prepaid booking cancellation
+
+2026-12-28. Root `92d66df`, backend `165774b` and dashboard `eaf3498` plus the changes later committed on 2026-12-28. `.\mvnw.cmd -q "-Dtest=LotSalesQueryTest,ProductLotControllerTest,CustomerAppServiceTest,PackageContentsJsonTest,InvoicePdfServiceTest,OrderServiceImplTest" "-DargLine=-javaagent:C:/Users/Shiva/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.8/byte-buddy-agent-1.14.8.jar" test` passed 67 tests. Dashboard `npm run typecheck` and `npm run lint` passed, and `CustomerShop.test.tsx` passed 10 tests.
+
+Chrome on Kavya as the owner opened `/manage-lots`. Hair Rubber Bands received ₹165.00 from `7x25 (-10 discount)`, up from ₹90.00 because pickup-completed order 55 (₹75.00) is now counted. Tic-Tac Hair Clips lot `KAVYA-tic-tac-hair-clips` received ₹280.96: `3x35 (-5 discount)` ₹100.00, `4x33.41 (-6.68 discount)` ₹126.96 from package orders 5 and 6, and `2x30 (-6 discount)` ₹54.00. Lot `fgfghg` stayed at ₹30.00. Product Details for product 2 showed the same amounts. Order 6 still listed its package contents. No test records were created.
+
+The new `unitPrice` snapshot on a fresh package sale and the prepaid-booking message in the live customer app were covered by automated tests only.
+
+### Context refresh
+
+2026-12-28. Checked Git state in root `92d66df`, backend `165774b` and dashboard `eaf3498`. Application source was clean, and only backend `logs/app.log` was modified. Inspected routes, controllers, lifecycle status helpers and migrations V44 through V57. No tests or browser checks were run for this documentation refresh. MySQL was listening on 3306. Backend 9090 and dashboard 5173 were stopped.
+
+The 2026-12-27 checks below were run on the working trees that were later committed as backend `165774b` and dashboard `eaf3498`. Checks recorded before the lifecycle change quote the pre-V57 status names.
+
 ### Lifecycle and payment statuses
 
 2026-12-27. Root cb8cd2e, backend 2cc33e8 and dashboard 4773dcc plus pending lifecycle source. `.\mvnw.cmd "-DargLine=-javaagent:C:/Users/Shiva/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.8/byte-buddy-agent-1.14.8.jar" "-Dtest=OrderServiceImplTest,InvoiceServiceImplUnitTest,CustomerAppServiceTest,BookingVisitServiceTest,OrderControllerTest,PaymentServiceImplTest,WebhookControllerTest,StoreControllerTest,BookingCompletionInvoiceServiceTest,LotSalesQueryTest" test` passed 110 tests. Dashboard `npm test` passed 167 tests. `npm run typecheck` and scoped ESLint on the status files passed. Local backend restart applied Flyway V57. MySQL then stored order 52 as READY_FOR_PICKUP with PAYMENT_COMPLETED, order 53 as CANCELLED with PAYMENT_PENDING, booking 11 as BOOKING_PLACED, and payment_info as PAYMENT_COMPLETED 16 and PAYMENT_PENDING 6. Chrome at localhost:5173 signed in as the Kavya owner opened `/orders`. Tabs showed All 21, Order placed 0, Order accepted 1, Ready for pickup 4, Pickup completed 1, Completed 12, Delivered 0 and Cancelled 3. Order 52 listed PAYMENT_COMPLETED · CASH and Ready for pickup, and expanded with Complete and disabled Refund cash and cancel. POS Orders listed READY_FOR_PICKUP with PAYMENT_PENDING and Record cash on 33/42/43, and READY_FOR_PICKUP with PAYMENT_COMPLETED and Complete order on 52. `/bookings` listed BOOKING_PLACED 1, SERVICE_COMPLETED 8 and CANCELLED 1. Booking 11 expanded with Accept and Cancel. Completed home booking 10 showed Close booking, Invoice and View invoice. No order or booking status was changed. Customer purchase history was not rechecked in this pass. Home delivery and online/remote booking products remain unimplemented; those status names exist on the enums.

@@ -10,6 +10,8 @@ Start with [context policy](CONTEXT_POLICY.md), [handover](HANDOVER.md), and the
 - [Frontend assessment](FRONTEND_ASSESSMENT.md) records active dashboard routes, session handling and API client findings.
 - [Feature coverage](FEATURE_COVERAGE.md) and [API to UI mapping](API_UI_MAPPING.md) track workflow evidence. [Gap analysis](GAP_ANALYSIS.md) and [technical debt](TECHNICAL_DEBT.md) record follow-up work.
 - [Domain and decisions](DOMAIN_AND_DECISIONS.md) tracks business rules and architectural decision evidence.
+- [Business capabilities](CAPABILITIES.md) describes the type, business and store feature switches, their API and rollout.
+- [24 Dec 2026 status snapshot](project-status-on-24Dec2026.txt) is a historical checkpoint. Use [Project status](PROJECT_STATUS.md) for the current state.
 - [Testing](TESTING.md) lists available checks and how to record verification.
 - [V35 pre-upgrade SQL](V35_GRANT_PREFLIGHT.sql) predicts reassignment candidates. [V36 grant review](V36_GRANT_REVIEW.md) explains the results and post-upgrade checks.
 - [Context manifest](CONTEXT_MANIFEST.json) maps repository-relative source paths to documentation and tasks.

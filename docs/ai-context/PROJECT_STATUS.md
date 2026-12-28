@@ -1,12 +1,26 @@
 # Project status
 
+## Current checkpoint · 2026-12-28
+
+- Revisions: root `92d66df` on `main`, backend `6cb082c` on `dec26-dev`, dashboard `7d25360` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
+- Schema: Flyway V1 through V57. The local `clapp` database was last recorded at V57.
+- Latest recorded checks, from 2026-12-27 before those commits: 110 focused backend tests, 167 dashboard tests and dashboard typecheck passed. The latest lifecycle pass used scoped ESLint. The last recorded production build was the 2026-12-27 capabilities pass, and the last recorded project-wide lint was on dashboard `4867f9c` plus catalog edits.
+- Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.
+- Committed: Manage Lots group summaries, combined cost and sales dialog, sorting and filter fixes, and product lot counts. [Lots](TESTING.md#manage-lots-group-summary) · [Lot count](TESTING.md#product-lot-count)
+- Committed fix: store page Products, Services and Inventory use live data. Personnel and Customers still have placeholders. [Checks](TESTING.md#store-catalog-and-inventory-tabs)
+- Committed fix: store page Promotions and Alerts use live data, and mock Expenses and Suppliers tabs are hidden. [Checks](TESTING.md#live-store-page-tabs)
+- Committed fix: the store Appointments tab follows the booking lifecycle. [Checks](TESTING.md#store-appointments-tab)
+- Committed fix: gateway payments can be completed only through provider verification, and late webhooks cannot reverse a settled payment. [Checks](TESTING.md#gateway-confirmation-guard) · [Webhooks](TESTING.md#webhook-status-ordering)
+- Committed fixes: GST validation messages, store-scoped HSN/SAC lookup and offering-first service pricing. [Checks](TESTING.md#owner-gst-screens-and-service-pricing)
+- Committed fixes: lot receipt status filtering, package pricing in lot receipts, and customer cancellation of a prepaid walk-in booking. 67 focused backend tests and dashboard typecheck and lint passed. [Gap analysis](GAP_ANALYSIS.md#source-findings-from-the-2026-12-28-context-refresh)
+
 ### Lifecycle and payment statuses
 
 Order, booking and payment now use separate ClApp status lists. POS placement writes ORDER_ACCEPTED, pickup placement writes READY_FOR_PICKUP, and payment writes PAYMENT_PENDING or PAYMENT_COMPLETED. Local Flyway V57 remapped existing Kavya rows. Chrome verified Orders, POS Orders and Bookings. [Testing](TESTING.md#lifecycle-and-payment-statuses)
 
 ### Orders list filters
 
-`/orders` filters by Today, Yesterday, Last week, Last 7 days, Last month, This month, This year and a custom range, with Pending, Blocked, Completed, Cancelled and other status tabs. The list is sorted latest first. Chrome on Kavya verified those filters on desktop and a 390px viewport. [Testing](TESTING.md#orders-list-filters)
+`/orders` filters by Today, Yesterday, Last week, Last 7 days, Last month, This month, This year and a custom range, with lifecycle status tabs for Order placed, Order accepted, Ready for pickup, Pickup completed, Completed, Delivered, Cancelled and any other status present. The list is sorted latest first. Chrome on Kavya verified those filters on desktop and a 390px viewport. [Testing](TESTING.md#orders-list-filters)
 
 ### Walk-in pay-at-booking
 
@@ -62,7 +76,7 @@ Express Saloons is provisioned locally. [Import checks](TESTING.md#express-saloo
 
 [Mixed currency store metrics](TESTING.md#mixed-currency-store-metrics) verified in Chrome with separate INR and GBP totals and averages. Temporary data removed.
 
-[Store revenue by currency](TESTING.md#store-revenue-by-currency) uses GET /api/stores/{storeId}/metrics. Each of todayByCurrency, lastSevenDaysByCurrency and monthByCurrency groups totals and counts by saved currency for completed and delivered sales. Legacy scalar revenue fields cover only the current currency.
+[Store revenue by currency](TESTING.md#store-revenue-by-currency) uses GET /api/stores/{storeId}/metrics. Each of todayByCurrency, lastSevenDaysByCurrency and monthByCurrency groups totals and counts by saved currency for settled sales (`COMPLETED`, `PICKUP_COMPLETED`, `DELIVERED`). Legacy scalar revenue fields cover only the current currency.
 
 [GBP cash sale](TESTING.md#gbp-cash-sale) verified through payment, thermal receipt and generated invoice PDF after switching workspaces. Test rows removed.
 
@@ -70,7 +84,7 @@ Express Saloons is provisioned locally. [Import checks](TESTING.md#express-saloo
 
 [Edit Store country selection and persistence](TESTING.md#edit-store-country-picker) verified in Chrome. Store edits preserve the original creator.
 
-[Store currency](TESTING.md#store-currency) implemented in the working trees. Local V50 applied and historical currency checked. [Browser verification](TESTING.md#local-v50-verification) passed for INR to GBP and back on one store.
+[Store currency](TESTING.md#store-currency) implemented and committed. Local V50 applied and historical currency checked. [Browser verification](TESTING.md#local-v50-verification) passed for INR to GBP and back on one store.
 
 [Brand-only edits](TESTING.md#brand-only-edits-without-minimum-cost) on existing services with no minimum cost preserve the missing cost.
 
@@ -94,7 +108,7 @@ Store subscriptions can be packaged, sold for cash, and used for in-store bookin
 
 Sold packages now show the included products, services and quantities on the order and invoice. Local Chrome on Kavya placed cash order 6 for Hair Care Combo and generated invoice 1. Both listed 2× Tic-Tac Hair Clips and 1× Alterations. [Testing](TESTING.md#order-and-invoice-package-contents)
 
-POS now lists active store packages with products and services. Local Chrome on Kavya found Hair Care Combo, added it at ₹210.00, and the server preview payable was ₹210.00. A cash package order was not placed. [Testing](TESTING.md#pos-package-sales)
+POS now lists active store packages with products and services. Local Chrome on Kavya found Hair Care Combo, added it at ₹210.00, and the server preview payable was ₹210.00. A cash package order was later placed and invoiced as order 6. [Testing](TESTING.md#pos-package-sales)
 
 Package create and edit hide the catalog until a search, then populate matching products and services for multi-select. Local Chrome on Kavya searched `hair`, added two products together, then added Alterations from a service search. [Testing](TESTING.md#package-search-multi-select)
 
@@ -104,9 +118,9 @@ Catalog services now store minimum cost, MRP and selling price. Package purchase
 
 Packages now support product and service quantities, suggested pricing, totals, expiry and a review notice when component prices change. Matching packages appear on the store product and service catalogs. Local Chrome on Kavya verified create, search, totals, catalog display and the price-review notice. [Testing](TESTING.md#package-items-pricing-and-catalog)
 
-Store Offered Products, Manage Lots and Product Details now show total, blocked, sold and remaining stock. Focused dashboard checks passed. Browser verification of those stock columns is still open after the earlier local admin sign-in failure. [Testing](TESTING.md#store-offered-product-and-lot-stock)
+Store Offered Products, Manage Lots and Product Details now show total, blocked, sold and remaining stock. Focused dashboard checks passed, and local Chrome on Kavya later confirmed those stock columns. [Testing](TESTING.md#store-offered-product-and-lot-stock)
 
-Manage Lots and Product Details hide purchase cost behind an info icon. Add Lot links quantity, purchase cost and entire lot price. Lot rows show completed-sales receipts and a quantity-by-price history dialog. Focused backend tests and dashboard typecheck, lint and purchase-math tests passed. Browser verification of those lot screens is still open after local admin sign-in failed. [Testing](TESTING.md#lot-purchase-cost-and-sales-received)
+Manage Lots and Product Details hide purchase cost behind an info icon. Add Lot links quantity, purchase cost and entire lot price. Lot rows show completed-sales receipts and a quantity-by-price history dialog. Focused backend tests and dashboard typecheck, lint and purchase-math tests passed. Local Chrome on Kavya later confirmed the lot columns and receipt dialog. [Testing](TESTING.md#manage-lots-columns) [Testing](TESTING.md#lot-purchase-cost-and-sales-received)
 
 The lot Edit Price dialog now changes MRP and selling price. Manage Lots labels purchase cost, MRP and selling price separately. Local Chrome on Kavya verified the Black Bead Chains lot dialog and restored MRP 199. [Testing](TESTING.md#lot-mrp-in-price-dialog)
 
@@ -118,7 +132,7 @@ GST compliance for cash POS is implemented: platform TCS configuration, seller G
 
 Cash-first role grants are aligned. Cashier POS can read services and stock. Business owner can manage promotions. Store manager can add products and set a first lot price. `STORE_ADMIN` is seeded. Live Thorough Test Business checks and local Chrome matched those grants. The store-admin fixture account is still unprovisioned. [Testing](TESTING.md#cash-first-role-grant-alignment)
 
-Durable audit now records authentication, denials and mutating API actions, including login, customer create, price change, cash, completion and invoice generation. Live Thorough Test Business checks retrieved those rows and confirmed cashier lot transactions store the cashier user id. STORE_ADMIN is still missing. [Testing](TESTING.md#durable-mutation-audit)
+Durable audit now records authentication, denials and mutating API actions, including login, customer create, price change, cash, completion and invoice generation. Live Thorough Test Business checks retrieved those rows and confirmed cashier lot transactions store the cashier user id. STORE_ADMIN was seeded later, and `/audit-events` now lists these rows. [Testing](TESTING.md#durable-mutation-audit)
 
 Catalog products, catalog services and product lots can store an optional MRP. Product and service surfaces show MRP and a discount percent against the current selling price. Local Chrome on Kavya Traders verified catalog MRP, lot MRP and the offering and POS product display. [Testing](TESTING.md#catalog-and-lot-mrp)
 

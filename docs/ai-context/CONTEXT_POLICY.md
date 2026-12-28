@@ -21,6 +21,7 @@ This policy applies to every assistant working in the Craftline workspace. Sourc
 1. Inspect the actual diff and check acceptance criteria. Run relevant checks when authorized and record commands, results, tested revision and working-tree scope. Explicitly record checks that could not run.
 2. Update affected module and workflow evidence, API and database documentation if applicable, feature coverage, backlog, status, manifest and handover. Record the commit and assessed dirty changes for each affected checkout. Leave unrelated sections alone.
 3. Mark context fresh only for the depth and source snapshot actually assessed. Track inventory, behavioral analysis and runtime verification separately.
-4. Close the task once acceptance, required verification and context synchronization are satisfied. If required checks are unavailable, record implemented but unverified and leave the verification action visible.
+4. Commit completed code changes locally in each affected checkout, grouped by change or feature, with a message that describes it. Leave logs out and push only when asked.
+5. Close the task once acceptance, required verification and context synchronization are satisfied. If required checks are unavailable, record implemented but unverified and leave the verification action visible.
 
 A future deterministic validator can check manifest shape, path coverage, task IDs and changed-path warnings. It needs separate scope approval before implementation. Optional hooks or CI would require explicit approval to activate. Semantic accuracy requires source review.

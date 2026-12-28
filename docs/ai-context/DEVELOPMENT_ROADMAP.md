@@ -1,5 +1,9 @@
 # Development roadmap
 
+### Follow-ups from the 2026-12-28 context refresh
+
+Implemented and committed. Lot receipts count all settled sales and split package revenue by component value. Prepaid walk-in bookings are cancelled by staff. Remaining check: the prepaid message in the live customer app and the price snapshot on a new package sale. [Gap analysis](GAP_ANALYSIS.md#source-findings-from-the-2026-12-28-context-refresh)
+
 ### Orders list filters
 
 The orders screen now has date presets, a custom range, status tabs and latest-first sorting. Follow up only if server-side paging is needed for larger stores. Order lifecycle and payment status are now separate ClApp lists; remaining work is live home delivery and online/remote booking products.

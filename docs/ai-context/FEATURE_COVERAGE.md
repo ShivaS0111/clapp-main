@@ -4,6 +4,10 @@
 
 Orders, bookings and payments now keep independent status lists. Pickup, in-store POS, in-store booking and home booking use the requested lifecycle names. Payment uses PAYMENT_* names. Chrome on Kavya showed paid pickup 52 as READY_FOR_PICKUP and PAYMENT_COMPLETED, and unpaid pickups as READY_FOR_PICKUP and PAYMENT_PENDING. [Testing](TESTING.md#lifecycle-and-payment-statuses)
 
+### Orders list filters, walk-in payment and audit view
+
+`/orders` filters by date and lifecycle status and sorts latest first. Walk-in bookings can be paid at booking or after completion. `/audit-events` lists durable audit rows. [Filters](TESTING.md#orders-list-filters) · [Walk-in payment](TESTING.md#walk-in-pay-at-booking) · [Audit](TESTING.md#dashboard-audit-view)
+
 ### Business capabilities
 
 [Business capabilities](CAPABILITIES.md) covers type, business and store settings, per-operation checks, audited resets, workspace navigation and direct route gating. Chrome on Kavya verified `/capabilities` on desktop and a 390px viewport. Other modules retain existing behavior.
@@ -44,7 +48,7 @@ Catalog error icons explain missing or invalid fields only on store offerings an
 
 [Mixed currency store metrics](TESTING.md#mixed-currency-store-metrics) verified in Chrome with separate INR and GBP totals and averages. Temporary data removed.
 
-[Store revenue by currency](TESTING.md#store-revenue-by-currency) uses GET /api/stores/{storeId}/metrics. Each of todayByCurrency, lastSevenDaysByCurrency and monthByCurrency groups totals and counts by saved currency for completed and delivered sales. Legacy scalar revenue fields cover only the current currency.
+[Store revenue by currency](TESTING.md#store-revenue-by-currency) uses GET /api/stores/{storeId}/metrics. Each of todayByCurrency, lastSevenDaysByCurrency and monthByCurrency groups totals and counts by saved currency for settled sales (`COMPLETED`, `PICKUP_COMPLETED`, `DELIVERED`). Legacy scalar revenue fields cover only the current currency.
 
 [GBP cash sale](TESTING.md#gbp-cash-sale) verified through payment, thermal receipt and generated invoice PDF after switching workspaces. Test rows removed.
 

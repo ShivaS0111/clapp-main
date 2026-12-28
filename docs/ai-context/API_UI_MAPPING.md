@@ -2,7 +2,15 @@
 
 ### Lifecycle and payment statuses
 
-Order reads return canonical lifecycle names such as ORDER_ACCEPTED, READY_FOR_PICKUP, PICKUP_COMPLETED, COMPLETED and DELIVERED. Payment reads return PAYMENT_PENDING, PAYMENT_COMPLETED, PAYMENT_FAILED and PAYMENT_REFUNDED independently of the order or booking lifecycle. Booking reads return BOOKING_PLACED through BOOKING_CLOSED, with home visits using STAFF_ASSIGNED, STAFF_DISPATCHED and STAFF_ARRIVED. `/orders`, POS Orders and `/bookings` display those names. V57 remaps stored CREATED, BLOCKED, PAID, PENDING and older booking names. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+Order reads return canonical lifecycle names such as ORDER_ACCEPTED, READY_FOR_PICKUP, PICKUP_COMPLETED, COMPLETED and DELIVERED. Payment reads return PAYMENT_PENDING, PAYMENT_COMPLETED, PAYMENT_FAILED and PAYMENT_REFUNDED independently of the order or booking lifecycle. Booking reads return BOOKING_PLACED through BOOKING_CLOSED, with home visits using STAFF_ASSIGNED, STAFF_DISPATCHED and STAFF_ARRIVED. `/orders`, POS Orders and `/bookings` display those names. V57 remaps stored CREATED, BLOCKED, PAID, PENDING and older booking names. `POST /api/orders/{id}/status?status=` and `POST /api/booking-details/{id}/status?status=` accept the canonical names and legacy aliases. Backend `LifecycleStatuses` and `PaymentStatuses` and dashboard `src/common/lifecycleStatus.ts` hold the mappings. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+
+### Walk-in pay-at-booking
+
+`POST /api/booking-details` accepts `payAtBooking`. For a walk-in, `BookingCompletionInvoiceService.collectAtBooking` places and pays a cash service order. Completion finishes that order and generates the invoice. Staff cancellation or deletion before invoicing calls `refundPrepaid`. The booking cash, completion, invoice and refund paths accept booking permissions alongside the POS permissions. [Testing](TESTING.md#walk-in-pay-at-booking)
+
+### Dashboard audit view
+
+`/audit-events` calls `GET /api/audit-events?limit=` under `user.read`. The default limit is 50. [Testing](TESTING.md#dashboard-audit-view)
 
 ### Business capabilities
 
@@ -26,7 +34,7 @@ CustomerAppController GET /api/customer-app/shop returns linked sellers with agg
 
 ### Orders list filters
 
-OrderManagementPage.tsx loads the existing store or scoped order list, then filters locally by date preset or custom range and by status tab. Pending maps to CREATED. The list sorts by orderDate, then id, latest first. No new API.
+OrderManagementPage.tsx loads the existing store or scoped order list, then filters locally by date preset or custom range and by status tab. Tabs use the canonical lifecycle names from `orderStatus`, and legacy names are normalized before matching. The list sorts by orderDate, then id, latest first. No new API.
 
 ### [Paid pickup refund](TESTING.md#paid-pickup-refund)
 
@@ -38,6 +46,8 @@ BookingDetailsDTO returns appointmentDay as a calendar date. Customer history an
 
 Under /api/customer-app, GET /shop returns offers and purchase summaries (order.read). PUT /wishlist?save=true or false takes storeId, kind and id (customer.preferences). POST /pickup takes storeId, productId (offering), quantity, unitPrice and currency (order.create). POST /bookings accepts storeId and one serviceIds entry for ordinary visits or a subscription seat for existing plans. The server derives customer identity.
 
+`GET /api/customer-app/home`, `/slots` and `/employees` require `booking.read`. `POST /bookings`, `POST /bookings/{id}/cancel` and `PUT /bookings/{id}/reschedule` require `booking.create`. V48 links `customers.user_id` and `customer_subscription_seat.user_id` and adds store `customer_may_choose_employee` and `customer_cancel_hours`. `POST /api/store-subscriptions/{id}/seats/{seatId}/login` creates a seat login. `GET` and `PUT /api/store-subscriptions/store/{storeId}/customer-settings` read and save those store settings from `/subscriptions`. The store form also edits them.
+
 Edit Product sends optional price to PUT /api/store-product/{productId}. Backend checks pricing.create or pricing.update alongside store_product.update. Omission keeps existing prices.
 
 PUT /api/business-service/{id} persists supplied duration in minutes and preserves it on omission.
@@ -46,7 +56,7 @@ CatalogIssueIcon uses existing list responses only on /store-offered-products, /
 
 [Mixed currency reports](TESTING.md#mixed-currency-reports) use saved order and invoice currencyCode. Product order lines carry currencyCode. Lot sales expose totalsByCurrency and a null legacy total for mixed results.
 
-[Store revenue by currency](TESTING.md#store-revenue-by-currency) uses GET /api/stores/{storeId}/metrics. Each of todayByCurrency, lastSevenDaysByCurrency and monthByCurrency groups totals and counts by saved currency for completed and delivered sales. Legacy scalar revenue fields cover only the current currency.
+[Store revenue by currency](TESTING.md#store-revenue-by-currency) uses GET /api/stores/{storeId}/metrics. Each of todayByCurrency, lastSevenDaysByCurrency and monthByCurrency groups totals and counts by saved currency for settled sales (`COMPLETED`, `PICKUP_COMPLETED`, `DELIVERED`). Legacy scalar revenue fields cover only the current currency.
 
 ## Store currency
 

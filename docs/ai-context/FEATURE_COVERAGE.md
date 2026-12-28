@@ -1,5 +1,33 @@
 # Feature coverage
 
+### Store page tabs
+
+The store page uses live data for Products, Services, Inventory, Personnel, Customers, Appointments, Orders, Promotions and Alerts. Orders use the same expandable order card as the customer page. Expenses and Suppliers stay hidden until they have a backend. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout)
+
+### Customer coupon and promotion assignment
+
+Business and store managers can assign an existing coupon or promotion to a customer for one store with `coupon.assign`. [Testing](TESTING.md#customer-coupon-and-promotion-assignment)
+
+### Customer bookings, subscriptions, payments and chat alerts
+
+Customer activity includes bookings, subscriptions and order payment details. Chat shows unread counts and Seen status, and customer messages reach the seller inbox. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Chat](TESTING.md#chat-notifications-and-unread-counts)
+
+### Store staff navigation
+
+Store staff see management pages only when they can manage that area, and single-store staff have their business and store applied automatically. [Testing](TESTING.md#store-staff-navigation-and-single-store-scope)
+
+### Shared date filter and readable statuses
+
+Dated lists share one date filter, and lifecycle statuses are shown as readable labels. [Deliveries](TESTING.md#shared-date-filter) · [Other screens](TESTING.md#shared-date-filter-and-readable-statuses)
+
+### Lots
+
+Manage Lots groups lots by product with summaries, cost, sales and stock value, sorting and filters. Product screens show lot counts. Lot receipts include settled pickup and delivery sales and split package revenue by component value. [Groups](TESTING.md#manage-lots-group-summary) · [Value](TESTING.md#lot-stock-value) · [Sorting](TESTING.md#manage-lots-sorting-and-filters) · [Link](TESTING.md#manage-lots-product-link) · [Count](TESTING.md#product-lot-count) · [Receipts](TESTING.md#lot-receipts-and-prepaid-booking-cancellation)
+
+### Payment and GST safeguards
+
+Gateway payments settle only through provider verification, and late webhooks keep settled payments intact. GST forms show validation messages and read HSN/SAC from the selling store. [Confirmation](TESTING.md#gateway-confirmation-guard) · [Webhooks](TESTING.md#webhook-status-ordering) · [GST](TESTING.md#owner-gst-screens-and-service-pricing)
+
 ### Customer relationship pages
 
 Vendors see one customer's activity across the businesses and stores they manage, issue personal coupons, read ratings and chat. Customers see the same activity for each seller, redeem coupons in the pickup cart, rate purchases and deliveries, and chat. [Testing](TESTING.md#customer-relationship-pages)

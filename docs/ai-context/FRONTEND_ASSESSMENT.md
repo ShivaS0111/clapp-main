@@ -1,5 +1,16 @@
 # Frontend assessment
 
+## Later changes · 2026-12-28
+
+Committed through dashboard `6da2b30`.
+
+- **Customer activity.** `RelationshipOverview` adds `ServiceActivity` for bookings, subscriptions and payments, `CouponPanel` assignment, chat unread counts and the shared `OrderCard`. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment) · [Chat](TESTING.md#chat-notifications-and-unread-counts)
+- **Store page.** `StorePage` and the tabs in `src/components/store/tabs` render live data. `StoreOrders` reuses `OrderCard`. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout)
+- **Store staff scope.** `src/features/auth/utils/singleStore.ts` controls management navigation and automatic single-store scope. [Testing](TESTING.md#store-staff-navigation-and-single-store-scope)
+- **Date filter and labels.** `src/common/dateFilter.ts` and `src/common/components/DateFilter.tsx` serve dated lists, and `statusLabel` formats statuses. [Deliveries](TESTING.md#shared-date-filter) · [Other screens](TESTING.md#shared-date-filter-and-readable-statuses)
+- **Lots.** `LotManagementPage`, `lotGroupSummary.ts`, `lotSort.ts` and `LotPurchaseInfo.tsx` provide grouped lot views. [Groups](TESTING.md#manage-lots-group-summary) · [Value](TESTING.md#lot-stock-value) · [Sorting](TESTING.md#manage-lots-sorting-and-filters) · [Link](TESTING.md#manage-lots-product-link) · [Count](TESTING.md#product-lot-count)
+- **GST and prepaid bookings.** GST forms show backend validation messages, and the customer app explains that prepaid walk-ins are cancelled by staff. [GST](TESTING.md#owner-gst-screens-and-service-pricing) · [Bookings](TESTING.md#lot-receipts-and-prepaid-booking-cancellation)
+
 ## Source inventory · 2026-12-28
 
 Inspected committed dashboard `eaf3498` on `2026-08-09-8tt0`. The entries below summarize the screens added since the package work. Runtime evidence remains in the linked testing notes.

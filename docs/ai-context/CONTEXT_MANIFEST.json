@@ -9,7 +9,7 @@
       "branch": "main",
       "baselineCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
       "lastAnalysisCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
-      "checkpointCommit": "89fddd4675abd989f3296aa9ff85e948751031de",
+      "checkpointCommit": "8532c367a9a72c8ed92c5c80f8e196b0f6491c3e",
       "workingTreeSummary": "Root was clean at 92d66df before the 2026-12-28 context refresh. The refresh edits docs/ai-context only. Nested application repositories remain untracked containers."
     },
     {
@@ -109,6 +109,8 @@
       "durableMutationAudit": "a8b169c plus V39 and audit source changes. 106 focused tests passed. Live Thorough Test Business API verification in TESTING.md. Dashboard audit UI was added later at /audit-events.",
       "lifecycleStatuses": "Committed at 165774b. LifecycleStatuses, PaymentStatuses and V57. 110 focused tests and local Chrome verification in TESTING.md.",
       "sellerInbox": "V55 and SellerInboxController committed. Local Chrome verification in TESTING.md#seller-inbox.",
+      "customerRelationships": "Committed through c429695. CustomerRelationshipService, RelationshipActivity, V58 and V59. Focused tests passed. Live customer-side and coupon assignment checks remain open. See TESTING.md.",
+      "staffDeliveryAndPaymentGuards": "Committed through c429695. DeliveryWorkflow, payment confirmation and webhook guards, GST scoping and lot receipts. See TESTING.md.",
       "repositoryId": "backend",
       "lastAnalysisCommit": "b4346af5353ba11d07e3b4df60d34fdaec30f5cd",
       "sourcePaths": [
@@ -158,6 +160,8 @@
       "walkInPayAtBooking": "4773dcc plus BookingManagementPage walk-in payment radios and Paid at booking label. Chrome verified pay now, cancel refund and pay after completion on Kavya.",
       "dashboardAuditView": "4773dcc plus features/audit, /audit-events route and Access navigation. Vitest and Chrome on Kavya listed owner audit rows.",
       "customerShopping": "7c69fd5 plus customerApp and orders. Marketplace CustomerAppPage, CustomerShop, SellerCart, customerAppService and cart tested with Vitest. Seller alerts and subscription redemption checked in local Chrome. All 21 checked tables matched after cleanup. SellerAlerts and ShellHeader plus useOrders and useBookings on 7c69fd5 plus local changes. Active subscription verified in desktop Chrome and a 390px viewport. All 11 checked tables matched after cleanup. Responsive Clapp marketplace verified in desktop Chrome and a 390px Chrome viewport. Test records removed and 24 tables matched their pre-test contents. CustomerAppPage.tsx, CustomerShop.tsx, marketplace.css, CustomerShop.test.tsx and ThemeProvider.tsx reviewed on 7c69fd5 plus local changes. Customer Chrome verification passed including appointmentDay. Unpaid cancellation verified via API. V52__pickup_cash_refund.sql and OrderServiceImpl.refundPickup tested via API on 09d8898 plus changes. Orders and CustomerShop component tests on 7c69fd5 plus changes. Live unpaid cancellation passed on Kavya order 53. Live paid refund confirmation remains pending because the owner lacks order.refund. Staff collection and customer pickup history verified in Chrome.",
+      "customerRelationships": "Committed through 6da2b30. RelationshipOverview, ServiceActivity, CouponPanel and OrderCard. Automated tests and sample-data browser checks in TESTING.md. Live checks remain open.",
+      "storePageAndStaffScope": "Committed through 6da2b30. StorePage tabs including StoreOrders, singleStore.ts and DateFilter. See TESTING.md.",
       "lifecycleStatuses": "Committed at eaf3498. src/common/lifecycleStatus.ts and orderListFilters.ts. 167 tests, typecheck and local Chrome verification in TESTING.md.",
       "lastAnalysisCommit": "906ccf724de91f6e762a773d05e9683f55ea70ea",
       "sourcePaths": [

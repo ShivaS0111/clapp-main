@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Store orders tab
+
+`StoreOrders` renders `GET /api/orders/store/{storeId}` with the shared `OrderCard` and cancels through `POST /api/orders/{id}/cancel`.
+
 ### Customer coupon and promotion assignment
 
 `CouponPanel` lists offers from `GET /api/customers/{id}/coupons/available?storeId=` and assigns one with `POST /api/customers/{id}/coupons/assign`. Both need `coupon.assign`. Overview places include `canAssignCoupon`, and `/customers/{id}?coupon={storeId}` opens the form for that store.

@@ -2,10 +2,13 @@
 
 ## Current checkpoint · 2026-12-28
 
-- Revisions: root `89fddd4` on `main`, backend `c429695` on `dec26-dev`, dashboard `6da2b30` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
+- Revisions: root `8532c36` on `main`, backend `c429695` on `dec26-dev`, dashboard `6da2b30` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
 - Schema: Flyway V1 through V59. The local `clapp` database was last recorded at V59.
-- Latest recorded checks, from 2026-12-27 before those commits: 110 focused backend tests, 167 dashboard tests and dashboard typecheck passed. The latest lifecycle pass used scoped ESLint. The last recorded production build was the 2026-12-27 capabilities pass, and the last recorded project-wide lint was on dashboard `4867f9c` plus catalog edits.
+- Latest recorded checks: focused backend tests at `c429695` and 56 focused dashboard tests at `6da2b30`. The last full dashboard run was 208 tests with project-wide lint at `1c54676`. The last recorded production build was the 2026-12-27 capabilities pass.
 - Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.
+- Committed: customer relationship pages with bookings, subscriptions, payments, chat alerts and coupon assignment. [Pages](TESTING.md#customer-relationship-pages) · [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Chat](TESTING.md#chat-notifications-and-unread-counts) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment)
+- Committed: staff home delivery, store staff navigation, the shared date filter and the store orders layout. [Delivery](TESTING.md#staff-home-delivery) · [Staff](TESTING.md#store-staff-navigation-and-single-store-scope) · [Dates](TESTING.md#shared-date-filter-and-readable-statuses) · [Store orders](TESTING.md#store-orders-layout)
+- Committed: lot stock value. [Testing](TESTING.md#lot-stock-value)
 - Committed: Manage Lots group summaries, combined cost and sales dialog, sorting and filter fixes, and product lot counts. [Lots](TESTING.md#manage-lots-group-summary) · [Lot count](TESTING.md#product-lot-count)
 - Committed fix: store page Products, Services and Inventory use live data. Personnel and Customers now use live data too. [Checks](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs)
 - Committed fix: store page Promotions and Alerts use live data, and mock Expenses and Suppliers tabs are hidden. [Checks](TESTING.md#live-store-page-tabs)

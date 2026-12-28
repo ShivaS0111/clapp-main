@@ -1,5 +1,11 @@
 # Gap analysis
 
+## Open checks from 2026-12-28
+
+- Live signed-in checks remain for the store Orders, Personnel and Customers tabs, coupon assignment and redemption, customer bookings and payments, date filters and store staff navigation.
+- Customer messages appear in the seller inbox without web push.
+- Paid deliveries cannot be refunded yet, and customer-app delivery is not available.
+
 ## Source findings from the 2026-12-28 context refresh
 
 Observed by reading backend `165774b` and fixed in backend `1b1b21e` and `42cf890`. [Testing](TESTING.md#lot-receipts-and-prepaid-booking-cancellation)

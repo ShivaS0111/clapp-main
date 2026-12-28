@@ -46,7 +46,7 @@ Open: a live two-way chat with a signed-in customer, web push for messages, and 
 
 Backend `31fa98c` and dashboard `4215539` add a vendor customer profile at `/customers/:customerId` and a customer-side **My activity** view for each seller. Both show order analytics, savings, order and booking history, personal coupons, ratings and chat. V58 adds `customer_rating` and `customer_message`. Personal coupons are promotions with a `CUSTOMER` target and work at POS and in the customer pickup cart. See [checks](TESTING.md#customer-relationship-pages).
 
-Open: live browser pass of the customer-side view, a multi-business browser check, chat notifications and unread counts. A standalone seller website is recorded as future work in [the roadmap](DEVELOPMENT_ROADMAP.md#standalone-seller-website).
+Open: live browser pass of the customer-side view and a multi-business browser check. Chat notifications and unread counts were added later. A standalone seller website is recorded as future work in [the roadmap](DEVELOPMENT_ROADMAP.md#standalone-seller-website).
 
 ## Shared date filter · 2026-12-28
 
@@ -76,7 +76,7 @@ Dashboard `7d25360` changes `LotManagementPage.tsx`. `/manage-lots?product=<id>`
 
 ## Store catalog and inventory tabs · 2026-12-28
 
-Dashboard `658b2ab` rewrites `StoreProducts.tsx`, `StoreServices.tsx` and `StoreInventory.tsx` on live data, with helpers in `storeCatalog.ts` and `StoreTabParts.tsx`. Products show price, MRP and inventory stock and open `/product/:id`. Services show price, location and booking counts. Inventory shows stock counts and opens the product's lots. Low stock uses only a configured reorder point or minimum level. Placeholder fields and the no-op delete, toggle, export and stock actions were removed. Personnel and Customers still link to routes that do not exist and keep placeholder values. See [checks](TESTING.md#store-catalog-and-inventory-tabs).
+Dashboard `658b2ab` rewrites `StoreProducts.tsx`, `StoreServices.tsx` and `StoreInventory.tsx` on live data, with helpers in `storeCatalog.ts` and `StoreTabParts.tsx`. Products show price, MRP and inventory stock and open `/product/:id`. Services show price, location and booking counts. Inventory shows stock counts and opens the product's lots. Low stock uses only a configured reorder point or minimum level. Placeholder fields and the no-op delete, toggle, export and stock actions were removed. Personnel and Customers were moved to live data later. See [checks](TESTING.md#store-catalog-and-inventory-tabs).
 
 ## Product lot count · 2026-12-28
 
@@ -88,7 +88,7 @@ Dashboard `7d25360` changes `LotManagementPage.tsx`, `lotGroupSummary.ts`, `LotP
 
 ## Live store page tabs · 2026-12-28
 
-Dashboard `658b2ab` removes mock data from `StorePage`. Promotions embeds `PromotionManagementContent` for that store and follows the `/promotions` access rule. Alerts come from out-of-stock or low-stock inventory, unpaid or failed open orders and bookings awaiting acceptance. Expenses and Suppliers are hidden because they have no backend. Other store tabs still contain placeholder values and no-op actions. See [checks](TESTING.md#live-store-page-tabs).
+Dashboard `658b2ab` removes mock data from `StorePage`. Promotions embeds `PromotionManagementContent` for that store and follows the `/promotions` access rule. Alerts come from out-of-stock or low-stock inventory, unpaid or failed open orders and bookings awaiting acceptance. Expenses and Suppliers are hidden because they have no backend. The other visible store tabs were moved to live data in later changes. See [checks](TESTING.md#live-store-page-tabs).
 
 ## Store appointments tab · 2026-12-28
 

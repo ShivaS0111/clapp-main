@@ -1,5 +1,12 @@
 # Domain and decisions
 
+## Customer coupon assignment (2026-12-28)
+
+- Assigning an existing coupon or promotion creates a personal copy for one customer and one store. The original promotion is unchanged.
+- `coupon.assign` belongs to `BUSINESS_OWNER`, `BUSINESS_ADMIN`, `STORE_OWNER`, `STORE_ADMIN` and `STORE_MANAGER`. Custom coupons still require `coupon.create`.
+- Active promotions can be assigned. Draft promotions also require `coupon.update`. Paused, expired, revoked and already personal promotions are excluded.
+- The copy keeps the original benefit and item targets, cannot exceed the original per-user limit or end date, and cannot be assigned twice while an identical copy is active.
+
 ## Store staff access (2026-12-28)
 
 - Store staff are restricted users with assigned stores and none of `SYSTEM_ADMIN`, `BUSINESS_OWNER`, `BUSINESS_ADMIN` or `BUSINESS_MANAGER`. Business-level roles keep their existing navigation.

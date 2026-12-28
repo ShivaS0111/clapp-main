@@ -1,5 +1,15 @@
 # Backend assessment
 
+## Later changes · 2026-12-28
+
+Committed through backend `c429695`.
+
+- **Customer activity.** `RelationshipActivity` builds bookings, subscriptions and payment details. `CustomerRelationshipService.assignCoupon` creates personal promotion copies under `coupon.assign`. V59 adds message read state and seller inbox alerts. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment) · [Chat](TESTING.md#chat-notifications-and-unread-counts)
+- **Access and employees.** `RbacSeedData` removes `product.read` from floor roles and adds `coupon.assign`. Employee responses include `roleNames`. [Access](TESTING.md#store-staff-navigation-and-single-store-scope) · [Employees](TESTING.md#store-personnel-and-customers-tabs)
+- **Audit and bookings.** `AuditEventService.listVisible` accepts a date range, and booking status lookups accept legacy names. [Audit](TESTING.md#shared-date-filter-and-readable-statuses) · [Bookings](TESTING.md#store-appointments-tab)
+- **Payments.** `PaymentServiceImpl` requires provider verification, and `WebhookController` keeps settled payments from moving backwards. [Confirmation](TESTING.md#gateway-confirmation-guard) · [Webhooks](TESTING.md#webhook-status-ordering)
+- **GST, pricing and lots.** `GstComplianceService` scopes HSN/SAC to the selling store, `OrderCatalogPriceResolver` prices services by offering, and `LotSalesQuery` counts all settled sales. [GST](TESTING.md#owner-gst-screens-and-service-pricing) · [Lots](TESTING.md#lot-receipts-and-prepaid-booking-cancellation)
+
 ## Source inventory · 2026-12-28
 
 Inspected committed backend `165774b` on `dec26-dev`. The entries below summarize the modules added since V43. Runtime evidence remains in the linked testing notes.

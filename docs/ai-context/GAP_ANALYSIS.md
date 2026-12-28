@@ -1,10 +1,13 @@
 # Gap analysis
 
+Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
+
 ## Open checks from 2026-12-28
 
 - Live signed-in checks remain for the store Orders, Personnel and Customers tabs, coupon assignment and redemption, customer bookings and payments, date filters and store staff navigation.
 - Customer messages appear in the seller inbox without web push.
-- Paid deliveries cannot be refunded yet, and customer-app delivery is not available.
+- Paid deliveries cannot be refunded yet, and delivery fees and delivery areas are not available.
+- Customer delivery through the staff delivery steps still needs a live signed-in check.
 
 ## Source findings from the 2026-12-28 context refresh
 
@@ -18,9 +21,21 @@ Observed by reading backend `165774b` and fixed in backend `1b1b21e` and `42cf89
 
 The vendor profile is browser-verified on one business. The customer-side seller activity view and multi-business scoping have only automated coverage. Chat notifications and unread counts are in place and still need a live two-way check. [Testing](TESTING.md#customer-relationship-pages)
 
+## Salon staff availability
+
+Professional shift scheduling, staff leave and staff service eligibility now feed slot search, employee choice and booking assignment. Defaults stay backward compatible until a store saves shifts or maps a service. Local Chrome verified `/scheduling` and customer slot filtering on temporary NVC records. Professional selection on catalog booking, professional-specific pricing, add-ons, rebooking, membership history and visit feedback remain open. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
+
+## Shared modules
+
+Scheduling hours, holds and waitlists, cash quotes with versions and deposits, serialized inventory, job cards, customer notices and branch reporting are implemented as a first slice. Lot inventory, public storefront and existing bookings stay in place. Local Chrome verified the staff pages and customer Updates on temporary NVC records. A follow-up pass transferred SN-TRANSFER-1 from Karmanghat to LBNagar and delivered the reminder for a confirmed booking on the next day. [Testing](TESTING.md#shared-modules)
+
+## Customer home delivery
+
+Cash-on-delivery placement is implemented. Linked pickup remains. Other active DELIVERY stores can appear in the customer catalog. Placement writes ORDER_ACCEPTED, and staff now move the order through the delivery steps to DELIVERED. Local Chrome verified CustomerShop placement, staff cash, Complete to DELIVERED and the customer purchase reload on temporary NVC stock. A follow-up pass verified SellerCart cart delivery and unlinked LBNagar discovery and placement. Online/remote booking first slice is implemented. Local Chrome verified customer ONLINE booking, meeting-link visibility after confirmation, staff session progress and cash completion. A follow-up pass verified staff New Booking, pay-now ONLINE cash, a missing meeting link and a prepaid staff subscription ONLINE visit. A later pass verified customer self-service subscription ONLINE booking.
+
 ## Lifecycle and payment statuses
 
-Order lifecycle and payment status are now separate, and the requested pickup, delivery, in-store booking, home booking, exception and PAYMENT_* names are implemented. Local Chrome on Kavya verified Orders, POS Orders and Bookings after V57. Staff home delivery is live; customer-app delivery, delivery fees and online/remote booking products remain open. Customer purchase history was not rechecked after the remap. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+Order lifecycle and payment status are now separate, and the requested pickup, delivery, in-store booking, home booking, exception and PAYMENT_* names are implemented. Local Chrome on Kavya verified Orders, POS Orders and Bookings after V57. Home delivery first slice is now implemented and verified for CustomerShop cash on delivery through DELIVERED. Online/remote booking first slice is implemented. Local Chrome verified customer ONLINE booking, meeting-link visibility after confirmation, staff session progress and cash completion. A follow-up pass verified staff New Booking, pay-now ONLINE cash, a missing meeting link and a prepaid staff subscription ONLINE visit. A later pass verified customer self-service subscription ONLINE booking. Customer purchase history was not rechecked after the remap. [Testing](TESTING.md#lifecycle-and-payment-statuses)
 
 ## Booking multiple services and walk-in payment timing
 

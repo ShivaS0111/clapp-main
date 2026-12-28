@@ -4,7 +4,7 @@
 
 Committed through backend `c429695`.
 
-- **Customer activity.** `RelationshipActivity` builds bookings, subscriptions and payment details. `CustomerRelationshipService.assignCoupon` creates personal promotion copies under `coupon.assign`. V59 adds message read state and seller inbox alerts. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment) · [Chat](TESTING.md#chat-notifications-and-unread-counts)
+- **Customer activity.** `RelationshipActivity` builds bookings, subscriptions and payment details. `CustomerRelationshipService.assignCoupon` creates personal promotion copies under `coupon.assign`. V64 adds message read state and seller inbox alerts. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment) · [Chat](TESTING.md#chat-notifications-and-unread-counts)
 - **Access and employees.** `RbacSeedData` removes `product.read` from floor roles and adds `coupon.assign`. Employee responses include `roleNames`. [Access](TESTING.md#store-staff-navigation-and-single-store-scope) · [Employees](TESTING.md#store-personnel-and-customers-tabs)
 - **Audit and bookings.** `AuditEventService.listVisible` accepts a date range, and booking status lookups accept legacy names. [Audit](TESTING.md#shared-date-filter-and-readable-statuses) · [Bookings](TESTING.md#store-appointments-tab)
 - **Payments.** `PaymentServiceImpl` requires provider verification, and `WebhookController` keeps settled payments from moving backwards. [Confirmation](TESTING.md#gateway-confirmation-guard) · [Webhooks](TESTING.md#webhook-status-ordering)
@@ -14,8 +14,9 @@ Committed through backend `c429695`.
 
 Inspected committed backend `165774b` on `dec26-dev`. The entries below summarize the modules added since V43. Runtime evidence remains in the linked testing notes.
 
-- **Customer relationships.** Backend `31fa98c` adds `CustomerRelationshipService`, V58 rating and message tables, and `CUSTOMER` promotion targets. [Testing](TESTING.md#customer-relationship-pages)
-- **Staff home delivery.** Backend `5ced912` adds `DeliveryWorkflow` and the order-scoped delivery endpoints. `OrderEntityMapper.toDomain` now includes delivery details. [Testing](TESTING.md#staff-home-delivery)
+- **Customer relationships.** Backend `31fa98c` adds `CustomerRelationshipService`, V63 rating and message tables, and `CUSTOMER` promotion targets. [Testing](TESTING.md#customer-relationship-pages)
+- **Staff home delivery.** Backend `5ced912` adds `DeliveryWorkflow` and the order-scoped delivery endpoints. `OrderEntityMapper.toDomain` now includes delivery details. `CustomerDeliveryService` orders go through the same workflow since `43df316`. [Testing](TESTING.md#staff-home-delivery)
+- **Shared operations.** `feature/sharedops` holds scheduling, staff availability, quotes, serials, job cards, customer notices and branch reports, stored by V61 and V62. [Testing](TESTING.md#shared-modules)
 - **Lifecycle and payment statuses.** `LifecycleStatuses` and `PaymentStatuses` normalize legacy names. V57 rewrites stored order, booking and `payment_info` values. POS placement writes `ORDER_ACCEPTED`, pickup placement writes `READY_FOR_PICKUP`, and completion writes `PICKUP_COMPLETED` for pickups, `DELIVERED` when delivery info is present, and otherwise `COMPLETED`. `POST /api/orders/{id}/status` accepts canonical names under `order.update`. Store metrics count settled sales through `LifecycleStatuses.isSettledSale`. [Testing](TESTING.md#lifecycle-and-payment-statuses)
 - **Capabilities.** `feature/capability` stores V56 overrides and enforces them at order placement, booking validation, pickup, package, subscription and lot writes. [Capabilities](CAPABILITIES.md)
 - **Seller notifications.** `feature/sellerpush` serves web push and the saved inbox. V54 and V55 create MySQL triggers on order, booking and payment changes. [Testing](TESTING.md#seller-web-push) · [Inbox](TESTING.md#seller-inbox)

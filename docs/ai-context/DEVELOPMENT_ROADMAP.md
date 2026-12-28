@@ -1,12 +1,30 @@
 # Development roadmap
 
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). The next code slice is professional selection on catalog booking.
+
 ### Follow-ups from the 2026-12-28 context refresh
 
 Implemented and committed. Lot receipts count all settled sales and split package revenue by component value. Prepaid walk-in bookings are cancelled by staff. Remaining check: the prepaid message in the live customer app and the price snapshot on a new package sale. [Gap analysis](GAP_ANALYSIS.md#source-findings-from-the-2026-12-28-context-refresh)
 
+### Salon staff availability
+
+Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Follow up with professional selection on catalog booking, then professional-specific pricing, add-ons, rebooking, membership history or visit feedback. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
+
+### Shared modules
+
+Hours, holds, waitlists, cash quotes, serial tracking, job cards, customer notices and branch reporting are in place. Local Chrome transferred a serial from Karmanghat to LBNagar and showed the reminder notice for tomorrow's confirmed booking. The salon staff-availability slice is the first vertical follow-up. [Testing](TESTING.md#shared-modules)
+
+### Customer home delivery
+
+Cash-on-delivery placement, wider store discovery and the staff delivery workflow through DELIVERED are implemented. Delivery fees, delivery areas and paid delivery refunds remain open. Local Chrome placed, collected cash and completed one CustomerShop delivery, then verified SellerCart cart delivery and unlinked LBNagar discovery and placement. [Testing](TESTING.md#customer-home-delivery)
+
+### Online/remote booking
+
+ONLINE service and booking location, customer and staff placement, cash pay now or after completion, SESSION_* lifecycle and an optional meeting link are implemented. STORE, HOME and BOTH stay unchanged. Local Chrome verified customer ONLINE booking through BOOKING_CLOSED, then staff New Booking with Pay now, a session with no meeting link, and a prepaid staff subscription ONLINE visit. A later pass verified customer self-service subscription ONLINE booking. [Testing](TESTING.md#online-remote-booking)
+
 ### Orders list filters
 
-The orders screen now has date presets, a custom range, status tabs and latest-first sorting. Follow up only if server-side paging is needed for larger stores. Order lifecycle and payment status are now separate ClApp lists; staff home delivery is live. Remaining work is customer-app delivery and online/remote booking products.
+The orders screen now has date presets, a custom range, status tabs and latest-first sorting. Follow up only if server-side paging is needed for larger stores. Order lifecycle and payment status are now separate ClApp lists.
 
 ### Walk-in pay-at-booking
 
@@ -46,7 +64,7 @@ Implemented, including chat notifications and unread counts, bookings, subscript
 
 ## Customer dashboard
 
-Pickup implemented. Staff-managed product delivery is implemented. Customer-app delivery needs decisions on fees, delivery areas and capability policy. Confirm discovery beyond linked stores and uncollected reservation policy before expanding availability.
+Pickup implemented. Product delivery first slice uses cash on delivery and lists other active DELIVERY stores. Staff manage deliveries through the delivery workflow. Fees, delivery areas and uncollected reservation policy remain open. Local Chrome verified CustomerShop cash delivery through DELIVERED, SellerCart cart delivery and unlinked-store discovery.
 
 Proposed sequence from ASSESS-701. Tasks without an explicit status are unassigned, with implementation pending approval and verification pending. Priorities reflect customer data, payment integrity, and workflow dependencies. DEV-001 records the proposed first-release scope for owner review.
 

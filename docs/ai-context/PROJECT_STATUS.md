@@ -2,9 +2,9 @@
 
 ## Current checkpoint · 2026-12-28
 
-- Revisions: root `8532c36` on `main`, backend `c429695` on `dec26-dev`, dashboard `6da2b30` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
-- Schema: Flyway V1 through V59. The local `clapp` database was last recorded at V59.
-- Latest recorded checks: focused backend tests at `c429695` and 56 focused dashboard tests at `6da2b30`. The last full dashboard run was 208 tests with project-wide lint at `1c54676`. The last recorded production build was the 2026-12-27 capabilities pass.
+- Revisions: root `main` merged with upstream `3ab9f79`, backend `43df316` on `dec26-dev`, dashboard `bf443fa` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
+- Schema: Flyway V1 through V64. The local `clapp` database is at V64.
+- Latest recorded checks: 937 backend tests and 216 dashboard tests after the upstream merge. The last recorded production build was the 2026-12-27 capabilities pass. [Testing](TESTING.md#upstream-merge)
 - Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.
 - Committed: customer relationship pages with bookings, subscriptions, payments, chat alerts and coupon assignment. [Pages](TESTING.md#customer-relationship-pages) · [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Chat](TESTING.md#chat-notifications-and-unread-counts) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment)
 - Committed: staff home delivery, store staff navigation, the shared date filter and the store orders layout. [Delivery](TESTING.md#staff-home-delivery) · [Staff](TESTING.md#store-staff-navigation-and-single-store-scope) · [Dates](TESTING.md#shared-date-filter-and-readable-statuses) · [Store orders](TESTING.md#store-orders-layout)
@@ -16,6 +16,24 @@
 - Committed fix: gateway payments can be completed only through provider verification, and late webhooks cannot reverse a settled payment. [Checks](TESTING.md#gateway-confirmation-guard) · [Webhooks](TESTING.md#webhook-status-ordering)
 - Committed fixes: GST validation messages, store-scoped HSN/SAC lookup and offering-first service pricing. [Checks](TESTING.md#owner-gst-screens-and-service-pricing)
 - Committed fixes: lot receipt status filtering, package pricing in lot receipts, and customer cancellation of a prepaid walk-in booking. 67 focused backend tests and dashboard typecheck and lint passed. [Gap analysis](GAP_ANALYSIS.md#source-findings-from-the-2026-12-28-context-refresh)
+
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). The next code slice is professional selection on catalog booking.
+
+### Salon staff availability
+
+Shifts, leave and service eligibility are implemented for store employees. Local Flyway V62 applied. Local Chrome verified `/scheduling` rota edits and customer Meat Cutting slots that respected the owner morning shift and eligibility. [Testing](TESTING.md#salon-staff-availability)
+
+### Shared modules
+
+The remaining shared gaps now have a cash-first first slice. Customer slots use store hours, holds and a waitlist. Staff can manage quotes, serials and job cards, and view a branch report. Customers receive notices and can approve quotes and estimates. Local Flyway V61 applied. Local Chrome verified the staff pages and customer Updates. A follow-up pass transferred a serial from Karmanghat to LBNagar and delivered the reminder for tomorrow's confirmed booking. [Testing](TESTING.md#shared-modules)
+
+### Customer home delivery
+
+Customer product checkout can place a cash-on-delivery order for a linked store or another active DELIVERY store. Placement writes ORDER_ACCEPTED. Staff move it through the delivery steps, record cash and mark it DELIVERED. Local Chrome on temporary NVC stock placed Order #1, recorded cash, completed DELIVERED and reloaded the customer purchase. A follow-up pass verified SellerCart cart delivery and unlinked LBNagar discovery and placement. [Testing](TESTING.md#customer-home-delivery)
+
+### Online/remote booking
+
+ONLINE bookings are implemented for customer and staff placement, cash pay now or after completion, SESSION_* staff progress and an optional meeting link. Focused tests passed. Local Chrome booked Meat Cutting Service ONLINE, hid the saved meeting link until confirmation, advanced the session through BOOKING_CLOSED, and charged ₹500.00 cash on completion. A follow-up pass placed a staff ONLINE walk-in with Pay now, finished a session with no meeting link, and booked a prepaid subscription ONLINE visit that consumed the remaining visit. A later pass signed in a sold-seat customer, booked that prepaid visit ONLINE from Subscriptions, kept purchases at the subscription sale, and showed the remaining visit as 0 left. [Testing](TESTING.md#online-remote-booking)
 
 ### Lifecycle and payment statuses
 

@@ -19,18 +19,35 @@
 - Customer records are treated as the same person only when they share a login (`customers.user_id`).
 - The vendor profile covers every business where the user has a staff role with `customer.read` and `order.read`. Coupons can be issued only for stores in the active workspace.
 - The customer view covers one seller store and only the signed-in customer's records.
-- Personal coupons are store-scoped CART promotions with a `CUSTOMER` target. Only staff checkout and the customer's own pickup checkout can redeem them.
+- Personal coupons are store-scoped CART promotions with a `CUSTOMER` target. Only staff checkout and the customer's own pickup or delivery checkout can redeem them.
 - Customers rate products, services, packages and deliveries from completed orders. Store ratings reuse `customer_seller_rating`.
 - Chat read state is shared by all staff of a store. Only customer-sent messages create seller inbox alerts.
 - Chat is one thread per customer and store. Spend and savings count completed orders only.
 
 ## Staff home delivery (2026-12-28)
 
-- A home delivery is a non-pickup staff checkout order with delivery details. It needs a registered customer with a phone number, an address of up to 255 characters and at least one product or package.
+- A home delivery is a non-pickup order with delivery details, placed by staff checkout or by the customer app. It needs a registered customer with a phone number, an address of up to 255 characters and at least one product or package.
 - Staff move it through ORDER_ACCEPTED, ORDER_PACKED, READY_FOR_DISPATCH, DELIVERY_ASSIGNED, OUT_FOR_DELIVERY and DELIVERED. Assignment requires a delivery person or courier. An order out for delivery can return to READY_FOR_DISPATCH.
 - Cash can be collected at any open delivery step. DELIVERED requires full payment and OUT_FOR_DELIVERY.
 - Unpaid deliveries can be cancelled before dispatch. The address can be changed before dispatch.
 - The delivery address is hidden from users without `customer.read`. No delivery fee is charged.
+
+## Salon staff availability (requested 2026-12-28)
+
+- Until a store saves any `employee_shift`, employees stay available during store hours.
+- Leave blocks that employee for the saved date. A shift covers an appointment only when start is at or after shift start and finish is at or before shift end. Weekday is ISO 1=Monday.
+- Service eligibility applies only when that store service has at least one mapped employee. Booking `staff_id` is `membership.id`.
+- Reads use `booking.read`. Writes use `booking.update`. Existing booking assignment stays in place.
+
+## Shared modules (requested 2026-12-28)
+
+- Public storefront stays the existing customer catalog. Shared gaps are scheduling capacity, cash quotes, serialized inventory, job cards, customer notices and branch reporting.
+- Customer slots use parsed store hours and fall back to 09:00-18:00. A customer hold lasts 15 minutes. Waitlist rows can be offered by staff.
+- Quotes are cash-first: versions, expiry, deposit, paid amount and remaining balance. No new gateway capture.
+- Lot stock stays. Serials add unique codes, reservation, sale, same-business transfer and event history. A store that already recorded an event for a serial can still read that history after the item moves.
+- Job cards keep intake, estimate, customer approval, status history and handover.
+- Customer notices cover booking placement, confirmation, cancel, reschedule, quote, job and waitlist events. A reminder job writes tomorrow's confirmed or accepted bookings.
+- Branch reporting is limited to stores the caller can access.
 
 ## Lifecycle and payment statuses (requested 2026-12-27)
 
@@ -42,6 +59,24 @@
 - Completion writes `PICKUP_COMPLETED` for a customer pickup, `DELIVERED` when the order has delivery info, and `COMPLETED` otherwise. Store metrics and customer rating eligibility count those three as settled sales.
 - Cash receipt is accepted on `ORDER_PLACED`, `ORDER_ACCEPTED`, `ORDER_INITIATED`, `ORDER_PACKED`, `READY_FOR_PICKUP`, `PICKUP_INITIATED` and `READY_FOR_DISPATCH`. Cancellation is allowed on `ORDER_PLACED`, `ORDER_ACCEPTED`, `ORDER_INITIATED`, `READY_FOR_PICKUP` and `ON_HOLD`, subject to the paid-order rule.
 - Every open booking status blocks the assigned staff slot. `SERVICE_COMPLETED`, `SESSION_COMPLETED`, `BOOKING_CLOSED` and `CUSTOMER_NO_SHOW` consume a subscription visit. Customers may cancel or reschedule only `BOOKING_PLACED`, `BOOKING_ACCEPTED`, `BOOKING_CONFIRMED` and `RESCHEDULED` bookings.
+
+## Customer home delivery (requested 2026-12-27)
+
+- First slice is cash on delivery. Placement writes ORDER_ACCEPTED with PAYMENT_PENDING. Staff then use the staff home delivery steps to reach DELIVERED. Delivery carts accept coupon codes.
+- Linked-store pickup stays. Customer catalog also lists other active stores with DELIVERY enabled.
+- Delivery requires an address and an existing customer phone. An unlinked store gets a new store customer copied from the signed-in shopper, with email left empty because customers.email is globally unique. Local Chrome provisioned that LBNagar customer on Order #3.
+- Capability DELIVERY defaults to enabled. V58 stores orders.customer_delivery. Booking cash refund rejects customer delivery orders. Local Chrome on temporary NVC stock completed one cash delivery as DELIVERED. [Testing](TESTING.md#customer-home-delivery)
+
+## Online/remote booking (requested 2026-12-28)
+
+- First slice adds booking location ONLINE and service visit location ONLINE. Existing STORE, HOME and BOTH stay unchanged. BOTH remains store or home.
+- Customer self-service and staff walk-in can both place an ONLINE booking. Customer catalog still lists services only for linked stores.
+- ONLINE needs no address. Existing slot search, duration cap and staff overlap rules apply. BOOKINGS must be enabled. HOME_VISITS is not required.
+- Walk-in remote sessions use the same cash rules as store and home: pay now or pay after completion. Subscription visits stay prepaid and consume quota the same way.
+- Staff lifecycle for ONLINE is BOOKING_PLACED, BOOKING_ACCEPTED, BOOKING_CONFIRMED, SESSION_INITIATED, SESSION_IN_PROGRESS, SESSION_COMPLETED, then BOOKING_CLOSED.
+- Staff may save an optional meeting link or note. The customer can see it after the booking is confirmed. A missing link does not block start or completion.
+- Out of this slice: video hosting, mixed store/home/online service locations, and listing remote services from unlinked stores.
+- Implemented 2026-12-28. V60 stores `booking_details.meeting_link`. Customer home and shop hide that value until BOOKING_CONFIRMED or a later session status. Local Chrome hid a saved link on BOOKING_ACCEPTED and showed it after BOOKING_CONFIRMED. A sold-seat customer also booked a prepaid ONLINE visit from Subscriptions with no second cash charge. [Testing](TESTING.md#online-remote-booking)
 
 ## Customer dashboard
 

@@ -1,5 +1,7 @@
 # Feature coverage
 
+Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
+
 ### Store page tabs
 
 The store page uses live data for Products, Services, Inventory, Personnel, Customers, Appointments, Orders, Promotions and Alerts. Orders use the same expandable order card as the customer page. Expenses and Suppliers stay hidden until they have a backend. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout)
@@ -30,11 +32,27 @@ Gateway payments settle only through provider verification, and late webhooks ke
 
 ### Customer relationship pages
 
-Vendors see one customer's activity across the businesses and stores they manage, issue personal coupons, read ratings and chat. Customers see the same activity for each seller, redeem coupons in the pickup cart, rate purchases and deliveries, and chat. [Testing](TESTING.md#customer-relationship-pages)
+Vendors see one customer's activity across the businesses and stores they manage, issue personal coupons, read ratings and chat. Customers see the same activity for each seller, redeem coupons in the pickup or delivery cart, rate purchases and deliveries, and chat. [Testing](TESTING.md#customer-relationship-pages)
 
 ### Staff home delivery
 
-Staff can create home deliveries at POS or from an open order and manage them through delivery in the `/deliveries` queue, including cash on delivery. Customer-app delivery checkout is not available. [Testing](TESTING.md#staff-home-delivery)
+Staff can create home deliveries at POS or from an open order and manage them through delivery in the `/deliveries` queue, including cash on delivery. Customer-app deliveries use the same queue. [Testing](TESTING.md#staff-home-delivery)
+
+### Salon staff availability
+
+Staff can save professional shifts, leave and service eligibility on `/scheduling`. Customer slots and employee choice follow those rules, with store-hour defaults until the first shift is saved. Local Chrome listed the rota on NVC, Karmanghat and booked Meat Cutting Service only in the remaining eligible morning slots. [Testing](TESTING.md#salon-staff-availability)
+
+### Shared modules
+
+Customer slots follow store hours, with holds and a waitlist. Staff `/scheduling`, `/quotes`, `/serials`, `/job-cards` and `/branch-reports` cover the remaining shared gaps. Quotes keep versions, expiry, cash deposits and balances. Serials add unique identity, reservation, transfer history and lookup beside lot stock. Job cards cover intake, estimate, customer approval, status history and handover. Customer Updates lists notices, quotes, job cards and waitlist rows. Public storefront remains the existing customer catalog. Local Chrome verified the staff pages and the customer Updates tab on temporary NVC records. A follow-up pass transferred a serial between NVC stores and showed the next-day appointment reminder on Updates. [Testing](TESTING.md#shared-modules)
+
+### Online/remote booking
+
+Catalog and store services can be ONLINE. CustomerShop, subscription booking and staff New Booking can place an ONLINE appointment with no address. Staff advance SESSION_* statuses and can save an optional meeting link. Customer bookings show that link after confirmation. Focused tests passed. Local Chrome verified customer ONLINE placement, the meeting-link confirmation gate, staff SESSION_* progress and cash completion to BOOKING_CLOSED. A follow-up pass verified staff New Booking with Pay now, a session with no meeting link, and a prepaid staff subscription ONLINE visit. A later pass verified customer self-service subscription ONLINE booking from Subscriptions. [Testing](TESTING.md#online-remote-booking)
+
+### Customer home delivery
+
+CustomerShop and SellerCart can place cash-on-delivery product orders. Catalog offers include pickup, delivery and linked flags. Staff move these orders through the delivery steps, collect cash and mark them DELIVERED. Local Chrome placed Order #1 from CustomerShop, recorded cash on delivery, completed DELIVERED and reloaded the customer purchase. A follow-up pass placed SellerCart Order #2 and unlinked LBNagar Order #3. [Testing](TESTING.md#customer-home-delivery)
 
 ### Lifecycle and payment statuses
 

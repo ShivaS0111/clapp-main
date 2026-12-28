@@ -1,5 +1,13 @@
 # Testing
 
+### Customer relationship pages
+
+2026-12-28. Backend `31fa98c`, dashboard `4215539`. Focused backend tests for promotions, orders, customers and pickup passed, including `CustomerRelationshipServiceTest`. Dashboard typecheck, scoped ESLint and 60 customer, customer-app and POS tests passed.
+
+Chrome as the Kavya owner opened Ramu's profile with 14 orders, ₹5,643.20 spent and ₹1,696.20 saved. Order details expanded. Coupon `VIP33LTFRQ` was created and its preview applied only to Ramu. A chat message was sent, and the coupon and message persisted after reload. The 390px mobile layout was checked. Promotions listed the coupon.
+
+The customer-side view and coupon checkout were covered by component tests only, because no customer session was available. Multi-business scoping was covered by unit tests only.
+
 ### Shared date filter
 
 2026-12-28. Dashboard `3f2f4fb`. `npx vitest run src/features/orders` passed 14 tests. Typecheck and scoped ESLint passed. Chrome opened `/deliveries` on Today with 3 deliveries. Yesterday and a custom range before today showed none. `/orders` still opened on All time and Today showed 3 of 24 orders.

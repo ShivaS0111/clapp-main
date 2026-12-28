@@ -1,5 +1,11 @@
 # Handover
 
+## Customer relationship pages · 2026-12-28
+
+Backend `31fa98c` and dashboard `4215539` add a vendor customer profile at `/customers/:customerId` and a customer-side **My activity** view for each seller. Both show order analytics, savings, order and booking history, personal coupons, ratings and chat. V58 adds `customer_rating` and `customer_message`. Personal coupons are promotions with a `CUSTOMER` target and work at POS and in the customer pickup cart. See [checks](TESTING.md#customer-relationship-pages).
+
+Open: live browser pass of the customer-side view, a multi-business browser check, chat notifications and unread counts. A standalone seller website is recorded as future work in [the roadmap](DEVELOPMENT_ROADMAP.md#standalone-seller-website).
+
 ## Shared date filter · 2026-12-28
 
 Dashboard `3f2f4fb` moves the date presets into `src/common/dateFilter.ts` and `src/common/components/DateFilter.tsx`. `/deliveries` filters by order date and opens on Today. `/orders` uses the same filter and still opens on All time. See [checks](TESTING.md#shared-date-filter).

@@ -4,6 +4,7 @@
 
 Inspected committed dashboard `eaf3498` on `2026-08-09-8tt0`. The entries below summarize the screens added since the package work. Runtime evidence remains in the linked testing notes.
 
+- **Customer relationships.** Dashboard `4215539` adds the shared `RelationshipOverview` in `src/features/customers/components`, used by `/customers/:customerId` and the customer app seller activity view. [Testing](TESTING.md#customer-relationship-pages)
 - **Deliveries.** Dashboard `92381f0` adds `/deliveries` under `order.read`, `DeliveryPanel` on orders and a Home delivery option at POS checkout. [Testing](TESTING.md#staff-home-delivery)
 - **Lifecycle statuses.** `src/common/lifecycleStatus.ts` normalizes order, booking and payment names and defines the next booking action for store and home visits. Orders, POS Orders, Bookings, receipts and sales reports use these helpers. [Testing](TESTING.md#lifecycle-and-payment-statuses)
 - **Orders.** `src/features/orders/orderListFilters.ts` filters by date preset or custom range and lifecycle status tab, then sorts latest first. The page also handles pickup cash collection and pickup refunds. [Testing](TESTING.md#orders-list-filters)

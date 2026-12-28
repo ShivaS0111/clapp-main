@@ -1,5 +1,14 @@
 # Domain and decisions
 
+## Customer relationships (2026-12-28)
+
+- Customer records are treated as the same person only when they share a login (`customers.user_id`).
+- The vendor profile covers every business where the user has a staff role with `customer.read` and `order.read`. Coupons can be issued only for stores in the active workspace.
+- The customer view covers one seller store and only the signed-in customer's records.
+- Personal coupons are store-scoped CART promotions with a `CUSTOMER` target. Only staff checkout and the customer's own pickup checkout can redeem them.
+- Customers rate products, services, packages and deliveries from completed orders. Store ratings reuse `customer_seller_rating`.
+- Chat is one thread per customer and store. Spend and savings count completed orders only.
+
 ## Staff home delivery (2026-12-28)
 
 - A home delivery is a non-pickup staff checkout order with delivery details. It needs a registered customer with a phone number, an address of up to 255 characters and at least one product or package.

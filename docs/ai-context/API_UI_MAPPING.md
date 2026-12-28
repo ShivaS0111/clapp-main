@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Customer relationship pages
+
+`/customers/:customerId` uses `GET /api/customers/{id}/overview` (`customer.read` and `order.read`), `POST /api/customers/{id}/coupons` (`coupon.create`) and `POST /api/customers/{id}/messages` (`customer.update`). The customer app's seller **My activity** view uses `GET /api/customer-app/sellers/{storeId}/overview`, `POST .../messages` and `PUT .../ratings`. POS preview sends `customerId` to `POST /api/promotions/preview`, and `POST /api/customer-app/pickup/cart` accepts `couponCode`.
+
 ### Staff home delivery
 
 POS checkout sends `deliveryInfo.address` with `POST /api/orders/new`. `DeliveryPanel` on `/orders` and `/deliveries` uses `PUT /api/orders/{id}/delivery` for the address and `POST /api/orders/{id}/delivery/status` with `status`, `courierService` and `trackingNumber`. Both require `order.update`. Cash and completion use the existing `cash-receipt` and `complete` endpoints.

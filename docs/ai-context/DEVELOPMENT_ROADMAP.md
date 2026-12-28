@@ -36,6 +36,14 @@ Mobile Chrome viewport checked. Active subscription checked. Follow up on a phys
 
 Local Chrome placed and paid pickup 52. The Kavya owner refund button stayed disabled without `order.refund`. Next sign in a `CUSTOMER_SERVICE_REP` or another account that holds `order.refund`, then confirm cash returned and reload the customer purchase. Review any pre-V52 pickups individually before enabling refunds on them.
 
+## Standalone seller website
+
+Future work requested 2026-12-28. Host a seller page as its own website, restricted to one business or store, where customers can sign in, buy products and book services. Reuse the store-scoped customer-app endpoints and the seller activity view. Decisions needed: domain or subdomain mapping, customer sign-up for that seller, branding and seller-scoped sessions.
+
+## Customer relationship pages
+
+Implemented. Follow-ups: browser-verify the customer-side view, add chat notifications and unread counts, and consider paging for long histories.
+
 ## Customer dashboard
 
 Pickup implemented. Staff-managed product delivery is implemented. Customer-app delivery needs decisions on fees, delivery areas and capability policy. Confirm discovery beyond linked stores and uncollected reservation policy before expanding availability.

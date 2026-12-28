@@ -1,5 +1,9 @@
 # Feature coverage
 
+### Customer relationship pages
+
+Vendors see one customer's activity across the businesses and stores they manage, issue personal coupons, read ratings and chat. Customers see the same activity for each seller, redeem coupons in the pickup cart, rate purchases and deliveries, and chat. [Testing](TESTING.md#customer-relationship-pages)
+
 ### Staff home delivery
 
 Staff can create home deliveries at POS or from an open order and manage them through delivery in the `/deliveries` queue, including cash on delivery. Customer-app delivery checkout is not available. [Testing](TESTING.md#staff-home-delivery)

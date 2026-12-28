@@ -8,6 +8,10 @@ Observed by reading backend `165774b` and fixed in backend `1b1b21e` and `42cf89
 - **Package prices in lot receipts.** Fixed. Each component unit receives its value-weighted share of the package price and discount. Package sales made before this change are split using current component prices, so those older receipts can move when component prices change.
 - **Customer cancellation of a prepaid walk-in.** Fixed. `CustomerAppService.cancel` rejects a prepaid walk-in, and staff cancel it to refund the cash.
 
+## Customer relationship pages
+
+The vendor profile is browser-verified on one business. The customer-side seller activity view and multi-business scoping have only automated coverage. Chat has no notifications. [Testing](TESTING.md#customer-relationship-pages)
+
 ## Lifecycle and payment statuses
 
 Order lifecycle and payment status are now separate, and the requested pickup, delivery, in-store booking, home booking, exception and PAYMENT_* names are implemented. Local Chrome on Kavya verified Orders, POS Orders and Bookings after V57. Staff home delivery is live; customer-app delivery, delivery fees and online/remote booking products remain open. Customer purchase history was not rechecked after the remap. [Testing](TESTING.md#lifecycle-and-payment-statuses)

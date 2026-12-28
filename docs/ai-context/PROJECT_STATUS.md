@@ -2,8 +2,8 @@
 
 ## Current checkpoint · 2026-12-28
 
-- Revisions: root `b989845` on `main`, backend `5ced912` on `dec26-dev`, dashboard `3f2f4fb` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
-- Schema: Flyway V1 through V57. The local `clapp` database was last recorded at V57.
+- Revisions: root `9ccc61d` on `main`, backend `31fa98c` on `dec26-dev`, dashboard `4215539` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
+- Schema: Flyway V1 through V58. The local `clapp` database was last recorded at V58.
 - Latest recorded checks, from 2026-12-27 before those commits: 110 focused backend tests, 167 dashboard tests and dashboard typecheck passed. The latest lifecycle pass used scoped ESLint. The last recorded production build was the 2026-12-27 capabilities pass, and the last recorded project-wide lint was on dashboard `4867f9c` plus catalog edits.
 - Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.
 - Committed: Manage Lots group summaries, combined cost and sales dialog, sorting and filter fixes, and product lot counts. [Lots](TESTING.md#manage-lots-group-summary) · [Lot count](TESTING.md#product-lot-count)

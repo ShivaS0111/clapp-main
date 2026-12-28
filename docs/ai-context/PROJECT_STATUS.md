@@ -1,5 +1,21 @@
 # Project status
 
+### Salon staff availability
+
+Shifts, leave and service eligibility are implemented for store employees. Local Flyway V62 applied. Local Chrome verified `/scheduling` rota edits and customer Meat Cutting slots that respected the owner morning shift and eligibility. [Testing](TESTING.md#salon-staff-availability)
+
+### Shared modules
+
+The remaining shared gaps now have a cash-first first slice. Customer slots use store hours, holds and a waitlist. Staff can manage quotes, serials and job cards, and view a branch report. Customers receive notices and can approve quotes and estimates. Local Flyway V61 applied. Local Chrome verified the staff pages and customer Updates. A follow-up pass transferred a serial from Karmanghat to LBNagar and delivered the reminder for tomorrow's confirmed booking. [Testing](TESTING.md#shared-modules)
+
+### Customer home delivery
+
+Customer product checkout can place a cash-on-delivery order for a linked store or another active DELIVERY store. Placement writes ORDER_ACCEPTED. Staff record cash on delivery and Complete writes DELIVERED. Local Chrome on temporary NVC stock placed Order #1, recorded cash, completed DELIVERED and reloaded the customer purchase. A follow-up pass verified SellerCart cart delivery and unlinked LBNagar discovery and placement. [Testing](TESTING.md#customer-home-delivery)
+
+### Online/remote booking
+
+ONLINE bookings are implemented for customer and staff placement, cash pay now or after completion, SESSION_* staff progress and an optional meeting link. Focused tests passed. Local Chrome booked Meat Cutting Service ONLINE, hid the saved meeting link until confirmation, advanced the session through BOOKING_CLOSED, and charged ₹500.00 cash on completion. A follow-up pass placed a staff ONLINE walk-in with Pay now, finished a session with no meeting link, and booked a prepaid subscription ONLINE visit that consumed the remaining visit. A later pass signed in a sold-seat customer, booked that prepaid visit ONLINE from Subscriptions, kept purchases at the subscription sale, and showed the remaining visit as 0 left. [Testing](TESTING.md#online-remote-booking)
+
 ### Lifecycle and payment statuses
 
 Order, booking and payment now use separate ClApp status lists. POS placement writes ORDER_ACCEPTED, pickup placement writes READY_FOR_PICKUP, and payment writes PAYMENT_PENDING or PAYMENT_COMPLETED. Local Flyway V57 remapped existing Kavya rows. Chrome verified Orders, POS Orders and Bookings. [Testing](TESTING.md#lifecycle-and-payment-statuses)

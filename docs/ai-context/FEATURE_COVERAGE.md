@@ -1,5 +1,21 @@
 # Feature coverage
 
+### Salon staff availability
+
+Staff can save professional shifts, leave and service eligibility on `/scheduling`. Customer slots and employee choice follow those rules, with store-hour defaults until the first shift is saved. Local Chrome listed the rota on NVC, Karmanghat and booked Meat Cutting Service only in the remaining eligible morning slots. [Testing](TESTING.md#salon-staff-availability)
+
+### Shared modules
+
+Customer slots follow store hours, with holds and a waitlist. Staff `/scheduling`, `/quotes`, `/serials`, `/job-cards` and `/branch-reports` cover the remaining shared gaps. Quotes keep versions, expiry, cash deposits and balances. Serials add unique identity, reservation, transfer history and lookup beside lot stock. Job cards cover intake, estimate, customer approval, status history and handover. Customer Updates lists notices, quotes, job cards and waitlist rows. Public storefront remains the existing customer catalog. Local Chrome verified the staff pages and the customer Updates tab on temporary NVC records. A follow-up pass transferred a serial between NVC stores and showed the next-day appointment reminder on Updates. [Testing](TESTING.md#shared-modules)
+
+### Online/remote booking
+
+Catalog and store services can be ONLINE. CustomerShop, subscription booking and staff New Booking can place an ONLINE appointment with no address. Staff advance SESSION_* statuses and can save an optional meeting link. Customer bookings show that link after confirmation. Focused tests passed. Local Chrome verified customer ONLINE placement, the meeting-link confirmation gate, staff SESSION_* progress and cash completion to BOOKING_CLOSED. A follow-up pass verified staff New Booking with Pay now, a session with no meeting link, and a prepaid staff subscription ONLINE visit. A later pass verified customer self-service subscription ONLINE booking from Subscriptions. [Testing](TESTING.md#online-remote-booking)
+
+### Customer home delivery
+
+CustomerShop and SellerCart can place cash-on-delivery product orders. Catalog offers include pickup, delivery and linked flags. Orders shows the delivery address and cash received on delivery. Complete writes DELIVERED. Local Chrome placed Order #1 from CustomerShop, recorded cash on delivery, completed DELIVERED and reloaded the customer purchase. A follow-up pass placed SellerCart Order #2 and unlinked LBNagar Order #3. [Testing](TESTING.md#customer-home-delivery)
+
 ### Lifecycle and payment statuses
 
 Orders, bookings and payments now keep independent status lists. Pickup, in-store POS, in-store booking and home booking use the requested lifecycle names. Payment uses PAYMENT_* names. Chrome on Kavya showed paid pickup 52 as READY_FOR_PICKUP and PAYMENT_COMPLETED, and unpaid pickups as READY_FOR_PICKUP and PAYMENT_PENDING. [Testing](TESTING.md#lifecycle-and-payment-statuses)

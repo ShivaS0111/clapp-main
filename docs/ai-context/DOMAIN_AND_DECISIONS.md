@@ -1,5 +1,22 @@
 # Domain and decisions
 
+## Salon staff availability (requested 2026-12-28)
+
+- Until a store saves any `employee_shift`, employees stay available during store hours.
+- Leave blocks that employee for the saved date. A shift covers an appointment only when start is at or after shift start and finish is at or before shift end. Weekday is ISO 1=Monday.
+- Service eligibility applies only when that store service has at least one mapped employee. Booking `staff_id` is `membership.id`.
+- Reads use `booking.read`. Writes use `booking.update`. Existing booking assignment stays in place.
+
+## Shared modules (requested 2026-12-28)
+
+- Public storefront stays the existing customer catalog. Shared gaps are scheduling capacity, cash quotes, serialized inventory, job cards, customer notices and branch reporting.
+- Customer slots use parsed store hours and fall back to 09:00-18:00. A customer hold lasts 15 minutes. Waitlist rows can be offered by staff.
+- Quotes are cash-first: versions, expiry, deposit, paid amount and remaining balance. No new gateway capture.
+- Lot stock stays. Serials add unique codes, reservation, sale, same-business transfer and event history. A store that already recorded an event for a serial can still read that history after the item moves.
+- Job cards keep intake, estimate, customer approval, status history and handover.
+- Customer notices cover booking placement, confirmation, cancel, reschedule, quote, job and waitlist events. A reminder job writes tomorrow's confirmed or accepted bookings.
+- Branch reporting is limited to stores the caller can access.
+
 ## Lifecycle and payment statuses (requested 2026-12-27)
 
 - Order lifecycle, booking lifecycle and payment status are independent. Payment never uses order names such as BLOCKED or COMPLETED, and order or booking rows never use PAID.
@@ -7,6 +24,24 @@
 - In-store booking uses BOOKING_PLACED, BOOKING_ACCEPTED, BOOKING_CONFIRMED, CUSTOMER_ARRIVED, SERVICE_INITIATED, SERVICE_COMPLETED and BOOKING_CLOSED. Home booking inserts STAFF_ASSIGNED, STAFF_DISPATCHED and STAFF_ARRIVED. Online/remote names exist for SESSION_INITIATED, SESSION_IN_PROGRESS and SESSION_COMPLETED.
 - Payment uses PAYMENT_PENDING, PAYMENT_INITIATED, PAYMENT_PARTIALLY_PAID, PAYMENT_COMPLETED, PAYMENT_FAILED, PAYMENT_REFUND_INITIATED, PAYMENT_PARTIALLY_REFUNDED and PAYMENT_REFUNDED. Gateway transaction rows keep provider COMPLETED and sync PAYMENT_* onto payment_info.
 - Live cash-first writes: POS place ORDER_ACCEPTED, pickup place READY_FOR_PICKUP, booking create BOOKING_PLACED, cash receipt PAYMENT_COMPLETED. Legacy CREATED, BLOCKED, PAID, PENDING, CONFIRMED and IN_PROGRESS remain readable aliases. V57 remaps stored rows. [Testing](TESTING.md#lifecycle-and-payment-statuses)
+
+## Customer home delivery (requested 2026-12-27)
+
+- First slice is cash on delivery. Placement writes ORDER_ACCEPTED with PAYMENT_PENDING. Staff record cash and Complete writes DELIVERED.
+- Linked-store pickup stays. Customer catalog also lists other active stores with DELIVERY enabled.
+- Delivery requires an address and an existing customer phone. An unlinked store gets a new store customer copied from the signed-in shopper, with email left empty because customers.email is globally unique. Local Chrome provisioned that LBNagar customer on Order #3.
+- Capability DELIVERY defaults to enabled. V58 stores orders.customer_delivery. Booking cash refund rejects customer delivery orders. Local Chrome on temporary NVC stock completed one cash delivery as DELIVERED. [Testing](TESTING.md#customer-home-delivery)
+
+## Online/remote booking (requested 2026-12-28)
+
+- First slice adds booking location ONLINE and service visit location ONLINE. Existing STORE, HOME and BOTH stay unchanged. BOTH remains store or home.
+- Customer self-service and staff walk-in can both place an ONLINE booking. Customer catalog still lists services only for linked stores.
+- ONLINE needs no address. Existing slot search, duration cap and staff overlap rules apply. BOOKINGS must be enabled. HOME_VISITS is not required.
+- Walk-in remote sessions use the same cash rules as store and home: pay now or pay after completion. Subscription visits stay prepaid and consume quota the same way.
+- Staff lifecycle for ONLINE is BOOKING_PLACED, BOOKING_ACCEPTED, BOOKING_CONFIRMED, SESSION_INITIATED, SESSION_IN_PROGRESS, SESSION_COMPLETED, then BOOKING_CLOSED.
+- Staff may save an optional meeting link or note. The customer can see it after the booking is confirmed. A missing link does not block start or completion.
+- Out of this slice: video hosting, mixed store/home/online service locations, and listing remote services from unlinked stores.
+- Implemented 2026-12-28. V60 stores `booking_details.meeting_link`. Customer home and shop hide that value until BOOKING_CONFIRMED or a later session status. Local Chrome hid a saved link on BOOKING_ACCEPTED and showed it after BOOKING_CONFIRMED. A sold-seat customer also booked a prepaid ONLINE visit from Subscriptions with no second cash charge. [Testing](TESTING.md#online-remote-booking)
 
 ## Customer dashboard
 

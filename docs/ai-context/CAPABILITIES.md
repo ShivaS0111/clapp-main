@@ -8,14 +8,15 @@ Use a database backup and run the normal Flyway upgrade before serving the new b
 
 Open Organization → Business capabilities. System administrators can set defaults for a business type across tenants. A business owner or business administrator must have business.update and business-wide store access for the selected business. Select a branch in the workspace to edit that branch. System administrators can also manage the selected business or branch. Business type belongs to the store in the current schema.
 
-Choose Enabled, Disabled or Inherit and save the row. Store overrides take priority over business overrides, then the store's type, then platform defaults. Inherit deletes one override. Business inheritance may vary by branch. The initial seven switches are enabled. Maximum booking duration accepts 0 through 1440 minutes. Zero removes this additional cap. Existing scheduling constraints still apply. Home visits require bookings even if the home visit switch is enabled.
+Choose Enabled, Disabled or Inherit and save the row. Store overrides take priority over business overrides, then the store's type, then platform defaults. Inherit deletes one override. Business inheritance may vary by branch. The initial eight switches are enabled. Maximum booking duration accepts 0 through 1440 minutes. Zero removes this additional cap. Existing scheduling constraints still apply. Home visits require bookings even if the home visit switch is enabled.
 
 | Key | Server behavior |
 | --- | --- |
 | POS | Staff order placement through POST /api/orders/new |
-| BOOKINGS | Staff and customer booking validation, including edits, slot search and rescheduling |
-| HOME_VISITS | Home booking validation and customer catalog location choices |
+| BOOKINGS | Staff and customer booking validation, including ONLINE sessions, edits, slot search and rescheduling |
+| HOME_VISITS | Home booking validation and customer catalog location choices. ONLINE bookings do not require this switch |
 | PICKUP | Customer product offers and pickup checkout |
+| DELIVERY | Customer home delivery offers and cash-on-delivery checkout |
 | PACKAGES | Store package creation, updates, deletion and new POS package sales |
 | SUBSCRIPTIONS | Plan changes, sales, renewals, seat changes and POS subscription lines |
 | LOT_MANAGEMENT | Creating, editing or deleting lots. Existing stock allocation continues |

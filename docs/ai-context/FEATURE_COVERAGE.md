@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Professional selection on catalog booking
+
+Customers can choose an available professional when booking a catalog service at stores that allow employee choice. [Testing](TESTING.md#professional-selection-on-catalog-booking)
+
 ### Service coverage and seller filter
 
 Services can be offered to customers across a city, operating areas or a distance. Customers enter location preferences on the Services tab to find and book matching services from other stores. The catalog seller filter supports search and multiple selection. [Testing](TESTING.md#service-coverage-and-seller-filter)

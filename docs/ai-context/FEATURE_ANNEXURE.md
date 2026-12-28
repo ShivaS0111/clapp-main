@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `3e86a60`, dashboard `4fd812b`. Application source is committed. Counts below cover 86 product features and 173 vertical capabilities: **99 completed**, **54 partial**, **105 pending**, **1 deferred**.
+Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `b610895`, dashboard `90cb74b`. Application source is committed. Counts below cover 86 product features and 173 vertical capabilities: **101 completed**, **52 partial**, **105 pending**, **1 deferred**.
 
-The next implementation is professional selection on catalog booking. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The next implementation is professional-specific service pricing. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -27,7 +27,6 @@ After any feature work:
 
 | Item | Status | Evidence |
 | --- | --- | --- |
-| Professional selection on catalog booking | Partial | Staff can assign an employee. Subscription booking can choose one when the store setting is on. Catalog appointment booking has no employee picker. |
 | Professional-specific service pricing | Pending | Price still comes from the store or catalog amount. |
 | Service add-ons | Partial | Multi-service booking and packages exist. There is no add-on catalog. |
 | Rebooking from a past visit | Partial | A customer can book again from the catalog or Request Booking. |
@@ -155,12 +154,10 @@ After any feature work:
 | POS and orders | Razorpay and Stripe checkout | POS can place a pending gateway order and verify Razorpay or Stripe. Only provider verification settles payments, and late webhooks keep settled payments intact. Live captured payment was not run with real keys. |
 | POS and orders | Paid pickup refund | POST /api/orders/{id}/pickup-cash-refund exists. Live owner refund stayed disabled without order.refund. |
 | POS and orders | Invoice email | POST /api/invoices/{id}/email exists. Invoice screens have no email action. |
-| Bookings | Customer employee choice | Subscription booking can choose an employee when customerMayChooseEmployee is on. Catalog appointment booking has no employee picker. |
 | Customers | Loyalty points | Customer records store loyaltyPoints and /api/customers/{id}/loyalty-points can update them. POS wallet tender is not the active checkout path. |
 | Customers | Linked address directory | /api/addresses supports CRUD and search. Customer and booking forms use inline address fields. |
 | Customer-facing | Express Saloons public catalog | /express-saloons reads a configured tenant catalog without login. Booking and cart stay on the signed-in customer app. |
 | Reporting | Dedicated reports route | ReportsDashboard exists in source and deprecated routes. The active MasterPage router does not mount /reports. |
-| Salon, Spa & Barber | Professional selection | Staff can assign an employee. Customers can choose one on subscription booking when the store setting is on. Catalog appointment booking has no employee picker. |
 | Salon, Spa & Barber | Service add-ons | A booking can include more than one service, and packages exist. There is no add-on catalog. |
 | Salon, Spa & Barber | Rebooking | A customer can book again from the catalog or Request Booking. There is no rebook action on a past visit. |
 | Salon, Spa & Barber | Membership history | Sold subscriptions, seats, renewals, and visit quota exist, and customer activity lists subscriptions. There is no membership timeline. |
@@ -265,7 +262,7 @@ After any feature work:
 | Bookings | Staff lifecycle | Completed | In-store: Accept, Confirm, Customer arrived, Start, Complete, Close. Online uses SESSION_* statuses. No-show and cancel are available. |
 | Bookings | Walk-in cash at booking or completion | Completed | Staff can Pay now or Pay after completion. Completion attaches an invoice. Staff cancellation of a prepaid booking refunds the cash. |
 | Bookings | Customer self-service booking | Completed | Customer shop and subscription booking place visits, cancel, and reschedule. Meeting link appears after confirmation. |
-| Bookings | Customer employee choice | Partial | Subscription booking can choose an employee when customerMayChooseEmployee is on. Catalog appointment booking has no employee picker. |
+| Bookings | Customer employee choice | Completed | When customerMayChooseEmployee is on, customers choose an available employee on catalog and subscription bookings. Rescheduling keeps that employee when they are free. |
 | Subscriptions | Subscription packages and sale | Completed | /subscriptions creates Monthly, Unlimited, Family, and Flexible packages and sells them for cash. |
 | Subscriptions | Seats, login, renewal, and quota | Completed | Sold seats share a visit ledger. Staff can add a seat, create a customer login, renew, and book against remaining visits. |
 | Subscriptions | Customer subscription visits | Completed | Customer Subscriptions books prepaid STORE, HOME, or ONLINE visits and shows remaining visits. |
@@ -310,7 +307,7 @@ After any feature work:
 | Staff service eligibility | Completed | Eligibility maps employees to store services. Mapping only the owner to Meat Cutting Service hid the cashier afternoon slots. |
 | Online customer booking | Completed | Customer shop and subscription booking place STORE, HOME, and ONLINE visits. |
 | Live slot availability | Completed | Customer slots follow store hours, with a 09:00-18:00 fallback, and hide occupied, held, leave, off-shift and ineligible times. |
-| Professional selection | Partial | Staff can assign an employee. Customers can choose one on subscription booking when the store setting is on. Catalog appointment booking has no employee picker. |
+| Professional selection | Completed | Staff can assign an employee, and customers can choose an available professional on catalog and subscription bookings when the store setting is on. |
 | Booking confirmations | Completed | Staff Accept and Confirm a booking. Seller inbox alerts fire on booking writes. Customer Updates lists booking notices and the next-day reminder. |
 | Rescheduling and cancellation | Completed | Customers can cancel or reschedule before the store cancel-hours cutoff. Staff can cancel and change status. |
 | Customer check-in | Completed | In-store bookings advance from confirmed to Customer arrived, then Start service. |
@@ -560,5 +557,6 @@ After any feature work:
 | Native seller push | Deferred | User deferred native seller push before implementation. |
 | Cash-first release gate | Pending | Paired CI, staging and isolated tenant verification remain open. |
 | Customer relationship and delivery live pass | Partial | Seller activity, two-way chat, coupon assignment and customer delivery through the delivery steps still need a live signed-in check. |
+| Professional selection live pass | Partial | Catalog professional selection was checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Service coverage live pass | Partial | Coverage setup and discovery were checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Store staff and store tab live pass | Partial | Store staff navigation and the store Orders, Personnel and Customers tabs still need a live signed-in check. |

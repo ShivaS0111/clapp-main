@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). The next code slice is professional selection on catalog booking.
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). The next code slice is professional-specific service pricing.
 
 ### Follow-ups from the 2026-12-28 context refresh
 
@@ -8,7 +8,7 @@ Implemented and committed. Lot receipts count all settled sales and split packag
 
 ### Salon staff availability
 
-Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Follow up with professional selection on catalog booking, then professional-specific pricing, add-ons, rebooking, membership history or visit feedback. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
+Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Professional selection on catalog booking is done. Follow up with professional-specific pricing, add-ons, rebooking, membership history or visit feedback. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
 
 ### Shared modules
 

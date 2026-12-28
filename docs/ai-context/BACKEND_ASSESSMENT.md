@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-28
 
-Committed through backend `3e86a60`.
+Committed through backend `b610895`.
 
+- **Professional selection.** Service offers include `chooseEmployee`, and `CustomerAppService.reschedule` keeps a free employee. [Testing](TESTING.md#professional-selection-on-catalog-booking)
 - **Service coverage.** `ServiceCoverage` and V65 store coverage on catalog and store services. `CustomerCatalog.shop` discovers matching services and `requireServiceCustomer` links the customer when booking. Discovery scans every active store. [Testing](TESTING.md#service-coverage-and-seller-filter)
 - **Customer activity.** `RelationshipActivity` builds bookings, subscriptions and payment details. `CustomerRelationshipService.assignCoupon` creates personal promotion copies under `coupon.assign`. V64 adds message read state and seller inbox alerts. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment) · [Chat](TESTING.md#chat-notifications-and-unread-counts)
 - **Access and employees.** `RbacSeedData` removes `product.read` from floor roles and adds `coupon.assign`. Employee responses include `roleNames`. [Access](TESTING.md#store-staff-navigation-and-single-store-scope) · [Employees](TESTING.md#store-personnel-and-customers-tabs)

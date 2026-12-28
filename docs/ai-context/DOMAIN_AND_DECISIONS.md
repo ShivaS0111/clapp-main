@@ -1,5 +1,11 @@
 # Domain and decisions
 
+## Professional selection (2026-12-28)
+
+- Catalog bookings use the store's existing `customerMayChooseEmployee` setting. Choosing a professional is optional.
+- Only employees free for the full service duration, on shift, not on leave and eligible for the service are offered.
+- When a customer reschedules without naming an employee, the current one stays if free. Otherwise the store assigns again.
+
 ## Service coverage (2026-12-28)
 
 - Coverage is set on the catalog service. A store offering inherits it unless it has its own. No coverage means linked customers only.

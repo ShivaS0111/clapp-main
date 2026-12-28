@@ -1,5 +1,9 @@
 # Testing
 
+### Professional selection on catalog booking
+
+2026-12-28. Backend `b610895`, dashboard `90cb74b`. `CustomerAppServiceTest`, `CustomerServiceDiscoveryTest` and `CustomerCatalogTest` passed, covering the chosen employee on booking and rescheduling. The local backend restarted. Dashboard typecheck, scoped ESLint and 223 tests passed. A sample-data browser preview checked the hidden picker when the setting is off, the empty list, choosing a professional and the cart form at 390px. Live data was not checked because no signed-in session was available.
+
 ### Service coverage and seller filter
 
 2026-12-28. Backend `3e86a60`, dashboard `4fd812b`. `ServiceCoverageTest`, `CustomerServiceDiscoveryTest`, `CustomerCatalogTest`, `CustomerAppServiceTest`, `BusinessServicesServiceImplTest` and `ServicesOfferedByStoreServiceImplTest` passed. `ServerApplicationTests` applied V65 to the local database and the backend restarted. `CustomerShoppingIT` could not run because `clapp_customer_shop_test` does not exist locally. Dashboard typecheck, scoped ESLint, 221 tests and the production build passed. A sample-data browser preview checked coverage entry in the service form, the location preferences, discovered services, the unlinked seller page, booking from the cart and the seller search and multi-select, on desktop and at 390px. Live data was not checked because no signed-in session was available.

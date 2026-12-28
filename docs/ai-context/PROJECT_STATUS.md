@@ -2,9 +2,9 @@
 
 ## Current checkpoint · 2026-12-28
 
-- Revisions: root `main` merged with upstream `3ab9f79`, backend `3e86a60` on `dec26-dev`, dashboard `4fd812b` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
+- Revisions: root `main` merged with upstream `3ab9f79`, backend `b610895` on `dec26-dev`, dashboard `90cb74b` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
 - Schema: Flyway V1 through V65. The local `clapp` database is at V65.
-- Latest recorded checks: focused backend coverage tests, 221 dashboard tests and the dashboard production build. The last full backend suite was 937 tests after the upstream merge. [Testing](TESTING.md#service-coverage-and-seller-filter)
+- Latest recorded checks: focused backend booking tests and 223 dashboard tests. The last dashboard production build was at `4fd812b`, and the last full backend suite was 937 tests after the upstream merge. [Testing](TESTING.md#professional-selection-on-catalog-booking)
 - Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.
 - Committed: customer relationship pages with bookings, subscriptions, payments, chat alerts and coupon assignment. [Pages](TESTING.md#customer-relationship-pages) · [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Chat](TESTING.md#chat-notifications-and-unread-counts) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment)
 - Committed: staff home delivery, store staff navigation, the shared date filter and the store orders layout. [Delivery](TESTING.md#staff-home-delivery) · [Staff](TESTING.md#store-staff-navigation-and-single-store-scope) · [Dates](TESTING.md#shared-date-filter-and-readable-statuses) · [Store orders](TESTING.md#store-orders-layout)
@@ -17,7 +17,7 @@
 - Committed fixes: GST validation messages, store-scoped HSN/SAC lookup and offering-first service pricing. [Checks](TESTING.md#owner-gst-screens-and-service-pricing)
 - Committed fixes: lot receipt status filtering, package pricing in lot receipts, and customer cancellation of a prepaid walk-in booking. 67 focused backend tests and dashboard typecheck and lint passed. [Gap analysis](GAP_ANALYSIS.md#source-findings-from-the-2026-12-28-context-refresh)
 
-Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). The next code slice is professional selection on catalog booking.
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). The next code slice is professional-specific service pricing.
 
 ### Salon staff availability
 

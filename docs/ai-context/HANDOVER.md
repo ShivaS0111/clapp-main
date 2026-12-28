@@ -1,5 +1,11 @@
 # Handover
 
+## Professional selection on catalog booking · 2026-12-28
+
+Backend `b610895` and dashboard `90cb74b`. When a store has "Customer may choose employee" on, catalog and cart bookings show a Professional picker after a time is chosen. The list uses the service duration and the existing shift, leave, eligibility and overlap rules. Leaving it on "Any available professional" lets the store assign someone. Rescheduling keeps the assigned employee when they are free at the new time. See [checks](TESTING.md#professional-selection-on-catalog-booking).
+
+Open: a live signed-in pass. Next: professional-specific service pricing in [NEXT_PLAN.md](NEXT_PLAN.md).
+
 ## Service coverage and seller filter · 2026-12-28
 
 Backend `3e86a60` and dashboard `4fd812b`.

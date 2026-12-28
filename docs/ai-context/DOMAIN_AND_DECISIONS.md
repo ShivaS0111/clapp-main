@@ -1,5 +1,16 @@
 # Domain and decisions
 
+## Business analytics (2026-12-28)
+
+- Reports are computed on the server for one currency at a time. Revenue and average order value use settled orders.
+- Growth compares with the same number of days immediately before the period. All time has no comparison.
+- A business report covers the caller's stores in that business even when another store is active.
+- Customers are counted once across stores by user account, then phone number. Sales without a known customer are guest sales.
+- Returning customers bought more than once. Retention is the share of previous-period buyers who bought again.
+- Cash on a delivery order is cash on delivery. Pending payments count only open orders.
+- Top customers need `customer.read`, bookings need `booking.read` and subscriptions need `subscription.read`.
+- Low stock means fewer than 5 available units unless a reorder point is set.
+
 ## Professional selection (2026-12-28)
 
 - Catalog bookings use the store's existing `customerMayChooseEmployee` setting. Choosing a professional is optional.

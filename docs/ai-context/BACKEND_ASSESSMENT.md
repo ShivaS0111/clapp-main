@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-28
 
-Committed through backend `b610895`.
+Committed through backend `a8d1f0b`.
 
+- **Business analytics.** `feature/analytics` reads scoped rows and aggregates them in memory. Store metrics compute month-to-date growth. [Testing](TESTING.md#business-analytics)
 - **Professional selection.** Service offers include `chooseEmployee`, and `CustomerAppService.reschedule` keeps a free employee. [Testing](TESTING.md#professional-selection-on-catalog-booking)
 - **Service coverage.** `ServiceCoverage` and V65 store coverage on catalog and store services. `CustomerCatalog.shop` discovers matching services and `requireServiceCustomer` links the customer when booking. Discovery scans every active store. [Testing](TESTING.md#service-coverage-and-seller-filter)
 - **Customer activity.** `RelationshipActivity` builds bookings, subscriptions and payment details. `CustomerRelationshipService.assignCoupon` creates personal promotion copies under `coupon.assign`. V64 adds message read state and seller inbox alerts. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment) · [Chat](TESTING.md#chat-notifications-and-unread-counts)

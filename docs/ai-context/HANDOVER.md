@@ -1,5 +1,15 @@
 # Handover
 
+## Business analytics · 2026-12-28
+
+Backend `a8d1f0b` and dashboard `1e626eb`.
+
+- `GET /api/analytics` and `/api/analytics/pdf` compute sales, orders, products and services, customers, payments, geography, bookings, staff, subscriptions and branch figures for the caller's stores under `store.metrics`.
+- `AnalyticsView` is shared by `/reports` (Analytics in the navigation) and the Business and Store Analytics tabs. `/home` shows key figures and a revenue trend. `/branch-reports` redirects to the Branches tab.
+- Customers shows new, returning and top customers. Product details shows performance. Store products show low stock, and store metrics report month-to-date growth.
+
+See [checks](TESTING.md#business-analytics). Open: a live signed-in pass, and traffic, conversion, returns and card/UPI/wallet analytics. Next: professional-specific service pricing in [NEXT_PLAN.md](NEXT_PLAN.md).
+
 ## Professional selection on catalog booking · 2026-12-28
 
 Backend `b610895` and dashboard `90cb74b`. When a store has "Customer may choose employee" on, catalog and cart bookings show a Professional picker after a time is chosen. The list uses the service duration and the existing shift, leave, eligibility and overlap rules. Leaving it on "Any available professional" lets the store assign someone. Rescheduling keeps the assigned employee when they are free at the new time. See [checks](TESTING.md#professional-selection-on-catalog-booking).

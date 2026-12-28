@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Business analytics
+
+Managers with `store.metrics` see sales, orders, catalog, customer, payment, booking, geography and branch analytics on the dashboard, `/reports` and the Business and Store pages, and can export CSV or PDF. [Testing](TESTING.md#business-analytics)
+
 ### Professional selection on catalog booking
 
 Customers can choose an available professional when booking a catalog service at stores that allow employee choice. [Testing](TESTING.md#professional-selection-on-catalog-booking)

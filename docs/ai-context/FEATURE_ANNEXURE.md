@@ -9,7 +9,7 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `b610895`, dashboard `90cb74b`. Application source is committed. Counts below cover 86 product features and 173 vertical capabilities: **101 completed**, **52 partial**, **105 pending**, **1 deferred**.
+Last updated: 2026-12-28. Assessed revisions: root `main` merged with `3ab9f79`, backend `a8d1f0b`, dashboard `1e626eb`. Application source is committed. Counts below cover 87 product features and 173 vertical capabilities: **102 completed**, **51 partial**, **106 pending**, **1 deferred**.
 
 The next implementation is professional-specific service pricing. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
@@ -39,6 +39,7 @@ After any feature work:
 | --- | --- | --- |
 | POS and orders | Delivery fees, areas and paid refunds | No delivery fee or delivery area rules exist, and paid deliveries cannot be refunded. |
 | Customer-facing | Standalone seller website | Future work to host one business or store as its own customer website. |
+| Reporting | Traffic and conversion analytics | Visitor tracking, conversion rate and most-viewed products need event tracking. A returns workflow and a card, UPI and wallet split are also open. |
 | Notifications | Web push for customer messages | Customer messages reach the seller inbox only. |
 | Salon, Spa & Barber | Professional-specific service pricing | Price comes from store service, lot, or catalog amount, not from the assigned professional. |
 | Kirana & Supermarket | Loose-goods billing | POS sells whole catalog quantities. |
@@ -157,7 +158,6 @@ After any feature work:
 | Customers | Loyalty points | Customer records store loyaltyPoints and /api/customers/{id}/loyalty-points can update them. POS wallet tender is not the active checkout path. |
 | Customers | Linked address directory | /api/addresses supports CRUD and search. Customer and booking forms use inline address fields. |
 | Customer-facing | Express Saloons public catalog | /express-saloons reads a configured tenant catalog without login. Booking and cart stay on the signed-in customer app. |
-| Reporting | Dedicated reports route | ReportsDashboard exists in source and deprecated routes. The active MasterPage router does not mount /reports. |
 | Salon, Spa & Barber | Service add-ons | A booking can include more than one service, and packages exist. There is no add-on catalog. |
 | Salon, Spa & Barber | Rebooking | A customer can book again from the catalog or Request Booking. There is no rebook action on a past visit. |
 | Salon, Spa & Barber | Membership history | Sold subscriptions, seats, renewals, and visit quota exist, and customer activity lists subscriptions. There is no membership timeline. |
@@ -283,18 +283,20 @@ After any feature work:
 | Customer-facing | Express Saloons public catalog | Partial | /express-saloons reads a configured tenant catalog without login. Booking and cart stay on the signed-in customer app. |
 | Notifications | Seller inbox | Completed | The dashboard bell reads /api/me/seller-notifications, keeps unread and cleared state, and opens the related order, booking or customer chat. |
 | Notifications | Seller web push | Completed | Chrome can register /api/me/seller-push and receive order and booking alerts while the dashboard is backgrounded or closed. |
+| Reporting | Traffic and conversion analytics | Visitor tracking, conversion rate and most-viewed products need event tracking. A returns workflow and a card, UPI and wallet split are also open. |
 | Notifications | Web push for customer messages | Pending | Customer messages reach the seller inbox only. |
 | Notifications | Customer confirmations and reminders | Completed | Customer Updates lists booking notices. A reminder job wrote Appointment reminder for tomorrow's confirmed booking. |
 | Reporting | Store sales, invoices, and metrics | Completed | Store details, POS metrics, invoices, and /api/stores/{storeId}/metrics show store-scoped sales by currency. |
 | Reporting | Shared date filter and readable statuses | Completed | Dated lists share DateFilter, and statusLabel shows readable status names. |
-| Reporting | Dedicated reports route | Partial | ReportsDashboard exists in source and deprecated routes. The active MasterPage router does not mount /reports. |
+| Reporting | Dedicated reports route | Completed | /reports, the dashboard and the Business and Store Analytics tabs share AnalyticsView over /api/analytics, with CSV and PDF export. |
+| Reporting | Traffic and conversion analytics | Pending | Visitor tracking, conversion rate and most-viewed products need event tracking. A returns workflow and a card, UPI and wallet split are also open. |
 | Bookings | Staff shifts, leave and service eligibility | Completed | /scheduling saves weekday shifts, dated leave and service mapping. Until a store saves any shift, employees stay available during store hours. |
 | Bookings | Slot holds and waitlist | Completed | Holds last 15 minutes. Waitlist rows move from WAITING to OFFERED. /scheduling lists both. |
 | POS and orders | Cash quotes | Completed | /quotes keeps versions, expiry, deposit, paid amount and balance. Customers can approve a sent quote. |
 | Inventory | Serialized item register and transfer | Completed | /serials registers, reserves, sells and transfers serials beside lot stock. History remains readable after a move. |
 | Bookings | Job cards | Completed | /job-cards covers INTAKE through HANDED_OVER, including estimate, customer approval and status history. |
 | Customer-facing | Customer Updates inbox | Completed | The customer Updates tab lists booking, quote, job and waitlist notices, including the next-day appointment reminder. |
-| Reporting | Branch report | Completed | /branch-reports lists accessible-store orders, settled sales, bookings, open jobs and live quotes. |
+| Reporting | Branch report | Completed | The Branches tab of /reports compares stores for the chosen period and lists all-time open jobs and live quotes. |
 | Notifications | Native seller push | Deferred | User deferred native seller push before implementation. Seller web push remains available. |
 
 ## Salon, Spa & Barber
@@ -543,7 +545,7 @@ After any feature work:
 | Serialized inventory | Completed | Serials sit beside lot stock with register, reserve, sell, transfer and history. Local Chrome transferred SN-TRANSFER-1 between NVC stores. |
 | Job cards | Completed | Job cards cover intake, estimate, customer approval, status history and handover. Local Chrome verified Verify intake. |
 | Notifications | Completed | Customer Updates lists booking, quote, job and waitlist notices. A reminder job wrote tomorrow's confirmed booking. |
-| Branch reporting | Completed | /branch-reports lists accessible-store orders, settled sales, bookings, open jobs and live quotes. |
+| Branch reporting | Completed | The Branches tab of /reports compares stores for the chosen period and lists all-time open jobs and live quotes. |
 
 ## Release and verification still open
 
@@ -557,6 +559,7 @@ After any feature work:
 | Native seller push | Deferred | User deferred native seller push before implementation. |
 | Cash-first release gate | Pending | Paired CI, staging and isolated tenant verification remain open. |
 | Customer relationship and delivery live pass | Partial | Seller activity, two-way chat, coupon assignment and customer delivery through the delivery steps still need a live signed-in check. |
+| Business analytics live pass | Partial | Analytics queries ran against the local database and the screens were checked in a sample-data preview. A live signed-in check remains open. |
 | Professional selection live pass | Partial | Catalog professional selection was checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Service coverage live pass | Partial | Coverage setup and discovery were checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Store staff and store tab live pass | Partial | Store staff navigation and the store Orders, Personnel and Customers tabs still need a live signed-in check. |

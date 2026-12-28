@@ -1,5 +1,9 @@
 # Testing
 
+### Business analytics
+
+2026-12-28. Backend `a8d1f0b`, dashboard `1e626eb`. `AnalyticsCalculatorTest` and `AnalyticsServiceTest` passed with the customer and store test classes. A temporary read-only run against the local `clapp` database executed every analytics query and rendered the PDF. The local backend restarted. Dashboard typecheck, scoped ESLint and 232 tests passed. A sample-data browser preview checked the dashboard summary, every analytics tab, the period, grouping and store filters, CSV and PDF downloads, the Business and Store tabs, customer insights and product performance, on desktop and at 390px. Live data was not checked because no signed-in session was available.
+
 ### Professional selection on catalog booking
 
 2026-12-28. Backend `b610895`, dashboard `90cb74b`. `CustomerAppServiceTest`, `CustomerServiceDiscoveryTest` and `CustomerCatalogTest` passed, covering the chosen employee on booking and rescheduling. The local backend restarted. Dashboard typecheck, scoped ESLint and 223 tests passed. A sample-data browser preview checked the hidden picker when the setting is off, the empty list, choosing a professional and the cart form at 390px. Live data was not checked because no signed-in session was available.

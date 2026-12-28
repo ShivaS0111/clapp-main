@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Business analytics
+
+`AnalyticsView` and `AnalyticsSummary` load `GET /api/analytics` with `businessId`, `storeId`, `from`, `to`, `granularity` and `currency`. The PDF button downloads `GET /api/analytics/pdf` with the same parameters, and CSV is built in the browser.
+
 ### Professional selection on catalog booking
 
 Service offers from `GET /api/customer-app/shop` include `chooseEmployee`. `RequestForm` loads `GET /api/customer-app/employees` with `storeId`, `date`, `time`, `serviceId` and `durationMinutes`, and sends the choice as `staffId` on `POST /api/customer-app/bookings`. `PUT /api/customer-app/bookings/{id}/reschedule` without `staffId` keeps the current employee when they are free.

@@ -1,5 +1,7 @@
 # Feature coverage
 
+Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
+
 ### Salon staff availability
 
 Staff can save professional shifts, leave and service eligibility on `/scheduling`. Customer slots and employee choice follow those rules, with store-hour defaults until the first shift is saved. Local Chrome listed the rota on NVC, Karmanghat and booked Meat Cutting Service only in the remaining eligible morning slots. [Testing](TESTING.md#salon-staff-availability)

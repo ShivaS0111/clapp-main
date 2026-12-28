@@ -5,11 +5,12 @@ Start with [context policy](CONTEXT_POLICY.md), [handover](HANDOVER.md), and the
 - [Project status](PROJECT_STATUS.md) summarizes the evidence and open questions.
 - [Development roadmap](DEVELOPMENT_ROADMAP.md) lists prioritized work and release acceptance criteria.
 - [Pending tasks and next implementations](NEXT_PLAN.md) records the current follow-up after salon staff availability.
+- [Feature annexure](FEATURE_ANNEXURE.md) is the living completed, partial, pending and deferred status register. Update it whenever a feature is completed.
 - [Cash-first MVP scope](MVP_SCOPE.md) records the approved launch boundaries and open environment checks.
 - [Project map](PROJECT_MAP.md) covers architecture, repository boundaries, backend, frontend and existing references.
 - [Backend assessment](BACKEND_ASSESSMENT.md) records the authorization and tenant scope trace.
 - [Frontend assessment](FRONTEND_ASSESSMENT.md) records active dashboard routes, session handling and API client findings.
-- [Feature coverage](FEATURE_COVERAGE.md) and [API to UI mapping](API_UI_MAPPING.md) track workflow evidence. [Gap analysis](GAP_ANALYSIS.md) and [technical debt](TECHNICAL_DEBT.md) record follow-up work.
+- [Feature coverage](FEATURE_COVERAGE.md) and [API to UI mapping](API_UI_MAPPING.md) track workflow evidence. [Feature annexure](FEATURE_ANNEXURE.md) records each feature's current completed, partial, pending or deferred status. [Gap analysis](GAP_ANALYSIS.md) and [technical debt](TECHNICAL_DEBT.md) record follow-up work.
 - [Domain and decisions](DOMAIN_AND_DECISIONS.md) tracks business rules and architectural decision evidence.
 - [Testing](TESTING.md) lists available checks and how to record verification.
 - [V35 pre-upgrade SQL](V35_GRANT_PREFLIGHT.sql) predicts reassignment candidates. [V36 grant review](V36_GRANT_REVIEW.md) explains the results and post-upgrade checks.

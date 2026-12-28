@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). The next code slice is professional selection on catalog booking.
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). The next code slice is professional selection on catalog booking.
 
 ### Salon staff availability
 

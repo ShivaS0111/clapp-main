@@ -1,5 +1,7 @@
 # Gap analysis
 
+Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
+
 ## Salon staff availability
 
 Professional shift scheduling, staff leave and staff service eligibility now feed slot search, employee choice and booking assignment. Defaults stay backward compatible until a store saves shifts or maps a service. Local Chrome verified `/scheduling` and customer slot filtering on temporary NVC records. Professional selection on catalog booking, professional-specific pricing, add-ons, rebooking, membership history and visit feedback remain open. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)

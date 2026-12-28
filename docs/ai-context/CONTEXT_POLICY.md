@@ -19,7 +19,7 @@ This policy applies to every assistant working in the Craftline workspace. Sourc
 ## After work
 
 1. Inspect the actual diff and check acceptance criteria. Run relevant checks when authorized and record commands, results, tested revision and working-tree scope. Explicitly record checks that could not run.
-2. Update affected module and workflow evidence, API and database documentation if applicable, feature coverage, backlog, status, manifest and handover. Record the commit and assessed dirty changes for each affected checkout. Leave unrelated sections alone.
+2. Update affected module and workflow evidence, API and database documentation if applicable, feature coverage, the feature annexure, backlog, status, manifest and handover. Record the commit and assessed dirty changes for each affected checkout. Leave unrelated sections alone. When a feature is completed, partial, pending or deferred, change that row in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) and recalculate its summary counts.
 3. Mark context fresh only for the depth and source snapshot actually assessed. Track inventory, behavioral analysis and runtime verification separately.
 4. Close the task once acceptance, required verification and context synchronization are satisfied. If required checks are unavailable, record implemented but unverified and leave the verification action visible.
 

@@ -8,7 +8,7 @@
       "branch": "main",
       "baselineCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
       "lastAnalysisCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
-      "workingTreeSummary": "Root docs include NEXT_PLAN.md for pending tasks and next implementations after salon staff availability. Nested ClappN and clapp-dashboard checkouts remain independently tracked. Untracked backend V58 through V62, sharedops and delivery source, plus dashboard sharedops, remain uncommitted."
+      "workingTreeSummary": "Root docs include FEATURE_ANNEXURE.md as the living completed, partial, pending and deferred feature register, plus NEXT_PLAN.md for pending tasks after salon staff availability. Nested ClappN 92acd9b and clapp-dashboard 2bbe633 working trees were clean. Update FEATURE_ANNEXURE.md whenever a feature is completed."
     },
     {
       "id": "backend",
@@ -39,7 +39,10 @@
         "PROJECT_MAP.md",
         "PROJECT_STATUS.md",
         "DEVELOPMENT_ROADMAP.md",
-        "MVP_SCOPE.md"
+        "MVP_SCOPE.md",
+        "NEXT_PLAN.md",
+        "FEATURE_ANNEXURE.md",
+        "FEATURE_COVERAGE.md"
       ],
       "taskIds": [
         "CTX-001",

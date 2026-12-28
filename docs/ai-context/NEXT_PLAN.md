@@ -1,12 +1,12 @@
 # Pending tasks and next implementations
 
-Recorded 2026-12-28 after salon staff availability. Salon staff availability is done. The next code slice is professional selection on catalog booking. Capability canvases are stale relative to later delivery, online booking, shared-module, serial, reminder and salon staff work.
+Recorded 2026-12-28 after salon staff availability. Salon staff availability is done. The next code slice is professional selection on catalog booking. Current completed, partial, pending and deferred status lives in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Capability canvases are stale relative to later delivery, online booking, shared-module, serial, reminder and salon staff work.
 
 ## Immediate
 
 - Restart the backend on 9090 and Vite on 5173. Both were stopped and are currently down.
-- Finish committing leftover untracked source: backend V58 through V62, `sharedops` and the delivery service; dashboard `sharedops` and the lifecycle test. Do not commit unless asked.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
+- After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Nested backend `92acd9b` and dashboard `2bbe633` working trees were clean at the last check. Do not commit unless asked.
 
 ## Next salon implementations
 

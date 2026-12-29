@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `9e00ba9`, backend `0752166` and dashboard `8cd5b53`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `4982b7c`, backend `0752166` and dashboard `8cd5b53`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Store product and service create copies the catalog amount onto the offering unless the store enters another price. Checkout uses a priced FEFO lot first, then that stored offering price. Offerings with no lots sell without inventory. V71 backfills missing offering prices from the catalog amount. Focused tests passed. A live signed-in browser check remains open because the login page is reachable and the previously used local logins were rejected.
 

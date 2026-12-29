@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root docs commit pending, backend `0d6f2e4` and dashboard `4add668`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `ff6b947`, backend `0d6f2e4` and dashboard `4add668`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Customer Products and Services list view now shows two cards per row on screens 1120px and wider. At 1189px, product and service list cards stayed readable, and an expanded pickup or booking form spanned the list width. At 1119px and 800px the list stayed one column. The cart was left empty.
 

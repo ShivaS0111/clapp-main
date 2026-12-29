@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `e6bc334`, backend `0752166` and dashboard `e098b4b`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `129ea9d`, backend `0752166` and dashboard `e098b4b`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 The dashboard sidebar and top header stay fixed. Page content scrolls in `#dashboard-content`. The customer shop header stays fixed and `.market-main` scrolls. Page titles use compact type, and each page keeps its own layout. Typecheck, scoped lint and 256 dashboard tests passed. Login showed the compact sign-in heading. A signed-in browser check of body scrolling remains open because `/home` redirected to sign-in.
 

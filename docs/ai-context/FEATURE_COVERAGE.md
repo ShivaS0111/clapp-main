@@ -4,7 +4,7 @@ Current completed, partial, pending and deferred status for each feature is in [
 
 ### Pagination and stable list layout
 
-List screens page collections with a shared pager that stays visible, keeps a minimum list height, and returns to the first page when filters change. [Testing](TESTING.md#latest-pagination-and-stable-list-layout-checks)
+List screens page collections with a shared pager that stays visible, sticks to a reserved list frame, and returns to the first page when filters change. [Testing](TESTING.md#latest-pagination-and-stable-list-layout-checks)
 
 ### Layout, compact type and body scrolling
 

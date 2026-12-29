@@ -2,7 +2,7 @@
 
 ### Latest pagination and stable list layout checks
 
-2026-12-29. Dashboard `febef08`. `npm run typecheck` passed, scoped ESLint on the pagination files passed, and 257 dashboard tests passed, including `ListPager.test.tsx`. List screens now page client-side collections through a shared pager that stays visible, keeps a minimum list height, and resets to the first page when filters change. `/orders` redirected to sign-in, so signed-in page changes were not checked live.
+2026-12-29. Dashboard `901ed97`. `npm run typecheck` passed, scoped ESLint on the pagination files passed with only the existing MembershipHistory Fast Refresh warning, and 258 dashboard tests passed, including `ListPager.test.tsx`. Remaining list screens now page through the shared pager. The pager stays visible, sticks to the bottom of the list frame, keeps a reserved list height, and resets to the first page when filters change. Express Saloons showed **Showing 0 to 0 of 0** with a stable pager while the branch catalog was unavailable, and changing rows per page kept that pager in place. `/orders` redirected to sign-in, so signed-in page changes were not checked live.
 
 ### Latest layout and scroll checks
 

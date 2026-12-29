@@ -2,13 +2,21 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `bb9b1da`, backend `0752166` and dashboard `febef08`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `56b3207`, backend `0752166` and dashboard `901ed97`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
-List screens page client-side collections with a shared pager that stays visible, keeps a minimum list height, and returns to page 1 when filters change. Headers and filters stay in place while the body scrolls. Typecheck, scoped lint and 257 dashboard tests passed. `/orders` redirected to sign-in, so a signed-in page-change check remains open.
+Remaining list screens page through the shared pager. The pager stays visible, sticks to the bottom of a reserved list frame, and returns to page 1 when filters change. Headers and filters stay in place while the body scrolls. Typecheck, scoped lint and 258 dashboard tests passed. Express Saloons kept the pager in place on an empty catalog. `/orders` redirected to sign-in, so a signed-in page-change check remains open.
 
 See [pagination checks](TESTING.md#latest-pagination-and-stable-list-layout-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Previous checkpoint · 2026-12-29
+
+Root `bb9b1da`, backend `0752166` and dashboard `febef08`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+
+List screens page client-side collections with a shared pager that stays visible, keeps a minimum list height, and returns to page 1 when filters change. Typecheck, scoped lint and 257 dashboard tests passed. `/orders` redirected to sign-in, so a signed-in page-change check remains open.
+
+See [pagination checks](TESTING.md#latest-pagination-and-stable-list-layout-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Earlier checkpoint · 2026-12-29
 
 Root `129ea9d`, backend `0752166` and dashboard `e098b4b`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 

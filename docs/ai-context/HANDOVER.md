@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root `9cf238f`, backend `fad6156` and dashboard `6418556`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Customer catalog tiles have a box shadow. Products, Services, Wishlist and seller catalogs switch between grid and list. A large screen started in grid, and 800px and 390px started in list. Typecheck, scoped lint and 262 dashboard tests passed. The cart was left empty.
+
+See [customer catalog layout checks](TESTING.md#latest-customer-catalog-layout-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `21d6d00`, backend `fad6156` and dashboard `c25ef52`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Customer catalog tiles are smaller. `/customer/products` showed 6 columns with **Add to cart** and **Order for pickup** still readable. Cart add, quantity, remove and reload all worked, and the cart was left empty. Typecheck, scoped lint and 261 dashboard tests passed.

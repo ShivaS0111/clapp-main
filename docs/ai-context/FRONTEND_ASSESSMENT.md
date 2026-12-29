@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `c25ef52`.
+Committed through dashboard `6418556`.
+
+- **Catalog tile shadow and list or grid.** Catalog tiles use a surface fill and box shadow. Products, Services, Wishlist and seller catalogs switch between grid and list. Large screens start in grid, and screens at 940px or narrower start in list. [Testing](TESTING.md#latest-customer-catalog-layout-checks)
 
 - **Compact customer catalog tiles.** Product and service tiles are smaller. **Add to cart** and **Order for pickup** stay on the tile, and the cart add, quantity, remove and reload path works. [Testing](TESTING.md#latest-customer-tile-and-cart-checks)
 

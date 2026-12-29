@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Catalog tile shadow and list or grid
+
+Customer catalog tiles use a surface fill and box shadow. Products, Services, Wishlist and seller catalogs offer Grid and List. Large screens start in grid. Screens at 940px or narrower start in list, and the shopper can switch either way. [Testing](TESTING.md#latest-customer-catalog-layout-checks)
+
 ### Compact customer catalog tiles
 
 Customer product and service tiles use a smaller square image and six columns on a wide screen. **Add to cart** and **Order for pickup** stay on the tile. The cart adds items, updates quantity, removes lines and survives reload. [Testing](TESTING.md#latest-customer-tile-and-cart-checks)

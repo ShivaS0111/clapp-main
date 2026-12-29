@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` follows this commit, backend `0752166` on `dec26-dev`, dashboard `8dab129` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `922ca39`, backend `0752166` on `dec26-dev`, dashboard `8dab129` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
 - Catalog menu: System Admin still sees Product catalog and Service catalog. Business and store users open those pages from the store offering lists. [Testing](TESTING.md#latest-catalog-menu-checks)
 - Latest recorded checks: 79 focused backend tests and 252 dashboard tests for the package-window and disabled-employee fixes. The last full backend suite remains 937 tests after the upstream merge, and the last dashboard production build remains `4fd812b`. [Testing](TESTING.md#latest-package-window-checks)

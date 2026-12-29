@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root context follows this commit. Backend `0752166` and dashboard `8dab129`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `922ca39`, backend `0752166` and dashboard `8dab129`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Product catalog and Service catalog stay in the System Admin menu. Business and store users open those catalog pages from Store Offered Products and Store Offered Services. Offering create still reads the catalog. Typecheck, scoped lint and 256 dashboard tests passed. A live signed-in browser check remains open because `/store-offered-services` redirected to sign-in.
 

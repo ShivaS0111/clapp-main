@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `13530d7`, backend `0d6f2e4` and dashboard `cc5e204`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `7d1550b`, backend `0d6f2e4` and dashboard `cc5e204`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Customer catalog offers now include MRP. Product and service tiles show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. **Hair Rubber Bands** showed **37.5% off**, and the Face Wash detail page showed **Himalaya**, **33.6% off** and **MRP ₹149.00**. Typecheck, scoped lint and 264 dashboard tests passed. The cart was left empty.
 

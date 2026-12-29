@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `13530d7`, backend `0d6f2e4` on `dec26-dev`, dashboard `cc5e204` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `7d1550b`, backend `0d6f2e4` on `dec26-dev`, dashboard `cc5e204` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
 - Customer discount and product labels: catalog offers include MRP. Tiles show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. [Testing](TESTING.md#latest-customer-discount-and-product-label-checks)
 - Category and brand highlights: small clickable colored text with no pill border. Clicking a label filters the customer catalog. [Testing](TESTING.md#latest-category-and-brand-highlight-checks)

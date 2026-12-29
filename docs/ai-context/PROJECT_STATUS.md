@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` follows this commit, backend `0752166` on `dec26-dev`, dashboard `e098b4b` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `e6bc334`, backend `0752166` on `dec26-dev`, dashboard `e098b4b` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
 - Layout: dashboard and customer shop headers stay fixed while page content scrolls. Titles use compact type. [Testing](TESTING.md#latest-layout-and-scroll-checks)
 - Catalog menu: System Admin still sees Product catalog and Service catalog. Business and store users open those pages from the store offering lists. [Testing](TESTING.md#latest-catalog-menu-checks)

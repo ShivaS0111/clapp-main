@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Prescription upload on orders
+
+A store can enable or disable prescription upload. When it is enabled, POS and customer checkout can attach an optional prescription ID, an optional image or PDF, or both. The order keeps those values, and order detail shows them for dispensing. When the switch is off, checkout rejects prescription details. [Testing](TESTING.md#latest-prescription-upload-checks)
+
 ### Store location and offerings
 
 Store create requires the store location, area, city, state and country. Latitude and longitude stay optional. The form records products, services and packages, shows the related capabilities, and leaves optional capabilities on Configure later. [Testing](TESTING.md#latest-store-location-and-offering-checks)

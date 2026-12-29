@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Backend `207c333` and dashboard `1c3b52e`. Local `clapp` is at V73. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+
+A store can enable or disable prescription upload. The switch stays off until a store turns it on. When it is enabled, POS checkout, customer pickup, customer delivery and the cart show an optional prescription ID and an optional image or PDF. Both stay optional. The order keeps those values, and order detail shows them for dispensing. When the switch is off, checkout rejects prescription details. Kavya was used for the check and then returned to Inherit, so prescription upload is off there again. Orders `#64`, `#65` and `#66` from that check are cancelled. The customer cart was left empty, and the customer session was left on `/customer/cart`.
+
+See [prescription upload checks](TESTING.md#latest-prescription-upload-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `f2fea8b`, backend `9475dce` and dashboard `6d6ed3d`. Local `clapp` is at V72. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Store create now requires the store location, area, city, state and country. Latitude and longitude stay optional. The form asks whether the store offers products, services and packages. Products require point of sale, services require bookings, and packages require package sales. Pickup, delivery, lots, home visits, add-ons, professional pricing, subscriptions and booking duration can stay on Configure later. Offerings the store does not sell are turned off for that store. System Admin created **Setup Check Store** under Kavya with those fields, reopened it, and deleted it. The store list returned to 4 stores. Existing Kavya still opens for edit and asks for the new location fields before Update.

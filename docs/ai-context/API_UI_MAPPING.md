@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Prescription upload
+
+`PRESCRIPTION_UPLOAD` is off by default and can be set on store create or `/capabilities`. `GET /api/orders/store/{storeId}/prescription` tells POS whether the switch is on. Staff upload a prescription image or PDF with `POST /api/orders/prescription-file`. Customers use `POST /api/customer-app/prescription-file`. `POST /api/orders/new`, `/api/customer-app/pickup`, `/pickup/cart`, `/delivery` and `/delivery/cart` accept optional `prescriptionId` and `prescriptionFileUrl`. Order reads return those fields, and order detail shows them for dispensing. Customer shop offers include `prescriptionUpload`.
+
 ### Visit feedback, membership history and rebooking
 
 `VisitFeedbackForm` saves `PUT /api/customer-app/bookings/{id}/feedback`. `GET /api/customer-app/home` returns `visitFeedback`, membership terms and visit history. `RebookVisit` uses current offers or the active subscription seat, `GET /api/customer-app/slots` and `/employees`, then `POST /api/customer-app/bookings`. Slot search is read-only. Package bookings use the full service window.

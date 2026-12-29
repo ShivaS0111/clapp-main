@@ -10,7 +10,7 @@ Store create also writes branch capability overrides. Offering products turns po
 
 Open Organization → Business capabilities. System administrators can set defaults for a business type across tenants. A business owner or business administrator must have business.update and business-wide store access for the selected business. Select a branch in the workspace to edit that branch. System administrators can also manage the selected business or branch. Business type belongs to the store in the current schema.
 
-Choose Enabled, Disabled or Inherit and save the row. Store overrides take priority over business overrides, then the store's type, then platform defaults. Inherit deletes one override. Business inheritance may vary by branch. Boolean switches default to enabled, except add-on duration extension, which stays off until a store chooses to extend visits. Maximum booking duration accepts 0 through 1440 minutes. Zero removes this additional cap. Existing scheduling constraints still apply. Home visits require bookings even if the home visit switch is enabled.
+Choose Enabled, Disabled or Inherit and save the row. Store overrides take priority over business overrides, then the store's type, then platform defaults. Inherit deletes one override. Business inheritance may vary by branch. Boolean switches default to enabled, except add-on duration extension and prescription upload, which stay off until a store chooses to use them. Maximum booking duration accepts 0 through 1440 minutes. Zero removes this additional cap. Existing scheduling constraints still apply. Home visits require bookings even if the home visit switch is enabled.
 
 | Key | Server behavior |
 | --- | --- |
@@ -25,6 +25,7 @@ Choose Enabled, Disabled or Inherit and save the row. Store overrides take prior
 | PACKAGES | Store package creation, updates, deletion and new POS package sales |
 | SUBSCRIPTIONS | Plan changes, sales, renewals, seat changes and POS subscription lines |
 | LOT_MANAGEMENT | Creating, editing or deleting lots. Existing stock allocation continues |
+| PRESCRIPTION_UPLOAD | Off by default. When enabled, POS and customer checkout can attach an optional prescription ID and an optional image or PDF to the order. When disabled, checkout rejects those fields. |
 | MAX_BOOKING_MINUTES | Additional duration ceiling for booking validation and slot search |
 
 Existing history, cancellation, status processing and unrelated invoicing remain available through their authorized APIs. Consider pending work and sold subscription obligations before disabling a destination. Mixed-store navigation keeps a link if any accessible active branch enables it. New transactions use the target store. Existing permission checks still apply.

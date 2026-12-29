@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `6d6ed3d`.
+Committed through dashboard `1c3b52e`.
+
+- **Prescription upload.** Store create and `/capabilities` can enable prescription upload. POS checkout, customer pickup, delivery and the cart show an optional prescription ID and file when the store enables it. Order detail shows the attached prescription for dispensing. [Testing](TESTING.md#latest-prescription-upload-checks)
 
 - **Store location and offerings.** Add Store and Edit Store collect store location, area, city, state and country. Latitude and longitude are optional. The form records products, services and packages, shows the related capabilities, and leaves optional capabilities on Configure later. [Testing](TESTING.md#latest-store-location-and-offering-checks)
 

@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `f2fea8b`, backend `9475dce`, dashboard `6d6ed3d`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` after the prescription handover, backend `207c333`, dashboard `1c3b52e`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **50 partial**, **101 pending**, **1 deferred**.
 
-The local `clapp` database is at V72. Store create requires location, area, city, state and country, and records products, services and packages with the related capabilities. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. List screens page collections with a stable always-visible pager. Lists show store, business, customer and currency names, highlight brands, categories, master products and discounts, and link names to the next screen. Login, dashboard, customer shop and Express Saloons share one compact type scale, tile treatment and teal brand color. Signed-in dashboard pages share one content width and shared page headers. POS checkout uses the same header, width and cream product tiles. Business directory and detail show the store type name. The stored session user no longer keeps a password field. Signed-in customer accounts open `/customer/home`, `/customer/products`, `/customer/services` and the other shop sections by URL. Staff `/customers` stays the customer list. Selected delivery and order status tabs keep a readable label. Customer catalog tiles are smaller, and **Add to cart** and **Order for pickup** stay readable. Catalog tiles have a box shadow, and Products, Services, Wishlist and seller catalogs can switch between grid and list. Large screens start in grid, and smaller screens start in list. Category and brand highlights are small clickable colored text. Customer catalog offers include MRP, and product tiles show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. Catalog filters stay aligned under the header while the shop scrolls. On screens 1120px and wider, catalog list view shows two cards per row. Dark theme keeps names, prices, statuses and actions readable on login, the customer shop, Express Saloons and the signed-in dashboard. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The local `clapp` database is at V73. A store can enable prescription upload. POS and customer checkout can attach an optional prescription ID and file to the order, and order detail shows that prescription for dispensing. A separate pharmacist dispense grant is still absent. Store create requires location, area, city, state and country, and records products, services and packages with the related capabilities. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. List screens page collections with a stable always-visible pager. Lists show store, business, customer and currency names, highlight brands, categories, master products and discounts, and link names to the next screen. Login, dashboard, customer shop and Express Saloons share one compact type scale, tile treatment and teal brand color. Signed-in dashboard pages share one content width and shared page headers. POS checkout uses the same header, width and cream product tiles. Business directory and detail show the store type name. The stored session user no longer keeps a password field. Signed-in customer accounts open `/customer/home`, `/customer/products`, `/customer/services` and the other shop sections by URL. Staff `/customers` stays the customer list. Selected delivery and order status tabs keep a readable label. Customer catalog tiles are smaller, and **Add to cart** and **Order for pickup** stay readable. Catalog tiles have a box shadow, and Products, Services, Wishlist and seller catalogs can switch between grid and list. Large screens start in grid, and smaller screens start in list. Category and brand highlights are small clickable colored text. Customer catalog offers include MRP, and product tiles show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. Catalog filters stay aligned under the header while the shop scrolls. On screens 1120px and wider, catalog list view shows two cards per row. Dark theme keeps names, prices, statuses and actions readable on login, the customer shop, Express Saloons and the signed-in dashboard. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -130,9 +130,6 @@ After any feature work:
 | Hotel & Lodge | Housekeeping | No housekeeping. |
 | Hotel & Lodge | Room status tracking | No room status. |
 | Hotel & Lodge | Room turnover management | No turnover workflow. |
-| Pharmacy | Prescription management | No prescription record. |
-| Pharmacy | Medicine dispensing workflow | POS sells products. There is no dispensing workflow. |
-| Pharmacy | Prescription-linked dispensing records | No prescription link. |
 | Pharmacy | Eligible staff dispensing permissions | Roles cover POS and catalog. No pharmacist dispense grant. |
 | Clinic | Clinical notes | No clinical notes. |
 | Clinic | Document management | No clinical document store. |
@@ -186,6 +183,9 @@ After any feature work:
 | Car & Bike Service Centre | Workshop job cards | Generic job cards cover intake, estimate, approval, status history and handover. There is no workshop-specific job card. |
 | Car & Bike Service Centre | Service estimates | Generic cash quotes and job-card estimates exist. There is no workshop estimate document. |
 | Car & Bike Service Centre | Customer approvals | Customers can approve a quote or job estimate. There is no workshop estimate approval. |
+| Pharmacy | Prescription management | Stores can enable prescription upload. Orders store an optional prescription ID and file. Products are not marked prescription-only. |
+| Pharmacy | Medicine dispensing workflow | Order detail shows the attached prescription for staff while fulfilling. There is no separate dispense status. |
+| Pharmacy | Prescription-linked dispensing records | The order keeps the prescription ID and uploaded file. |
 | Pharmacy | Medicine-specific inventory | Lot inventory, stock, and expiry exist. Medicine attributes such as strength or schedule are absent. |
 | Clinic | Patient records | Customer records exist. They are not clinical patient charts. |
 | Clinic | Patient data access controls | Tenant and role scope apply to customers. There is no clinical access model. |
@@ -506,12 +506,12 @@ After any feature work:
 
 | Capability | Status | Evidence |
 | --- | --- | --- |
-| Prescription management | Pending | No prescription record. |
-| Medicine dispensing workflow | Pending | POS sells products. There is no dispensing workflow. |
+| Prescription management | Partial | Stores can enable prescription upload. Orders store an optional prescription ID and file. Products are not marked prescription-only. |
+| Medicine dispensing workflow | Partial | Order detail shows the attached prescription for staff while fulfilling. There is no separate dispense status. |
 | Medicine-specific inventory | Partial | Lot inventory, stock, and expiry exist. Medicine attributes such as strength or schedule are absent. |
 | Batch tracking | Completed | Product lots store lot code, quantity, blocked, sold, manufacture date, and expiry. |
 | Expiry checks | Completed | Lots store expiry. Checkout allocates available lots in FEFO order. |
-| Prescription-linked dispensing records | Pending | No prescription link. |
+| Prescription-linked dispensing records | Partial | The order keeps the prescription ID and uploaded file. |
 | Eligible staff dispensing permissions | Pending | Roles cover POS and catalog. No pharmacist dispense grant. |
 
 ## Clinic

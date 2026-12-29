@@ -1,5 +1,9 @@
 # Testing
 
+### Latest header and Craftline bar checks
+
+2026-12-29. Dashboard `7d70915`. `npm run typecheck` passed, scoped ESLint on the shell and workspace switcher files passed, and 272 dashboard tests passed. Kavya owner opened `/store-offered-services` and `/businesses`. In light theme both bars were 64px on `rgb(20, 48, 45)`. In dark theme both bars were 64px on `rgb(13, 28, 26)`. The bottoms met, and a vertical line separated the sidebar from the header. The title, workspace labels, theme control and notifications stayed readable. Notifications opened on the light header. Store navigation still worked. At 780px the open drawer Craftline bar and the header were both 64px. At 390px the header wrapped and kept the title and controls visible. Dark theme was left on `/businesses`.
+
 ### Latest dark theme divider checks
 
 2026-12-29. Dashboard `584d8d9`. 272 dashboard tests passed. In dark theme, `/businesses` table rules, the business tile divider above View Details, `/stores` group and table rules, `/customers` row dividers and `/orders` row dividers used `rgba(232, 238, 233, 0.14)`. The earlier light gray `rgb(229, 231, 235)` lines were gone on those pages. Search fields kept a visible border. Light theme on `/businesses` still used the light gray dividers, and the filter controls stayed readable. Dark theme was left on `/businesses`.

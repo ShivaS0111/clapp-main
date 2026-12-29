@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root pending, backend `f67685f` and dashboard `7d70915`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+The dashboard header and the Craftline sidebar bar are the same height and the same sidebar color. A vertical line separates the sidebar from the header and the page. Kavya owner checked `/businesses` and `/store-offered-services` in light and dark theme. Both bars were 64px and met on the same bottom edge. Dark theme was left on `/businesses`.
+
+See [header and Craftline bar checks](TESTING.md#latest-header-and-craftline-bar-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `c23c0d5`, backend `f67685f` and dashboard `584d8d9`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Dark theme horizontal lines and list dividers are semi-transparent. Kavya owner checked `/businesses`, `/stores`, `/customers` and `/orders`. The previous light gray rules were gone, and search fields kept a visible border. Light theme dividers stayed unchanged. Dark theme was left on `/businesses`.

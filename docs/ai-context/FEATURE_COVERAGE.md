@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Header and Craftline bar
+
+The dashboard header and the Craftline sidebar bar use the same height and the sidebar color. A vertical line separates the sidebar from the header and the page. [Testing](TESTING.md#latest-header-and-craftline-bar-checks)
+
 ### Dark theme dividers
 
 Dark theme horizontal lines and list dividers use a semi-transparent rule. [Testing](TESTING.md#latest-dark-theme-divider-checks)

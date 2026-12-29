@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `584d8d9`.
+Committed through dashboard `7d70915`.
+
+- **Header and Craftline bar.** The dashboard header and the Craftline sidebar bar share one height and the sidebar color. A vertical line separates the sidebar from the header and the page. [Testing](TESTING.md#latest-header-and-craftline-bar-checks)
 
 - **Dark theme dividers.** Dark theme horizontal lines and list dividers use a semi-transparent rule. [Testing](TESTING.md#latest-dark-theme-divider-checks)
 

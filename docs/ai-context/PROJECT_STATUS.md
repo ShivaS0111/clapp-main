@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: backend `fad6156` on `dec26-dev`, dashboard `6a9fce9` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `137597b`, backend `fad6156` on `dec26-dev`, dashboard `6a9fce9` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
 - Selected status tabs: `/deliveries` and `/orders` keep the selected tab label readable. [Testing](TESTING.md#latest-selected-status-tab-checks)
 - Customer routes: signed-in customer accounts open `/customer/home`, `/customer/products`, `/customer/services` and the other shop URLs. Staff `/customers` stays the customer list. [Testing](TESTING.md#latest-customer-route-checks)

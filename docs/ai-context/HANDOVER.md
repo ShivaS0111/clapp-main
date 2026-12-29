@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Backend `fad6156` and dashboard `6a9fce9`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `137597b`, backend `fad6156` and dashboard `6a9fce9`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Selected delivery and order status tabs now keep a readable label. `/deliveries` showed **Active 0** and **Delivered 1** on the brand fill. `/orders` showed **All 27** and **Completed 12**. Typecheck, scoped lint and 261 dashboard tests passed.
 

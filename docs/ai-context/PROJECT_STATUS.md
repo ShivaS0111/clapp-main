@@ -2,8 +2,9 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `137597b`, backend `fad6156` on `dec26-dev`, dashboard `6a9fce9` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: backend `fad6156` on `dec26-dev`, dashboard `c25ef52` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
+- Customer catalog tiles: product and service tiles are smaller, and **Add to cart** and **Order for pickup** stay readable. Cart add, quantity, remove and reload were checked. [Testing](TESTING.md#latest-customer-tile-and-cart-checks)
 - Selected status tabs: `/deliveries` and `/orders` keep the selected tab label readable. [Testing](TESTING.md#latest-selected-status-tab-checks)
 - Customer routes: signed-in customer accounts open `/customer/home`, `/customer/products`, `/customer/services` and the other shop URLs. Staff `/customers` stays the customer list. [Testing](TESTING.md#latest-customer-route-checks)
 - Unique style: login, dashboard, customer shop and Express Saloons share IBM Plex Sans, a compact type scale, one tile treatment and the teal brand color. [Testing](TESTING.md#latest-unique-style-checks)

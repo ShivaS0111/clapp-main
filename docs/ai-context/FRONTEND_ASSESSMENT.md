@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `6a9fce9`.
+Committed through dashboard `c25ef52`.
+
+- **Compact customer catalog tiles.** Product and service tiles are smaller. **Add to cart** and **Order for pickup** stay on the tile, and the cart add, quantity, remove and reload path works. [Testing](TESTING.md#latest-customer-tile-and-cart-checks)
 
 - **Selected status tabs.** `/deliveries` and `/orders` keep the selected status tab label readable on the brand fill. [Testing](TESTING.md#latest-selected-status-tab-checks)
 

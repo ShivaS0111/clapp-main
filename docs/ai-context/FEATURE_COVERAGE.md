@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Compact customer catalog tiles
+
+Customer product and service tiles use a smaller square image and six columns on a wide screen. **Add to cart** and **Order for pickup** stay on the tile. The cart adds items, updates quantity, removes lines and survives reload. [Testing](TESTING.md#latest-customer-tile-and-cart-checks)
+
 ### Selected status tabs
 
 `/deliveries` and `/orders` keep the selected status tab label readable on the brand fill. [Testing](TESTING.md#latest-selected-status-tab-checks)

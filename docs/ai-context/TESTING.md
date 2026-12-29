@@ -1,5 +1,9 @@
 # Testing
 
+### Latest customer tile and cart checks
+
+2026-12-29. Dashboard `c25ef52`. `npm run typecheck` passed, scoped ESLint on `CustomerShop.tsx` passed, and 261 dashboard tests passed, including `CustomerShop.test.tsx`. Customer `ramu@clapp.local` opened `/customer/products` at 1920px. The catalog used 6 columns and tiles measured 246 by 393, down from 292 by 525. **Add to cart** and **Order for pickup** fitted on the tile. A 390px viewport used 2 columns and stacked those labels without overflow. `/customer/services` kept **Add to cart** and **Book service**. Adding Hair Rubber Bands showed **1 Cart** and changed the tile action to **View cart**. Adding Tic-Tac Hair Clips made **2 Cart**. View cart opened `/customer/cart` with both lines and a ₹60.00 pickup subtotal. Increasing Hair Rubber Bands made quantity 2, **3 Cart** and ₹85.00. Reload kept those lines. Decreasing and removing items returned the cart to empty. **Order for pickup** opened the pickup form, and Cancel returned to the tile actions. No order was placed.
+
 ### Latest selected status tab checks
 
 2026-12-29. Dashboard `6a9fce9`. `npm run typecheck` passed, scoped ESLint on `DeliveriesPage.tsx` and `OrderManagementPage.tsx` passed, and 261 dashboard tests passed. System Admin opened `/deliveries`. The selected **Active 0** tab used the brand fill with white text. **Delivered 1** stayed readable after the click and listed Order #62. Dark mode kept **Delivered 1** readable. `/orders` showed **All 27** and **Completed 12** with the same readable selected label.

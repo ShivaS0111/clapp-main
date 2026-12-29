@@ -2,11 +2,15 @@
 
 ## Current checkpoint · 2026-12-29
 
+Backend `fad6156` and dashboard `c25ef52`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Customer catalog tiles are smaller. `/customer/products` showed 6 columns with **Add to cart** and **Order for pickup** still readable. Cart add, quantity, remove and reload all worked, and the cart was left empty. Typecheck, scoped lint and 261 dashboard tests passed.
+
+See [customer tile and cart checks](TESTING.md#latest-customer-tile-and-cart-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `137597b`, backend `fad6156` and dashboard `6a9fce9`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
-
-Selected delivery and order status tabs now keep a readable label. `/deliveries` showed **Active 0** and **Delivered 1** on the brand fill. `/orders` showed **All 27** and **Completed 12**. Typecheck, scoped lint and 261 dashboard tests passed.
-
-See [selected status tab checks](TESTING.md#latest-selected-status-tab-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Previous checkpoint · 2026-12-29
 

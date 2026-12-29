@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Store location and offerings
+
+Store create requires the store location, area, city, state and country. Latitude and longitude stay optional. The form records products, services and packages, shows the related capabilities, and leaves optional capabilities on Configure later. [Testing](TESTING.md#latest-store-location-and-offering-checks)
+
 ### Dark theme readability
 
 Dark theme keeps names, prices, statuses and actions readable on login, the customer shop, Express Saloons and the signed-in dashboard. Notifications, employee initials, lot chips, catalog filters and catalog prices stay visible. Login asks for the account email. [Testing](TESTING.md#latest-dark-theme-checks)

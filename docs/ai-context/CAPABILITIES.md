@@ -6,6 +6,8 @@ Use a database backup and run the normal Flyway upgrade before serving the new b
 
 ## Configuration
 
+Store create also writes branch capability overrides. Offering products turns point of sale on. Offering services turns bookings on. Offering packages turns package sales on. Optional related switches can be left unset and configured later on this page. Capabilities for an offering the store does not sell are turned off for that store.
+
 Open Organization → Business capabilities. System administrators can set defaults for a business type across tenants. A business owner or business administrator must have business.update and business-wide store access for the selected business. Select a branch in the workspace to edit that branch. System administrators can also manage the selected business or branch. Business type belongs to the store in the current schema.
 
 Choose Enabled, Disabled or Inherit and save the row. Store overrides take priority over business overrides, then the store's type, then platform defaults. Inherit deletes one override. Business inheritance may vary by branch. Boolean switches default to enabled, except add-on duration extension, which stays off until a store chooses to extend visits. Maximum booking duration accepts 0 through 1440 minutes. Zero removes this additional cap. Existing scheduling constraints still apply. Home visits require bookings even if the home visit switch is enabled.

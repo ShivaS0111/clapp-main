@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root docs follow this checkpoint. Backend `9475dce` and dashboard `6d6ed3d`. Local `clapp` is at V72. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+
+Store create now requires the store location, area, city, state and country. Latitude and longitude stay optional. The form asks whether the store offers products, services and packages. Products require point of sale, services require bookings, and packages require package sales. Pickup, delivery, lots, home visits, add-ons, professional pricing, subscriptions and booking duration can stay on Configure later. Offerings the store does not sell are turned off for that store. System Admin created **Setup Check Store** under Kavya with those fields, reopened it, and deleted it. The store list returned to 4 stores. Existing Kavya still opens for edit and asks for the new location fields before Update.
+
+See [store location and offering checks](TESTING.md#latest-store-location-and-offering-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `08a2abd`, backend `0d6f2e4` and dashboard `8ae3c10`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Dark theme now keeps names, prices, statuses and actions readable on the login page, customer shop, Express Saloons and signed-in dashboard. Notifications, employee initials, lot filter chips, catalog filter panels and catalog prices stay visible. Login asks for the account email. The stored theme stays applied, and the Light/Dark control matches it. The salon owner session and dark theme were left on `/bookings`. The customer cart was left empty.

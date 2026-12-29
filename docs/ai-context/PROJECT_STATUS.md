@@ -2,8 +2,9 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `08a2abd`, backend `0d6f2e4` on `dec26-dev`, dashboard `8ae3c10` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
-- Schema: Flyway V1 through V71. The local `clapp` database is at V71.
+- Revisions: backend `9475dce` on `dec26-dev`, dashboard `6d6ed3d` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Schema: Flyway V1 through V72. The local `clapp` database is at V72.
+- Store create: location, area, city, state and country are required. Latitude and longitude are optional. Products, services and packages are recorded with the related capabilities, and optional capabilities can be configured later. [Testing](TESTING.md#latest-store-location-and-offering-checks)
 - Dark theme: names, prices, statuses and actions stay readable on login, the customer shop, Express Saloons and the signed-in dashboard. [Testing](TESTING.md#latest-dark-theme-checks)
 - Customer catalog list layout: on screens 1120px and wider, Products and Services list view shows two cards per row. [Testing](TESTING.md#latest-customer-catalog-list-layout-checks)
 - Customer catalog scroll: filters stay aligned under the header while the catalog scrolls. [Testing](TESTING.md#latest-customer-catalog-scroll-checks)

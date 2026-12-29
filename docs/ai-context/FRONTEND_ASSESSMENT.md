@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `8ae3c10`.
+Committed through dashboard `6d6ed3d`.
+
+- **Store location and offerings.** Add Store and Edit Store collect store location, area, city, state and country. Latitude and longitude are optional. The form records products, services and packages, shows the related capabilities, and leaves optional capabilities on Configure later. [Testing](TESTING.md#latest-store-location-and-offering-checks)
 
 - **Dark theme readability.** Dark remaps cover leftover light surfaces, pale chips, catalog gradients, react-select controls and seller notifications. Express Saloons applies the stored theme. Login labels the account field Email. The theme control reads the stored theme on load. [Testing](TESTING.md#latest-dark-theme-checks)
 

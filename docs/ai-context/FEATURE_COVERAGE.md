@@ -268,3 +268,7 @@ Same clean application revisions as the preceding checkpoints. Acceptance checks
 The map contains 21 source-mapped capabilities across POS, onboarding, catalog, stock, promotions, customers, bookings and account administration. This is an inventory count. Approved MVP scope has not established a denominator for completion percentages. No capability has verified end-to-end status.
 
 Standalone delivery, virtual-product and payment-info CRUD are administrator surfaces; a dedicated cashier screen is inapplicable to the mapped POS workflow. The component showcase is internal. Active bulk catalog assignment UI and generic linked-address UI remain unknown. Individual override writes and self-service reset completion are missing from the active paths reviewed. Booking scheduling rules remain incomplete in the backend. Runtime verification is blocked for provider and database scenarios until safe environments and test data are confirmed. Reports and legacy offers are outside the active route set, with MVP scope unknown. [Backend assessment](BACKEND_ASSESSMENT.md) · [Frontend assessment](FRONTEND_ASSESSMENT.md)
+
+## Customer membership history
+
+2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Current and previous subscriptions show benefits and renewals. Shared totals include other members while the timeline keeps their booking references private.

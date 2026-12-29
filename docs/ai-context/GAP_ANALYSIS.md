@@ -23,7 +23,7 @@ The vendor profile is browser-verified on one business. The customer-side seller
 
 ## Salon staff availability
 
-Professional shift scheduling, staff leave and staff service eligibility now feed slot search, employee choice and booking assignment. Defaults stay backward compatible until a store saves shifts or maps a service. Local Chrome verified `/scheduling` and customer slot filtering on temporary NVC records. Professional selection on catalog booking is done. Professional-specific pricing, add-ons, rebooking, membership history and visit feedback remain open. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
+Professional shift scheduling, staff leave and staff service eligibility now feed slot search, employee choice and booking assignment. Defaults stay backward compatible until a store saves shifts or maps a service. Local Chrome verified `/scheduling` and customer slot filtering on temporary NVC records. Professional selection on catalog booking is done. 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Visit feedback remains open. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
 
 ## Shared modules
 

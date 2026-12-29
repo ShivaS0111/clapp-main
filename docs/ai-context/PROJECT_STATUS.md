@@ -187,3 +187,7 @@ Assessed clean application revisions: ClappN `b4346af5353ba11d07e3b4df60d34fdaec
 ### Comparison with the owner's estimate
 
 The source evidence supports that the backend has substantial workflow implementation and that the dashboard has gaps in active integration. The frontend also has a working production bundle and source-level wiring across the core routes. The available evidence cannot validate the estimate of roughly 90% backend completion or quantify the difference between the two applications. Both need approved acceptance criteria and runtime evidence before a numeric readiness claim.
+
+## Customer membership history
+
+2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. The main database remains on V66. No additional migration is needed for this feature beyond the existing V67 and V68 upgrade.

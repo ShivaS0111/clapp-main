@@ -1761,3 +1761,7 @@ Cleanup follow-up after transient MySQL outage. Reconnected and verified isolate
 ## Customer rebooking
 
 2026-12-28 · Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03. Isolated Maven run passed 74 tests including SchedulingAvailabilityTest. npm run typecheck and npm test passed with 246 dashboard tests. Chrome verified a new 45-minute paid appointment at INR 200 with only the free professional listed, a subscription booking with a different employee and three visits left, plus persistence after reload. The prior visits remained completed. The test plan referenced a temporary invoice. API checks covered active and expired holds, invalid dates and an occupied slot. Rebooking paid multi-service visits requires selecting one current service and any available add-ons. Package bookings use the original active seat and one eligible professional or store assignment. Logged out, stopped temporary servers and dropped the isolated database.
+
+## Customer membership history
+
+2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. 77 focused backend tests and 250 dashboard tests passed. Signed in through localhost and checked 1 used, 1 reserved and 3 available of 5, unlimited usage, 4 unused from the previous term, one combined visit for two services, cancellation restoration, both filters and reload. Signed out, stopped test servers and confirmed removal of the isolated database.

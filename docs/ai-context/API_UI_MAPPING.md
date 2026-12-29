@@ -267,3 +267,7 @@ Product Details seller uses `GET /api/stores/{storeId}` (`store.read`), product 
 ## IAM-005 · Review durable audit events
 
 `GET /api/audit-events?limit=` requires `user.read` and returns recent authentication, denial and mutating API events visible to the caller's businesses and member actors. System administrators see the full list. `/audit-events` lists those rows, with limits 50, 100 and 200. Request bodies are not stored. [Audit controller](../../ClappN/src/main/java/biz/craftline/server/feature/audit/api/controller/AuditEventController.java) · [Testing](TESTING.md#durable-mutation-audit)
+
+## Customer membership history
+
+2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. GET /api/customer-app/home supplies subscriptions, previousSubscriptionId, purchasedOn, visits and seat-specific history to Profile → Subscriptions. Booking IDs link visit entries to appointment dates.

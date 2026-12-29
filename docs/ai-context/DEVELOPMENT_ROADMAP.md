@@ -8,7 +8,7 @@ Implemented and committed. Lot receipts count all settled sales and split packag
 
 ### Salon staff availability
 
-Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Professional selection on catalog booking is done. Follow up with membership history or visit feedback. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
+Shifts, leave and service eligibility now feed customer slots and booking assignment. Local Chrome verified the `/scheduling` rota and the remaining eligible customer times. Professional selection on catalog booking is done. 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Follow up with visit feedback. [Testing](TESTING.md#salon-staff-availability) · [Next plan](NEXT_PLAN.md)
 
 ### Shared modules
 

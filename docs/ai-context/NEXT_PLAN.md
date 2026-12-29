@@ -12,8 +12,9 @@ Recorded 2026-12-28 after professional selection on catalog booking. Salon staff
 
 Remaining salon slices:
 
-1. **Membership history** as a customer timeline. Sold subscriptions, seats, renewals and visit quota already exist.
-2. **Visit feedback.** Customers can rate a seller and services from completed orders. There is no feedback tied to one visit.
+2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82.
+
+1. **Visit feedback.** Customers can rate a seller and services from completed orders. There is no feedback tied to one visit.
 
 ## Other product follow-ups
 
@@ -52,4 +53,4 @@ After salon, the original checklist still has open work in:
 
 ## Next exact action
 
-Implement membership history as a customer timeline.
+Implement feedback tied to a completed visit.

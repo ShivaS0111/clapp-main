@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` pending, backend `f67685f` on `dec26-dev`, dashboard `d674b9e` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `6988a13`, backend `f67685f` on `dec26-dev`, dashboard `d674b9e` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V74. The local `clapp` database is at V74.
 - Permission pages: `/user-role-permissions` and `/privileges` show readable role names, permission titles and allowed counts. User Role Permissions stays preview-only. [Testing](TESTING.md#latest-permission-page-checks)
 - Translucent dark gray backgrounds: dark theme gray and remapped white backgrounds use `#31403b52`. Search fields stay solid. [Testing](TESTING.md#latest-translucent-dark-gray-background-checks)

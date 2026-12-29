@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root context is being recorded after dashboard `febef08`. Backend `0752166`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `c59bca0`, backend `0752166` and dashboard `febef08`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 List screens page client-side collections with a shared pager that stays visible, keeps a minimum list height, and returns to page 1 when filters change. Headers and filters stay in place while the body scrolls. Typecheck, scoped lint and 257 dashboard tests passed. `/orders` redirected to sign-in, so a signed-in page-change check remains open.
 

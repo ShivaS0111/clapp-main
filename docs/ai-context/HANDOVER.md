@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root pending, backend `f67685f` and dashboard `7586d53`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `d2d8e14`, backend `f67685f` and dashboard `7586d53`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Store page order lists now show the latest order first. Kavya owner opened `/store/1`. Overview Recent Activity listed Order `#67`, `#66`, `#65` and `#64`. The Orders tab started at `#67`, and the Sales list started at Order `#67` and ended at Order `#1`. Dark theme was left on `/store/1`.
 

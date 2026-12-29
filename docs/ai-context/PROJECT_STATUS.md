@@ -2,8 +2,9 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `da27105`, backend `fad6156` on `dec26-dev`, dashboard `6418556` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `0a0135f`, backend `fad6156` on `dec26-dev`, dashboard `9a8a7a7` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
+- Category and brand highlights: small clickable colored text with no pill border. Clicking a label filters the customer catalog. [Testing](TESTING.md#latest-category-and-brand-highlight-checks)
 - Customer catalog layout: tiles have a box shadow, and the catalog switches between grid and list. Large screens start in grid, and smaller screens start in list. [Testing](TESTING.md#latest-customer-catalog-layout-checks)
 - Customer catalog tiles: product and service tiles are smaller, and **Add to cart** and **Order for pickup** stay readable. Cart add, quantity, remove and reload were checked. [Testing](TESTING.md#latest-customer-tile-and-cart-checks)
 - Selected status tabs: `/deliveries` and `/orders` keep the selected tab label readable. [Testing](TESTING.md#latest-selected-status-tab-checks)

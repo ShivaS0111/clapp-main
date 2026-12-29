@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Category and brand highlight text
+
+Category and brand highlights are small colored text with no pill border. On the customer catalog they filter by that category or brand. [Testing](TESTING.md#latest-category-and-brand-highlight-checks)
+
 ### Catalog tile shadow and list or grid
 
 Customer catalog tiles use a surface fill and box shadow. Products, Services, Wishlist and seller catalogs offer Grid and List. Large screens start in grid. Screens at 940px or narrower start in list, and the shopper can switch either way. [Testing](TESTING.md#latest-customer-catalog-layout-checks)

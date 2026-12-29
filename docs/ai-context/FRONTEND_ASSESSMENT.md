@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `6418556`.
+Committed through dashboard `9a8a7a7`.
+
+- **Category and brand highlight text.** Category and brand highlights are small colored text with no pill border. On the customer catalog they filter by that category or brand. [Testing](TESTING.md#latest-category-and-brand-highlight-checks)
 
 - **Catalog tile shadow and list or grid.** Catalog tiles use a surface fill and box shadow. Products, Services, Wishlist and seller catalogs switch between grid and list. Large screens start in grid, and screens at 940px or narrower start in list. [Testing](TESTING.md#latest-customer-catalog-layout-checks)
 

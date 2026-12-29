@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root `0a0135f`, backend `fad6156` and dashboard `9a8a7a7`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Category and brand highlights are small clickable colored text with no pill border. Clicking **Hair Accessories** filtered the catalog to 17 results, and clicking **Himalaya** left the one Himalaya product. Typecheck, scoped lint and 263 dashboard tests passed.
+
+See [category and brand highlight checks](TESTING.md#latest-category-and-brand-highlight-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `da27105`, backend `fad6156` and dashboard `6418556`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Customer catalog tiles have a box shadow. Products, Services, Wishlist and seller catalogs switch between grid and list. A large screen started in grid, and 800px and 390px started in list. Typecheck, scoped lint and 262 dashboard tests passed. The cart was left empty.

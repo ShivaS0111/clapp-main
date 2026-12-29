@@ -80,7 +80,7 @@ Catalog and store services can be ONLINE. CustomerShop, subscription booking and
 
 ### Customer home delivery
 
-CustomerShop and SellerCart can place cash-on-delivery product orders. Catalog offers include pickup, delivery and linked flags. Staff move these orders through the delivery steps, collect cash and mark them DELIVERED. Local Chrome placed Order #1 from CustomerShop, recorded cash on delivery, completed DELIVERED and reloaded the customer purchase. A follow-up pass placed SellerCart Order #2 and unlinked LBNagar Order #3. [Testing](TESTING.md#customer-home-delivery)
+CustomerShop and SellerCart can place cash-on-delivery product orders. Catalog offers include pickup, delivery, linked, delivery fee and delivery area flags. Stores set the fee and optional areas on `/deliveries`. Staff move these orders through the delivery steps, collect cash and mark them DELIVERED. A paid cash delivery can be refunded before it goes out. Local Chrome placed Order #1 from CustomerShop, recorded cash on delivery, completed DELIVERED and reloaded the customer purchase. A follow-up pass placed SellerCart Order #2 and unlinked LBNagar Order #3. [Testing](TESTING.md#customer-home-delivery)
 
 ### Lifecycle and payment statuses
 

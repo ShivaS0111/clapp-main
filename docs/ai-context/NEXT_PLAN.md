@@ -4,8 +4,8 @@ Recorded 2026-12-29. Salon staff availability, professional selection, professio
 
 ## Immediate
 
-- Local `clapp` is at V69. Backend `a116e04` and dashboard `4a15f52` let each store choose the paid add-on duration policy. Backend 9090 was restarted on the current source.
-- Delivery fees, delivery areas and refunds for paid deliveries are the next product follow-up.
+- Local `clapp` is at V70. Backend `794a4e5` and dashboard `96ed261` let each store set a delivery fee and optional areas, and refund a paid cash delivery before it goes out. Backend 9090 was restarted on the current source.
+- Map or geocoded locations for service coverage, and checking home visit addresses against coverage, are the next product follow-up.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
 - After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Commit completed changes locally and push only when asked.
 
@@ -15,7 +15,6 @@ The original salon list is complete: professional pricing, service add-ons, rebo
 
 ## Other product follow-ups
 
-- Delivery fees, delivery areas and refunds for paid deliveries
 - Map or geocoded locations for service coverage, and checking home visit addresses against coverage
 - Web push for customer messages
 - Standalone seller website for one business or store
@@ -50,4 +49,4 @@ After salon, the original checklist still has open work in:
 
 ## Next exact action
 
-Implement delivery fees, delivery areas and refunds for paid deliveries.
+Add map or geocoded locations for service coverage, and check home visit addresses against coverage.

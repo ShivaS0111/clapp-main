@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through backend `a116e04`. Local schema is V69.
+Committed through backend `794a4e5`. Local schema is V70.
+
+- **Delivery fees, areas and paid refunds.** V70 stores each store's delivery fee and optional areas, and `orders.delivery_fee`. Checkout adds the fee. `POST /api/orders/{id}/delivery-cash-refund` refunds a paid cash delivery before dispatch. [Testing](TESTING.md#delivery-fees-areas-and-paid-refunds)
 
 - **Package window and staff eligibility.** `CustomerAppService` keeps the full package duration, and customer employee lists exclude disabled accounts. [Testing](TESTING.md#package-window-regression)
 - **Visit feedback.** V69 stores one rating and comment per completed booking. `PUT /api/customer-app/bookings/{id}/feedback` saves the author's own visit. [Testing](TESTING.md#completed-visit-feedback)

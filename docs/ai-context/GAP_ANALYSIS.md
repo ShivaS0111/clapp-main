@@ -6,7 +6,7 @@ Current completed, partial, pending and deferred feature status is in [FEATURE_A
 
 - Live signed-in checks remain for the store Orders, Personnel and Customers tabs, coupon assignment and redemption, customer bookings and payments, date filters and store staff navigation.
 - Customer messages appear in the seller inbox without web push.
-- Paid deliveries cannot be refunded yet, and delivery fees and delivery areas are not available.
+- Delivery fees, optional areas and paid cash refunds before dispatch are implemented. Refunds after a delivery goes out still need a return policy, and a live signed-in check remains open.
 - Customer delivery through the staff delivery steps still needs a live signed-in check.
 
 ## Source findings from the 2026-12-28 context refresh

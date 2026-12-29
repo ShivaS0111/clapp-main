@@ -2,7 +2,7 @@
 
 ## Context refresh · 2026-12-29
 
-- Refreshed the shared context against root `b323dd8`, backend `d3e3037` and dashboard `2c4e85b`. Local schema is V69. The salon slices through visit feedback are completed. Stores can choose whether paid add-ons extend the visit or keep the parent duration. [Testing](TESTING.md#package-window-regression)
+- Refreshed the shared context against root `b323dd8`, backend `d3e3037` and dashboard `2c4e85b`. Local schema is V70 after store delivery rules. The salon slices through visit feedback are completed, and stores can set delivery fees, areas and paid cash refunds before dispatch. [Testing](TESTING.md#delivery-fees-areas-and-paid-refunds)
 
 ## Context refresh · 2026-12-28
 

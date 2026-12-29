@@ -73,7 +73,10 @@
 - Staff move it through ORDER_ACCEPTED, ORDER_PACKED, READY_FOR_DISPATCH, DELIVERY_ASSIGNED, OUT_FOR_DELIVERY and DELIVERED. Assignment requires a delivery person or courier. An order out for delivery can return to READY_FOR_DISPATCH.
 - Cash can be collected at any open delivery step. DELIVERED requires full payment and OUT_FOR_DELIVERY.
 - Unpaid deliveries can be cancelled before dispatch. The address can be changed before dispatch.
-- The delivery address is hidden from users without `customer.read`. No delivery fee is charged.
+- The delivery address is hidden from users without `customer.read`.
+- Each store sets its own delivery fee. The default is 0. The fee is a cash charge added after goods pricing and is not given a GST rate.
+- A store may list delivery areas or pincodes. An empty list keeps delivery open to any address. When the list is set, the address must include one listed area or pincode.
+- A fully paid cash delivery can be refunded and cancelled before it goes out for delivery. After dispatch, refunds stay unavailable until a return policy is set.
 
 ## Salon staff availability (requested 2026-12-28)
 
@@ -108,7 +111,7 @@
 - First slice is cash on delivery. Placement writes ORDER_ACCEPTED with PAYMENT_PENDING. Staff then use the staff home delivery steps to reach DELIVERED. Delivery carts accept coupon codes.
 - Linked-store pickup stays. Customer catalog also lists other active stores with DELIVERY enabled.
 - Delivery requires an address and an existing customer phone. An unlinked store gets a new store customer copied from the signed-in shopper, with email left empty because customers.email is globally unique. Local Chrome provisioned that LBNagar customer on Order #3.
-- Capability DELIVERY defaults to enabled. V58 stores orders.customer_delivery. Booking cash refund rejects customer delivery orders. Local Chrome on temporary NVC stock completed one cash delivery as DELIVERED. [Testing](TESTING.md#customer-home-delivery)
+- Capability DELIVERY defaults to enabled. V58 stores orders.customer_delivery. Booking cash refund rejects customer delivery orders. V70 stores the store delivery fee, optional areas and the fee charged on each order. Local Chrome on temporary NVC stock completed one cash delivery as DELIVERED. [Testing](TESTING.md#customer-home-delivery)
 
 ## Online/remote booking (requested 2026-12-28)
 

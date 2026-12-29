@@ -1,5 +1,9 @@
 # Testing
 
+### Latest delivery fee checks
+
+2026-12-29. Backend `794a4e5`, dashboard `96ed261`. DeliveryRulesTest, OrderServiceImplTest, CustomerAppServiceTest, CustomerServiceDiscoveryTest, FlywayMigrationHistoryTest and InvoiceServiceImplUnitTest passed. Dashboard typecheck passed and 255 dashboard tests passed, including the delivery fee display and the store delivery-rules save. Local `clapp` migrated to V70. Backend 9090 restarted and reported UP. Unauthenticated `GET /api/delivery-rules/1` returned 401. Signed-in browser checks of `/deliveries`, customer checkout and a paid delivery refund were not completed because the previously used local logins were rejected. Full notes are under Delivery fees, areas and paid refunds.
+
 ### Latest paid add-on duration checks
 
 2026-12-29. Backend `a116e04`, dashboard `4a15f52`. CapabilityEngineTest and CustomerAppServiceTest passed. Dashboard typecheck passed, focused lint passed, and 254 dashboard tests passed, including the extended 65-minute customer visit and the store duration choice. Local `clapp` stayed at V69. Backend 9090 restarted on the current source. Signed-in browser checks of `/capabilities`, customer booking and staff duration were not completed because the previously used local logins were rejected. Full notes are under Paid add-on duration.
@@ -1781,6 +1785,10 @@ Dashboard 4773dcc plus features/capabilities/CapabilitySettings.tsx and its test
 Isolated V56 Chrome 5174 manager at store 51, separate admin API 9098. AuthProvider 10 second visible refresh. POS and bookings toggled off and on without reload. Disabled page replaced editor, links updated including Home Visits. One INR 200 Haircut restored and removed. New Booking did not reopen and customer search was blank when reopened. Orders 16 and bookings 11 unchanged, test environment removed.
 Cleanup follow-up after transient MySQL outage. Reconnected and verified isolated cap90 held only the three named temporary users, 16 orders and the baseline 11 bookings. Stopped temporary server and dashboard, dropped cap90 and removed cap90.sql. Main database was not modified.
 2026-12-28 PROFESSIONAL_PRICING on backend 270417f and dashboard 54987e0 with local pricing changes. Isolated Maven run passed 69 tests across CapabilityEngineTest, MeContextControllerTest, StaffAvailabilityServiceTest, BookingCompletionInvoiceServiceTest, CustomerAppServiceTest and OrderServiceImplTest after removing duplicate save stubbing. Embedded test covers hidden rates, blocked writes and deletes, store reactivation and sibling isolation. npm test passed 239 tests and typecheck passed. V66 was already applied. Restored the local backup to an isolated database. Created and completed bookings via API. Chrome showed the same Haircut draft switch from INR 200 to 375 and invoices 27 and 28 at INR 375 and 200. Both were issued while disabled. After fixing unlinked customer notifications, walk-in booking 31 generated invoice 29 for INR 375. Removed test servers and database.
+
+## Delivery fees, areas and paid refunds
+
+2026-12-29 · Store delivery fees, optional areas and paid cash refunds implemented on backend `794a4e5` and dashboard `96ed261`. V70 adds `store_delivery_rule` and `orders.delivery_fee`. The default fee is 0 and an empty area list keeps any address eligible. Checkout adds the saved fee after goods pricing. A paid cash delivery can be refunded before `OUT_FOR_DELIVERY`. Maven focused tests passed, including DeliveryRulesTest and the delivery refund case in OrderServiceImplTest. Dashboard `npm run typecheck` and `npm test` passed with 255 tests. Flyway applied V70 to local `clapp`. Backend 9090 reported UP. Browser sign-in was not completed, so the deliveries rules panel, customer fee display and staff refund confirmation were not exercised live.
 
 ## Paid add-on duration
 

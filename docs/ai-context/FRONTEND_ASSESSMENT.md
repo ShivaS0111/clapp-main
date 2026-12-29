@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `4a15f52`.
+Committed through dashboard `96ed261`.
+
+- **Delivery fees, areas and refunds.** `/deliveries` saves the store fee and areas. Customer checkout and POS show the fee. Paid cash deliveries before dispatch offer Refund cash and cancel. [Testing](TESTING.md#delivery-fees-areas-and-paid-refunds)
 
 - **Package window.** `RebookVisit`, `CustomerShop` and `CustomerAppPage` use the complete package duration. [Testing](TESTING.md#package-window-regression)
 - **Visit feedback and membership history.** `VisitFeedbackForm` rates a completed visit. `MembershipHistory` shows previous terms and a visit timeline. [Feedback](TESTING.md#completed-visit-feedback) · [History](TESTING.md#customer-membership-history)

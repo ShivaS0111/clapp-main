@@ -2,11 +2,15 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `cf593d8`, backend `a116e04` and dashboard `4a15f52`. Local `clapp` is at V69. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `7915d12` plus pending delivery context, backend `794a4e5` and dashboard `96ed261`. Local `clapp` is at V70. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
-Completed since the store offering insights checkpoint: professional pricing (V66), service add-ons (V67), package staff (V68), customer rebooking, membership history and visit feedback (V69). Package rebooking now keeps the full service window, and customer booking excludes disabled employee accounts. Each store now chooses whether paid add-ons extend the visit or keep the parent duration while staff can lengthen it. The default keeps the parent duration. Focused tests passed. A live signed-in browser check remains open because the previously used local logins were rejected.
+Each store can set a delivery fee and optional delivery areas. Checkout adds the fee after goods pricing. Staff can refund a fully paid cash delivery before it goes out. The default fee stays 0 and an empty area list keeps delivery open. Focused tests passed. A live signed-in browser check remains open because the previously used local logins were rejected. Refunds after dispatch still need a return policy.
 
-See [paid add-on duration checks](TESTING.md#latest-paid-add-on-duration-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+See [delivery fee checks](TESTING.md#latest-delivery-fee-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
+Root `7915d12`, backend `a116e04` and dashboard `4a15f52`. Local `clapp` was at V69. Each store chose whether paid add-ons extend the visit or keep the parent duration while staff can lengthen it. See [paid add-on duration checks](TESTING.md#latest-paid-add-on-duration-checks).
 
 Earlier notes below that say the main database remains at V66 were written before the local V69 upgrade. Logs and pricing preview files stay out of commits.
 
@@ -145,7 +149,7 @@ Backend `5ced912` and dashboard `92381f0`. No migration was added.
 
 - Backend `DeliveryWorkflow`, `OrderServiceImpl`, `OrderController`, `OrderDTOMapper` and `OrderEntityMapper` validate delivery details, save the address, advance delivery steps and return courier, tracking and dispatch dates.
 - Dashboard `AdvancedPOSPaymentModal.tsx` offers Home delivery at checkout. `DeliveryPanel.tsx` manages delivery on `/orders` and the new `/deliveries` queue in `DeliveriesPage.tsx`. `delivery.ts` and `cashReceipt.ts` mirror the backend rules.
-- Customer-app delivery checkout arrived with the upstream merge. Delivery fees, delivery areas and refunds for paid deliveries remain open.
+- Customer-app delivery checkout arrived with the upstream merge. Store delivery fees, optional areas and paid cash refunds before dispatch are now in place.
 
 See [checks](TESTING.md#staff-home-delivery).
 

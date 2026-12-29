@@ -54,7 +54,7 @@ Service offers from `GET /api/customer-app/shop` include `chooseEmployee`. `Requ
 
 ### Staff home delivery
 
-POS checkout sends `deliveryInfo.address` with `POST /api/orders/new`. `DeliveryPanel` on `/orders` and `/deliveries` uses `PUT /api/orders/{id}/delivery` for the address and `POST /api/orders/{id}/delivery/status` with `status`, `courierService` and `trackingNumber`. Both require `order.update`. Cash and completion use the existing `cash-receipt` and `complete` endpoints.
+POS checkout sends `deliveryInfo.address` with `POST /api/orders/new`. `DeliveryPanel` on `/orders` and `/deliveries` uses `PUT /api/orders/{id}/delivery` for the address and `POST /api/orders/{id}/delivery/status` with `status`, `courierService` and `trackingNumber`. Both require `order.update`. Cash and completion use the existing `cash-receipt` and `complete` endpoints. `/deliveries` reads and saves `GET` and `PUT /api/delivery-rules/{storeId}`. Paid cash deliveries before dispatch use `POST /api/orders/{id}/delivery-cash-refund` with `order.refund`.
 
 ### Salon staff availability
 
@@ -70,7 +70,7 @@ Catalog and store service writes accept `visitLocation` ONLINE. Booking create a
 
 ### Customer home delivery
 
-GET `/api/customer-app/shop` returns linked stores plus other active DELIVERY stores, with offer `pickup`, `delivery` and `linked` flags. POST `/api/customer-app/delivery` and POST `/api/customer-app/delivery/cart` require `order.create`, reserve stock and write a cash HOME_DELIVERY order. CustomerShop and SellerCart collect the address and call those endpoints. `POST /api/customer-app/delivery/cart` also accepts `couponCode`, and each seller includes `linked`. Staff manage these orders with `DeliveryPanel` on `/orders` and `/deliveries`. Local Chrome used CustomerShop delivery, Orders cash receipt and Complete to DELIVERED. A follow-up pass used SellerCart Checkout for delivery and unlinked LBNagar Order for delivery. [Testing](TESTING.md#customer-home-delivery)
+GET `/api/customer-app/shop` returns linked stores plus other active DELIVERY stores, with offer `pickup`, `delivery`, `linked`, `deliveryFee` and `deliveryAreas` flags. POST `/api/customer-app/delivery` and POST `/api/customer-app/delivery/cart` require `order.create`, reserve stock and write a cash HOME_DELIVERY order. CustomerShop and SellerCart collect the address and call those endpoints. `POST /api/customer-app/delivery/cart` also accepts `couponCode`, and each seller includes `linked`. Staff manage these orders with `DeliveryPanel` on `/orders` and `/deliveries`. Local Chrome used CustomerShop delivery, Orders cash receipt and Complete to DELIVERED. A follow-up pass used SellerCart Checkout for delivery and unlinked LBNagar Order for delivery. [Testing](TESTING.md#customer-home-delivery)
 
 ### Lifecycle and payment statuses
 

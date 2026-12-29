@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `cf593d8` plus pending context, backend `a116e04`, dashboard `4a15f52`. Counts below cover 89 product features and 173 vertical capabilities: **109 completed**, **47 partial**, **105 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` `7915d12` plus pending context, backend `794a4e5`, dashboard `96ed261`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
 
-The local `clapp` database is at V69. Each store chooses whether paid add-ons extend the visit or keep the parent duration while staff can lengthen it. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The local `clapp` database is at V70. Stores can set a delivery fee and optional delivery areas, and staff can refund a paid cash delivery that has not gone out. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -27,13 +27,12 @@ After any feature work:
 
 | Item | Status | Evidence |
 | --- | --- | --- |
-| POS and orders | Delivery fees, areas and paid refunds | Pending | No delivery fee or delivery area rules exist, and paid deliveries cannot be refunded. |
+| Customer-facing | Map or geocoded coverage | Pending | Service coverage distance search uses browser or manual coordinates because there is no geocoder. Home visit addresses are not checked against coverage. |
 
 ## Pending capabilities
 
 | Area | Capability | Evidence |
 | --- | --- | --- |
-| POS and orders | Delivery fees, areas and paid refunds | No delivery fee or delivery area rules exist, and paid deliveries cannot be refunded. |
 | Customer-facing | Standalone seller website | Future work to host one business or store as its own customer website. |
 | Reporting | Traffic and conversion analytics | Visitor tracking, conversion rate and most-viewed products need event tracking. A returns workflow and a card, UPI and wallet split are also open. |
 | Notifications | Web push for customer messages | Customer messages reach the seller inbox only. |
@@ -242,7 +241,7 @@ After any feature work:
 | POS and orders | Customer home delivery | Completed | CustomerShop and SellerCart place cash-on-delivery orders. Staff move them through the delivery steps to DELIVERED. Unlinked DELIVERY stores can sell. |
 | POS and orders | Paid pickup refund | Partial | POST /api/orders/{id}/pickup-cash-refund exists. Live owner refund stayed disabled without order.refund. |
 | POS and orders | Staff home delivery workflow | Completed | POS and /deliveries create and advance deliveries from accepted through packed, assigned and out for delivery to DELIVERED. |
-| POS and orders | Delivery fees, areas and paid refunds | Pending | No delivery fee or delivery area rules exist, and paid deliveries cannot be refunded. |
+| POS and orders | Delivery fees, areas and paid refunds | Completed | Stores set a cash delivery fee and optional areas on `/deliveries`. Checkout adds the fee. Paid cash deliveries can be refunded before they go out. |
 | POS and orders | Invoices | Completed | /invoices generates, lists, voids, and downloads PDF invoices after settled completed sales. |
 | POS and orders | Invoice email | Partial | POST /api/invoices/{id}/email exists. Invoice screens have no email action. |
 | Bookings | Staff appointment booking | Completed | /bookings New Booking searches or creates a customer, selects services, staff, date, time, and duration. Package visits can assign a professional per service. |
@@ -557,3 +556,4 @@ After any feature work:
 | Service coverage live pass | Partial | Coverage setup and discovery were checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Store staff and store tab live pass | Partial | Store staff navigation and the store Orders, Personnel and Customers tabs still need a live signed-in check. |
 | Paid add-on duration policy | Completed | Stores choose extension or parent duration with staff lengthening. Focused tests passed. A live signed-in browser check remains open because the known local logins were rejected. |
+| Delivery fees, areas and paid refunds live pass | Partial | Fee, area and refund paths are implemented. A live signed-in check remains open because the known local logins were rejected. |

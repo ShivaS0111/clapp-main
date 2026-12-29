@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Unique type, tiles and brand style
+
+Login, the dashboard, the customer shop and Express Saloons share one compact type scale, one tile treatment and the teal brand color. [Testing](TESTING.md#latest-unique-style-checks)
+
 ### Names, highlights, filters and links
 
 Dashboard lists show store, business, customer and currency names, highlight brand, category, master product and discounts, add missing filters, autofill workspace filters, and link names to the next screen with a shared back link. [Testing](TESTING.md#latest-name-highlight-filter-and-link-checks)

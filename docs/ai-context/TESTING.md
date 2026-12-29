@@ -1,5 +1,9 @@
 # Testing
 
+### Latest unique style checks
+
+2026-12-29. Dashboard `8cc631f`. `npm run typecheck` passed, scoped ESLint on the changed dashboard files passed, and 259 dashboard tests passed, including `Card.test.tsx`, `ListPager.test.tsx` and `ExpressSaloonsPage.test.tsx`. Login, the dashboard shell, customer shop and Express Saloons now share IBM Plex Sans, a compact type scale, one tile border and radius, and the teal brand color. Login showed **Sign in to your account** at 15px with cream tiles and a teal Sign in button on desktop and a 390px viewport. Express Saloons used the same font, 8px tiles and compact headings. `/orders` redirected to sign-in, so signed-in dashboard tiles and tables were not checked live.
+
 ### Latest name, highlight, filter and link checks
 
 2026-12-29. Backend `fad6156`, dashboard `b9e7b63`. `npm run typecheck` passed, scoped ESLint on the changed dashboard files passed, and 259 dashboard tests passed, including `currencyName.test.ts` and `OrderBreakdown.test.tsx`. Lists now show store, business, customer and currency names, highlight brand, category, master product and `% off`, add customer, invoice, package and promotion filters, autofill offering filters from the workspace, and link names to the next screen with a shared back link. Backend compile passed and 9090 restarted. Unauthenticated `GET /api/store-product` returned 401. Login showed **Sign in to your account**. Express Saloons still reported **The branch catalog is temporarily unavailable.** `/orders`, `/customers` and `/store-offered-products` redirected to sign-in, so signed-in names, highlights, filters and links were not checked live.

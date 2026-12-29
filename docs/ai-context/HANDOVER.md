@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root docs pending this checkpoint, backend `fad6156` and dashboard `8cc631f`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+The dashboard, login, customer shop and Express Saloons now share one compact visual system: IBM Plex Sans, one type scale, one tile border and radius, and the teal brand color. Typecheck, scoped lint and 259 dashboard tests passed. Login showed the compact 15px heading, cream tiles and teal Sign in button on desktop and a 390px viewport. Express Saloons used the same font, tiles and compact headings. `/orders` redirected to sign-in, so a signed-in style check remains open.
+
+See [unique style checks](TESTING.md#latest-unique-style-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `757af20`, backend `fad6156` and dashboard `b9e7b63`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Dashboard lists reuse highlight chips, name links and back links. Store, business and currency names replace visible IDs. Customers, invoices, packages and promotions gained extra filters, and offering filters autofill from the workspace. Product order history now includes the billed customer name. Typecheck, scoped lint and 259 dashboard tests passed. Express Saloons still reported the branch catalog unavailable. `/orders`, `/customers` and `/store-offered-products` redirected to sign-in, so a signed-in name and filter check remains open.

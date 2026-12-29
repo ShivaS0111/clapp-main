@@ -2,7 +2,10 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `96ed261`.
+Committed through dashboard `8cc631f`.
+
+- **Unique style.** Login, the dashboard shell, customer shop and Express Saloons share IBM Plex Sans, a compact type scale, one tile border and radius, and the teal brand color. Shared `Card`, `StatTile`, `PageHeader` and pager controls use that system. [Testing](TESTING.md#latest-unique-style-checks)
+
 
 - **Delivery fees, areas and refunds.** `/deliveries` saves the store fee and areas. Customer checkout and POS show the fee. Paid cash deliveries before dispatch offer Refund cash and cancel. [Testing](TESTING.md#delivery-fees-areas-and-paid-refunds)
 

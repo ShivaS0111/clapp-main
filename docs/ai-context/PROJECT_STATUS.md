@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `b323dd8`, backend `d3e3037` on `dec26-dev`, dashboard `2c4e85b` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are untracked or modified and are left out of commits.
+- Revisions: root `main` `cf593d8`, backend `a116e04` on `dec26-dev`, dashboard `4a15f52` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V69. The local `clapp` database is at V69.
 - Latest recorded checks: 79 focused backend tests and 252 dashboard tests for the package-window and disabled-employee fixes. The last full backend suite remains 937 tests after the upstream merge, and the last dashboard production build remains `4fd812b`. [Testing](TESTING.md#latest-package-window-checks)
 - Committed: professional pricing, service add-ons, package staff, customer rebooking, membership history and visit feedback. [Testing](TESTING.md#latest-visit-feedback-checks)

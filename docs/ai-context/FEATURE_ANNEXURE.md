@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `b323dd8`, backend `d3e3037`, dashboard `2c4e85b`. Counts below cover 88 product features and 173 vertical capabilities: **108 completed**, **47 partial**, **105 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` `cf593d8` plus pending context, backend `a116e04`, dashboard `4a15f52`. Counts below cover 89 product features and 173 vertical capabilities: **109 completed**, **47 partial**, **105 pending**, **1 deferred**.
 
-The local `clapp` database is at V69. Salon slices through visit feedback are completed. The open decision is whether paid add-ons keep the parent appointment or extend it. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The local `clapp` database is at V69. Each store chooses whether paid add-ons extend the visit or keep the parent duration while staff can lengthen it. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -27,7 +27,7 @@ After any feature work:
 
 | Item | Status | Evidence |
 | --- | --- | --- |
-| Bookings | Paid add-on appointment duration | Pending | Paid add-ons keep the parent service duration. Confirm whether they should extend the visit before changing the timing policy. |
+| POS and orders | Delivery fees, areas and paid refunds | Pending | No delivery fee or delivery area rules exist, and paid deliveries cannot be refunded. |
 
 ## Pending capabilities
 
@@ -307,6 +307,7 @@ After any feature work:
 | No-show management | Completed | Staff can mark CUSTOMER_NO_SHOW. A subscription no-show consumes the visit. |
 | Professional-specific service pricing | Completed | PROFESSIONAL_PRICING controls professional rate editing and new booking quotes. Chrome verified INR 375 enabled and INR 200 disabled for the same service and professional, including invoices. |
 | Service add-ons | Completed | Paid service pairs, optional extras and itemized invoices verified on V67. See TESTING.md. |
+| Paid add-on appointment duration | Completed | `ADD_ON_EXTENDS_DURATION` lets each store extend the visit by add-on durations or keep the parent duration while staff can lengthen it. Default keeps the parent duration. |
 | Customer self-service portal | Completed | Signed-in customers have catalog, cart, purchases, bookings, wishlist, and subscriptions. |
 | Rebooking | Completed | Chrome verified new paid and subscription visits with current staff and slots. See TESTING.md. |
 | Membership history | Completed | 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Profile → Subscriptions shows previous terms, renewals and visit usage. |
@@ -555,4 +556,4 @@ After any feature work:
 | Professional selection live pass | Partial | Catalog professional selection was checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Service coverage live pass | Partial | Coverage setup and discovery were checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Store staff and store tab live pass | Partial | Store staff navigation and the store Orders, Personnel and Customers tabs still need a live signed-in check. |
-| Paid add-on duration policy | Pending | Paid add-ons keep the parent appointment duration. The timing policy still needs an owner decision. |
+| Paid add-on duration policy | Completed | Stores choose extension or parent duration with staff lengthening. Focused tests passed. A live signed-in browser check remains open because the known local logins were rejected. |

@@ -4,14 +4,14 @@ Recorded 2026-12-29. Salon staff availability, professional selection, professio
 
 ## Immediate
 
-- Local `clapp` is at V69. Backend `d3e3037` and dashboard `2c4e85b` are the current application revisions. Backend 9090 and dashboard 5173 were responding after the package-window fix.
-- Confirm whether paid add-ons share the parent appointment or extend it before changing their duration policy.
+- Local `clapp` is at V69. Backend `a116e04` and dashboard `4a15f52` let each store choose the paid add-on duration policy. Backend 9090 was restarted on the current source.
+- Delivery fees, delivery areas and refunds for paid deliveries are the next product follow-up.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
 - After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Commit completed changes locally and push only when asked.
 
 ## Next salon implementations
 
-The original salon list is complete: professional pricing, service add-ons, rebooking, membership history and visit feedback. The remaining salon decision is the paid add-on duration policy.
+The original salon list is complete: professional pricing, service add-ons, rebooking, membership history, visit feedback and the store add-on duration choice.
 
 ## Other product follow-ups
 
@@ -50,4 +50,4 @@ After salon, the original checklist still has open work in:
 
 ## Next exact action
 
-Confirm whether paid add-ons share the parent appointment or extend it before changing their duration policy. Until that decision, leave the current parent-duration behavior in place.
+Implement delivery fees, delivery areas and refunds for paid deliveries.

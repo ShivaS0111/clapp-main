@@ -23,7 +23,7 @@ The vendor profile is browser-verified on one business. The customer-side seller
 
 ## Salon staff availability
 
-Professional shift scheduling, staff leave and staff service eligibility now feed slot search, employee choice and booking assignment. Professional selection, professional pricing, add-ons, package staffing, rebooking, membership history and visit feedback are completed. Local Chrome verified the package window and disabled-employee fixes at backend `d3e3037` and dashboard `2c4e85b`. Paid add-ons still keep the parent appointment duration pending an owner decision. [Testing](TESTING.md#package-window-regression) · [Next plan](NEXT_PLAN.md)
+Professional shift scheduling, staff leave and staff service eligibility now feed slot search, employee choice and booking assignment. Professional selection, professional pricing, add-ons, package staffing, rebooking, membership history and visit feedback are completed. Local Chrome verified the package window and disabled-employee fixes at backend `d3e3037` and dashboard `2c4e85b`. Stores now choose whether paid add-ons extend the visit or keep the parent duration while staff can lengthen it. [Testing](TESTING.md#package-window-regression) · [Next plan](NEXT_PLAN.md)
 
 ## Shared modules
 

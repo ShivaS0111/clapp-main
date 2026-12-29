@@ -2,7 +2,7 @@
 
 ## Context refresh · 2026-12-29
 
-- Refreshed the shared context against root `b323dd8`, backend `d3e3037` and dashboard `2c4e85b`. Local schema is V69. The salon slices through visit feedback are completed. The open decision is paid add-on duration. [Testing](TESTING.md#package-window-regression)
+- Refreshed the shared context against root `b323dd8`, backend `d3e3037` and dashboard `2c4e85b`. Local schema is V69. The salon slices through visit feedback are completed. Stores can choose whether paid add-ons extend the visit or keep the parent duration. [Testing](TESTING.md#package-window-regression)
 
 ## Context refresh · 2026-12-28
 

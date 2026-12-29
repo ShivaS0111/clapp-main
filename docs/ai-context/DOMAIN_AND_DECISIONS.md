@@ -4,7 +4,7 @@
 
 - A professional price applies only when `PROFESSIONAL_PRICING` is enabled. The booked price is stored on the booking and used for later invoicing.
 - A paid add-on is an optional extra on one base service. The booked extra price is kept even if the pairing is later changed or disabled. Subscription visits do not include extras.
-- Paid add-ons currently keep the parent appointment duration. Extending the visit needs an owner decision.
+- Each store chooses the paid add-on duration policy with `ADD_ON_EXTENDS_DURATION`. The default keeps the parent duration for customer bookings, and staff can lengthen the visit on create or edit. When the store enables extension, selected add-on service durations lengthen slots, holds, staff availability and conflicts. Staff can still lengthen an extended visit further.
 - A package visit can assign a different professional to each service. Each professional is reserved for the full appointment window.
 - Customer rebooking creates a new visit. It does not copy the original booking id or payment.
 - Visit feedback is one rating and comment per completed booking, saved by the customer who owns it.

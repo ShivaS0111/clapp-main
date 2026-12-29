@@ -8,11 +8,12 @@ Use a database backup and run the normal Flyway upgrade before serving the new b
 
 Open Organization → Business capabilities. System administrators can set defaults for a business type across tenants. A business owner or business administrator must have business.update and business-wide store access for the selected business. Select a branch in the workspace to edit that branch. System administrators can also manage the selected business or branch. Business type belongs to the store in the current schema.
 
-Choose Enabled, Disabled or Inherit and save the row. Store overrides take priority over business overrides, then the store's type, then platform defaults. Inherit deletes one override. Business inheritance may vary by branch. All nine switches default to enabled. Maximum booking duration accepts 0 through 1440 minutes. Zero removes this additional cap. Existing scheduling constraints still apply. Home visits require bookings even if the home visit switch is enabled.
+Choose Enabled, Disabled or Inherit and save the row. Store overrides take priority over business overrides, then the store's type, then platform defaults. Inherit deletes one override. Business inheritance may vary by branch. Boolean switches default to enabled, except add-on duration extension, which stays off until a store chooses to extend visits. Maximum booking duration accepts 0 through 1440 minutes. Zero removes this additional cap. Existing scheduling constraints still apply. Home visits require bookings even if the home visit switch is enabled.
 
 | Key | Server behavior |
 | --- | --- |
 | SERVICE_ADD_ONS | Enabled by default. Disabled stores hide extras and reject changes and new selections. Previously booked prices remain billable. |
+| ADD_ON_EXTENDS_DURATION | Off by default. Customer bookings keep the parent duration and staff can lengthen the visit. When enabled, selected add-on durations extend slots, holds, staff availability, conflicts and the saved booking window. |
 | PROFESSIONAL_PRICING | Disabling hides rate controls, blocks edits and uses regular prices for new bookings. Saved rates and booking price snapshots are retained. |
 | POS | Staff order placement through POST /api/orders/new |
 | BOOKINGS | Staff and customer booking validation, including ONLINE sessions, edits, slot search and rescheduling |

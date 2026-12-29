@@ -1,6 +1,6 @@
 # Development roadmap
 
-Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing, service add-ons, package staffing, rebooking, membership history and visit feedback are completed. Local `clapp` is at V69 on backend `d3e3037` and dashboard `2c4e85b`. The open salon decision is paid add-on duration.
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing, service add-ons, package staffing, rebooking, membership history and visit feedback are completed. Local `clapp` is at V69 on backend `a116e04` and dashboard `4a15f52`. Stores can choose the paid add-on duration policy.
 
 ### Follow-ups from the 2026-12-28 context refresh
 

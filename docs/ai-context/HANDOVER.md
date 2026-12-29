@@ -2,9 +2,11 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `b323dd8`, backend `d3e3037` and dashboard `2c4e85b`. Local `clapp` is at V69. Backend 9090 and dashboard 5173 were responding after the package-window fix.
+Root `cf593d8`, backend `a116e04` and dashboard `4a15f52`. Local `clapp` is at V69. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
-Completed since the store offering insights checkpoint: professional pricing (V66), service add-ons (V67), package staff (V68), customer rebooking, membership history and visit feedback (V69). Package rebooking now keeps the full service window, and customer booking excludes disabled employee accounts. Paid add-ons still keep the parent duration pending an owner decision.
+Completed since the store offering insights checkpoint: professional pricing (V66), service add-ons (V67), package staff (V68), customer rebooking, membership history and visit feedback (V69). Package rebooking now keeps the full service window, and customer booking excludes disabled employee accounts. Each store now chooses whether paid add-ons extend the visit or keep the parent duration while staff can lengthen it. The default keeps the parent duration. Focused tests passed. A live signed-in browser check remains open because the previously used local logins were rejected.
+
+See [paid add-on duration checks](TESTING.md#latest-paid-add-on-duration-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
 
 Earlier notes below that say the main database remains at V66 were written before the local V69 upgrade. Logs and pricing preview files stay out of commits.
 

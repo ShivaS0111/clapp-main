@@ -1,5 +1,9 @@
 # Testing
 
+### Latest paid add-on duration checks
+
+2026-12-29. Backend `a116e04`, dashboard `4a15f52`. CapabilityEngineTest and CustomerAppServiceTest passed. Dashboard typecheck passed, focused lint passed, and 254 dashboard tests passed, including the extended 65-minute customer visit and the store duration choice. Local `clapp` stayed at V69. Backend 9090 restarted on the current source. Signed-in browser checks of `/capabilities`, customer booking and staff duration were not completed because the previously used local logins were rejected. Full notes are under Paid add-on duration.
+
 ### Latest package window checks
 
 2026-12-29. Backend `d3e3037`, dashboard `2c4e85b`. 79 focused backend tests and 252 dashboard tests passed. Chrome verified package rebooking at the full 60-minute window and hid a disabled employee. Full notes are under Package window regression.
@@ -1777,6 +1781,10 @@ Dashboard 4773dcc plus features/capabilities/CapabilitySettings.tsx and its test
 Isolated V56 Chrome 5174 manager at store 51, separate admin API 9098. AuthProvider 10 second visible refresh. POS and bookings toggled off and on without reload. Disabled page replaced editor, links updated including Home Visits. One INR 200 Haircut restored and removed. New Booking did not reopen and customer search was blank when reopened. Orders 16 and bookings 11 unchanged, test environment removed.
 Cleanup follow-up after transient MySQL outage. Reconnected and verified isolated cap90 held only the three named temporary users, 16 orders and the baseline 11 bookings. Stopped temporary server and dashboard, dropped cap90 and removed cap90.sql. Main database was not modified.
 2026-12-28 PROFESSIONAL_PRICING on backend 270417f and dashboard 54987e0 with local pricing changes. Isolated Maven run passed 69 tests across CapabilityEngineTest, MeContextControllerTest, StaffAvailabilityServiceTest, BookingCompletionInvoiceServiceTest, CustomerAppServiceTest and OrderServiceImplTest after removing duplicate save stubbing. Embedded test covers hidden rates, blocked writes and deletes, store reactivation and sibling isolation. npm test passed 239 tests and typecheck passed. V66 was already applied. Restored the local backup to an isolated database. Created and completed bookings via API. Chrome showed the same Haircut draft switch from INR 200 to 375 and invoices 27 and 28 at INR 375 and 200. Both were issued while disabled. After fixing unlinked customer notifications, walk-in booking 31 generated invoice 29 for INR 375. Removed test servers and database.
+
+## Paid add-on duration
+
+2026-12-29 · Store-selectable add-on duration implemented on backend `a116e04` and dashboard `4a15f52`. `ADD_ON_EXTENDS_DURATION` defaults off, so customer bookings keep the parent duration and staff can lengthen the visit. Enabling it adds each selected add-on's service duration to slots, holds, staff lookup and the saved booking. Maven `-Dtest=CapabilityEngineTest,CustomerAppServiceTest` passed. Dashboard `npm run typecheck`, scoped ESLint and `npm test -- --run` passed with 254 tests. Schema `clapp` stayed up to date at V69 and backend 9090 restarted. Browser sign-in with the previously used local owner and admin accounts returned login failure, so the capabilities page and both booking flows were not exercised live.
 
 ## Service add-ons
 

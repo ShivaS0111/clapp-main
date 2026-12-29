@@ -6,7 +6,7 @@
 
 ### Package staffing, add-ons and professional prices
 
-`BookingManagementPage` sends `serviceStaff` on `POST /api/booking-details` and updates assignments with `PUT /api/booking-details/{id}/package-staff`. Scheduling reads and saves add-ons at `/api/shared/stores/{storeId}/add-ons` and professional prices at `/api/shared/stores/{storeId}/staff-prices`. `CustomerShop` loads `/api/customer-app/add-ons` and sends `addOnIds` with a paid booking. `PROFESSIONAL_PRICING` and `SERVICE_ADD_ONS` appear in `GET /api/me/context` `disabledCapabilities`.
+`BookingManagementPage` sends `serviceStaff` on `POST /api/booking-details` and updates assignments with `PUT /api/booking-details/{id}/package-staff`. Staff can lengthen an open booking duration with `PUT /api/booking-details/{id}`. Scheduling reads and saves add-ons at `/api/shared/stores/{storeId}/add-ons` and professional prices at `/api/shared/stores/{storeId}/staff-prices`. `CustomerShop` loads `/api/customer-app/add-ons` and sends `addOnIds` with a paid booking. Slot, employee and hold requests include the selected add-ons so an extending store uses the longer window. `PROFESSIONAL_PRICING`, `SERVICE_ADD_ONS` and `ADD_ON_EXTENDS_DURATION` appear in `GET /api/me/context` `disabledCapabilities`. `/capabilities` labels the duration choice as extend by add-on durations or keep the parent duration.
 
 ### Store offering filters and insights
 

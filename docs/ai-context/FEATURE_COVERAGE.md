@@ -8,7 +8,7 @@ Customers can rate a completed visit, review previous membership terms and book 
 
 ### Package staffing and service add-ons
 
-Staff can assign a professional to each package service. Paid bookings can add optional store-priced extras. Subscription redemptions exclude extras. [Package staffing](TESTING.md#package-staffing) · [Add-ons](TESTING.md#service-add-ons)
+Staff can assign a professional to each package service. Paid bookings can add optional store-priced extras. Subscription redemptions exclude extras. Each store chooses whether those extras extend the visit or keep the parent duration. [Package staffing](TESTING.md#package-staffing) · [Add-ons](TESTING.md#service-add-ons) · [Add-on duration](TESTING.md#paid-add-on-duration)
 
 ### Professional pricing
 

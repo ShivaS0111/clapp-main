@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Layout, compact type and body scrolling
+
+The dashboard sidebar and top header stay fixed while page content scrolls. Page titles use compact type, and each page keeps its own layout. [Testing](TESTING.md#latest-layout-and-scroll-checks)
+
 ### Catalog menu placement
 
 System Admin still sees Product catalog and Service catalog in the sidebar. Business and store users open those pages from Store Offered Products and Store Offered Services. [Testing](TESTING.md#latest-catalog-menu-checks)

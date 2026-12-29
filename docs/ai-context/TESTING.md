@@ -1,5 +1,9 @@
 # Testing
 
+### Latest layout and scroll checks
+
+2026-12-29. Dashboard `e098b4b`. `npm run typecheck` passed, scoped ESLint on the layout files passed, and 256 dashboard tests passed, including `DashboardShell.test.tsx`. The shell keeps the sidebar and top header fixed and scrolls `#dashboard-content`. The customer shop keeps `.market-header` fixed and scrolls `.market-main`. Login showed **Sign in to your account** at 20px. `/home` redirected to sign-in, so signed-in body scrolling was not checked live.
+
 ### Latest catalog menu checks
 
 2026-12-29. Dashboard `8dab129`. `npm run typecheck` passed, scoped ESLint on the changed files passed, and 256 dashboard tests passed, including `DashboardShell.test.tsx`, `singleStore.test.ts` and `singleStorePages.test.tsx`. Business-owner navigation no longer lists `/manage-products` or `/manage-services`. System Admin navigation still includes both. Store offering pages show Product catalog and Service catalog links when the signed-in account can open those routes. `/store-offered-services` redirected to sign-in, so the signed-in sidebar and offering-page links were not checked live.

@@ -2,13 +2,19 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `1d132f6`, backend `0752166` and dashboard `8dab129`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root context follows this commit. Backend `0752166` and dashboard `e098b4b`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
-Product catalog and Service catalog stay in the System Admin menu. Business and store users open those catalog pages from Store Offered Products and Store Offered Services. Offering create still reads the catalog. Typecheck, scoped lint and 256 dashboard tests passed. A live signed-in browser check remains open because `/store-offered-services` redirected to sign-in.
+The dashboard sidebar and top header stay fixed. Page content scrolls in `#dashboard-content`. The customer shop header stays fixed and `.market-main` scrolls. Page titles use compact type, and each page keeps its own layout. Typecheck, scoped lint and 256 dashboard tests passed. Login showed the compact sign-in heading. A signed-in browser check of body scrolling remains open because `/home` redirected to sign-in.
 
-See [catalog menu checks](TESTING.md#latest-catalog-menu-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+See [layout checks](TESTING.md#latest-layout-and-scroll-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Previous checkpoint · 2026-12-29
+
+Root `1d132f6`, backend `0752166` and dashboard `8dab129`. Local `clapp` is at V71.
+
+Product catalog and Service catalog stay in the System Admin menu. Business and store users open those catalog pages from Store Offered Products and Store Offered Services. Offering create still reads the catalog. See [catalog menu checks](TESTING.md#latest-catalog-menu-checks).
+
+## Earlier checkpoint · 2026-12-29
 
 Root `4cabf04`, backend `0752166` and dashboard `8cd5b53`. Local `clapp` is at V71.
 

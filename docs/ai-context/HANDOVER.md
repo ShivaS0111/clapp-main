@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Backend `207c333` and dashboard `1c3b52e`. Local `clapp` is at V73. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `bcf47b7`, backend `207c333` and dashboard `1c3b52e`. Local `clapp` is at V73. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 A store can enable or disable prescription upload. The switch stays off until a store turns it on. When it is enabled, POS checkout, customer pickup, customer delivery and the cart show an optional prescription ID and an optional image or PDF. Both stay optional. The order keeps those values, and order detail shows them for dispensing. When the switch is off, checkout rejects prescription details. Kavya was used for the check and then returned to Inherit, so prescription upload is off there again. Orders `#64`, `#65` and `#66` from that check are cancelled. The customer cart was left empty, and the customer session was left on `/customer/cart`.
 

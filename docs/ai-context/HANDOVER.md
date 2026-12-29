@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `28154e6`, backend `0d6f2e4` and dashboard `80ece61`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `006f29e`, backend `0d6f2e4` and dashboard `80ece61`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Customer catalog filters now stay aligned under the header while the catalog scrolls. The empty band above **FILTERS** is gone in grid, list and services. Clicking **Hair Accessories** after scrolling still returned 17 results. The cart was left empty.
 

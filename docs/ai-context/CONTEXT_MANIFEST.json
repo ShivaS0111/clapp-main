@@ -9,7 +9,7 @@
       "branch": "main",
       "baselineCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
       "lastAnalysisCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
-      "checkpointCommit": "1d96ec0a3736f4c63cf6a18802b4fa8317485187",
+      "checkpointCommit": "08a2abdd47fa3e078dfb509b7f077d2844708d94",
       "workingTreeSummary": "Root context records dark theme readability at backend 0d6f2e4 and dashboard 8ae3c10. Nested application repositories remain untracked containers. Update FEATURE_ANNEXURE.md whenever a feature is completed."
     },
     {

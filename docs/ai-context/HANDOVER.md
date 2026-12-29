@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `1d96ec0`, backend `0d6f2e4` and dashboard `8ae3c10`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `08a2abd`, backend `0d6f2e4` and dashboard `8ae3c10`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Dark theme now keeps names, prices, statuses and actions readable on the login page, customer shop, Express Saloons and signed-in dashboard. Notifications, employee initials, lot filter chips, catalog filter panels and catalog prices stay visible. Login asks for the account email. The stored theme stays applied, and the Light/Dark control matches it. The salon owner session and dark theme were left on `/bookings`. The customer cart was left empty.
 

@@ -15,7 +15,7 @@ Last updated: 2026-12-29. Assessed revisions: root `main` merged with `3ab9f79`,
 
 ## Local V69 integrated verification
 
-2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running. Customer package rebooking shortened a 60-minute visit to 30 minutes. Customer selection allowed a disabled employee whom package staff validation rejected.
+2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running. 2026-12-29 · Package rebooking and disabled employee fixes verified on an isolated V69 copy at backend d3e3037 and dashboard 2c4e85b. Main backend 9090 restarted and dashboard 5173 responding. No migration required.
 
 ## Update rule
 

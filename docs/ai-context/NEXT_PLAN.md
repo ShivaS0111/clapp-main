@@ -5,7 +5,7 @@ Recorded 2026-12-28 after professional selection on catalog booking. Salon staff
 ## Immediate
 
 - 2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running.
-- Customer package rebooking shortened a 60-minute visit to 30 minutes. Customer selection allowed a disabled employee whom package staff validation rejected.
+- 2026-12-29 · Package rebooking and disabled employee fixes verified on an isolated V69 copy at backend d3e3037 and dashboard 2c4e85b. Main backend 9090 restarted and dashboard 5173 responding. No migration required.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
 - After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Backend `b610895` and dashboard `90cb74b` are committed locally. Commit completed changes locally and push only when asked.
 
@@ -54,4 +54,4 @@ After salon, the original checklist still has open work in:
 
 ## Next exact action
 
-Align active employee checks across customer and staff booking. Use the correct package window for availability, holds, rebooking and assignment.
+Confirm whether paid add-ons share the parent appointment or extend it before changing their duration policy.

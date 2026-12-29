@@ -276,3 +276,5 @@ Standalone delivery, virtual-product and payment-info CRUD are administrator sur
 ## Completed visit feedback
 
 2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Bookings → Rate this visit supports one to five stars and an optional comment up to 1000 characters. Customers can edit their own entries. Seller aggregates are unchanged.
+
+2026-12-29 · Package rebooking and disabled employee fixes verified on an isolated V69 copy at backend d3e3037 and dashboard 2c4e85b. Main backend 9090 restarted and dashboard 5173 responding. No migration required. Repeat packages retain the prior shared window. Fresh packages sum service minutes. Customer booking filters inactive accounts.

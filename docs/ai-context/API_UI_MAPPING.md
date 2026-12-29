@@ -275,3 +275,7 @@ Product Details seller uses `GET /api/stores/{storeId}` (`store.read`), product 
 ## Completed visit feedback
 
 2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. PUT /api/customer-app/bookings/{id}/feedback accepts rating and comment. GET /api/customer-app/home returns visitFeedback keyed by visible booking ID for the current author. V69__customer_visit_feedback.sql stores one row per booking with booking and user foreign keys. CustomerAppService.saveFeedback locks the booking and checks ownership and completion.
+
+## Package duration and professional selection
+
+CustomerAppPage and RebookVisit use CustomerHomeDTO visit durationMinutes for new subscriptions and missing historical lengths. POST /api/customer-app/bookings accepts previousBookingId with a subscription seat. CustomerAppService checks ownership, completion, store, seat and original service list. The server derives the shared window from the recorded duration or sums current durations with 30 minutes per missing value. Customer selection and scheduling exclude disabled, expired or locked accounts.

@@ -1781,3 +1781,9 @@ Browser checks with a temporary salon and customer confirmed a 200 INR haircut p
 CustomerAppService.book uses SLOT_MINUTES for subscription bookings and RebookVisit.tsx sets 30 minutes. The paid add-on also used only the parent duration. Confirm add-on time policy. Customer booking accepted an employee with an active membership and disabled login. Package reassignment refused until that test login was enabled.
 
 Removed temporary business data, accounts, sessions, notifications, bookings, ratings and subscriptions. Compared all pre-existing table counts to the restore. Only 18 audit events and three Flyway rows were added. New feedback and add-on tables were empty. Dropped restore copy and stopped 5174. No application source changes. Excluded existing logs and preview files.
+
+## Package window regression
+
+2026-12-29 · Package rebooking and disabled employee fixes verified on an isolated V69 copy at backend d3e3037 and dashboard 2c4e85b. Main backend 9090 restarted and dashboard 5173 responding. No migration required.
+
+Isolated Maven test run passed 79 focused tests including CustomerAppServiceTest. npm run typecheck and npm test -- --run passed 252 dashboard tests including CustomerShop.test.tsx. Chrome verified both a repeated and a fresh two-service appointment at 17:00 for 60 minutes. Only Stylist One appeared while Stylist Two was disabled. A 17:00 reservation moved the last available start to 16:00. Reload retained 60 minutes. Cancellation restored both benefits and the 17:00 slot. API rejected direct disabled employee and closing overrun requests with 400. Dropped the temporary copy, stopped temporary ports and confirmed main HTTP responses 401 for unauthenticated customer home and 200 for dashboard.

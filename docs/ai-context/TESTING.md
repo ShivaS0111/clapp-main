@@ -1,5 +1,9 @@
 # Testing
 
+### Latest pagination and stable list layout checks
+
+2026-12-29. Dashboard `febef08`. `npm run typecheck` passed, scoped ESLint on the pagination files passed, and 257 dashboard tests passed, including `ListPager.test.tsx`. List screens now page client-side collections through a shared pager that stays visible, keeps a minimum list height, and resets to the first page when filters change. `/orders` redirected to sign-in, so signed-in page changes were not checked live.
+
 ### Latest layout and scroll checks
 
 2026-12-29. Dashboard `e098b4b`. `npm run typecheck` passed, scoped ESLint on the layout files passed, and 256 dashboard tests passed, including `DashboardShell.test.tsx`. The shell keeps the sidebar and top header fixed and scrolls `#dashboard-content`. The customer shop keeps `.market-header` fixed and scrolls `.market-main`. Login showed **Sign in to your account** at 20px. `/home` redirected to sign-in, so signed-in body scrolling was not checked live.

@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `129ea9d`, backend `0752166`, dashboard `e098b4b`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: backend `0752166`, dashboard `febef08`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
 
-The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. List screens page collections with a stable pager. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -206,7 +206,7 @@ After any feature work:
 | Access | Roles, privileges, and permission preview | Completed | /privileges edits role grants. /user-role-permissions previews assigned roles and permissions. |
 | Access | Business memberships | Completed | /api/memberships covers assignment, activate, deactivate, and history. |
 | Access | Employee management | Completed | /employee-management assigns roles and stores, and records activate, deactivate, and history. The store Personnel tab manages employees in place. |
-| Access | Workspace context and route guards | Completed | GET /api/me/context, sidebar permission checks, and business/store switching. The sidebar and top header stay fixed while page content scrolls. |
+| Access | Workspace context and route guards | Completed | GET /api/me/context, sidebar permission checks, and business/store switching. The sidebar and top header stay fixed while page content scrolls. List screens page collections with a stable pager. |
 | Access | Store staff navigation and single-store scope | Completed | Store staff see management pages only with a management permission, and single-store staff have their business and store applied automatically. Product and service catalogs are reached from the store offering pages. |
 | Access | Role dashboards | Partial | /home uses FallbackDashboard for every role. Dedicated role dashboards are not wired. |
 | Access | Audit events | Completed | /audit-events lists durable login, denial, and mutation rows for user.read and filters by date range. |

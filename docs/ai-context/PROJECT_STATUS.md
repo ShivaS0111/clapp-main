@@ -2,9 +2,10 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `129ea9d`, backend `0752166` on `dec26-dev`, dashboard `e098b4b` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: backend `0752166` on `dec26-dev`, dashboard `febef08` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
-- Layout: dashboard and customer shop headers stay fixed while page content scrolls. Titles use compact type. [Testing](TESTING.md#latest-layout-and-scroll-checks)
+- Layout: dashboard and customer shop headers stay fixed while page content scrolls. Titles use compact type. List screens page collections with a stable pager. [Testing](TESTING.md#latest-pagination-and-stable-list-layout-checks)
+- Layout history: [Testing](TESTING.md#latest-layout-and-scroll-checks)
 - Catalog menu: System Admin still sees Product catalog and Service catalog. Business and store users open those pages from the store offering lists. [Testing](TESTING.md#latest-catalog-menu-checks)
 - Latest recorded checks: 79 focused backend tests and 252 dashboard tests for the package-window and disabled-employee fixes. The last full backend suite remains 937 tests after the upstream merge, and the last dashboard production build remains `4fd812b`. [Testing](TESTING.md#latest-package-window-checks)
 - Committed: professional pricing, service add-ons, package staff, customer rebooking, membership history and visit feedback. [Testing](TESTING.md#latest-visit-feedback-checks)

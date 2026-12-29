@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Pagination and stable list layout
+
+List screens page collections with a shared pager that stays visible, keeps a minimum list height, and returns to the first page when filters change. [Testing](TESTING.md#latest-pagination-and-stable-list-layout-checks)
+
 ### Layout, compact type and body scrolling
 
 The dashboard sidebar and top header stay fixed while page content scrolls. Page titles use compact type, and each page keeps its own layout. [Testing](TESTING.md#latest-layout-and-scroll-checks)

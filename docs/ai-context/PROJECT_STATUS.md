@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `7228358`, backend `fad6156` on `dec26-dev`, dashboard `b9e7b63` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `757af20`, backend `fad6156` on `dec26-dev`, dashboard `b9e7b63` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
 - Names and links: lists show store, business, customer and currency names, highlight brands, categories, master products and discounts, add filters, and link names to the next screen. [Testing](TESTING.md#latest-name-highlight-filter-and-link-checks)
 - Layout: dashboard and customer shop headers stay fixed while page content scrolls. Titles use compact type. List screens page collections with a stable pager. [Testing](TESTING.md#latest-pagination-and-stable-list-layout-checks)

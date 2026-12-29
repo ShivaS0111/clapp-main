@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `7228358`, backend `fad6156` and dashboard `b9e7b63`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `757af20`, backend `fad6156` and dashboard `b9e7b63`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Dashboard lists reuse highlight chips, name links and back links. Store, business and currency names replace visible IDs. Customers, invoices, packages and promotions gained extra filters, and offering filters autofill from the workspace. Product order history now includes the billed customer name. Typecheck, scoped lint and 259 dashboard tests passed. Express Saloons still reported the branch catalog unavailable. `/orders`, `/customers` and `/store-offered-products` redirected to sign-in, so a signed-in name and filter check remains open.
 

@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `72edd59`, backend `fad6156` and dashboard `a631937`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `74e6649`, backend `fad6156` and dashboard `a631937`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 POS checkout now uses the shared page header, content width and cream product tiles. Product names, prices, MRP and discounts stay readable. System Admin added Hair Rubber Bands, changed quantity, searched Bobby Pins, saved and resumed a draft, opened payment with cash still selected, and opened Drafts and Orders. Typecheck, scoped lint and 259 dashboard tests passed.
 

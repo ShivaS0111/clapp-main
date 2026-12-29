@@ -2,6 +2,10 @@
 
 ### Latest unique style checks
 
+2026-12-29. Dashboard `a631937`. `npm run typecheck` passed, scoped ESLint on the changed POS files passed with only the existing CSS ignore warning, and 259 dashboard tests passed, including `CartSummary.test.tsx` and `AdvancedPOSPaymentModal.test.tsx`. System Admin opened `/pos` for Kavya. The page used the shared Point of Sale header and the same content column as home: left edge 272 and width 1632. Featured product tiles were cream with dark names and teal prices. Adding Hair Rubber Bands put one line in the cart, quantity 2 made the estimated payable ₹50.00, search for Bobby found Bobby Pins, Save as Draft opened Drafts, Resume restored the cart, Back to cart kept cash checkout available, and Orders listed 24 store orders. Business Types icon boxes stayed brand teal. Remaining uniqueness work still includes mixed page headers, the floating theme control, and store or business gradient banners.
+
+### Previous unique style checks
+
 2026-12-29. Dashboard `e2a07f1`. `npm run typecheck` passed, scoped ESLint on the changed dashboard files passed with only the existing CSS ignore warning, and 259 dashboard tests passed, including `DashboardShell.test.tsx`. System Admin signed in and opened home, profile, GST, capabilities, orders, order `#57`, lots, categories, users, products, POS, store `Kavya` and product `Hair Rubber Bands`. Those pages shared one content column: left edge 272 and width 1632, or 1622 when the page scrollbar was visible. Profile showed the account email. A signed-in visit to `/login` returned to `/home`. Dark login kept the dark paper and card surfaces. Remaining uniqueness work still includes mixed page headers, the floating theme control, and store or business gradient banners.
 
 ### Previous unique style checks

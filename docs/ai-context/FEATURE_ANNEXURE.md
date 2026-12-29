@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `c817d9f`, backend `fad6156`, dashboard `8cc631f`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` `e765891`, backend `fad6156`, dashboard `a631937`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
 
-The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. List screens page collections with a stable always-visible pager. Lists show store, business, customer and currency names, highlight brands, categories, master products and discounts, and link names to the next screen. Login, dashboard, customer shop and Express Saloons share one compact type scale, tile treatment and teal brand color. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. List screens page collections with a stable always-visible pager. Lists show store, business, customer and currency names, highlight brands, categories, master products and discounts, and link names to the next screen. Login, dashboard, customer shop and Express Saloons share one compact type scale, tile treatment and teal brand color. Signed-in dashboard pages share one content width, and POS checkout uses the same header, width and cream product tiles. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -232,7 +232,7 @@ After any feature work:
 | Inventory | FEFO reservation and sale | Completed | Checkout allocates available lots by earliest expiry, blocks quantity, then converts blocked stock to sold. An offering with no lots sells at the stored store price and skips reservation. |
 | Inventory | Lot sales and transactions | Completed | GET /api/product-lots/{lotId}/sales and transactions feed receipts for all settled sales and lot history. Package revenue is split by component value. |
 | Inventory | Serialized or piece inventory | Partial | Serialized items exist beside lot stock, with reserve, sell, transfer and history. Piece, VIN and jewellery tagging remain vertical-specific. |
-| POS and orders | Point of sale | Completed | /pos sells store products, services, and packages, restores unfinished carts, and uses server price preview. Products with no lots stay sellable at the stored offering price. |
+| POS and orders | Point of sale | Completed | /pos sells store products, services, and packages, restores unfinished carts, and uses server price preview. Products with no lots stay sellable at the stored offering price. Checkout uses the shared page header, content width and readable cream product tiles. |
 | POS and orders | GST, coupons, and manual discounts | Completed | POS preview shows GST. Coupon and order.discount line or bill discounts apply before tender. |
 | POS and orders | Cash checkout and thermal receipt | Completed | Cash receipt records tender, completion writes the sale, and PaidOrderReceipt offers Print receipt. |
 | POS and orders | Razorpay and Stripe checkout | Partial | POS can place a pending gateway order and verify Razorpay or Stripe. Only provider verification settles payments, and late webhooks keep settled payments intact. Live captured payment was not run with real keys. |

@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root context follows dashboard `e2a07f1`. Backend `fad6156`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `f547bae`, backend `fad6156` and dashboard `e2a07f1`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 The dashboard, login, customer shop and Express Saloons share one compact visual system. Signed-in System Admin pages now use one content column: the same left edge and the same width on home, profile, GST, capabilities, orders, order details, lots, categories, users, products, POS, store and product detail. Dark mode keeps the dark paper and surface colors. A signed-in visit to `/login` returns to `/home`. Profile shows the account email. Typecheck, scoped lint and 259 dashboard tests passed.
 

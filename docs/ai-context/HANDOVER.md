@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root pending, backend `f67685f` and dashboard `78cbcee`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+The `/businesses` list shows contact, operating hours and address. Description stays hidden until the info icon beside the business name is opened. Kavya owner opened the icon on the tile and on the wide table, and the description stayed off the list otherwise. Search for `Beauty` still found Kavya. Dark theme was left on `/businesses`.
+
+See [business list description checks](TESTING.md#latest-business-list-description-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `423b14b`, backend `f67685f` and dashboard `91e79bd`. Local `clapp` is at V74. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Catalog search now matches every typed word. Products, services, packages and subscription packages can store optional search names for other spellings or languages. Those names stay off the selling name. Customer search suggests matching names after two characters. POS search also uses SKU, catalog names, search names, categories, brands and package item names. Hair Rubber Bands was used for a temporary Hindi search name and then restored to no search names. The POS cart stayed empty. The Kavya owner session was left on Express Saloons.

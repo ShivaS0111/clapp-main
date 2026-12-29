@@ -2,8 +2,9 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `423b14b`, backend `f67685f` on `dec26-dev`, dashboard `91e79bd` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` pending, backend `f67685f` on `dec26-dev`, dashboard `78cbcee` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V74. The local `clapp` database is at V74.
+- Business list: contact, operating hours and address stay on the list, and description opens from an info icon. [Testing](TESTING.md#latest-business-list-description-checks)
 - Catalog search: every typed word is matched, and products, services, packages and subscriptions can store optional search names. [Testing](TESTING.md#latest-catalog-search-checks)
 - Prescription upload: a store can enable the switch. POS and customer checkout can attach an optional prescription ID and file to the order, and order detail shows them for dispensing. [Testing](TESTING.md#latest-prescription-upload-checks)
 - Store create: location, area, city, state and country are required. Latitude and longitude are optional. Products, services and packages are recorded with the related capabilities, and optional capabilities can be configured later. [Testing](TESTING.md#latest-store-location-and-offering-checks)

@@ -4,7 +4,7 @@ Recorded 2026-12-29. Salon staff availability, professional selection, professio
 
 ## Immediate
 
-- Local `clapp` is at V74. Backend `f67685f` stores optional catalog search names and matches every search word. Dashboard `91e79bd` uses that matcher on customer, staff, POS, package and subscription search, and the catalog forms save search names. Map or geocoded service coverage remains the next product follow-up. A pharmacist dispense grant, prescription-only products and a separate dispense status remain later pharmacy work.
+- Local `clapp` is at V74. Dashboard `78cbcee` keeps the business list description behind an info icon. Backend `f67685f` stores optional catalog search names and matches every search word. Dashboard `91e79bd` uses that matcher on customer, staff, POS, package and subscription search, and the catalog forms save search names. Map or geocoded service coverage remains the next product follow-up. A pharmacist dispense grant, prescription-only products and a separate dispense status remain later pharmacy work.
 - Map or geocoded locations for service coverage, and checking home visit addresses against coverage, are the next product follow-up.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
 - After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Commit completed changes locally and push only when asked.

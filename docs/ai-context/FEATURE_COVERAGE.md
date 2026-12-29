@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Business list description
+
+The `/businesses` list shows contact, operating hours and address. Description stays off the list until the info icon is opened. [Testing](TESTING.md#latest-business-list-description-checks)
+
 ### Catalog search
 
 Product, service, package and subscription forms save optional search names. Customer, staff, POS and package search match every typed word, including another script and a search name that differs from the selling name. [Testing](TESTING.md#latest-catalog-search-checks)

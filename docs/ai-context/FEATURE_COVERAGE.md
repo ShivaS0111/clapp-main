@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Dark theme tiles
+
+Dark theme tiles on the dashboard, permission pages, Express Saloons and the customer catalog use `#1b24219e`. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-dark-theme-tile-checks)
+
 ### Permission pages
 
 `/user-role-permissions` shows a person’s assigned role and allowed actions in plain language. `/privileges` shows each role’s grants as readable checkbox rows. [Testing](TESTING.md#latest-permission-page-checks)

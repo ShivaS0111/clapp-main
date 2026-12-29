@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `d674b9e`.
+Committed through dashboard `04687e6`.
 
+- **Dark theme tiles.** Dashboard, permission, Express Saloons and customer catalog tiles use `#1b24219e`. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-dark-theme-tile-checks)
 - **Permission pages.** `/user-role-permissions` shows a person’s assigned role and allowed actions. `/privileges` shows each role’s grants as readable checkbox rows. [Testing](TESTING.md#latest-permission-page-checks)
 - **Translucent dark gray backgrounds.** Dark theme backgrounds that used `#31403b` now use `#31403b52`. [Testing](TESTING.md#latest-translucent-dark-gray-background-checks)
 - **Store page order lists.** Store Recent Activity, Orders and Sales list the latest order first. [Testing](TESTING.md#latest-store-page-order-list-checks)

@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root pending, backend `f67685f` and dashboard `04687e6`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Dark theme tiles now use `#1b24219e` on the dashboard, permission groups, Express Saloons location cards, and the customer catalog. Business Directory tiles, User Role Permissions groups, Express Saloons cards, and customer Products and Services tiles used that fill, and names and prices stayed readable. Search fields and the Edit Business dialog stayed solid. Light theme Express Saloons cards stayed cream. The Edit Business dialog was cancelled without a save. Dark theme was left on `/businesses`.
+
+See [dark theme tile checks](TESTING.md#latest-dark-theme-tile-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `6988a13`, backend `f67685f` and dashboard `d674b9e`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 `/user-role-permissions` and `/privileges` now show readable role names, permission titles and allowed counts. System Admin opened both pages. Kavya showed `87 of 207 permissions allowed · Business Owner`, and Cashier showed 14. Search for `view store` listed View store, View store metrics, View store product and View store service. User Role Permissions stayed preview-only. No permission checkbox was changed, and Business Owner stayed at 87 and Cashier at 14. Dark theme was left on `/user-role-permissions`.

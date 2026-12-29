@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `58c53bd`, backend `0752166` on `dec26-dev`, dashboard `901ed97` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `8662d2d`, backend `0752166` on `dec26-dev`, dashboard `901ed97` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
 - Layout: dashboard and customer shop headers stay fixed while page content scrolls. Titles use compact type. List screens page collections with a stable pager. [Testing](TESTING.md#latest-pagination-and-stable-list-layout-checks)
 - Layout history: [Testing](TESTING.md#latest-layout-and-scroll-checks)

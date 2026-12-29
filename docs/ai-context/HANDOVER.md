@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `0a0135f`, backend `fad6156` and dashboard `9a8a7a7`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `00d2472`, backend `fad6156` and dashboard `9a8a7a7`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Category and brand highlights are small clickable colored text with no pill border. Clicking **Hair Accessories** filtered the catalog to 17 results, and clicking **Himalaya** left the one Himalaya product. Typecheck, scoped lint and 263 dashboard tests passed.
 

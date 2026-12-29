@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root pending, backend `f67685f` and dashboard `04687e6`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `fd800f9`, backend `f67685f` and dashboard `04687e6`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Dark theme tiles now use `#1b24219e` on the dashboard, permission groups, Express Saloons location cards, and the customer catalog. Business Directory tiles, User Role Permissions groups, Express Saloons cards, and customer Products and Services tiles used that fill, and names and prices stayed readable. Search fields and the Edit Business dialog stayed solid. Light theme Express Saloons cards stayed cream. The Edit Business dialog was cancelled without a save. Dark theme was left on `/businesses`.
 

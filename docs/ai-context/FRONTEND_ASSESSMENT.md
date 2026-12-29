@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `8cc631f`.
+Committed through dashboard `db32a59`.
+
+- **Customer shop routes.** CUSTOMER or GUEST accounts use BrowserRouter paths under `/customer`. Login from `/` opens `/customer/home`. Staff `/customers` stays the customer list. [Testing](TESTING.md#latest-customer-route-checks)
 
 - **Unique style.** Login, the dashboard shell, customer shop and Express Saloons share IBM Plex Sans, a compact type scale, one tile border and radius, and the teal brand color. Shared `Card`, `StatTile`, `PageHeader` and pager controls use that system. [Testing](TESTING.md#latest-unique-style-checks)
 
@@ -33,7 +35,7 @@ Inspected committed dashboard `eaf3498` on `2026-08-09-8tt0`. The entries below 
 - **Lifecycle statuses.** `src/common/lifecycleStatus.ts` normalizes order, booking and payment names and defines the next booking action for store and home visits. Orders, POS Orders, Bookings, receipts and sales reports use these helpers. [Testing](TESTING.md#lifecycle-and-payment-statuses)
 - **Orders.** `src/features/orders/orderListFilters.ts` filters by date preset or custom range and lifecycle status tab, then sorts latest first. The page also handles pickup cash collection and pickup refunds. [Testing](TESTING.md#orders-list-filters)
 - **Bookings and subscriptions.** `/bookings` and `/home-visits` cover multi-service bookings, walk-in payment timing and completion invoices. `/subscriptions` covers packages, sales, renewals, seats and customer app settings. [Testing](TESTING.md#walk-in-pay-at-booking)
-- **Customer app.** Accounts with only CUSTOMER or GUEST roles open `src/features/customerApp`, which provides the marketplace, wishlist, pickup cart, purchases and bookings. [Testing](TESTING.md#responsive-marketplace)
+- **Customer app.** Accounts with only CUSTOMER or GUEST roles open `src/features/customerApp` on `/customer/home` and the other `/customer/...` shop paths. The marketplace, wishlist, pickup cart, purchases and bookings stay on those customer routes. [Testing](TESTING.md#latest-customer-route-checks)
 - **Capabilities, audit and notifications.** `/capabilities` edits feature switches, `/audit-events` lists audit rows, and the shell bell reads the seller inbox and registers web push. [Capabilities](CAPABILITIES.md) · [Audit](TESTING.md#dashboard-audit-view) · [Inbox](TESTING.md#seller-inbox)
 - **Catalog and currency.** Store country selection drives currency display, reports group by saved currency, and catalog issue icons appear on store offerings and packages. `/express-saloons` is a public catalog page. [Testing](TESTING.md#mixed-currency-reports)
 

@@ -98,7 +98,7 @@ ShellHeader mounts SellerAlerts for resolved businesses with accessible active s
 
 ### Responsive marketplace
 
-CustomerAppPage and CustomerShop retain existing customer-app endpoints. The dashboard filters and sorts locally and counts a grouped item once per category. No API or schema change.
+CustomerAppPage and CustomerShop retain existing customer-app endpoints. Shop sections now use `/customer/home`, `/customer/products`, `/customer/services` and the other `/customer/...` paths. The dashboard filters and sorts locally and counts a grouped item once per category. No API or schema change.
 
 ### [Customer marketplace](TESTING.md#customer-marketplace)
 

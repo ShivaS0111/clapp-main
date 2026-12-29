@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Customer shop routes
+
+CUSTOMER or GUEST accounts open `/customer/home` after login from `/` or `/home`. Each shop section has its own URL: `/customer/products`, `/customer/services`, `/customer/sellers`, `/customer/purchases`, `/customer/bookings`, `/customer/updates`, `/customer/wishlist`, `/customer/cart` and `/customer/subscriptions`. `/customer` redirects to `/customer/home`. Staff `/customers` stays the customer list. [Testing](TESTING.md#latest-customer-route-checks)
+
 ### Unique type, tiles and brand style
 
 Login, the dashboard, the customer shop and Express Saloons share one compact type scale, one tile treatment and the teal brand color. Signed-in pages share one content width and the shared page header. Store and business detail use cream tiles. Business directory and detail show the store type name. The shell header holds the Dark/Light control. POS checkout uses that width, the shared page header and cream product tiles with readable names and prices. Dark mode remaps leftover gray text onto the shared ink and muted colors. [Testing](TESTING.md#latest-unique-style-checks)
@@ -128,7 +132,7 @@ Clapp product and service grids, seller comparison, searchable multi-select filt
 
 ### [Customer marketplace](TESTING.md#customer-marketplace)
 
-Products, Services, Sellers and Cart in CustomerAppPage. Seller means a linked store. CustomerShop groups branded products by normalized master name and brand set, otherwise by master ID. Legacy category status null remains visible. SellerCart shows personal purchase history and editable ratings. Product pickups check out by store. Service visits are scheduled individually. Cart quantities are scoped by user in tab session storage.
+Home, Products, Services, Sellers and Cart in CustomerAppPage, each on a `/customer/...` URL. Seller means a linked store. CustomerShop groups branded products by normalized master name and brand set, otherwise by master ID. Legacy category status null remains visible. SellerCart shows personal purchase history and editable ratings. Product pickups check out by store. Service visits are scheduled individually. Cart quantities are scoped by user in tab session storage.
 
 ### [Paid pickup refund](TESTING.md#paid-pickup-refund)
 

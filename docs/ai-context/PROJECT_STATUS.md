@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` pending this checkpoint, backend `fad6156` on `dec26-dev`, dashboard `8cc631f` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `ae840ba`, backend `fad6156` on `dec26-dev`, dashboard `8cc631f` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
 - Unique style: login, dashboard, customer shop and Express Saloons share IBM Plex Sans, a compact type scale, one tile treatment and the teal brand color. [Testing](TESTING.md#latest-unique-style-checks)
 - Names and links: lists show store, business, customer and currency names, highlight brands, categories, master products and discounts, add filters, and link names to the next screen. [Testing](TESTING.md#latest-name-highlight-filter-and-link-checks)

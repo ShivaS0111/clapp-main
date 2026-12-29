@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Dark theme readability
+
+Dark theme keeps names, prices, statuses and actions readable on login, the customer shop, Express Saloons and the signed-in dashboard. Notifications, employee initials, lot chips, catalog filters and catalog prices stay visible. Login asks for the account email. [Testing](TESTING.md#latest-dark-theme-checks)
+
 ### Customer catalog scroll
 
 Catalog filters stay aligned under the fixed shop header while the catalog scrolls. [Testing](TESTING.md#latest-customer-catalog-scroll-checks)

@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `4add668`.
+Committed through dashboard `8ae3c10`.
+
+- **Dark theme readability.** Dark remaps cover leftover light surfaces, pale chips, catalog gradients, react-select controls and seller notifications. Express Saloons applies the stored theme. Login labels the account field Email. The theme control reads the stored theme on load. [Testing](TESTING.md#latest-dark-theme-checks)
 
 - **Customer catalog list layout.** On screens 1120px and wider, Products and Services list view shows two cards per row. Narrower screens keep one list column. [Testing](TESTING.md#latest-customer-catalog-list-layout-checks)
 

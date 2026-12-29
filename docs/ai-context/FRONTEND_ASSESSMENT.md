@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `cc5e204`.
+Committed through dashboard `80ece61`.
+
+- **Customer catalog scroll.** Catalog filters stay aligned under the header while the shop scrolls. [Testing](TESTING.md#latest-customer-catalog-scroll-checks)
 
 - **Customer discount and product labels.** Customer catalog offers include MRP. Tiles and product detail show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. [Testing](TESTING.md#latest-customer-discount-and-product-label-checks)
 

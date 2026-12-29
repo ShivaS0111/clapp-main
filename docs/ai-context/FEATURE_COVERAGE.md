@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Customer catalog scroll
+
+Catalog filters stay aligned under the fixed shop header while the catalog scrolls. [Testing](TESTING.md#latest-customer-catalog-scroll-checks)
+
 ### Customer discount and product labels
 
 Customer catalog offers include MRP. Product and service tiles show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. Category filters remain in the sidebar. [Testing](TESTING.md#latest-customer-discount-and-product-label-checks)

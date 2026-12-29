@@ -2,8 +2,9 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `7d1550b`, backend `0d6f2e4` on `dec26-dev`, dashboard `cc5e204` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `28154e6`, backend `0d6f2e4` on `dec26-dev`, dashboard `80ece61` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
+- Customer catalog scroll: filters stay aligned under the header while the catalog scrolls. [Testing](TESTING.md#latest-customer-catalog-scroll-checks)
 - Customer discount and product labels: catalog offers include MRP. Tiles show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. [Testing](TESTING.md#latest-customer-discount-and-product-label-checks)
 - Category and brand highlights: small clickable colored text with no pill border. Clicking a label filters the customer catalog. [Testing](TESTING.md#latest-category-and-brand-highlight-checks)
 - Customer catalog layout: tiles have a box shadow, and the catalog switches between grid and list. Large screens start in grid, and smaller screens start in list. [Testing](TESTING.md#latest-customer-catalog-layout-checks)

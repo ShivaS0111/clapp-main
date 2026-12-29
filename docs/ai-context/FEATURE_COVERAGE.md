@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Permission pages
+
+`/user-role-permissions` shows a person’s assigned role and allowed actions in plain language. `/privileges` shows each role’s grants as readable checkbox rows. [Testing](TESTING.md#latest-permission-page-checks)
+
 ### Translucent dark gray backgrounds
 
 Dark theme gray and remapped white backgrounds use `#31403b52`. Search fields stay solid. Light theme backgrounds stay unchanged. [Testing](TESTING.md#latest-translucent-dark-gray-background-checks)
@@ -352,7 +356,7 @@ Same clean application revisions as the preceding checkpoints. Acceptance checks
 
 - **IAM-001 · Maintain scoped user accounts — partially implemented.** Account listing and deletion have matching frontend and backend routes. The status action sends a field the backend update DTO does not accept. Acceptance: authorized actions persist the intended enabled state and verify it on reload. Target visibility and authority to change a global account must match approved policy. [User administration trace](API_UI_MAPPING.md#iam-001--maintain-scoped-user-accounts)
 - **IAM-002 · Edit shared role permissions — implemented but unverified.** The privileges screen uses the backend role permission routes. Acceptance: authorized changes persist, are visible on reload and are reflected in the affected user's server-resolved context. Scope, revocation timing and multi-tenant effects remain unverified. [Shared privileges trace](API_UI_MAPPING.md#iam-002--edit-shared-role-permissions)
-- **IAM-003 · Assign user roles and individual permissions — partially implemented.** The user role editor sends role and permissions to general user update. The backend supports a separate role assignment route, and individual allow/deny evaluation is present. An active override-writing endpoint was not identified in the reviewed controllers. Acceptance: use the approved role/override contracts with explicit delegation rules and show success only after persisted access is verified. [User role trace](API_UI_MAPPING.md#iam-003--assign-user-roles-and-individual-permissions)
+- **IAM-003 · Assign user roles and individual permissions — partially implemented.** `/user-role-permissions` now previews the staff role from the employee directory and does not save role or permission changes. The backend supports a separate role assignment route, and individual allow/deny evaluation is present. An active override-writing endpoint was not identified in the reviewed controllers. Acceptance: use the approved role/override contracts with explicit delegation rules and show success only after persisted access is verified. [User role trace](API_UI_MAPPING.md#iam-003--assign-user-roles-and-individual-permissions)
 - **IAM-004 · Change or recover credentials and end sessions — partially implemented.** Profile password change and administrative recovery initiation are wired. No active self-service reset completion screen was found. Acceptance: supported recovery can be completed by the intended user, with old sessions invalidated according to policy and safe feedback throughout. [Account lifecycle trace](API_UI_MAPPING.md#iam-004--change-or-recover-credentials-and-end-sessions)
 
 ## Coverage reconciliation

@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `5099c65`.
+Committed through dashboard `d674b9e`.
 
+- **Permission pages.** `/user-role-permissions` shows a person’s assigned role and allowed actions. `/privileges` shows each role’s grants as readable checkbox rows. [Testing](TESTING.md#latest-permission-page-checks)
 - **Translucent dark gray backgrounds.** Dark theme backgrounds that used `#31403b` now use `#31403b52`. [Testing](TESTING.md#latest-translucent-dark-gray-background-checks)
 - **Store page order lists.** Store Recent Activity, Orders and Sales list the latest order first. [Testing](TESTING.md#latest-store-page-order-list-checks)
 - **Translucent dark tiles.** Dark dashboard tiles and cards use a translucent fill. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-translucent-tile-checks)
@@ -121,7 +122,7 @@ Order Details displays a shared unavailable state for denied or missing orders a
 
 Manage Services loads the category directory with `category.read`. Other accounts use categories already present on visible service records. The list filter and service form share these choices. [Manage Services](../../clapp-dashboard/src/features/services/pages/ServiceManagementPageNew.tsx)
 
-User Role Permissions requires `user.read` and `user.permissions` before opening. It offers a role preview. The former Save action passed role and custom permission fields to the profile update endpoint, whose request model accepts profile fields and whose mapper resets verification. The user summary DTO also omits assignment data. Restoring assignment editing requires using a scoped assignment contract. [User Role Permissions](../../clapp-dashboard/src/features/userManagement/pages/UserRolePermissionsPage.tsx)
+User Role Permissions requires `user.read` and `user.permissions` before opening. It reads the selected person’s staff role from the employee directory and shows the allowed actions. A role preview remains available. The page does not save role or permission changes. The user summary DTO still omits assignment data. Restoring assignment editing requires using a scoped assignment contract. Access Privileges lists roles and permission rows in plain language and still saves each grant change to the shared role. [User Role Permissions](../../clapp-dashboard/src/features/userManagement/pages/UserRolePermissionsPage.tsx) · [Access Privileges](../../clapp-dashboard/src/features/userManagement/pages/PrivilegesPage.tsx)
 
 Store Offered Services checks `store_service.create`, `store_service.update`, and `store_service.delete` independently for table and grid actions. Add also requires store lookup access because the form needs a destination. Bulk selection follows delete access. Change price uses `pricing.create` or `pricing.update` for selling price and `service.update` plus `service.read` for catalog MRP. History uses `pricing.read`. [Store Offered Services](../../clapp-dashboard/src/features/storeOfferedService/pages/StoreOfferedServicePage.tsx)
 

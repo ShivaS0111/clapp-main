@@ -1,5 +1,9 @@
 # Testing
 
+### Latest permission page checks
+
+2026-12-29. Dashboard `d674b9e`. `npm run typecheck` passed, scoped ESLint on the permission page files passed, and 279 dashboard tests passed, including `permissionDisplay.test.ts`, `PrivilegesPage.test.tsx` and `UserRolePermissionsPage.test.tsx`. System Admin opened `/user-role-permissions`. The empty state asked for a person or a role. Kavya showed `87 of 207 permissions allowed · Business Owner`. Search for `view store` listed Allowed rows for View store, View store metrics, View store product and View store service. Allowed and not allowed search for `delete store` showed Delete store as Not allowed. Cashier preview showed `14 of 207 permissions allowed`. Ramu showed that the account has no staff role. The page had no save control. `/privileges` showed Access Privileges, readable role names and checkbox rows. Business Owner showed 87 of 207, and Cashier showed 14 of 207. Search, Allowed only, the Store area filter and light theme stayed readable. At 800px both pages stacked the chooser above the permission list. No permission checkbox, Allow all or Remove all was used. Business Owner stayed at 87 and Cashier stayed at 14. Dark theme was left on `/user-role-permissions`.
+
 ### Latest translucent dark gray background checks
 
 2026-12-29. Dashboard `5099c65`. Dark theme backgrounds that previously used `#31403b` now use `#31403b52`. Kavya owner opened `/store/1`. **Back to Stores** and **Edit Store** computed to `rgba(49, 64, 59, 0.32)`. Dashboard tiles stayed `rgba(27, 36, 33, 0.62)`. `/store-offered-products` sales activity cards and the table header used the same translucent fill, and product names and prices stayed readable. The product search field stayed solid `rgb(27, 36, 33)`. Light theme table headers stayed `rgb(249, 250, 251)`, and light tiles stayed `rgb(255, 252, 247)`. Dark theme was restored and left on `/store-offered-products`.

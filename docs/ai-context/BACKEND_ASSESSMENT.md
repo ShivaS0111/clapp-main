@@ -1,9 +1,14 @@
 # Backend assessment
 
-## Later changes · 2026-12-28
+## Later changes · 2026-12-29
 
-Committed through backend `270417f`.
+Committed through backend `d3e3037`. Local schema is V69.
 
+- **Package window and staff eligibility.** `CustomerAppService` keeps the full package duration, and customer employee lists exclude disabled accounts. [Testing](TESTING.md#package-window-regression)
+- **Visit feedback.** V69 stores one rating and comment per completed booking. `PUT /api/customer-app/bookings/{id}/feedback` saves the author's own visit. [Testing](TESTING.md#completed-visit-feedback)
+- **Membership history.** Customer home returns previous subscription terms, renewal links and seat visit balances. [Testing](TESTING.md#customer-membership-history)
+- **Rebooking and package staff.** Customer slot search is read-only. V68 stores `booking_service.staff_id`, and package staff can be set per service. [Rebooking](TESTING.md#customer-rebooking) · [Package staffing](TESTING.md#package-staffing)
+- **Service add-ons and professional pricing.** V67 stores store-priced add-on pairs. V66 stores professional prices and booking price snapshots. `PROFESSIONAL_PRICING` and `SERVICE_ADD_ONS` gate the features. [Add-ons](TESTING.md#service-add-ons) · [Pricing](TESTING.md#professional-pricing)
 - **Store offering insights.** `OfferingInsightsService` resolves catalog facets through `business_product_id` and `business_service_id` and aggregates sales, bookings and ratings per offering. [Testing](TESTING.md#store-offering-filters-and-insights)
 - **Business analytics.** `feature/analytics` reads scoped rows and aggregates them in memory. Store metrics compute month-to-date growth. [Testing](TESTING.md#business-analytics)
 - **Professional selection.** Service offers include `chooseEmployee`, and `CustomerAppService.reschedule` keeps a free employee. [Testing](TESTING.md#professional-selection-on-catalog-booking)

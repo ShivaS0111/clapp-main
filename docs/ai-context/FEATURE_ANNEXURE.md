@@ -9,13 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` merged with `3ab9f79`, backend `270417f`, dashboard `54987e0`. Professional pricing verified at backend 5852d79 and dashboard 9e763c9. Counts below cover 88 product features and 173 vertical capabilities: **108 completed**, **47 partial**, **105 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` `b323dd8`, backend `d3e3037`, dashboard `2c4e85b`. Counts below cover 88 product features and 173 vertical capabilities: **108 completed**, **47 partial**, **105 pending**, **1 deferred**.
 
-2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. See [NEXT_PLAN.md](NEXT_PLAN.md).
-
-## Local V69 integrated verification
-
-2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running. 2026-12-29 · Package rebooking and disabled employee fixes verified on an isolated V69 copy at backend d3e3037 and dashboard 2c4e85b. Main backend 9090 restarted and dashboard 5173 responding. No migration required.
+The local `clapp` database is at V69. Salon slices through visit feedback are completed. The open decision is whether paid add-ons keep the parent appointment or extend it. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -31,6 +27,7 @@ After any feature work:
 
 | Item | Status | Evidence |
 | --- | --- | --- |
+| Bookings | Paid add-on appointment duration | Pending | Paid add-ons keep the parent service duration. Confirm whether they should extend the visit before changing the timing policy. |
 
 ## Pending capabilities
 
@@ -248,18 +245,18 @@ After any feature work:
 | POS and orders | Delivery fees, areas and paid refunds | Pending | No delivery fee or delivery area rules exist, and paid deliveries cannot be refunded. |
 | POS and orders | Invoices | Completed | /invoices generates, lists, voids, and downloads PDF invoices after settled completed sales. |
 | POS and orders | Invoice email | Partial | POST /api/invoices/{id}/email exists. Invoice screens have no email action. |
-| Bookings | Staff appointment booking | Completed | /bookings New Booking searches or creates a customer, selects services, staff, date, time, and duration. |
-| Bookings | Multiple services on one booking | Completed | New Booking uses service checkboxes. Completion invoices every selected walk-in service or reserves one visit per subscribed service. |
+| Bookings | Staff appointment booking | Completed | /bookings New Booking searches or creates a customer, selects services, staff, date, time, and duration. Package visits can assign a professional per service. |
+| Bookings | Multiple services on one booking | Completed | New Booking uses service checkboxes. Completion invoices every selected walk-in service or reserves one visit per subscribed service. Package staff are stored per service (V68). |
 | Bookings | Store, home, and online visits | Completed | Services store visit location. Staff and customers can book STORE, HOME, or ONLINE. HOME needs address and phone. ONLINE needs no address. |
 | Bookings | Home visits board | Completed | /home-visits lists HOME bookings and advances Assign staff, Dispatch staff, and Staff arrived. |
 | Bookings | Live slots and conflict checks | Completed | Customer slot search uses store hours, hides occupied and held times, and rejects assigned-employee overlap, leave, off-shift and ineligible staff. |
 | Bookings | Staff lifecycle | Completed | In-store: Accept, Confirm, Customer arrived, Start, Complete, Close. Online uses SESSION_* statuses. No-show and cancel are available. |
 | Bookings | Walk-in cash at booking or completion | Completed | Staff can Pay now or Pay after completion. Completion attaches an invoice. Staff cancellation of a prepaid booking refunds the cash. |
-| Bookings | Customer self-service booking | Completed | Customer shop and subscription booking place visits, cancel, and reschedule. Meeting link appears after confirmation. |
+| Bookings | Customer self-service booking | Completed | Customer shop and subscription booking place visits, cancel, reschedule and book again from a completed visit. Meeting link appears after confirmation. Customers can rate a completed visit. |
 | Bookings | Customer employee choice | Completed | When customerMayChooseEmployee is on, customers choose an available employee on catalog and subscription bookings. Rescheduling keeps that employee when they are free. |
 | Subscriptions | Subscription packages and sale | Completed | /subscriptions creates Monthly, Unlimited, Family, and Flexible packages and sells them for cash. |
 | Subscriptions | Seats, login, renewal, and quota | Completed | Sold seats share a visit ledger. Staff can add a seat, create a customer login, renew, and book against remaining visits. |
-| Subscriptions | Customer subscription visits | Completed | Customer Subscriptions books prepaid STORE, HOME, or ONLINE visits and shows remaining visits. |
+| Subscriptions | Customer subscription visits | Completed | Customer Subscriptions books prepaid STORE, HOME, or ONLINE visits and shows remaining visits, previous terms and visit history. |
 | Customers | Customer records | Completed | /customers creates, searches, and edits store or business customers, with completed-order counts and spend. |
 | Customers | Customer relationship profile | Completed | /customers/:customerId shows analytics, orders with payment details, bookings, subscriptions, coupons, ratings and chat across managed businesses and stores. |
 | Customers | Personal coupon and promotion assignment | Completed | Staff with coupon.assign assign a personal copy of an existing offer for one store. coupon.create issues custom coupons. |
@@ -313,7 +310,7 @@ After any feature work:
 | Customer self-service portal | Completed | Signed-in customers have catalog, cart, purchases, bookings, wishlist, and subscriptions. |
 | Rebooking | Completed | Chrome verified new paid and subscription visits with current staff and slots. See TESTING.md. |
 | Membership history | Completed | 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Profile → Subscriptions shows previous terms, renewals and visit usage. |
-| Customer feedback | Completed | 2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Bookings supports a separate rating and optional comment per completed visit. |
+| Customer feedback | Completed | Customers rate and comment on a completed visit from Bookings. Verified on V69 at backend 6a6896c and dashboard 1155ee8, then on the local V69 database. |
 | Simultaneous booking conflict prevention | Completed | Assigned employee overlap is rejected. Customer slot search hides conflicting times. |
 | Branch-specific pricing verification | Completed | Each store offering has its own price. Earlier Express branch price checks used store prices. |
 
@@ -558,3 +555,4 @@ After any feature work:
 | Professional selection live pass | Partial | Catalog professional selection was checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Service coverage live pass | Partial | Coverage setup and discovery were checked with unit tests and a sample-data preview. A live signed-in check remains open. |
 | Store staff and store tab live pass | Partial | Store staff navigation and the store Orders, Personnel and Customers tabs still need a live signed-in check. |
+| Paid add-on duration policy | Pending | Paid add-ons keep the parent appointment duration. The timing policy still needs an owner decision. |

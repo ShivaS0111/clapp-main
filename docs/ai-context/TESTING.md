@@ -1,5 +1,33 @@
 # Testing
 
+### Latest package window checks
+
+2026-12-29. Backend `d3e3037`, dashboard `2c4e85b`. 79 focused backend tests and 252 dashboard tests passed. Chrome verified package rebooking at the full 60-minute window and hid a disabled employee. Full notes are under Package window regression.
+
+### Latest visit feedback checks
+
+2026-12-29. Backend `6a6896c`, dashboard `1155ee8`. 78 focused backend tests and 252 dashboard tests passed. Signed-in checks saved and edited visit ratings. Full notes are under Completed visit feedback.
+
+### Latest membership history checks
+
+2026-12-29. Backend `96ffea1`, dashboard `bcd1f82`. 77 focused backend tests and 250 dashboard tests passed. Signed-in checks covered used, reserved and remaining visits and previous terms. Full notes are under Customer membership history.
+
+### Latest rebooking checks
+
+2026-12-28. Backend `4160ff5`, dashboard `6064e03`. 74 focused backend tests and 246 dashboard tests passed. Chrome booked a new paid visit and a subscription visit from completed history. Full notes are under Customer rebooking.
+
+### Latest package staffing checks
+
+2026-12-28. Backend `a82628b`, dashboard `c91c446`. 73 focused backend tests and 240 dashboard tests passed. Chrome assigned two professionals to one package visit and rejected overlaps. Full notes are under Package staffing.
+
+### Latest add-on checks
+
+2026-12-28. Backend `55b45e8`, dashboard `2d1b2f2`. 65 focused backend tests and 240 dashboard tests passed. Browser checks covered add-on quotes, disable, invoices and retained booked prices. Full notes are under Service add-ons.
+
+### Professional pricing
+
+2026-12-28. Backend `5852d79`, dashboard `9e763c9`. Isolated checks covered hidden rates, blocked writes and invoices at the professional price and the regular price. Chrome verified INR 375 enabled and INR 200 disabled.
+
 ### Store offering filters and insights
 
 2026-12-28. Backend `270417f`, dashboard `54987e0`. `OfferingInsightsServiceTest` passed, covering sales, today's orders, bookings and store scope. A temporary read-only run against the local `clapp` database executed the product and service queries. Dashboard typecheck, scoped ESLint and the test suite of 235 tests passed after updating the single-store filter assertion. A sample-data browser preview checked both offering pages, category and brand filters, the empty state, clearing filters, the period change, the grid view, the catalog product and service stat cards and a 390px layout. Live data was not checked because no signed-in session was available.

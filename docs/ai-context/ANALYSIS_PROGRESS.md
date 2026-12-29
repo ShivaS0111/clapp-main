@@ -1,5 +1,9 @@
 # Analysis progress
 
+## Context refresh · 2026-12-29
+
+- Refreshed the shared context against root `b323dd8`, backend `d3e3037` and dashboard `2c4e85b`. Local schema is V69. The salon slices through visit feedback are completed. The open decision is paid add-on duration. [Testing](TESTING.md#package-window-regression)
+
 ## Context refresh · 2026-12-28
 
 - Refreshed the shared context against root `92d66df`, backend `165774b` and dashboard `eaf3498`. Updated the project map, assessment inventories, API mapping, status notes and manifest. This was an inventory and source spot-check. The original ASSESS analysis commits were left in place. [Testing](TESTING.md#context-refresh)

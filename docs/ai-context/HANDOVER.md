@@ -1,5 +1,17 @@
 # Handover
 
+## Current checkpoint · 2026-12-29
+
+Root `b323dd8`, backend `d3e3037` and dashboard `2c4e85b`. Local `clapp` is at V69. Backend 9090 and dashboard 5173 were responding after the package-window fix.
+
+Completed since the store offering insights checkpoint: professional pricing (V66), service add-ons (V67), package staff (V68), customer rebooking, membership history and visit feedback (V69). Package rebooking now keeps the full service window, and customer booking excludes disabled employee accounts. Paid add-ons still keep the parent duration pending an owner decision.
+
+Earlier notes below that say the main database remains at V66 were written before the local V69 upgrade. Logs and pricing preview files stay out of commits.
+
+See [package window checks](TESTING.md#latest-package-window-checks), [visit feedback](TESTING.md#latest-visit-feedback-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Earlier checkpoints · 2026-12-28 and 2026-12-29
+
 2026-12-29 · Package rebooking and disabled employee fixes verified on an isolated V69 copy at backend d3e3037 and dashboard 2c4e85b. Main backend 9090 restarted and dashboard 5173 responding. No migration required. Removed the test database and temporary servers. Paid add-ons retain parent duration pending a timing decision. Logs and pricing previews left out of commits.
 
 2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running. Backup restored before upgrade. Test data removed and audit history preserved. Customer package rebooking shortened a 60-minute visit to 30 minutes. Customer selection allowed a disabled employee whom package staff validation rejected. See TESTING.md.

@@ -1,10 +1,11 @@
 # Project status
 
-## Current checkpoint · 2026-12-28
+## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` merged with upstream `3ab9f79`, backend `270417f` on `dec26-dev`, dashboard `54987e0` on `2026-08-09-8tt0`. Application source is committed locally and not pushed.
-- Schema: Flyway V1 through V65. The local `clapp` database is at V65.
-- Latest recorded checks: focused backend offering insights tests and 235 dashboard tests. The last dashboard production build was at `4fd812b`, and the last full backend suite was 937 tests after the upstream merge. [Testing](TESTING.md#store-offering-filters-and-insights)
+- Revisions: root `main` `b323dd8`, backend `d3e3037` on `dec26-dev`, dashboard `2c4e85b` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are untracked or modified and are left out of commits.
+- Schema: Flyway V1 through V69. The local `clapp` database is at V69.
+- Latest recorded checks: 79 focused backend tests and 252 dashboard tests for the package-window and disabled-employee fixes. The last full backend suite remains 937 tests after the upstream merge, and the last dashboard production build remains `4fd812b`. [Testing](TESTING.md#latest-package-window-checks)
+- Committed: professional pricing, service add-ons, package staff, customer rebooking, membership history and visit feedback. [Testing](TESTING.md#latest-visit-feedback-checks)
 - Committed: catalog filters and activity insights on the store offering pages. [Testing](TESTING.md#store-offering-filters-and-insights)
 - Committed: business analytics on the dashboard, `/reports` and the Business and Store pages. [Testing](TESTING.md#business-analytics)
 - Open verification: live paid pickup refund, live customer service rep walk-in completion, customer purchase history after V57, platform GST settings and a taxed GST sale, captured gateway payment, hosted CI, staging and production rollout.
@@ -19,7 +20,7 @@
 - Committed fixes: GST validation messages, store-scoped HSN/SAC lookup and offering-first service pricing. [Checks](TESTING.md#owner-gst-screens-and-service-pricing)
 - Committed fixes: lot receipt status filtering, package pricing in lot receipts, and customer cancellation of a prepaid walk-in booking. 67 focused backend tests and dashboard typecheck and lint passed. [Gap analysis](GAP_ANALYSIS.md#source-findings-from-the-2026-12-28-context-refresh)
 
-Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66. Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03.
+Current pending tasks and next implementations are in [NEXT_PLAN.md](NEXT_PLAN.md). Current completed, partial, pending and deferred feature status is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Professional pricing, service add-ons, package staffing, rebooking, membership history and visit feedback are completed. Local `clapp` is at V69.
 
 ### Salon staff availability
 

@@ -1,5 +1,15 @@
 # Domain and decisions
 
+## Salon booking follow-ups (2026-12-29)
+
+- A professional price applies only when `PROFESSIONAL_PRICING` is enabled. The booked price is stored on the booking and used for later invoicing.
+- A paid add-on is an optional extra on one base service. The booked extra price is kept even if the pairing is later changed or disabled. Subscription visits do not include extras.
+- Paid add-ons currently keep the parent appointment duration. Extending the visit needs an owner decision.
+- A package visit can assign a different professional to each service. Each professional is reserved for the full appointment window.
+- Customer rebooking creates a new visit. It does not copy the original booking id or payment.
+- Visit feedback is one rating and comment per completed booking, saved by the customer who owns it.
+- Customer employee lists include only bookable staff accounts. A disabled login cannot be selected.
+
 ## Store offering insights (2026-12-28)
 
 - Offering category, brand and business type come from the linked catalog product or service and are served under `store_product.read` or `store_service.read`.

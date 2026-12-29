@@ -1,9 +1,12 @@
 # Frontend assessment
 
-## Later changes · 2026-12-28
+## Later changes · 2026-12-29
 
-Committed through dashboard `54987e0`.
+Committed through dashboard `2c4e85b`.
 
+- **Package window.** `RebookVisit`, `CustomerShop` and `CustomerAppPage` use the complete package duration. [Testing](TESTING.md#package-window-regression)
+- **Visit feedback and membership history.** `VisitFeedbackForm` rates a completed visit. `MembershipHistory` shows previous terms and a visit timeline. [Feedback](TESTING.md#completed-visit-feedback) · [History](TESTING.md#customer-membership-history)
+- **Rebooking, package staff and add-ons.** `RebookVisit` starts a new visit from a completed booking. Bookings assign package staff per service. Scheduling configures add-ons and professional prices. [Rebooking](TESTING.md#customer-rebooking) · [Package staffing](TESTING.md#package-staffing) · [Add-ons](TESTING.md#service-add-ons)
 - **Store offering insights.** `src/features/offeringInsights` adds filters, stat cards and activity rankings to both store offering pages and fills the catalog stat cards. [Testing](TESTING.md#store-offering-filters-and-insights)
 - **Business analytics.** `src/features/analytics` provides the shared report on `/reports`, `/home`, `BusinessPage` and `StorePage`. [Testing](TESTING.md#business-analytics)
 - **Professional selection.** `RequestForm` in `CustomerShop` lists available professionals for the chosen time and service duration. [Testing](TESTING.md#professional-selection-on-catalog-booking)

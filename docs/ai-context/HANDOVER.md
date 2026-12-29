@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Backend `fad6156` and dashboard `db32a59`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `412f294`, backend `fad6156` and dashboard `db32a59`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Signed-in customer accounts now use real shop URLs. Login from `/` opened `/customer/home`. `/customer/products`, `/customer/services` and the other shop sections loaded from their URLs and from the shop tabs. Staff `/customers` stayed the customer list. Typecheck, scoped lint and 261 dashboard tests passed.
 

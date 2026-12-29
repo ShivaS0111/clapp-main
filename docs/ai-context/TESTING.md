@@ -1769,3 +1769,15 @@ Cleanup follow-up after transient MySQL outage. Reconnected and verified isolate
 ## Completed visit feedback
 
 2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Maven test on an isolated source copy passed 78 focused tests including CustomerAppServiceTest. npm run typecheck and npm test -- --run passed with 252 tests including VisitFeedbackForm.test.tsx. Signed in through localhost and edited Saree Pico from four to five stars with a comment. Rated Alterations three without a comment. Confirmed both on reload, no controls for cancelled or placed bookings, exactly two rows, logout and removal of the isolated database.
+
+## Local V69 integrated verification
+
+2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running. Customer package rebooking shortened a 60-minute visit to 30 minutes. Customer selection allowed a disabled employee whom package staff validation rejected.
+
+Restored the pre-upgrade mysqldump into a temporary schema with 120 tables and V66. Verified the retained backup checksum. Started the source-matched verify98 build with dev seeding disabled. Flyway applied V67, V68 and V69 successfully. Used a second Vite origin on 5174 against the same main backend to preserve the existing admin session.
+
+Browser checks with a temporary salon and customer confirmed a 200 INR haircut plus a 75 INR wash quoted 275 INR and stored the 75 INR extra. A separate subscription rebooking reserved both benefits, reducing each available balance from four to three. Two active stylists were assigned independently for the same appointment and persisted after staff reload and customer login. The original visit retained its five-star comment. Both cancellations succeeded and restored package availability to four per service. Membership history showed purchase, renewal, usage and restoration.
+
+CustomerAppService.book uses SLOT_MINUTES for subscription bookings and RebookVisit.tsx sets 30 minutes. The paid add-on also used only the parent duration. Confirm add-on time policy. Customer booking accepted an employee with an active membership and disabled login. Package reassignment refused until that test login was enabled.
+
+Removed temporary business data, accounts, sessions, notifications, bookings, ratings and subscriptions. Compared all pre-existing table counts to the restore. Only 18 audit events and three Flyway rows were added. New feedback and add-on tables were empty. Dropped restore copy and stopped 5174. No application source changes. Excluded existing logs and preview files.

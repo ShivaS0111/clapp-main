@@ -1,5 +1,7 @@
 # Handover
 
+2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running. Backup restored before upgrade. Test data removed and audit history preserved. Customer package rebooking shortened a 60-minute visit to 30 minutes. Customer selection allowed a disabled employee whom package staff validation rejected. See TESTING.md.
+
 2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Removed the isolated database and servers. Main remains V66. Back up and apply V67 through V69 before running this build locally. Existing logs and pricing previews excluded.
 
 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Removed the test servers and database. Main database remains at V66. Apply V67 and V68 before running the current backend. Visit feedback is next.

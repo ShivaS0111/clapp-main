@@ -1,10 +1,11 @@
 # Pending tasks and next implementations
 
-Recorded 2026-12-28 after professional selection on catalog booking. Salon staff availability and professional selection are done. Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2. Main backend and database remain on V66. Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446. The main local database remains at V66. Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03. Current completed, partial, pending and deferred status lives in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Capability canvases are stale relative to later delivery, online booking, shared-module, serial, reminder and salon staff work.
+Recorded 2026-12-28 after professional selection on catalog booking. Salon staff availability and professional selection are done. Professional pricing is verified. Service add-ons verified on an isolated V67 restore with backend 55b45e8 and dashboard 2d1b2f2.  Package staffing verified on an isolated V68 restore at backend a82628b and dashboard c91c446.  Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03. Current completed, partial, pending and deferred status lives in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Capability canvases are stale relative to later delivery, online booking, shared-module, serial, reminder and salon staff work.
 
 ## Immediate
 
-- Backend 9090 and Vite 5173 were left running after the professional selection work.
+- 2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running.
+- Customer package rebooking shortened a 60-minute visit to 30 minutes. Customer selection allowed a disabled employee whom package staff validation rejected.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
 - After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Backend `b610895` and dashboard `90cb74b` are committed locally. Commit completed changes locally and push only when asked.
 
@@ -53,4 +54,4 @@ After salon, the original checklist still has open work in:
 
 ## Next exact action
 
-Back up the local V66 database and validate V67 through V69 with the current backend and dashboard.
+Align active employee checks across customer and staff booking. Use the correct package window for availability, holds, rebooking and assignment.

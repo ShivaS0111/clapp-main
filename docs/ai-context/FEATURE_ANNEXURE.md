@@ -13,6 +13,10 @@ Last updated: 2026-12-29. Assessed revisions: root `main` merged with `3ab9f79`,
 
 2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
+## Local V69 integrated verification
+
+2026-12-29 · Main local Clapp upgraded to V69 at backend 6a6896c and dashboard 1155ee8. Backend 9090 and dashboard 5173 running. Customer package rebooking shortened a 60-minute visit to 30 minutes. Customer selection allowed a disabled employee whom package staff validation rejected.
+
 ## Update rule
 
 After any feature work:

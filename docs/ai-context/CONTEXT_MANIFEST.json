@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "discoveryDate": "2026-12-09",
-  "lastContextRefresh": "2026-12-28",
+  "lastContextRefresh": "2026-12-29",
   "repositories": [
     {
       "id": "root",
@@ -99,6 +99,7 @@
       "storeMetricsCurrency": "Store revenue grouped by saved currency. Mixed unit tests and live INR and GBP Chrome verification passed. Temporary rows removed.",
       "mavenResourceCopying": "Local ClappN test-compile passed. See TESTING.md#maven-resource-copying.",
       "sellerPush": "09d8898 plus pom.xml, sellerpush, SellerPushTest and V54. Isolated MySQL queue, API and sender preparation tested. Local V54 active with persistent dev signing config.",
+      "localUpgrade": "V69 integrated browser verification at 6a6896c and 1155ee8. See TESTING.md for two open findings.",
       "visitFeedback": "6a6896c CustomerAppService.saveFeedback and V69__customer_visit_feedback.sql",
       "membershipHistory": "96ffea1 customer terms and seat-scoped visit history",
       "customerRebooking": "4160ff5 read-only slots and subscription time checks",

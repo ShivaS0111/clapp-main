@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root pending search record, backend `f67685f` and dashboard `91e79bd`. Local `clapp` is at V74. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+
+Catalog search now matches every typed word. Products, services, packages and subscription packages can store optional search names for other spellings or languages. Those names stay off the selling name. Customer search suggests matching names after two characters. POS search also uses SKU, catalog names, search names, categories, brands and package item names. Hair Rubber Bands was used for a temporary Hindi search name and then restored to no search names. The POS cart stayed empty. The Kavya owner session was left on Express Saloons.
+
+See [catalog search checks](TESTING.md#latest-catalog-search-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `bcf47b7`, backend `207c333` and dashboard `1c3b52e`. Local `clapp` is at V73. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 A store can enable or disable prescription upload. The switch stays off until a store turns it on. When it is enabled, POS checkout, customer pickup, customer delivery and the cart show an optional prescription ID and an optional image or PDF. Both stay optional. The order keeps those values, and order detail shows them for dispensing. When the switch is off, checkout rejects prescription details. Kavya was used for the check and then returned to Inherit, so prescription upload is off there again. Orders `#64`, `#65` and `#66` from that check are cancelled. The customer cart was left empty, and the customer session was left on `/customer/cart`.

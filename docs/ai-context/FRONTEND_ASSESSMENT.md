@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `1c3b52e`.
+Committed through dashboard `91e79bd`.
+
+- **Catalog search.** Customer, staff, POS, package and subscription search match every typed word. Product, service, package and subscription forms save optional search names. Customer search suggests matching names after two characters. [Testing](TESTING.md#latest-catalog-search-checks)
 
 - **Prescription upload.** Store create and `/capabilities` can enable prescription upload. POS checkout, customer pickup, delivery and the cart show an optional prescription ID and file when the store enables it. Order detail shows the attached prescription for dispensing. [Testing](TESTING.md#latest-prescription-upload-checks)
 

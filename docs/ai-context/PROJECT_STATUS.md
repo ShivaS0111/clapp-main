@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` pending search record, backend `f67685f` on `dec26-dev`, dashboard `91e79bd` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `423b14b`, backend `f67685f` on `dec26-dev`, dashboard `91e79bd` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V74. The local `clapp` database is at V74.
 - Catalog search: every typed word is matched, and products, services, packages and subscriptions can store optional search names. [Testing](TESTING.md#latest-catalog-search-checks)
 - Prescription upload: a store can enable the switch. POS and customer checkout can attach an optional prescription ID and file to the order, and order detail shows them for dispensing. [Testing](TESTING.md#latest-prescription-upload-checks)

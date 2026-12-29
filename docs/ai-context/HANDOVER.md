@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root pending search record, backend `f67685f` and dashboard `91e79bd`. Local `clapp` is at V74. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `423b14b`, backend `f67685f` and dashboard `91e79bd`. Local `clapp` is at V74. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Catalog search now matches every typed word. Products, services, packages and subscription packages can store optional search names for other spellings or languages. Those names stay off the selling name. Customer search suggests matching names after two characters. POS search also uses SKU, catalog names, search names, categories, brands and package item names. Hair Rubber Bands was used for a temporary Hindi search name and then restored to no search names. The POS cart stayed empty. The Kavya owner session was left on Express Saloons.
 

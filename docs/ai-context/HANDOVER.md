@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root pending, backend `f67685f` and dashboard `78cbcee`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `fefca2d`, backend `f67685f` and dashboard `78cbcee`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 The `/businesses` list shows contact, operating hours and address. Description stays hidden until the info icon beside the business name is opened. Kavya owner opened the icon on the tile and on the wide table, and the description stayed off the list otherwise. Search for `Beauty` still found Kavya. Dark theme was left on `/businesses`.
 

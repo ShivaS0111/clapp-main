@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` pending, backend `f67685f` on `dec26-dev`, dashboard `78cbcee` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `fefca2d`, backend `f67685f` on `dec26-dev`, dashboard `78cbcee` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V74. The local `clapp` database is at V74.
 - Business list: contact, operating hours and address stay on the list, and description opens from an info icon. [Testing](TESTING.md#latest-business-list-description-checks)
 - Catalog search: every typed word is matched, and products, services, packages and subscriptions can store optional search names. [Testing](TESTING.md#latest-catalog-search-checks)

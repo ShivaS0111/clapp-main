@@ -4,7 +4,7 @@ Current completed, partial, pending and deferred status for each feature is in [
 
 ### Unique type, tiles and brand style
 
-Login, the dashboard, the customer shop and Express Saloons share one compact type scale, one tile treatment and the teal brand color. Signed-in pages share one content width. POS checkout uses that width, the shared page header and cream product tiles with readable names and prices. [Testing](TESTING.md#latest-unique-style-checks)
+Login, the dashboard, the customer shop and Express Saloons share one compact type scale, one tile treatment and the teal brand color. Signed-in pages share one content width and the shared page header. Store and business detail use cream tiles. Business directory and detail show the store type name. The shell header holds the Dark/Light control. POS checkout uses that width, the shared page header and cream product tiles with readable names and prices. Dark mode remaps leftover gray text onto the shared ink and muted colors. [Testing](TESTING.md#latest-unique-style-checks)
 
 ### Names, highlights, filters and links
 

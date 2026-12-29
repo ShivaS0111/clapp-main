@@ -152,7 +152,7 @@ Seller bell now uses the saved inbox. Chrome on Kavya showed a new booking alert
 
 ### Responsive marketplace
 
-Clapp product and service grids, seller comparison, searchable multi-select filters, sorting and mobile filter panel verified in Chrome. Active subscription verified in desktop Chrome and a 390px viewport. All 11 checked tables matched after cleanup. Physical device untested.
+Clapp product and service grids, seller comparison, searchable multi-select filters, sorting and mobile filter panel verified in Chrome. Active subscription verified in desktop Chrome and a 390px viewport. All 11 checked tables matched after cleanup. Physical device untested. On screens 1120px and wider, customer catalog list view shows two cards per row. Narrower screens keep one list column. [Testing](TESTING.md#latest-customer-catalog-list-layout-checks)
 
 ### [Customer marketplace](TESTING.md#customer-marketplace)
 

@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `80ece61`.
+Committed through dashboard `4add668`.
+
+- **Customer catalog list layout.** On screens 1120px and wider, Products and Services list view shows two cards per row. Narrower screens keep one list column. [Testing](TESTING.md#latest-customer-catalog-list-layout-checks)
 
 - **Customer catalog scroll.** Catalog filters stay aligned under the header while the shop scrolls. [Testing](TESTING.md#latest-customer-catalog-scroll-checks)
 

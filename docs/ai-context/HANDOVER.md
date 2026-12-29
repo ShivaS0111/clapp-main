@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root docs commit pending, backend `0d6f2e4` and dashboard `4add668`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Customer Products and Services list view now shows two cards per row on screens 1120px and wider. At 1189px, product and service list cards stayed readable, and an expanded pickup or booking form spanned the list width. At 1119px and 800px the list stayed one column. The cart was left empty.
+
+See [customer catalog list layout checks](TESTING.md#latest-customer-catalog-list-layout-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `006f29e`, backend `0d6f2e4` and dashboard `80ece61`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Customer catalog filters now stay aligned under the header while the catalog scrolls. The empty band above **FILTERS** is gone in grid, list and services. Clicking **Hair Accessories** after scrolling still returned 17 results. The cart was left empty.

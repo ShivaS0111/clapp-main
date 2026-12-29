@@ -1,5 +1,9 @@
 # Testing
 
+### Latest customer catalog list layout checks
+
+2026-12-29. Dashboard `4add668`. Customer `ramu@clapp.local` opened `/customer/products` at 1189px and switched to List. The list showed two cards per row, with **Hair Rubber Bands** and **Tic-Tac Hair Clips** sharing the first row, and **Add to cart** and **Order for pickup** staying readable. **Order for pickup** expanded that card across the list width, and Cancel closed the form without placing an order. `/customer/services` used the same two-column list, with **Designer Blouse Stitching** and **Dress Stitching** sharing a row. **Book service** expanded that card across the list, and Cancel closed the booking form. At 1120px both catalogs still used two list columns. At 1119px and 800px the list stayed one column. `CustomerShop.test.tsx` passed 31 tests. The cart was left empty, filters were cleared, and the catalog was left in grid at the top of the page.
+
 ### Latest customer catalog scroll checks
 
 2026-12-29. Dashboard `80ece61`. The customer shop header stays outside the scrolling catalog, so the filter sidebar now sticks to the top of that scroll area. Customer `ramu@clapp.local` opened `/customer/products` and scrolled. The filters stayed 24px below the header, and the empty band above **FILTERS** was gone. The same alignment held in list view and on `/customer/services`. Clicking **Hair Accessories** after scrolling still returned 17 results. `CustomerShop.test.tsx` passed 31 tests. The cart was left empty, filters were cleared, and the catalog was left in grid at the top of the page.

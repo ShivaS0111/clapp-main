@@ -34,7 +34,7 @@ Service offers from `GET /api/customer-app/shop` include `chooseEmployee`. `Requ
 
 ### Store orders tab
 
-`StoreOrders` renders `GET /api/orders/store/{storeId}` with the shared `OrderCard` and cancels through `POST /api/orders/{id}/cancel`.
+`StoreOrders` renders `GET /api/orders/store/{storeId}` with the shared `OrderCard` and cancels through `POST /api/orders/{id}/cancel`. The store page sorts Recent Activity, the Orders tab and the Sales list latest first.
 
 ### Customer coupon and promotion assignment
 

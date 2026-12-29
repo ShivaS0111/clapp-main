@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root pending, backend `f67685f` and dashboard `7586d53`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Store page order lists now show the latest order first. Kavya owner opened `/store/1`. Overview Recent Activity listed Order `#67`, `#66`, `#65` and `#64`. The Orders tab started at `#67`, and the Sales list started at Order `#67` and ended at Order `#1`. Dark theme was left on `/store/1`.
+
+See [store page order list checks](TESTING.md#latest-store-page-order-list-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `b593b79`, backend `f67685f` and dashboard `b866140`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Dark dashboard tiles and cards use a translucent fill. Kavya owner checked `/businesses` and `/store-offered-services`. Names, counts and prices stayed readable. Search fields and the Edit Business dialog stayed solid. Light theme tiles stayed cream. Edit was cancelled without a save. Dark theme was left on `/businesses`.

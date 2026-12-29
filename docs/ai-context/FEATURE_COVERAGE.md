@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Store page order lists
+
+Store page Recent Activity, Orders and Sales show the latest order first. [Testing](TESTING.md#latest-store-page-order-list-checks)
+
 ### Translucent dark tiles
 
 Dark dashboard tiles and cards use a translucent fill. Search fields and dialogs stay solid. Light theme tiles stay cream. [Testing](TESTING.md#latest-translucent-tile-checks)
@@ -112,7 +116,7 @@ Services can be offered to customers across a city, operating areas or a distanc
 
 ### Store page tabs
 
-The store page uses live data for Products, Services, Inventory, Personnel, Customers, Appointments, Orders, Promotions and Alerts. Orders use the same expandable order card as the customer page. Expenses and Suppliers stay hidden until they have a backend. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout)
+The store page uses live data for Products, Services, Inventory, Personnel, Customers, Appointments, Orders, Promotions and Alerts. Orders use the same expandable order card as the customer page. Recent Activity, Orders and Sales list the latest order first. Expenses and Suppliers stay hidden until they have a backend. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout)
 
 ### Customer coupon and promotion assignment
 

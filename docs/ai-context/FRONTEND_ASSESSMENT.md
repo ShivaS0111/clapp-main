@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `b866140`.
+Committed through dashboard `7586d53`.
 
+- **Store page order lists.** Store Recent Activity, Orders and Sales list the latest order first. [Testing](TESTING.md#latest-store-page-order-list-checks)
 - **Translucent dark tiles.** Dark dashboard tiles and cards use a translucent fill. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-translucent-tile-checks)
 
 - **Header and Craftline bar.** The dashboard header and the Craftline sidebar bar share one height and the sidebar color. A vertical line separates the sidebar from the header and the page. [Testing](TESTING.md#latest-header-and-craftline-bar-checks)
@@ -49,7 +50,7 @@ Committed through dashboard `b866140`.
 - **Professional selection.** `RequestForm` in `CustomerShop` lists available professionals for the chosen time and service duration. [Testing](TESTING.md#professional-selection-on-catalog-booking)
 - **Service coverage and seller filter.** `ServiceCoverageFields` edits coverage, `ServiceSearchPreferences` collects the customer's location, and `CustomerShop` has a searchable multi-select seller filter. [Testing](TESTING.md#service-coverage-and-seller-filter)
 - **Customer activity.** `RelationshipOverview` adds `ServiceActivity` for bookings, subscriptions and payments, `CouponPanel` assignment, chat unread counts and the shared `OrderCard`. [Activity](TESTING.md#customer-bookings-subscriptions-and-payments) · [Coupons](TESTING.md#customer-coupon-and-promotion-assignment) · [Chat](TESTING.md#chat-notifications-and-unread-counts)
-- **Store page.** `StorePage` and the tabs in `src/components/store/tabs` render live data. `StoreOrders` reuses `OrderCard`. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout)
+- **Store page.** `StorePage` and the tabs in `src/components/store/tabs` render live data. `StoreOrders` reuses `OrderCard`. Recent Activity, Orders and Sales list the latest order first. [Live tabs](TESTING.md#live-store-page-tabs) · [Catalog](TESTING.md#store-catalog-and-inventory-tabs) · [People](TESTING.md#store-personnel-and-customers-tabs) · [Appointments](TESTING.md#store-appointments-tab) · [Orders](TESTING.md#store-orders-layout) · [Latest first](TESTING.md#latest-store-page-order-list-checks)
 - **Store staff scope.** `src/features/auth/utils/singleStore.ts` controls management navigation and automatic single-store scope. [Testing](TESTING.md#store-staff-navigation-and-single-store-scope)
 - **Date filter and labels.** `src/common/dateFilter.ts` and `src/common/components/DateFilter.tsx` serve dated lists, and `statusLabel` formats statuses. [Deliveries](TESTING.md#shared-date-filter) · [Other screens](TESTING.md#shared-date-filter-and-readable-statuses)
 - **Lots.** `LotManagementPage`, `lotGroupSummary.ts`, `lotSort.ts` and `LotPurchaseInfo.tsx` provide grouped lot views. [Groups](TESTING.md#manage-lots-group-summary) · [Value](TESTING.md#lot-stock-value) · [Sorting](TESTING.md#manage-lots-sorting-and-filters) · [Link](TESTING.md#manage-lots-product-link) · [Count](TESTING.md#product-lot-count)

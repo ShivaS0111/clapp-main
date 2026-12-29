@@ -1,5 +1,9 @@
 # Testing
 
+### Latest store page order list checks
+
+2026-12-29. Dashboard `7586d53`. `npm run typecheck` passed, scoped ESLint on `StorePage.tsx`, `SalesReport.tsx` and `SalesReport.test.tsx` passed, and 273 dashboard tests passed, including `SalesReport.test.tsx` and `StoreOrders.test.tsx`. Kavya owner opened `/store/1`. Overview Recent Activity listed Order `#67` ₹50.00 Completed, then `#66`, `#65` and `#64` Cancelled, all on 12/29/2026. The Orders tab listed `#67`, `#66`, `#65`, `#64`, `#63`, `#62`, `#61` and `#60` first. The Sales tab listed 16 settled sales starting with Order `#67` · 2026-12-29 ₹50.00 and ending with Order `#1` · 2026-12-24 ₹1,329.20. No order was cancelled and no store edit was saved. Dark theme was left on `/store/1`. The browser session then ended on the sign-in page.
+
 ### Latest translucent tile checks
 
 2026-12-29. Dashboard `b866140`. Dark theme `/businesses` and `/store-offered-services` tiles and cards used `rgba(27, 36, 33, 0.62)`. Business names, counts, service prices and booking totals stayed readable. The service search field stayed solid `rgb(27, 36, 33)`. Edit Business opened with a solid dialog and Cancel closed it without a save. Light theme `/businesses` tiles stayed `rgb(255, 252, 247)`. Dark theme was left on `/businesses`.

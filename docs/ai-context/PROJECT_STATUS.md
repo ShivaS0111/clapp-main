@@ -2,8 +2,9 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `b593b79`, backend `f67685f` on `dec26-dev`, dashboard `b866140` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` pending, backend `f67685f` on `dec26-dev`, dashboard `7586d53` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V74. The local `clapp` database is at V74.
+- Store page order lists: Recent Activity, Orders and Sales on `/store/:id` show the latest order first. [Testing](TESTING.md#latest-store-page-order-list-checks)
 - Translucent dark tiles: dark dashboard tiles and cards use a translucent fill. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-translucent-tile-checks)
 - Header and Craftline bar: the dashboard header and the Craftline sidebar bar share one height and the sidebar color, with a vertical line between the sidebar and the page. [Testing](TESTING.md#latest-header-and-craftline-bar-checks)
 - Dark theme dividers: horizontal lines and list dividers are semi-transparent. [Testing](TESTING.md#latest-dark-theme-divider-checks)

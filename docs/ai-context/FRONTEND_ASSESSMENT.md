@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `78cbcee`.
+Committed through dashboard `584d8d9`.
+
+- **Dark theme dividers.** Dark theme horizontal lines and list dividers use a semi-transparent rule. [Testing](TESTING.md#latest-dark-theme-divider-checks)
 
 - **Business list description.** `/businesses` shows contact, operating hours and address. Description opens from an info icon beside the business name. [Testing](TESTING.md#latest-business-list-description-checks)
 

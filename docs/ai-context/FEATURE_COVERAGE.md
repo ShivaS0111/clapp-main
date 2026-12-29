@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Dark theme dividers
+
+Dark theme horizontal lines and list dividers use a semi-transparent rule. [Testing](TESTING.md#latest-dark-theme-divider-checks)
+
 ### Business list description
 
 The `/businesses` list shows contact, operating hours and address. Description stays off the list until the info icon is opened. [Testing](TESTING.md#latest-business-list-description-checks)

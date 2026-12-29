@@ -1,5 +1,9 @@
 # Testing
 
+### Latest dark theme divider checks
+
+2026-12-29. Dashboard `584d8d9`. 272 dashboard tests passed. In dark theme, `/businesses` table rules, the business tile divider above View Details, `/stores` group and table rules, `/customers` row dividers and `/orders` row dividers used `rgba(232, 238, 233, 0.14)`. The earlier light gray `rgb(229, 231, 235)` lines were gone on those pages. Search fields kept a visible border. Light theme on `/businesses` still used the light gray dividers, and the filter controls stayed readable. Dark theme was left on `/businesses`.
+
 ### Latest business list description checks
 
 2026-12-29. Dashboard `78cbcee`. `npm run typecheck` passed, scoped ESLint on `BusinessRow.tsx` and `BusinessTable.tsx` passed, and 272 dashboard tests passed. Kavya owner opened `/businesses`. The list tile and the wide table no longer show the description. Contact `+91 8985929504`, hours `Mon, Tue, Wed, Thu, Fri 09:00 - 18:00` and address `Plot No.9, Veeramani Colony, Jillelguda, Hyderabad, India` stayed on the tile. The info icon beside **Kavya Retail Business** showed **Beauty, Fashion & Essentials – All in One Place**, and a second click hid it. The icon click stayed on `/businesses`. **View Details** showed Established and Revenue. Edit opened the existing business and Cancel closed it without a save. Search for `Beauty` still found Kavya. The same tile was checked at 780px and 390px, and in light and dark theme. Description was left hidden, details were closed, and dark theme was restored.

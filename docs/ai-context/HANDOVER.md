@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root pending, backend `f67685f` and dashboard `584d8d9`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Dark theme horizontal lines and list dividers are semi-transparent. Kavya owner checked `/businesses`, `/stores`, `/customers` and `/orders`. The previous light gray rules were gone, and search fields kept a visible border. Light theme dividers stayed unchanged. Dark theme was left on `/businesses`.
+
+See [dark theme divider checks](TESTING.md#latest-dark-theme-divider-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `fefca2d`, backend `f67685f` and dashboard `78cbcee`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 The `/businesses` list shows contact, operating hours and address. Description stays hidden until the info icon beside the business name is opened. Kavya owner opened the icon on the tile and on the wide table, and the description stayed off the list otherwise. Search for `Beauty` still found Kavya. Dark theme was left on `/businesses`.

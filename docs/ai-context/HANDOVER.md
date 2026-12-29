@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `7915d12` plus pending delivery context, backend `794a4e5` and dashboard `96ed261`. Local `clapp` is at V70. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `3e7fc85`, backend `794a4e5` and dashboard `96ed261`. Local `clapp` is at V70. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Each store can set a delivery fee and optional delivery areas. Checkout adds the fee after goods pricing. Staff can refund a fully paid cash delivery before it goes out. The default fee stays 0 and an empty area list keeps delivery open. Focused tests passed. A live signed-in browser check remains open because the previously used local logins were rejected. Refunds after dispatch still need a return policy.
 

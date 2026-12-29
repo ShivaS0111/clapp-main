@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `90c971d`, backend `fad6156` and dashboard `3eb6262`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `81c55d0`, backend `fad6156` and dashboard `3eb6262`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Remaining signed-in pages now use the shared page header, cream tiles and shell theme control. Business directory and business detail show the store type name. Store and business detail titles no longer fall back to Craftline. Dark mode keeps prices and labels readable. The stored session user no longer keeps a password field. Typecheck, scoped lint and 259 dashboard tests passed.
 

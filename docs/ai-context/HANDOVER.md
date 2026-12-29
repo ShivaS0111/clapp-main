@@ -1,5 +1,7 @@
 # Handover
 
+2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Removed the isolated database and servers. Main remains V66. Back up and apply V67 through V69 before running this build locally. Existing logs and pricing previews excluded.
+
 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Removed the test servers and database. Main database remains at V66. Apply V67 and V68 before running the current backend. Visit feedback is next.
 
 2026-12-28 · Codex completed Book again. Customer rebooking verified in Chrome on an isolated V68 restore at backend 4160ff5 and dashboard 6064e03. Removed the temporary servers and database. The main backend remains on V66 and needs V67, V68 and a restart with the current build. Next up is membership history.

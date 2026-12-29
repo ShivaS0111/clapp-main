@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` merged with `3ab9f79`, backend `270417f`, dashboard `54987e0`. Professional pricing verified at backend 5852d79 and dashboard 9e763c9. Counts below cover 88 product features and 173 vertical capabilities: **107 completed**, **48 partial**, **105 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` merged with `3ab9f79`, backend `270417f`, dashboard `54987e0`. Professional pricing verified at backend 5852d79 and dashboard 9e763c9. Counts below cover 88 product features and 173 vertical capabilities: **108 completed**, **47 partial**, **105 pending**, **1 deferred**.
 
-Professional pricing is in progress. See [NEXT_PLAN.md](NEXT_PLAN.md).
+2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -27,7 +27,6 @@ After any feature work:
 
 | Item | Status | Evidence |
 | --- | --- | --- |
-| Visit feedback | Partial | Customers can rate a seller and services from completed orders. There is no feedback tied to one visit. |
 
 ## Pending capabilities
 
@@ -153,7 +152,6 @@ After any feature work:
 | Customers | Loyalty points | Customer records store loyaltyPoints and /api/customers/{id}/loyalty-points can update them. POS wallet tender is not the active checkout path. |
 | Customers | Linked address directory | /api/addresses supports CRUD and search. Customer and booking forms use inline address fields. |
 | Customer-facing | Express Saloons public catalog | /express-saloons reads a configured tenant catalog without login. Booking and cart stay on the signed-in customer app. |
-| Salon, Spa & Barber | Customer feedback | Customers can rate a seller and services from completed orders, with comments. There is no feedback tied to one visit. |
 | Kirana & Supermarket | Receipt printing verification | POS shows a thermal receipt with Print receipt, and invoices download as PDF. A physical printer was not live-checked. |
 | Boutique, Tailoring & Alterations | Tailoring job management | Generic job cards cover intake, estimate, approval, status history and handover. There is no tailoring-specific job record. |
 | Boutique, Tailoring & Alterations | Advance deposits | Generic cash quotes keep a deposit and remaining balance. There is no tailoring-job deposit schedule. |
@@ -311,7 +309,7 @@ After any feature work:
 | Customer self-service portal | Completed | Signed-in customers have catalog, cart, purchases, bookings, wishlist, and subscriptions. |
 | Rebooking | Completed | Chrome verified new paid and subscription visits with current staff and slots. See TESTING.md. |
 | Membership history | Completed | 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Profile → Subscriptions shows previous terms, renewals and visit usage. |
-| Customer feedback | Partial | Customers can rate a seller and services from completed orders, with comments. There is no feedback tied to one visit. |
+| Customer feedback | Completed | 2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Bookings supports a separate rating and optional comment per completed visit. |
 | Simultaneous booking conflict prevention | Completed | Assigned employee overlap is rejected. Customer slot search hides conflicting times. |
 | Branch-specific pricing verification | Completed | Each store offering has its own price. Earlier Express branch price checks used store prices. |
 

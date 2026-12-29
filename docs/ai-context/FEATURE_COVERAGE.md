@@ -272,3 +272,7 @@ Standalone delivery, virtual-product and payment-info CRUD are administrator sur
 ## Customer membership history
 
 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. Current and previous subscriptions show benefits and renewals. Shared totals include other members while the timeline keeps their booking references private.
+
+## Completed visit feedback
+
+2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Bookings → Rate this visit supports one to five stars and an optional comment up to 1000 characters. Customers can edit their own entries. Seller aggregates are unchanged.

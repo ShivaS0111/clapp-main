@@ -10,11 +10,11 @@ Recorded 2026-12-28 after professional selection on catalog booking. Salon staff
 
 ## Next salon implementations
 
-Remaining salon slices:
+Verified salon features
 
 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82.
 
-1. **Visit feedback.** Customers can rate a seller and services from completed orders. There is no feedback tied to one visit.
+2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8.
 
 ## Other product follow-ups
 
@@ -53,4 +53,4 @@ After salon, the original checklist still has open work in:
 
 ## Next exact action
 
-Implement feedback tied to a completed visit.
+Back up the local V66 database and validate V67 through V69 with the current backend and dashboard.

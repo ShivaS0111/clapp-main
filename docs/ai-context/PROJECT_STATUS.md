@@ -191,3 +191,7 @@ The source evidence supports that the backend has substantial workflow implement
 ## Customer membership history
 
 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. The main database remains on V66. No additional migration is needed for this feature beyond the existing V67 and V68 upgrade.
+
+## Completed visit feedback
+
+2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Main local database remains V66. V67 through V69 are required for the current build.

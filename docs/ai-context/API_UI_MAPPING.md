@@ -271,3 +271,7 @@ Product Details seller uses `GET /api/stores/{storeId}` (`store.read`), product 
 ## Customer membership history
 
 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. GET /api/customer-app/home supplies subscriptions, previousSubscriptionId, purchasedOn, visits and seat-specific history to Profile → Subscriptions. Booking IDs link visit entries to appointment dates.
+
+## Completed visit feedback
+
+2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. PUT /api/customer-app/bookings/{id}/feedback accepts rating and comment. GET /api/customer-app/home returns visitFeedback keyed by visible booking ID for the current author. V69__customer_visit_feedback.sql stores one row per booking with booking and user foreign keys. CustomerAppService.saveFeedback locks the booking and checks ownership and completion.

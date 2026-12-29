@@ -1765,3 +1765,7 @@ Cleanup follow-up after transient MySQL outage. Reconnected and verified isolate
 ## Customer membership history
 
 2026-12-29 · Customer membership history verified on isolated V68 with backend 96ffea1 and dashboard bcd1f82. 77 focused backend tests and 250 dashboard tests passed. Signed in through localhost and checked 1 used, 1 reserved and 3 available of 5, unlimited usage, 4 unused from the previous term, one combined visit for two services, cancellation restoration, both filters and reload. Signed out, stopped test servers and confirmed removal of the isolated database.
+
+## Completed visit feedback
+
+2026-12-29 · Customer visit feedback verified on isolated V69 with backend 6a6896c and dashboard 1155ee8. Maven test on an isolated source copy passed 78 focused tests including CustomerAppServiceTest. npm run typecheck and npm test -- --run passed with 252 tests including VisitFeedbackForm.test.tsx. Signed in through localhost and edited Saree Pico from four to five stars with a comment. Rated Alterations three without a comment. Confirmed both on reload, no controls for cancelled or placed bookings, exactly two rows, logout and removal of the isolated database.

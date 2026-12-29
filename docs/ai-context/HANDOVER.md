@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `56b3207`, backend `0752166` and dashboard `901ed97`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root `58c53bd`, backend `0752166` and dashboard `901ed97`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
 Remaining list screens page through the shared pager. The pager stays visible, sticks to the bottom of a reserved list frame, and returns to page 1 when filters change. Headers and filters stay in place while the body scrolls. Typecheck, scoped lint and 258 dashboard tests passed. Express Saloons kept the pager in place on an empty catalog. `/orders` redirected to sign-in, so a signed-in page-change check remains open.
 

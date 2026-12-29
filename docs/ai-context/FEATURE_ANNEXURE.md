@@ -9,7 +9,7 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `56b3207`, backend `0752166`, dashboard `901ed97`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` `58c53bd`, backend `0752166`, dashboard `901ed97`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
 
 The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. List screens page collections with a stable always-visible pager. See [NEXT_PLAN.md](NEXT_PLAN.md).
 

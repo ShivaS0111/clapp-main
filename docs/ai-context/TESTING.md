@@ -1,5 +1,9 @@
 # Testing
 
+### Latest name, highlight, filter and link checks
+
+2026-12-29. Backend `fad6156`, dashboard `b9e7b63`. `npm run typecheck` passed, scoped ESLint on the changed dashboard files passed, and 259 dashboard tests passed, including `currencyName.test.ts` and `OrderBreakdown.test.tsx`. Lists now show store, business, customer and currency names, highlight brand, category, master product and `% off`, add customer, invoice, package and promotion filters, autofill offering filters from the workspace, and link names to the next screen with a shared back link. Backend compile passed and 9090 restarted. Unauthenticated `GET /api/store-product` returned 401. Login showed **Sign in to your account**. Express Saloons still reported **The branch catalog is temporarily unavailable.** `/orders`, `/customers` and `/store-offered-products` redirected to sign-in, so signed-in names, highlights, filters and links were not checked live.
+
 ### Latest pagination and stable list layout checks
 
 2026-12-29. Dashboard `901ed97`. `npm run typecheck` passed, scoped ESLint on the pagination files passed with only the existing MembershipHistory Fast Refresh warning, and 258 dashboard tests passed, including `ListPager.test.tsx`. Remaining list screens now page through the shared pager. The pager stays visible, sticks to the bottom of the list frame, keeps a reserved list height, and resets to the first page when filters change. Express Saloons showed **Showing 0 to 0 of 0** with a stable pager while the branch catalog was unavailable, and changing rows per page kept that pager in place. `/orders` redirected to sign-in, so signed-in page changes were not checked live.

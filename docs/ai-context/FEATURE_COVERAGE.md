@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Names, highlights, filters and links
+
+Dashboard lists show store, business, customer and currency names, highlight brand, category, master product and discounts, add missing filters, autofill workspace filters, and link names to the next screen with a shared back link. [Testing](TESTING.md#latest-name-highlight-filter-and-link-checks)
+
 ### Pagination and stable list layout
 
 List screens page collections with a shared pager that stays visible, sticks to a reserved list frame, and returns to the first page when filters change. [Testing](TESTING.md#latest-pagination-and-stable-list-layout-checks)

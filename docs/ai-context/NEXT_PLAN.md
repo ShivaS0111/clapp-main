@@ -4,7 +4,7 @@ Recorded 2026-12-29. Salon staff availability, professional selection, professio
 
 ## Immediate
 
-- Local `clapp` is at V71. Backend `0752166` and dashboard `901ed97` store the offering selling price at create, sell from that price after any priced lot, allow no-lot product sales, keep product and service catalogs off the business and store menu, scroll page content under fixed headers, and page list screens with a stable pager. Backend 9090 was restarted on the current source.
+- Local `clapp` is at V71. Backend `fad6156` and dashboard `b9e7b63` store the offering selling price at create, sell from that price after any priced lot, allow no-lot product sales, keep product and service catalogs off the business and store menu, scroll page content under fixed headers, page list screens with a stable pager, and show names, highlights, filters and links instead of raw IDs. Backend 9090 was restarted on the current source.
 - Map or geocoded locations for service coverage, and checking home visit addresses against coverage, are the next product follow-up.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
 - After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Commit completed changes locally and push only when asked.

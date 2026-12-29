@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `8662d2d`, backend `0752166`, dashboard `901ed97`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` pending, backend `fad6156`, dashboard `b9e7b63`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
 
-The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. List screens page collections with a stable always-visible pager. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. Dashboard and customer shop headers stay fixed while page content scrolls. List screens page collections with a stable always-visible pager. Lists show store, business, customer and currency names, highlight brands, categories, master products and discounts, and link names to the next screen. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -206,7 +206,7 @@ After any feature work:
 | Access | Roles, privileges, and permission preview | Completed | /privileges edits role grants. /user-role-permissions previews assigned roles and permissions. |
 | Access | Business memberships | Completed | /api/memberships covers assignment, activate, deactivate, and history. |
 | Access | Employee management | Completed | /employee-management assigns roles and stores, and records activate, deactivate, and history. The store Personnel tab manages employees in place. |
-| Access | Workspace context and route guards | Completed | GET /api/me/context, sidebar permission checks, and business/store switching. The sidebar and top header stay fixed while page content scrolls. List screens page collections with a stable pager. |
+| Access | Workspace context and route guards | Completed | GET /api/me/context, sidebar permission checks, and business/store switching. The sidebar and top header stay fixed while page content scrolls. List screens page collections with a stable pager. Lists show workspace names, highlight chips, extra filters and name links. |
 | Access | Store staff navigation and single-store scope | Completed | Store staff see management pages only with a management permission, and single-store staff have their business and store applied automatically. Product and service catalogs are reached from the store offering pages. |
 | Access | Role dashboards | Partial | /home uses FallbackDashboard for every role. Dedicated role dashboards are not wired. |
 | Access | Audit events | Completed | /audit-events lists durable login, denial, and mutation rows for user.read and filters by date range. |
@@ -222,7 +222,7 @@ After any feature work:
 | Organization | File upload | Completed | /api/files upload and delete serve catalog and offering images. |
 | Catalog | Product catalog | Completed | /manage-products maintains business products with categories, brands, MRP, GST, and images. System Admin keeps it in the menu. Other roles open it from Store Offered Products. |
 | Catalog | Service catalog | Completed | /manage-services stores duration, visit location STORE/HOME/BOTH/ONLINE, min cost, MRP, and selling price. System Admin keeps it in the menu. Other roles open it from Store Offered Services. |
-| Catalog | Store offered products | Completed | /store-offered-products assigns offerings, copies the catalog amount onto the offering unless the store changes it, shows stock and lot counts, opens product details, orders, and reviews, and links to the product catalog. |
+| Catalog | Store offered products | Completed | /store-offered-products assigns offerings, copies the catalog amount onto the offering unless the store changes it, shows stock and lot counts, opens product details, orders, and reviews, and links to the product catalog. Lists show store names, currency names, brand, category and master-product highlights. |
 | Catalog | Store offered services | Completed | /store-offered-services stores the create-time selling price on the offering, sets MRP, visit location, and selling-price history, and links to the service catalog. |
 | Catalog | Packages | Completed | /packages builds product and service bundles with quantity, expiry, suggested price, and catalog flags. |
 | Catalog | Promotions | Completed | /promotions lists, creates, activates, pauses, and previews store or business promotions. |
@@ -236,7 +236,7 @@ After any feature work:
 | POS and orders | GST, coupons, and manual discounts | Completed | POS preview shows GST. Coupon and order.discount line or bill discounts apply before tender. |
 | POS and orders | Cash checkout and thermal receipt | Completed | Cash receipt records tender, completion writes the sale, and PaidOrderReceipt offers Print receipt. |
 | POS and orders | Razorpay and Stripe checkout | Partial | POS can place a pending gateway order and verify Razorpay or Stripe. Only provider verification settles payments, and late webhooks keep settled payments intact. Live captured payment was not run with real keys. |
-| POS and orders | Orders list and details | Completed | /orders filters by date and status, latest first. /orders/:id shows lines, payment, invoice, pickup, and delivery. The store Orders tab uses expandable order cards. |
+| POS and orders | Orders list and details | Completed | /orders filters by date and status, latest first. /orders/:id shows lines, payment, invoice, pickup, and delivery. The store Orders tab uses expandable order cards. The list and breakdown show the store name and customer name with links. |
 | POS and orders | Customer pickup orders | Completed | Customer pickup reserves stock as READY_FOR_PICKUP. Staff collect cash and complete PICKUP_COMPLETED. Unpaid pickup can be cancelled. |
 | POS and orders | Customer home delivery | Completed | CustomerShop and SellerCart place cash-on-delivery orders. Staff move them through the delivery steps to DELIVERED. Unlinked DELIVERY stores can sell. |
 | POS and orders | Paid pickup refund | Partial | POST /api/orders/{id}/pickup-cash-refund exists. Live owner refund stayed disabled without order.refund. |
@@ -256,7 +256,7 @@ After any feature work:
 | Subscriptions | Subscription packages and sale | Completed | /subscriptions creates Monthly, Unlimited, Family, and Flexible packages and sells them for cash. |
 | Subscriptions | Seats, login, renewal, and quota | Completed | Sold seats share a visit ledger. Staff can add a seat, create a customer login, renew, and book against remaining visits. |
 | Subscriptions | Customer subscription visits | Completed | Customer Subscriptions books prepaid STORE, HOME, or ONLINE visits and shows remaining visits, previous terms and visit history. |
-| Customers | Customer records | Completed | /customers creates, searches, and edits store or business customers, with completed-order counts and spend. |
+| Customers | Customer records | Completed | /customers creates, searches, and edits store or business customers, with completed-order counts and spend. The list shows the store name and filters by status. |
 | Customers | Customer relationship profile | Completed | /customers/:customerId shows analytics, orders with payment details, bookings, subscriptions, coupons, ratings and chat across managed businesses and stores. |
 | Customers | Personal coupon and promotion assignment | Completed | Staff with coupon.assign assign a personal copy of an existing offer for one store. coupon.create issues custom coupons. |
 | Customers | Customer chat and unread alerts | Completed | One thread per customer and store, with unread counts, Seen status and seller inbox alerts. |

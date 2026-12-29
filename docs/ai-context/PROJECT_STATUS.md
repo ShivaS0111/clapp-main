@@ -2,8 +2,9 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` `8662d2d`, backend `0752166` on `dec26-dev`, dashboard `901ed97` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` pending, backend `fad6156` on `dec26-dev`, dashboard `b9e7b63` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
+- Names and links: lists show store, business, customer and currency names, highlight brands, categories, master products and discounts, add filters, and link names to the next screen. [Testing](TESTING.md#latest-name-highlight-filter-and-link-checks)
 - Layout: dashboard and customer shop headers stay fixed while page content scrolls. Titles use compact type. List screens page collections with a stable pager. [Testing](TESTING.md#latest-pagination-and-stable-list-layout-checks)
 - Layout history: [Testing](TESTING.md#latest-layout-and-scroll-checks)
 - Catalog menu: System Admin still sees Product catalog and Service catalog. Business and store users open those pages from the store offering lists. [Testing](TESTING.md#latest-catalog-menu-checks)

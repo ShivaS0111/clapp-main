@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: root `main` pending, backend `f67685f` on `dec26-dev`, dashboard `7d70915` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `3b21487`, backend `f67685f` on `dec26-dev`, dashboard `7d70915` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V74. The local `clapp` database is at V74.
 - Header and Craftline bar: the dashboard header and the Craftline sidebar bar share one height and the sidebar color, with a vertical line between the sidebar and the page. [Testing](TESTING.md#latest-header-and-craftline-bar-checks)
 - Dark theme dividers: horizontal lines and list dividers are semi-transparent. [Testing](TESTING.md#latest-dark-theme-divider-checks)

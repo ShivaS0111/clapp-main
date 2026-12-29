@@ -2,6 +2,10 @@
 
 ### Latest unique style checks
 
+2026-12-29. Dashboard `e2a07f1`. `npm run typecheck` passed, scoped ESLint on the changed dashboard files passed with only the existing CSS ignore warning, and 259 dashboard tests passed, including `DashboardShell.test.tsx`. System Admin signed in and opened home, profile, GST, capabilities, orders, order `#57`, lots, categories, users, products, POS, store `Kavya` and product `Hair Rubber Bands`. Those pages shared one content column: left edge 272 and width 1632, or 1622 when the page scrollbar was visible. Profile showed the account email. A signed-in visit to `/login` returned to `/home`. Dark login kept the dark paper and card surfaces. Remaining uniqueness work still includes mixed page headers, the floating theme control, and store or business gradient banners.
+
+### Previous unique style checks
+
 2026-12-29. Dashboard `8cc631f`. `npm run typecheck` passed, scoped ESLint on the changed dashboard files passed, and 259 dashboard tests passed, including `Card.test.tsx`, `ListPager.test.tsx` and `ExpressSaloonsPage.test.tsx`. Login, the dashboard shell, customer shop and Express Saloons now share IBM Plex Sans, a compact type scale, one tile border and radius, and the teal brand color. Login showed **Sign in to your account** at 15px with cream tiles and a teal Sign in button on desktop and a 390px viewport. Express Saloons used the same font, 8px tiles and compact headings. `/orders` redirected to sign-in, so signed-in dashboard tiles and tables were not checked live.
 
 ### Latest name, highlight, filter and link checks

@@ -134,7 +134,7 @@ Lot receipts count settled sales. For a package line, each component unit earns 
 
 Product and service order line IDs are read as store offering IDs in the selling store, falling back to the business catalog ID. Pricing and GST lookup use the same order.
 
-ProductSellingPriceResolver uses the first available priced lot in FEFO order, then the store offering price (store_item_price type 3), then the business catalog amount. A priced offering cannot be reassigned to a different store or base product.
+ProductSellingPriceResolver uses the first available priced lot in FEFO order, then the stored store offering price (store_item_price type 3). Service checkout uses the stored store offering price. Creating a store product or service copies the catalog amount onto the offering unless the store enters a different price. Later catalog amount changes do not rewrite the stored offering price. A priced offering cannot be reassigned to a different store or base product. An offering with no lots sells at the stored store price and skips inventory reservation.
 
 ## Store currency
 
@@ -224,7 +224,7 @@ For future decisions capture the task ID, date, decision owner, approval status,
 ## DEV-006 · Product selling price and FEFO · 2026-12-19
 
 - Decision owner: project owner. Approved during the catalog/checkout identity verification.
-- The first available first-expiry-first-out (FEFO) lot with a current selling price sets the price for the entire order line. Skip unpriced lots for price selection. If no available lot has a current selling price, use the business product catalog amount.
+- The first available first-expiry-first-out (FEFO) lot with a current selling price sets the price for the entire order line. Skip unpriced lots for price selection. If no available lot has a current selling price, use the stored store offering price.
 - Catalog, product detail and checkout use the same scoped offering/lot relationship. The current price is fixed on the order line even when the requested quantity spans several lots, and later orders recalculate using the next available lot.
 - Stock allocation follows the same FEFO ordering. Equal expiry timestamps use lot ID as a stable tie-breaker, undated lots come last, and direct lot price records use the actual lot ID.
 - Alternatives considered were per-allocation pricing with split totals and a single store-offering selling price. The approved rule fits the current POS single unit-price model. [Testing](TESTING.md)

@@ -2,11 +2,15 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root `e65f04a`, backend `794a4e5` and dashboard `96ed261`. Local `clapp` is at V70. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
+Root pending, backend `0752166` and dashboard `8cd5b53`. Local `clapp` is at V71. Backend 9090 was restarted on the current source. Dashboard 5173 is serving Vite.
 
-Each store can set a delivery fee and optional delivery areas. Checkout adds the fee after goods pricing. Staff can refund a fully paid cash delivery before it goes out. The default fee stays 0 and an empty area list keeps delivery open. Focused tests passed. A live signed-in browser check remains open because the previously used local logins were rejected. Refunds after dispatch still need a return policy.
+Store product and service create copies the catalog amount onto the offering unless the store enters another price. Checkout uses a priced FEFO lot first, then that stored offering price. Offerings with no lots sell without inventory. V71 backfills missing offering prices from the catalog amount. Focused tests passed. A live signed-in browser check remains open because the login page is reachable and the previously used local logins were rejected.
 
-See [delivery fee checks](TESTING.md#latest-delivery-fee-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+See [store offering sale price checks](TESTING.md#latest-store-offering-sale-price-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
+Root `e65f04a`, backend `794a4e5` and dashboard `96ed261`. Local `clapp` was at V70. Each store can set a delivery fee and optional delivery areas. Checkout adds the fee after goods pricing. Staff can refund a fully paid cash delivery before it goes out. The default fee stays 0 and an empty area list keeps delivery open. See [delivery fee checks](TESTING.md#latest-delivery-fee-checks).
 
 ## Previous checkpoint · 2026-12-29
 

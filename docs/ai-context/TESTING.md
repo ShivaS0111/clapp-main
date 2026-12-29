@@ -1,5 +1,9 @@
 # Testing
 
+### Latest store offering sale price checks
+
+2026-12-29. Backend `0752166`, dashboard `8cd5b53`. ProductSellingPriceResolverTest, OrderCatalogPriceResolverTest, OrderAllocationServiceImplTest, ProductsOfferedByStoreAssignValidationTest, ProductsOfferedByStoreServiceIdorTest, ServicesOfferedByStoreServiceImplTest, StoreOfferedProductControllerTest, StoreOfferedServiceControllerTest, StoreItemPriceServiceIdorTest, OrderServiceImplTest, CustomerServiceDiscoveryTest, FlywayMigrationHistoryTest and PackagesOfferedByStoreServiceImplTest passed. Dashboard typecheck passed, lint had only the existing preview and membership-history warnings, and 255 dashboard tests plus the new store-product create price test passed. Local `clapp` migrated to V71. Backend 9090 restarted and reported UP. Unauthenticated `GET /api/store-product` and `GET /api/store-service` returned 401. Signed-in browser checks of offering create, POS and no-lot sales were not completed because `/store-offered-products`, `/store-offered-services` and `/pos` redirected to sign-in.
+
 ### Latest delivery fee checks
 
 2026-12-29. Backend `794a4e5`, dashboard `96ed261`. DeliveryRulesTest, OrderServiceImplTest, CustomerAppServiceTest, CustomerServiceDiscoveryTest, FlywayMigrationHistoryTest and InvoiceServiceImplUnitTest passed. Dashboard typecheck passed and 255 dashboard tests passed, including the delivery fee display and the store delivery-rules save. Local `clapp` migrated to V70. Backend 9090 restarted and reported UP. Unauthenticated `GET /api/delivery-rules/1` returned 401. Signed-in browser checks of `/deliveries`, customer checkout and a paid delivery refund were not completed because the previously used local logins were rejected. Full notes are under Delivery fees, areas and paid refunds.

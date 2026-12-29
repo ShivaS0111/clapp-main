@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `e65f04a`, backend `794a4e5`, dashboard `96ed261`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` pending, backend `0752166`, dashboard `8cd5b53`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
 
-The local `clapp` database is at V70. Stores can set a delivery fee and optional delivery areas, and staff can refund a paid cash delivery that has not gone out. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -222,17 +222,17 @@ After any feature work:
 | Organization | File upload | Completed | /api/files upload and delete serve catalog and offering images. |
 | Catalog | Product catalog | Completed | /manage-products maintains business products with categories, brands, MRP, GST, and images. |
 | Catalog | Service catalog | Completed | /manage-services stores duration, visit location STORE/HOME/BOTH/ONLINE, min cost, MRP, and selling price. |
-| Catalog | Store offered products | Completed | /store-offered-products assigns offerings, shows stock and lot counts, and opens product details, orders, and reviews. |
-| Catalog | Store offered services | Completed | /store-offered-services sets store price, MRP, visit location, and selling-price history. |
+| Catalog | Store offered products | Completed | /store-offered-products assigns offerings, copies the catalog amount onto the offering unless the store changes it, shows stock and lot counts, and opens product details, orders, and reviews. |
+| Catalog | Store offered services | Completed | /store-offered-services stores the create-time selling price on the offering, and sets MRP, visit location, and selling-price history. |
 | Catalog | Packages | Completed | /packages builds product and service bundles with quantity, expiry, suggested price, and catalog flags. |
 | Catalog | Promotions | Completed | /promotions lists, creates, activates, pauses, and previews store or business promotions. |
 | Catalog | Price history | Completed | Lot, product, and service selling-price history is available from lots, offerings, and product details. |
 | Inventory | Lot management | Completed | /manage-lots creates, edits, and deletes lots, groups them by product with summaries, sorting and filters, and shows cost, sales and stock value. |
 | Inventory | Stock counts | Completed | Lots and store inventory show total, blocked, sold, and remaining. Low-stock read exists on /api/store-inventory/{storeId}/low-stock. |
-| Inventory | FEFO reservation and sale | Completed | Checkout allocates available lots by earliest expiry, blocks quantity, then converts blocked stock to sold. |
+| Inventory | FEFO reservation and sale | Completed | Checkout allocates available lots by earliest expiry, blocks quantity, then converts blocked stock to sold. An offering with no lots sells at the stored store price and skips reservation. |
 | Inventory | Lot sales and transactions | Completed | GET /api/product-lots/{lotId}/sales and transactions feed receipts for all settled sales and lot history. Package revenue is split by component value. |
 | Inventory | Serialized or piece inventory | Partial | Serialized items exist beside lot stock, with reserve, sell, transfer and history. Piece, VIN and jewellery tagging remain vertical-specific. |
-| POS and orders | Point of sale | Completed | /pos sells store products, services, and packages, restores unfinished carts, and uses server price preview. |
+| POS and orders | Point of sale | Completed | /pos sells store products, services, and packages, restores unfinished carts, and uses server price preview. Products with no lots stay sellable at the stored offering price. |
 | POS and orders | GST, coupons, and manual discounts | Completed | POS preview shows GST. Coupon and order.discount line or bill discounts apply before tender. |
 | POS and orders | Cash checkout and thermal receipt | Completed | Cash receipt records tender, completion writes the sale, and PaidOrderReceipt offers Print receipt. |
 | POS and orders | Razorpay and Stripe checkout | Partial | POS can place a pending gateway order and verify Razorpay or Stripe. Only provider verification settles payments, and late webhooks keep settled payments intact. Live captured payment was not run with real keys. |

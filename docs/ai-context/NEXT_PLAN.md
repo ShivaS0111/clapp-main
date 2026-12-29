@@ -4,7 +4,7 @@ Recorded 2026-12-29. Salon staff availability, professional selection, professio
 
 ## Immediate
 
-- Local `clapp` is at V70. Backend `794a4e5` and dashboard `96ed261` let each store set a delivery fee and optional areas, and refund a paid cash delivery before it goes out. Backend 9090 was restarted on the current source.
+- Local `clapp` is at V71. Backend `0752166` and dashboard `8cd5b53` store the offering selling price at create, sell from that price after any priced lot, and allow no-lot product sales. Backend 9090 was restarted on the current source.
 - Map or geocoded locations for service coverage, and checking home visit addresses against coverage, are the next product follow-up.
 - Refresh the capability canvases. They still mark shifts, leave and eligibility as missing, and still describe shared modules as incomplete.
 - After every completed feature, update [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md) status, evidence and summary counts. Commit completed changes locally and push only when asked.

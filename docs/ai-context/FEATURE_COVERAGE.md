@@ -118,7 +118,7 @@ Full cash refunds on paid, reserved customer pickups release stock and reverse r
 
 CustomerAppPage and CustomerShop provide linked store search, wishlist, purchases and booking summaries. CustomerCatalog and CustomerPickupService enforce the customer links. OrderManagementPage supports pickup cash collection, date and status filters, and latest-first sorting.
 
-[Store product selling price](TESTING.md#store-product-selling-price) can be entered in Edit Product when no priced lot takes priority. Lot prices remain editable in Manage Lots.
+[Store product selling price](TESTING.md#store-product-selling-price) is copied from the catalog amount when the offering is created, unless the store changes it, and can be edited later when no priced lot takes priority. Lot prices remain editable in Manage Lots. Offerings with no lots sell at that stored price.
 
 [Service duration edits](TESTING.md#service-duration-edits) persist after reload in isolated JPA testing.
 

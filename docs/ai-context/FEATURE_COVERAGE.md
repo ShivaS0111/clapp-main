@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Selected status tabs
+
+`/deliveries` and `/orders` keep the selected status tab label readable on the brand fill. [Testing](TESTING.md#latest-selected-status-tab-checks)
+
 ### Customer shop routes
 
 CUSTOMER or GUEST accounts open `/customer/home` after login from `/` or `/home`. Each shop section has its own URL: `/customer/products`, `/customer/services`, `/customer/sellers`, `/customer/purchases`, `/customer/bookings`, `/customer/updates`, `/customer/wishlist`, `/customer/cart` and `/customer/subscriptions`. `/customer` redirects to `/customer/home`. Staff `/customers` stays the customer list. [Testing](TESTING.md#latest-customer-route-checks)

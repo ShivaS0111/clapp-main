@@ -1,5 +1,9 @@
 # Testing
 
+### Latest selected status tab checks
+
+2026-12-29. Dashboard `6a9fce9`. `npm run typecheck` passed, scoped ESLint on `DeliveriesPage.tsx` and `OrderManagementPage.tsx` passed, and 261 dashboard tests passed. System Admin opened `/deliveries`. The selected **Active 0** tab used the brand fill with white text. **Delivered 1** stayed readable after the click and listed Order #62. Dark mode kept **Delivered 1** readable. `/orders` showed **All 27** and **Completed 12** with the same readable selected label.
+
 ### Latest customer route checks
 
 2026-12-29. Dashboard `db32a59`. `npm run typecheck` passed, scoped ESLint on the changed customer-route files passed, and 261 dashboard tests passed, including `customerRoutes.test.ts` and `CustomerShop.test.tsx`. Unauthenticated `/customer/products` showed Sign in to your account. Customer `ramu@clapp.local` signing in from `/` landed on `/customer/home` with Ramu, 77 products, 5 services, 16 purchases and 7 bookings. Signing in from `/customer/products` kept that products URL and showed Products 77 results. Direct visits loaded `/customer/services` (5 results), `/customer/sellers` (Kavya and Express Saloons), `/customer/purchases`, `/customer/bookings`, `/customer/cart`, `/customer/wishlist`, `/customer/subscriptions` (Kavya Care Monthly) and `/customer/updates`. `/customer` and `/customer/not-a-section` redirected to `/customer/home`. Shop, account and home tiles changed the URL. Reload kept `/customer/products`. `/customer/products#product-1-1` opened Hair Rubber Bands. Staff `/customers` still opened Customer Management. A staff visit to `/customer/products` returned to `/home`.

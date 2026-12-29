@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `db32a59`.
+Committed through dashboard `6a9fce9`.
+
+- **Selected status tabs.** `/deliveries` and `/orders` keep the selected status tab label readable on the brand fill. [Testing](TESTING.md#latest-selected-status-tab-checks)
 
 - **Customer shop routes.** CUSTOMER or GUEST accounts use BrowserRouter paths under `/customer`. Login from `/` opens `/customer/home`. Staff `/customers` stays the customer list. [Testing](TESTING.md#latest-customer-route-checks)
 

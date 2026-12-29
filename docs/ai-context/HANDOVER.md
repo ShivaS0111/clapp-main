@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Backend `fad6156` and dashboard `c25ef52`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `21d6d00`, backend `fad6156` and dashboard `c25ef52`. Local `clapp` is at V71. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Customer catalog tiles are smaller. `/customer/products` showed 6 columns with **Add to cart** and **Order for pickup** still readable. Cart add, quantity, remove and reload all worked, and the cart was left empty. Typecheck, scoped lint and 261 dashboard tests passed.
 

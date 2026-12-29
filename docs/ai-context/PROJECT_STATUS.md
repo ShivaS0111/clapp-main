@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-- Revisions: backend `fad6156` on `dec26-dev`, dashboard `c25ef52` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `21d6d00`, backend `fad6156` on `dec26-dev`, dashboard `c25ef52` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V71. The local `clapp` database is at V71.
 - Customer catalog tiles: product and service tiles are smaller, and **Add to cart** and **Order for pickup** stay readable. Cart add, quantity, remove and reload were checked. [Testing](TESTING.md#latest-customer-tile-and-cart-checks)
 - Selected status tabs: `/deliveries` and `/orders` keep the selected tab label readable. [Testing](TESTING.md#latest-selected-status-tab-checks)

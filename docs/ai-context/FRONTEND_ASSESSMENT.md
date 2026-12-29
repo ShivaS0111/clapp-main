@@ -48,7 +48,7 @@ Product and service forms accept optional MRP and show the derived discount perc
 
 ## Sidebar permission visibility
 
-`DashboardShell` builds sidebar links with `getLinks`, which keeps a destination only when `canOpenRoute` allows the current roles and permissions. That helper uses the same `getRouteGuardProps` rules as the route guards. Dashboard overview shortcuts use the same check. [Testing](TESTING.md#sidebar-permission-visibility)
+`DashboardShell` builds sidebar links with `getLinks`, which keeps a destination only when `canOpenRoute` allows the current roles and permissions. That helper uses the same `getRouteGuardProps` rules as the route guards. Dashboard overview shortcuts use the same check. Product catalog and Service catalog stay in the sidebar for System Admin and open from the store offering pages for other roles. [Testing](TESTING.md#sidebar-permission-visibility) · [Catalog menu](TESTING.md#latest-catalog-menu-checks)
 
 ## Assigned-store business type defaults
 

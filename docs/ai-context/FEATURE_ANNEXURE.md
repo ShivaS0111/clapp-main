@@ -9,9 +9,9 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `4982b7c`, backend `0752166`, dashboard `8cd5b53`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` follows this commit, backend `0752166`, dashboard `8dab129`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
 
-The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. See [NEXT_PLAN.md](NEXT_PLAN.md).
+The local `clapp` database is at V71. Store offerings store their own selling price at create. Checkout uses a priced lot first, then that stored offering price. Offerings with no lots sell without inventory. Product and service catalogs stay in the System Admin menu. Business and store users open them from the store offering pages. See [NEXT_PLAN.md](NEXT_PLAN.md).
 
 ## Update rule
 
@@ -207,7 +207,7 @@ After any feature work:
 | Access | Business memberships | Completed | /api/memberships covers assignment, activate, deactivate, and history. |
 | Access | Employee management | Completed | /employee-management assigns roles and stores, and records activate, deactivate, and history. The store Personnel tab manages employees in place. |
 | Access | Workspace context and route guards | Completed | GET /api/me/context, sidebar permission checks, and business/store switching. |
-| Access | Store staff navigation and single-store scope | Completed | Store staff see management pages only with a management permission, and single-store staff have their business and store applied automatically. |
+| Access | Store staff navigation and single-store scope | Completed | Store staff see management pages only with a management permission, and single-store staff have their business and store applied automatically. Product and service catalogs are reached from the store offering pages. |
 | Access | Role dashboards | Partial | /home uses FallbackDashboard for every role. Dedicated role dashboards are not wired. |
 | Access | Audit events | Completed | /audit-events lists durable login, denial, and mutation rows for user.read and filters by date range. |
 | Access | Profile | Completed | /profile covers signed-in account details and password change. |
@@ -220,10 +220,10 @@ After any feature work:
 | Organization | Live store page tabs | Completed | Products, Services, Inventory, Personnel, Customers, Appointments, Orders, Promotions and Alerts use live data. Expenses and Suppliers are hidden. |
 | Organization | GST configuration | Completed | /gst-settings and /api/gst cover platform TCS, seller GSTIN, and store state. Forms show validation messages and HSN/SAC is read from the selling store. |
 | Organization | File upload | Completed | /api/files upload and delete serve catalog and offering images. |
-| Catalog | Product catalog | Completed | /manage-products maintains business products with categories, brands, MRP, GST, and images. |
-| Catalog | Service catalog | Completed | /manage-services stores duration, visit location STORE/HOME/BOTH/ONLINE, min cost, MRP, and selling price. |
-| Catalog | Store offered products | Completed | /store-offered-products assigns offerings, copies the catalog amount onto the offering unless the store changes it, shows stock and lot counts, and opens product details, orders, and reviews. |
-| Catalog | Store offered services | Completed | /store-offered-services stores the create-time selling price on the offering, and sets MRP, visit location, and selling-price history. |
+| Catalog | Product catalog | Completed | /manage-products maintains business products with categories, brands, MRP, GST, and images. System Admin keeps it in the menu. Other roles open it from Store Offered Products. |
+| Catalog | Service catalog | Completed | /manage-services stores duration, visit location STORE/HOME/BOTH/ONLINE, min cost, MRP, and selling price. System Admin keeps it in the menu. Other roles open it from Store Offered Services. |
+| Catalog | Store offered products | Completed | /store-offered-products assigns offerings, copies the catalog amount onto the offering unless the store changes it, shows stock and lot counts, opens product details, orders, and reviews, and links to the product catalog. |
+| Catalog | Store offered services | Completed | /store-offered-services stores the create-time selling price on the offering, sets MRP, visit location, and selling-price history, and links to the service catalog. |
 | Catalog | Packages | Completed | /packages builds product and service bundles with quantity, expiry, suggested price, and catalog flags. |
 | Catalog | Promotions | Completed | /promotions lists, creates, activates, pauses, and previews store or business promotions. |
 | Catalog | Price history | Completed | Lot, product, and service selling-price history is available from lots, offerings, and product details. |

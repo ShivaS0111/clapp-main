@@ -50,10 +50,16 @@
 - Active promotions can be assigned. Draft promotions also require `coupon.update`. Paused, expired, revoked and already personal promotions are excluded.
 - The copy keeps the original benefit and item targets, cannot exceed the original per-user limit or end date, and cannot be assigned twice while an identical copy is active.
 
+## Catalog menu placement (2026-12-29)
+
+- Product catalog and Service catalog remain master records for store offerings. Offering create still reads the catalog with `product.read` or `service.read`.
+- System Admin keeps `/manage-products` and `/manage-services` in the sidebar. Business and store roles open those pages from Store Offered Products and Store Offered Services when they can open the catalog route.
+- Catalog request and approval is still unimplemented.
+
 ## Store staff access (2026-12-28)
 
 - Store staff are restricted users with assigned stores and none of `SYSTEM_ADMIN`, `BUSINESS_OWNER`, `BUSINESS_ADMIN` or `BUSINESS_MANAGER`. Business-level roles keep their existing navigation.
-- For store staff, Categories, Business, Stores and the product and service catalogs require a create, update or other management permission for that area. Existing permissions are reused.
+- For store staff, Categories, Business, Stores and the product and service catalogs require a create, update or other management permission for that area. Existing permissions are reused. Product and service catalogs are reached from the store offering pages.
 - `store.read` stays on floor roles because it supplies store names. `category.read` stays on catalog managers for catalog filters. `product.read` is granted only to staff roles that manage the catalog or add store products.
 - Store staff with exactly one business and one store have that scope applied automatically and do not see business or store pickers.
 

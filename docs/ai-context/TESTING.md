@@ -1,5 +1,9 @@
 # Testing
 
+### Latest catalog menu checks
+
+2026-12-29. Dashboard `8dab129`. `npm run typecheck` passed, scoped ESLint on the changed files passed, and 256 dashboard tests passed, including `DashboardShell.test.tsx`, `singleStore.test.ts` and `singleStorePages.test.tsx`. Business-owner navigation no longer lists `/manage-products` or `/manage-services`. System Admin navigation still includes both. Store offering pages show Product catalog and Service catalog links when the signed-in account can open those routes. `/store-offered-services` redirected to sign-in, so the signed-in sidebar and offering-page links were not checked live.
+
 ### Latest store offering sale price checks
 
 2026-12-29. Backend `0752166`, dashboard `8cd5b53`. ProductSellingPriceResolverTest, OrderCatalogPriceResolverTest, OrderAllocationServiceImplTest, ProductsOfferedByStoreAssignValidationTest, ProductsOfferedByStoreServiceIdorTest, ServicesOfferedByStoreServiceImplTest, StoreOfferedProductControllerTest, StoreOfferedServiceControllerTest, StoreItemPriceServiceIdorTest, OrderServiceImplTest, CustomerServiceDiscoveryTest, FlywayMigrationHistoryTest and PackagesOfferedByStoreServiceImplTest passed. Dashboard typecheck passed, lint had only the existing preview and membership-history warnings, and 255 dashboard tests plus the new store-product create price test passed. Local `clapp` migrated to V71. Backend 9090 restarted and reported UP. Unauthenticated `GET /api/store-product` and `GET /api/store-service` returned 401. Signed-in browser checks of offering create, POS and no-lot sales were not completed because `/store-offered-products`, `/store-offered-services` and `/pos` redirected to sign-in.

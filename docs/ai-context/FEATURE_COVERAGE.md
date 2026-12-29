@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Catalog menu placement
+
+System Admin still sees Product catalog and Service catalog in the sidebar. Business and store users open those pages from Store Offered Products and Store Offered Services. [Testing](TESTING.md#latest-catalog-menu-checks)
+
 ### Visit feedback, membership history and rebooking
 
 Customers can rate a completed visit, review previous membership terms and book again from a completed visit. Package rebooking keeps the full service window, and customer employee lists exclude disabled accounts. [Feedback](TESTING.md#completed-visit-feedback) · [History](TESTING.md#customer-membership-history) · [Rebooking](TESTING.md#customer-rebooking) · [Package window](TESTING.md#package-window-regression)
@@ -44,7 +48,7 @@ Customer activity includes bookings, subscriptions and order payment details. Ch
 
 ### Store staff navigation
 
-Store staff see management pages only when they can manage that area, and single-store staff have their business and store applied automatically. [Testing](TESTING.md#store-staff-navigation-and-single-store-scope)
+Store staff see management pages only when they can manage that area, and single-store staff have their business and store applied automatically. Product and service catalogs open from the store offering pages. [Testing](TESTING.md#store-staff-navigation-and-single-store-scope) · [Catalog menu](TESTING.md#latest-catalog-menu-checks)
 
 ### Shared date filter and readable statuses
 

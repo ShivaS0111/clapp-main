@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Customer discount and product labels
+
+Customer catalog offers include MRP. Product and service tiles show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. Category filters remain in the sidebar. [Testing](TESTING.md#latest-customer-discount-and-product-label-checks)
+
 ### Category and brand highlight text
 
 Category and brand highlights are small colored text with no pill border. On the customer catalog they filter by that category or brand. [Testing](TESTING.md#latest-category-and-brand-highlight-checks)

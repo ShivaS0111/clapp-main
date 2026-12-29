@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `9a8a7a7`.
+Committed through dashboard `cc5e204`.
+
+- **Customer discount and product labels.** Customer catalog offers include MRP. Tiles and product detail show the store name, brand, discount, seller rating, price and MRP. Category and master-product labels stay off the customer product display. [Testing](TESTING.md#latest-customer-discount-and-product-label-checks)
 
 - **Category and brand highlight text.** Category and brand highlights are small colored text with no pill border. On the customer catalog they filter by that category or brand. [Testing](TESTING.md#latest-category-and-brand-highlight-checks)
 

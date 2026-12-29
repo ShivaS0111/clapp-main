@@ -9,7 +9,7 @@ Status meanings:
 - **Pending**: not implemented for that capability.
 - **Deferred**: explicitly parked by the owner.
 
-Last updated: 2026-12-29. Assessed revisions: root `main` `3e7fc85`, backend `794a4e5`, dashboard `96ed261`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
+Last updated: 2026-12-29. Assessed revisions: root `main` `26280af`, backend `794a4e5`, dashboard `96ed261`. Counts below cover 89 product features and 173 vertical capabilities: **110 completed**, **47 partial**, **104 pending**, **1 deferred**.
 
 The local `clapp` database is at V70. Stores can set a delivery fee and optional delivery areas, and staff can refund a paid cash delivery that has not gone out. See [NEXT_PLAN.md](NEXT_PLAN.md).
 

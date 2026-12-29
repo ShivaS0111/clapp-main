@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root pending, backend `f67685f` and dashboard `584d8d9`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `c23c0d5`, backend `f67685f` and dashboard `584d8d9`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Dark theme horizontal lines and list dividers are semi-transparent. Kavya owner checked `/businesses`, `/stores`, `/customers` and `/orders`. The previous light gray rules were gone, and search fields kept a visible border. Light theme dividers stayed unchanged. Dark theme was left on `/businesses`.
 

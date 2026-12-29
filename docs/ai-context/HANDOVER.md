@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root pending, backend `f67685f` and dashboard `b866140`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Dark dashboard tiles and cards use a translucent fill. Kavya owner checked `/businesses` and `/store-offered-services`. Names, counts and prices stayed readable. Search fields and the Edit Business dialog stayed solid. Light theme tiles stayed cream. Edit was cancelled without a save. Dark theme was left on `/businesses`.
+
+See [translucent tile checks](TESTING.md#latest-translucent-tile-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `3b21487`, backend `f67685f` and dashboard `7d70915`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 The dashboard header and the Craftline sidebar bar are the same height and the same sidebar color. A vertical line separates the sidebar from the header and the page. Kavya owner checked `/businesses` and `/store-offered-services` in light and dark theme. Both bars were 64px and met on the same bottom edge. Dark theme was left on `/businesses`.

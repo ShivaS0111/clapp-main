@@ -2,7 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `7d70915`.
+Committed through dashboard `b866140`.
+
+- **Translucent dark tiles.** Dark dashboard tiles and cards use a translucent fill. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-translucent-tile-checks)
 
 - **Header and Craftline bar.** The dashboard header and the Craftline sidebar bar share one height and the sidebar color. A vertical line separates the sidebar from the header and the page. [Testing](TESTING.md#latest-header-and-craftline-bar-checks)
 

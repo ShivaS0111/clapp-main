@@ -1,5 +1,9 @@
 # Testing
 
+### Latest translucent tile checks
+
+2026-12-29. Dashboard `b866140`. Dark theme `/businesses` and `/store-offered-services` tiles and cards used `rgba(27, 36, 33, 0.62)`. Business names, counts, service prices and booking totals stayed readable. The service search field stayed solid `rgb(27, 36, 33)`. Edit Business opened with a solid dialog and Cancel closed it without a save. Light theme `/businesses` tiles stayed `rgb(255, 252, 247)`. Dark theme was left on `/businesses`.
+
 ### Latest header and Craftline bar checks
 
 2026-12-29. Dashboard `7d70915`. `npm run typecheck` passed, scoped ESLint on the shell and workspace switcher files passed, and 272 dashboard tests passed. Kavya owner opened `/store-offered-services` and `/businesses`. In light theme both bars were 64px on `rgb(20, 48, 45)`. In dark theme both bars were 64px on `rgb(13, 28, 26)`. The bottoms met, and a vertical line separated the sidebar from the header. The title, workspace labels, theme control and notifications stayed readable. Notifications opened on the light header. Store navigation still worked. At 780px the open drawer Craftline bar and the header were both 64px. At 390px the header wrapped and kept the title and controls visible. Dark theme was left on `/businesses`.

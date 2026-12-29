@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-29
 
-Root pending, backend `f67685f` and dashboard `5099c65`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+Root `9fd0ccf`, backend `f67685f` and dashboard `5099c65`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Dark theme gray and white-gray backgrounds now use `#31403b52`. Kavya owner checked `/store/1` and `/store-offered-products`. Sales activity cards, the product table header and the Back to Stores button used that translucent fill, and names and prices stayed readable. The product search field stayed solid. Light theme table headers stayed light gray. Dark theme was left on `/store-offered-products`.
 

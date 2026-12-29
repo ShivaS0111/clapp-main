@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Translucent dark gray backgrounds
+
+Dark theme gray and remapped white backgrounds use `#31403b52`. Search fields stay solid. Light theme backgrounds stay unchanged. [Testing](TESTING.md#latest-translucent-dark-gray-background-checks)
+
 ### Store page order lists
 
 Store page Recent Activity, Orders and Sales show the latest order first. [Testing](TESTING.md#latest-store-page-order-list-checks)

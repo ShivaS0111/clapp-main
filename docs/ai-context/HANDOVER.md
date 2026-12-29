@@ -2,6 +2,14 @@
 
 ## Current checkpoint · 2026-12-29
 
+Root pending, backend `f67685f` and dashboard `5099c65`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
+
+Dark theme gray and white-gray backgrounds now use `#31403b52`. Kavya owner checked `/store/1` and `/store-offered-products`. Sales activity cards, the product table header and the Back to Stores button used that translucent fill, and names and prices stayed readable. The product search field stayed solid. Light theme table headers stayed light gray. Dark theme was left on `/store-offered-products`.
+
+See [translucent dark gray background checks](TESTING.md#latest-translucent-dark-gray-background-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-29
+
 Root `d2d8e14`, backend `f67685f` and dashboard `7586d53`. Local `clapp` is at V74. Backend 9090 stayed UP. Dashboard 5173 is serving Vite.
 
 Store page order lists now show the latest order first. Kavya owner opened `/store/1`. Overview Recent Activity listed Order `#67`, `#66`, `#65` and `#64`. The Orders tab started at `#67`, and the Sales list started at Order `#67` and ended at Order `#1`. Dark theme was left on `/store/1`.

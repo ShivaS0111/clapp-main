@@ -1,5 +1,9 @@
 # Testing
 
+### Latest translucent dark gray background checks
+
+2026-12-29. Dashboard `5099c65`. Dark theme backgrounds that previously used `#31403b` now use `#31403b52`. Kavya owner opened `/store/1`. **Back to Stores** and **Edit Store** computed to `rgba(49, 64, 59, 0.32)`. Dashboard tiles stayed `rgba(27, 36, 33, 0.62)`. `/store-offered-products` sales activity cards and the table header used the same translucent fill, and product names and prices stayed readable. The product search field stayed solid `rgb(27, 36, 33)`. Light theme table headers stayed `rgb(249, 250, 251)`, and light tiles stayed `rgb(255, 252, 247)`. Dark theme was restored and left on `/store-offered-products`.
+
 ### Latest store page order list checks
 
 2026-12-29. Dashboard `7586d53`. `npm run typecheck` passed, scoped ESLint on `StorePage.tsx`, `SalesReport.tsx` and `SalesReport.test.tsx` passed, and 273 dashboard tests passed, including `SalesReport.test.tsx` and `StoreOrders.test.tsx`. Kavya owner opened `/store/1`. Overview Recent Activity listed Order `#67` ₹50.00 Completed, then `#66`, `#65` and `#64` Cancelled, all on 12/29/2026. The Orders tab listed `#67`, `#66`, `#65`, `#64`, `#63`, `#62`, `#61` and `#60` first. The Sales tab listed 16 settled sales starting with Order `#67` · 2026-12-29 ₹50.00 and ending with Order `#1` · 2026-12-24 ₹1,329.20. No order was cancelled and no store edit was saved. Dark theme was left on `/store/1`. The browser session then ended on the sign-in page.

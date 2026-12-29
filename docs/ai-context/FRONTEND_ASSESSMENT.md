@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-29
 
-Committed through dashboard `7586d53`.
+Committed through dashboard `5099c65`.
 
+- **Translucent dark gray backgrounds.** Dark theme backgrounds that used `#31403b` now use `#31403b52`. [Testing](TESTING.md#latest-translucent-dark-gray-background-checks)
 - **Store page order lists.** Store Recent Activity, Orders and Sales list the latest order first. [Testing](TESTING.md#latest-store-page-order-list-checks)
 - **Translucent dark tiles.** Dark dashboard tiles and cards use a translucent fill. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-translucent-tile-checks)
 

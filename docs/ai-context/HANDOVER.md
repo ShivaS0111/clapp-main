@@ -6,7 +6,7 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
-Root `d157ee6`, backend `801a75d` and dashboard `781be70`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite.
+Root `9c90973`, backend `801a75d` and dashboard `781be70`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite.
 
 Account created, invite, password-reset, account activate or deactivate, and staff-access emails are sent in local log mail. Register of a throwaway account logged the account-created email. A new Express Saloons cashier received an invite, and first login required a new password before other access. User management, employee management and store Personnel on `/store/51` sent reset emails. Completing a reset signed the throwaway account back in with the new password. Disable and enable sent the account status emails. Employee deactivate and activate sent the staff-access emails. The throwaway cashier was left inactive. Kavya staff were not changed. A new business-owner account email was not created in this live pass. Dark theme was left on `/store/51`.
 

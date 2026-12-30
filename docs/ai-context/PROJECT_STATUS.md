@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-30
 
-- Revisions: root `main` `c6022e2`, backend `112bd79` on `dec26-dev`, dashboard `781be70` on `2026-08-09-8tt0`, design 1 `fb065a2` on `main`, design 2 `e9ab167` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `30077b7`, backend `112bd79` on `dec26-dev`, dashboard `781be70` on `2026-08-09-8tt0`, design 1 `fb065a2` on `main`, design 2 `e9ab167` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V75. The local `clapp` database is at V75.
 - Public sites: design 1 in `websites/1` on port 5174 and design 2 in `websites/2` on port 5176 show how a business benefits from selling, booking and running stores, show Launch as open now, share page links, and create a business account. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-public-site-design-checks)
 - Account emails: account created, invite, password reset, account activate or deactivate, and staff-access emails are sent. An invite login must set a new password before other access. [Testing](TESTING.md#latest-account-email-checks)

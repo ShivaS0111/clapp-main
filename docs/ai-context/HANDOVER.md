@@ -6,7 +6,7 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
-Root `c6022e2`, backend `112bd79`, dashboard `781be70`, design 1 `fb065a2` and design 2 `e9ab167`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174 and design 2 5176 are serving Vite.
+Root `30077b7`, backend `112bd79`, dashboard `781be70`, design 1 `fb065a2` and design 2 `e9ab167`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174 and design 2 5176 are serving Vite.
 
 The earlier public Clapp site moved to `websites/1` as design 1 and kept the dark glassy look on port 5174. Design 2 is a separate React site in `websites/2` with a light paper and terracotta theme on port 5176. Both sites show business benefits, Launch as Open now, Studio and Multi-store as Talk to us, guides, promotions and social placeholders. Design 2 create-account loaded public business types, created Site Design2 Studio, reset the form, and logged the account-created email. A second signup with the same email was rejected. The new owner signed in with business id 203 and no stores. Official social URLs were not added.
 

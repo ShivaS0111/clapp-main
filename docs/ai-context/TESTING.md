@@ -1,5 +1,9 @@
 # Testing
 
+### Latest header width checks
+
+2026-12-30. Dashboard `5e48af8`. Customer shop body and signed-in dashboard body stay within the header width. Customer Ramu opened `/customer/products`, `/customer/services` and `/customer/home` in dark and light theme. At 1887px, 2200px, 1440px and 390px the filters, tiles, cards and sort control stayed inside the header. Grid and list both stayed inside. The cart stayed empty. System Admin opened `/businesses` and `/orders`. At 2200px the Business Directory and Orders bodies started and ended with the header. At 1920px and 390px they stayed inside. Light theme `/businesses` at 1887px stayed inside. Express Saloons location cards stayed inside the Express header. Dashboard tests were not rerun after this CSS change. Dark theme was left on `/businesses`.
+
 ### Latest dark theme tile checks
 
 2026-12-29. Dashboard `04687e6`. Dark theme tiles use `#1b24219e`. System Admin opened `/businesses`, `/user-role-permissions` and `/privileges`. Business tiles, permission groups and role panels used `rgba(27, 36, 33, 0.62)`. Search fields stayed solid `rgb(27, 36, 33)`. Edit Business opened with a solid dialog and Cancel closed it without a save. Express Saloons location cards used the same translucent fill, and light theme cards stayed `rgb(255, 252, 247)`. Customer Ramu opened `/customer/home`, `/customer/products` and `/customer/services`. Home tiles and catalog cards used `rgba(27, 36, 33, 0.62)`, and product and service names and prices stayed readable. The cart stayed empty. Dark theme was restored and left on `/businesses`.

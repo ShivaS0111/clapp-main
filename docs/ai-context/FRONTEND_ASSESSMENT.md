@@ -1,9 +1,10 @@
 # Frontend assessment
 
-## Later changes · 2026-12-29
+## Later changes · 2026-12-30
 
-Committed through dashboard `04687e6`.
+Committed through dashboard `5e48af8`.
 
+- **Header width.** Customer shop and signed-in dashboard bodies stay within the header width. [Testing](TESTING.md#latest-header-width-checks)
 - **Dark theme tiles.** Dashboard, permission, Express Saloons and customer catalog tiles use `#1b24219e`. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-dark-theme-tile-checks)
 - **Permission pages.** `/user-role-permissions` shows a person’s assigned role and allowed actions. `/privileges` shows each role’s grants as readable checkbox rows. [Testing](TESTING.md#latest-permission-page-checks)
 - **Translucent dark gray backgrounds.** Dark theme backgrounds that used `#31403b` now use `#31403b52`. [Testing](TESTING.md#latest-translucent-dark-gray-background-checks)

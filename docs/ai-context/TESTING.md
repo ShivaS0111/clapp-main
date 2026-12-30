@@ -1,5 +1,11 @@
 # Testing
 
+### Latest public site checks
+
+2026-12-30. Backend `112bd79` and public site `e9cc289`. Local `clapp` stayed at V75. `PublicBusinessSignupServiceTest`, `BusinessEntityServiceImplTest` and `EmployeeServiceTest` passed, 45 tests. Public site `npm run typecheck` and `npm run build` passed. Backend 9090 reported `/actuator/health` UP. Dashboard 5173 and public site 5174 both served Vite. Local mail stayed in log mode.
+
+`GET /api/public/business-types` returned the live type list. The public site loaded `/`, `/features`, `/pricing`, `/guides`, `/guides/create-business`, `/promotions`, `/social` and `/create-account`. Pricing showed Launch as Open now and Studio and Multi-store as Talk to us. Share links used the page URL. `/social` said the official Facebook, Instagram and YouTube page links are not added yet. At 390px the header kept Sign in and Create account on one line. Create account loaded the business types, created Site Reset Studio for `site-reset-20261230@clapp.local`, reset the form, and logged `Your Clapp account is ready`. A second signup with the same email showed that the account already exists. The new owner signed in as `BUSINESS_OWNER` with business id 202 and no stores. Earlier Site Check Studio remained. Official social URLs were not added. Inbox delivery was not attempted.
+
 ### Latest account email checks
 
 2026-12-30. Backend `801a75d` and dashboard `781be70`. Local `clapp` moved to V75. `MustChangePasswordFilterTest`, `PasswordResetServiceTest`, `AuthControllerTest`, `UserControllerTest`, `UserServiceTest`, `EmployeeControllerTest`, `EmployeeServiceTest` and `BusinessEntityServiceImplTest` passed, 110 tests. Dashboard `npm run typecheck` passed, scoped ESLint on the account and recovery files passed, and 279 dashboard tests passed, including `AuthProvider.test.tsx`, `StorePeopleTabs.test.tsx` and `EmployeeManagementPage.test.tsx`. Backend 9090 reported schema `clapp` at version 75, and `/actuator/health` returned UP. Local mail stayed in log mode.

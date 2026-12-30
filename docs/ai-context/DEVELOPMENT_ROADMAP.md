@@ -56,7 +56,7 @@ Local Chrome placed and paid pickup 52. The Kavya owner refund button stayed dis
 
 ## Standalone seller website
 
-Future work requested 2026-12-28. Host a seller page as its own website, restricted to one business or store, where customers can sign in, buy products and book services. Reuse the store-scoped customer-app endpoints and the seller activity view. Decisions needed: domain or subdomain mapping, customer sign-up for that seller, branding and seller-scoped sessions.
+Future work requested 2026-12-28. Host a seller page as its own website, restricted to one business or store, where customers can sign in, buy products and book services. Reuse the store-scoped customer-app endpoints and the seller activity view. Decisions needed: domain or subdomain mapping, customer sign-up for that seller, branding and seller-scoped sessions. The public Clapp website on port 5174 is a separate marketing and signup site, and it does not replace this seller website.
 
 ## Customer relationship pages
 

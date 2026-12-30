@@ -6,6 +6,14 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
+Root `629a505`, backend `112bd79`, dashboard `781be70` and public site `e9cc289`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Public site 5174 is serving Vite.
+
+The public Clapp site is a separate website on port 5174. Home, features, pricing, guides, promotions, social and create-account loaded. Pricing showed Launch as Open now and Studio and Multi-store as Talk to us. Share links used the page URL. `/social` said the official Facebook, Instagram and YouTube page links are not added yet. Create account created Site Reset Studio, reset the form, and logged the account-created email. A second signup with the same email was rejected. The new owner signed in as Business owner with no stores yet. Site Check Studio from the earlier signup remained. Official social URLs were not added. Inbox delivery was not attempted.
+
+See [public site checks](TESTING.md#latest-public-site-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-30
+
 Root `9c90973`, backend `801a75d` and dashboard `781be70`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite.
 
 Account created, invite, password-reset, account activate or deactivate, and staff-access emails are sent in local log mail. Register of a throwaway account logged the account-created email. A new Express Saloons cashier received an invite, and first login required a new password before other access. User management, employee management and store Personnel on `/store/51` sent reset emails. Completing a reset signed the throwaway account back in with the new password. Disable and enable sent the account status emails. Employee deactivate and activate sent the staff-access emails. The throwaway cashier was left inactive. Kavya staff were not changed. A new business-owner account email was not created in this live pass. Dark theme was left on `/store/51`.

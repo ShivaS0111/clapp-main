@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-30
 
-Committed through backend `801a75d`. Local schema is V75.
+Committed through backend `112bd79`. Local schema is V75.
 
+- **Public business signup.** `GET /api/public/business-types` and `POST /api/public/business-signup` are public and rate-limited on signup. Signup rejects an existing email, creates an active business and owner, grants `BUSINESS_OWNER` through `grantOwnerMembership`, and sends the account-created email. Admin `POST /api/business` stays SYSTEM_ADMIN only. [Testing](TESTING.md#latest-public-site-checks)
 - **Account emails and first-login password change.** V75 adds `user.must_change_password`. Account created, invite, password-reset, account status and staff-access emails go through `AccountMailService`. An invite login can change the password, refresh or log out, and other APIs return 403 until the flag is cleared. Local mail stays in log mode. [Testing](TESTING.md#latest-account-email-checks)
 
 ## Later changes · 2026-12-29

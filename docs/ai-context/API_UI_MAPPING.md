@@ -1,5 +1,9 @@
 # API to UI mapping
 
+### Public business signup
+
+The public site on port 5174 loads `GET /api/public/business-types` and posts `POST /api/public/business-signup` with the business name, optional type, address and description, and the owner name, email, phone and password. Signup rejects an existing email, creates an active business, creates the owner, grants `BUSINESS_OWNER`, and sends the account-created email. The owner then signs in at the dashboard. [Testing](TESTING.md#latest-public-site-checks)
+
 ### Account emails and password recovery
 
 V75 adds `user.must_change_password`. Register, `POST /api/users` and a new business-owner account send an account-created email. `POST /api/employees` for a new account sends an invite after commit and sets `mustChangePassword`. Login returns that flag, and other APIs return 403 until `POST /api/auth/change-password` succeeds. Public `POST /api/auth/forgot-password` and scoped `POST /api/users/{id}/password-reset` or `POST /api/employees/{id}/password-reset` send a 1-hour reset link. `/forgot-password` and `/reset-password` complete the flow, and reset posts `resetToken`. User enable or disable and employee activate or deactivate send status emails. Local mail stays in log mode. [Testing](TESTING.md#latest-account-email-checks)

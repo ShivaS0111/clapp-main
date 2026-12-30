@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Public Clapp website
+
+The separate public site on port 5174 describes Clapp, lists features, shows Launch pricing as open now, publishes usage guides and promotions, and shares page links. Create account loads public business types and creates the business with its owner. Sign in stays on the dashboard. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-public-site-checks)
+
 ### Account emails and password recovery
 
 Register, admin user create and a new business-owner account send an account-created email. A new employee account receives an invite with a temporary password and must set a new password on first login. Login, `/forgot-password` and `/reset-password` complete a reset. User management, employee management and store Personnel can send a reset email. User enable or disable and employee activate or deactivate send status emails. [Testing](TESTING.md#latest-account-email-checks)

@@ -4,7 +4,7 @@ Current completed, partial, pending and deferred status for each feature is in [
 
 ### Public Clapp website
 
-The separate public site on port 5174 shows how a business benefits from Clapp, lists the tools behind those benefits, shows Launch pricing as open now, publishes usage guides and promotions, and shares page links. Create account loads public business types and creates the business with its owner. Sign in stays on the dashboard. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-public-site-benefit-redesign-checks)
+Design 1 in `websites/1` on port 5174 and design 2 in `websites/2` on port 5176 show how a business benefits from Clapp, list the tools behind those benefits, show Launch pricing as open now, publish usage guides and promotions, and share page links. Create account loads public business types and creates the business with its owner. Sign in stays on the dashboard. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-public-site-design-checks)
 
 ### Account emails and password recovery
 

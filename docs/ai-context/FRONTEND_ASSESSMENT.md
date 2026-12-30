@@ -2,9 +2,9 @@
 
 ## Later changes · 2026-12-30
 
-Committed through dashboard `781be70`. Public site `cfbc6c8` is a separate checkout.
+Committed through dashboard `781be70`. Design 1 `fb065a2` and design 2 `e9ab167` are separate checkouts.
 
-- **Public Clapp website.** `clapp-site` serves `/`, `/features`, `/benefits`, `/pricing`, `/guides`, `/guides/:slug`, `/promotions`, `/social` and `/create-account` on port 5174. The pages show what a business gets from selling, booking, stock, staff and customer visits. Sign in opens the dashboard on port 5173. Create account posts to the public signup API. Official social URLs come from site settings. [Testing](TESTING.md#latest-public-site-benefit-redesign-checks)
+- **Public Clapp websites.** Design 1 in `websites/1` and design 2 in `websites/2` serve `/`, `/features`, `/benefits`, `/pricing`, `/guides`, `/guides/:slug`, `/promotions`, `/social` and `/create-account`. Design 1 uses port 5174. Design 2 uses port 5176. The pages show what a business gets from selling, booking, stock, staff and customer visits. Sign in opens the dashboard on port 5173. Create account posts to the public signup API. Official social URLs come from site settings. [Testing](TESTING.md#latest-public-site-design-checks)
 - **Account emails and password recovery.** Login links to forgot password. `/forgot-password` and `/reset-password` complete a reset. An invite login must set a new password before the rest of the app. User management, employee management and store Personnel can send a reset email, and user management enable or disable sends `enabled`. [Testing](TESTING.md#latest-account-email-checks)
 - **Header width.** Customer shop and signed-in dashboard bodies stay within the header width. [Testing](TESTING.md#latest-header-width-checks)
 - **Dark theme tiles.** Dashboard, permission, Express Saloons and customer catalog tiles use `#1b24219e`. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-dark-theme-tile-checks)

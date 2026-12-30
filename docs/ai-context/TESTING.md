@@ -1,5 +1,11 @@
 # Testing
 
+### Latest public site design checks
+
+2026-12-30. Design 1 `fb065a2` and design 2 `e9ab167`. Local `clapp` stayed at V75. Design 1 and design 2 `npm run typecheck` passed. Design 2 `npm run build` also passed. Backend 9090 stayed UP. Dashboard 5173, design 1 5174 and design 2 5176 served Vite. `GET /api/public/business-types` from origin 5176 returned 129 types, and the signup preflight allowed that origin.
+
+Design 1 still showed the dark glassy home, Cash POS sample preview, Launch as Open now, and create-account business types. Design 2 showed the light paper and terracotta home, a sample day labeled as not live data, benefits, pricing, `/guides/create-business`, promotions and social placeholders. The design 2 FAQ opened the answer for what happens after account creation. At 390px design 2 used a Menu button. Design 2 create account loaded the business types, created Site Design2 Studio for `site-design2-20261230@clapp.local`, reset the form, and logged `Your Clapp account is ready`. A second signup with the same email returned that the account already exists. The new owner signed in with business id 203 and no stores. Official social URLs were not added. Inbox delivery was not attempted.
+
 ### Latest public site benefit redesign checks
 
 2026-12-30. Public site `cfbc6c8`. Public site `npm run typecheck` passed after the redesign, and an earlier `npm run build` also passed. Public site 5174 served Vite. Home now leads with sell, book and run the store from one account. The sample preview switched from Bookings to Cash POS and stayed labeled as not live data. Benefits, `/features`, `/benefits`, pricing, guides, `/guides/create-business`, promotions, social and create-account all stated what the business gets. Pricing still showed Launch as Open now and Studio and Multi-store as Talk to us. The FAQ opened the answer for what happens after account creation. At 390px the header kept Sign in and Create account on one line. Create account still loaded business types. A new signup was not created in this pass. Official social URLs were not added.

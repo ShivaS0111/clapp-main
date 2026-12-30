@@ -4,11 +4,11 @@ Discovery date: 2026-12-09. Inventory refreshed 2026-12-28. Paths below are rela
 
 ## Repository boundaries
 
-- Inventory checkpoint refreshed on 2026-12-29: root `main` at `b323dd8`, backend `ClappN/` `dec26-dev` at `794a4e5`, frontend `clapp-dashboard/` `2026-08-09-8tt0` at `96ed261`. The public site `clapp-site/` was added later as its own checkout. [Project status](PROJECT_STATUS.md) has the current revisions. Root tracks the shared context in `docs/ai-context` and assistant adapters (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursor/rules`, `.github/copilot-instructions.md`, `.windsurf/rules`).
+- Inventory checkpoint refreshed on 2026-12-29: root `main` at `b323dd8`, backend `ClappN/` `dec26-dev` at `794a4e5`, frontend `clapp-dashboard/` `2026-08-09-8tt0` at `96ed261`. The public sites later moved to `websites/1` and `websites/2` as their own checkouts. [Project status](PROJECT_STATUS.md) has the current revisions. Root tracks the shared context in `docs/ai-context` and assistant adapters (`AGENTS.md`, `CLAUDE.md`, `GEMINI.md`, `.cursor/rules`, `.github/copilot-instructions.md`, `.windsurf/rules`).
 - At discovery, root `main` was at `541ed2a9461dff0a5298dac186cb8661b9104cdf`. Its only tracked file at discovery was the locally modified `PROJECT_ASSESSMENT_REPORT.md`. Untracked entries included both application checkouts and `.cursor/`, `.idea/`, `.vscode/`.
 - At discovery, backend `ClappN/` was on branch `aug26-dev-2` at `263987db973787bae636356828edbd356feed3e2`. No staged paths at discovery. Local changes include promotions, membership history, order pricing, migrations V20/V21, tests and staging smoke. Logs and IDE/tool files are outside assessment scope.
 - At discovery, frontend `clapp-dashboard/` was on branch `2026-08-09-8tt0` at `8c105f85b2ec8903c2518d3956412c14d2de8787`. No staged paths at discovery. Local changes include auth/access, router migration, order/POS/payment/invoice clients and pages, and untracked promotions, deprecated routes, CI and Vitest configuration. Environment values were excluded.
-- The application folders have independent Git metadata. Run status and diffs in each checkout. Root Git sees the application directories as untracked containers. `clapp-site/` is the public website checkout.
+- The application folders have independent Git metadata. Run status and diffs in each checkout. Root Git sees the application directories as untracked containers. `websites/1` is design 1 and `websites/2` is design 2.
 
 ## Backend
 
@@ -27,5 +27,5 @@ Discovery date: 2026-12-09. Inventory refreshed 2026-12-28. Paths below are rela
 
 ## Public website
 
-- [Package configuration](../../clapp-site/package.json) declares React 18, TypeScript, Vite, React Router 6 and Tailwind.
-- `clapp-site` is a separate public website. Routes are `/`, `/features`, `/benefits`, `/pricing`, `/guides`, `/guides/:slug`, `/promotions`, `/social` and `/create-account`. The pages show what a business gets from selling, booking, stock, staff and customer visits. Sign in opens the dashboard. Create account uses `GET /api/public/business-types` and `POST /api/public/business-signup`. Official Facebook, Instagram and YouTube URLs come from `VITE_FACEBOOK_URL`, `VITE_INSTAGRAM_URL` and `VITE_YOUTUBE_URL`. Vite serves the public site on port 5174. Refer to [public site README](../../clapp-site/README.md).
+- [Design 1 package configuration](../../websites/1/package.json) and [design 2 package configuration](../../websites/2/package.json) declare React 18, TypeScript, Vite, React Router 6 and Tailwind.
+- `websites/1` is design 1, the dark glassy public website. `websites/2` is design 2, the light paper and terracotta public website. Both use routes `/`, `/features`, `/benefits`, `/pricing`, `/guides`, `/guides/:slug`, `/promotions`, `/social` and `/create-account`. The pages show what a business gets from selling, booking, stock, staff and customer visits. Sign in opens the dashboard. Create account uses `GET /api/public/business-types` and `POST /api/public/business-signup`. Official Facebook, Instagram and YouTube URLs come from `VITE_FACEBOOK_URL`, `VITE_INSTAGRAM_URL` and `VITE_YOUTUBE_URL`. Vite serves design 1 on port 5174 and design 2 on port 5176. Refer to [design 1 README](../../websites/1/README.md) and [design 2 README](../../websites/2/README.md).

@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-30
 
-Committed through dashboard `78a9974`. Design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906` are separate checkouts.
+Committed through dashboard `54f0688`. Design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906` are separate checkouts.
 
+- **POS customer credit.** Checkout still defaults to Cash. Credit appears when the store CREDIT capability is on and requires a saved customer. After place, Record credit marks the sale and shows the receipt. Customer detail shows outstanding, recent ledger rows and a repayment form. The customer list shows a remaining credit balance. [Testing](TESTING.md#latest-pos-customer-credit-checks)
 - **Public Clapp websites.** Design 1 in `websites/1`, design 2 in `websites/2` and website 3 in `websites/3` serve `/`, `/features`, `/benefits`, `/pricing`, `/guides`, `/guides/:slug`, `/promotions`, `/social` and `/create-account`. Design 1 uses port 5174. Design 2 uses port 5176. Website 3 uses port 5177, shows regular or detailed content, and can switch Harbor, Linen, Ink and Grove. Sign in opens the dashboard on port 5173. Create account posts to the public signup API. Official social URLs come from site settings. [Testing](TESTING.md#latest-website-3-checks)
 - **Public website settings.** System Admin opens `/public-site` to publish website 3 theme, content mode, and whether visitors may switch those choices. [Testing](TESTING.md#latest-website-3-checks)
 - **Account emails and password recovery.** Login links to forgot password. `/forgot-password` and `/reset-password` complete a reset. An invite login must set a new password before the rest of the app. User management, employee management and store Personnel can send a reset email, and user management enable or disable sends `enabled`. [Testing](TESTING.md#latest-account-email-checks)
@@ -79,7 +80,7 @@ Inspected committed dashboard `eaf3498` on `2026-08-09-8tt0`. The entries below 
 
 ## Cash and gateway checkout
 
-POS checkout keeps Cash selected by default and also offers Razorpay and Stripe. After a gateway order is placed, the cashier pays with Razorpay Checkout or is redirected to Stripe. `/payment/callback` verifies the Stripe session. Orders shows Collect payment for a pending gateway order. [Testing](TESTING.md#cash-and-gateway-checkout)
+POS checkout keeps Cash selected by default and also offers Credit, Razorpay and Stripe. Credit requires a saved customer. After a credit order is placed, the cashier records credit and the receipt can print. After a gateway order is placed, the cashier pays with Razorpay Checkout or is redirected to Stripe. `/payment/callback` verifies the Stripe session. Orders shows Collect payment for a pending gateway order and Record credit for a pending credit order. [Testing](TESTING.md#latest-pos-customer-credit-checks) · [Testing](TESTING.md#cash-and-gateway-checkout)
 
 ## GST compliance
 

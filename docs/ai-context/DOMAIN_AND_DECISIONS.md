@@ -1,5 +1,13 @@
 # Domain and decisions
 
+## POS customer credit (2026-12-30)
+
+- Cash stays the default POS tender. Credit is a store capability, enabled by default, and can be switched on `/capabilities`.
+- A credit sale needs a saved checkout customer. Guest or unsaved names are rejected.
+- Recording credit marks the order payment completed with the payable so existing complete and invoice gates still work. The unpaid amount stays on the customer ledger until a later repayment.
+- A repayment cannot exceed the outstanding balance. Customer save keeps the existing credit balance.
+- Cancel of an unfinished recorded credit sale reverses the ledger. A completed recorded credit sale cannot be cancelled like paid cash.
+
 ## Salon booking follow-ups (2026-12-29)
 
 - A professional price applies only when `PROFESSIONAL_PRICING` is enabled. The booked price is stored on the booking and used for later invoicing.

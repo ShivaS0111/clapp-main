@@ -1,5 +1,11 @@
 # Testing
 
+### Latest POS customer credit checks
+
+2026-12-30. Backend `78a4e4f` and dashboard `54f0688`. Local `clapp` moved to V77. `CustomerCreditServiceTest`, `OrderServiceImplTest` and `FlywayMigrationHistoryTest` passed, 51 tests. Dashboard `npx tsc --noEmit` passed, scoped ESLint on the credit files passed, and 279 dashboard tests passed, including `cashReceipt.test.ts`, `AdvancedPOSPaymentModal.test.tsx`, `storeSetup.test.ts` and `SaleRecovery.test.tsx`. Backend 9090 reported `/actuator/health` UP. Dashboard 5173 served Vite. Unauthenticated `GET /api/customers/{id}/credit` returned 401.
+
+System Admin opened POS on Kavya. Cash stayed the default tender, and Credit appeared when Customer credit was enabled. Credit without a saved customer stayed blocked with “Select a saved customer to sell on credit.” Throwaway customer Credit Check 20261230 was selected. Order `#68` placed Hair Rubber Bands for ₹25.00 on CREDIT, recorded credit, completed, and generated invoice `#21`. Customer detail showed outstanding ₹25.00, then ₹15.00 after a ₹10.00 repayment, then ₹0.00 after a ₹15.00 repayment. Order `#69` repeated the credit sale, recorded credit, loaded the receipt, and completed. Outstanding returned to ₹25.00, then ₹0.00 after a ₹25.00 repayment. `/orders` listed both sales as Payment completed · CREDIT and Completed. `/capabilities` showed Customer credit Inheriting Enabled. At 390px checkout kept Cash selected, offered Credit, and blocked guest credit. The POS cart was left empty. Customer statements were not printed.
+
 ### Latest website 3 checks
 
 2026-12-30. Backend `1d55253`, dashboard `78a9974` and website 3 `9cc7906`. Local `clapp` is at V76. `PublicSiteSettingServiceTest` passed, 3 tests. Dashboard typecheck and the navigation grouping test passed. Website 3 `npm run typecheck` and `npm run build` passed. Backend 9090 reported `/actuator/health` UP. Dashboard 5173 and website 3 5177 served Vite. `GET /api/public/site-settings` from origin 5177 returned Harbor, detailed content, and visitor switching on. Unauthenticated `GET /api/admin/site-settings` returned 401. A business owner `PUT` returned 403.

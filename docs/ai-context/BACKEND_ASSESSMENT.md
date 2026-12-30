@@ -2,8 +2,9 @@
 
 ## Later changes · 2026-12-30
 
-Committed through backend `112bd79`. Local schema is V75.
+Committed through backend `78a4e4f`. Local schema is V77.
 
+- **Customer credit.** V77 adds `customers.credit_balance` and `customer_credit_entry`. `CREDIT` is enabled by default. A CREDIT place needs a saved store customer. `POST /api/orders/{id}/credit-receipt` records the sale on the ledger and marks payment completed with the payable amount. `GET /api/customers/{id}/credit` and `POST /api/customers/{id}/credit-repayments` read the ledger and record a repayment that cannot exceed outstanding. Customer save keeps the existing balance. [Testing](TESTING.md#latest-pos-customer-credit-checks)
 - **Public business signup.** `GET /api/public/business-types` and `POST /api/public/business-signup` are public and rate-limited on signup. Signup rejects an existing email, creates an active business and owner, grants `BUSINESS_OWNER` through `grantOwnerMembership`, and sends the account-created email. Admin `POST /api/business` stays SYSTEM_ADMIN only. [Testing](TESTING.md#latest-public-site-checks)
 - **Account emails and first-login password change.** V75 adds `user.must_change_password`. Account created, invite, password-reset, account status and staff-access emails go through `AccountMailService`. An invite login can change the password, refresh or log out, and other APIs return 403 until the flag is cleared. Local mail stays in log mode. [Testing](TESTING.md#latest-account-email-checks)
 

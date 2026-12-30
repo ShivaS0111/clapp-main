@@ -6,6 +6,14 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
+Root `97c66ee`, backend `78a4e4f`, dashboard `54f0688`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is at V77. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
+
+POS checkout still defaults to Cash. When `CREDIT` is enabled, a saved customer can be sold on credit. Guest checkout cannot. Recording credit marks the order paid, keeps the unpaid amount on the customer ledger, and lets the sale complete and invoice. Customer detail shows the outstanding balance, recent credit entries and a repayment form. The customer list shows a credit amount only while a balance remains. Customer statements stay partial because there is no printable statement. Cashier credit sales used throwaway customer Credit Check 20261230. Order `#68` was repaid in parts, and order `#69` was repaid in full. Both sales completed. The receipt for order `#69` loaded after credit was recorded. Outstanding on that customer is ₹0.00. `/capabilities` showed Customer credit inheriting Enabled. At 390px Cash stayed selected and Credit stayed blocked for a guest.
+
+See [POS customer credit checks](TESTING.md#latest-pos-customer-credit-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-30
+
 Root `07075b1`, backend `1d55253`, dashboard `78a9974`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is at V76. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
 
 Website 3 lives in `websites/3`. It shows regular or detailed content and four themes: Harbor, Linen, Ink and Grove. Clapp admin chooses the published theme, content mode, and whether visitors may switch those options on `/public-site`. Admin published Grove with regular content, website 3 followed that choice, then admin locked visitor switching and website 3 hid the switchers. Defaults were restored to Harbor, detailed content, and visitor switching on. Create account still loaded public business types. A new signup was not created in this pass. Official social URLs were not added.

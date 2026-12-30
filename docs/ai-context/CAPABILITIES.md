@@ -26,6 +26,7 @@ Choose Enabled, Disabled or Inherit and save the row. Store overrides take prior
 | SUBSCRIPTIONS | Plan changes, sales, renewals, seat changes and POS subscription lines |
 | LOT_MANAGEMENT | Creating, editing or deleting lots. Existing stock allocation continues |
 | PRESCRIPTION_UPLOAD | Off by default. When enabled, POS and customer checkout can attach an optional prescription ID and an optional image or PDF to the order. When disabled, checkout rejects those fields. |
+| CREDIT | Enabled by default. POS can sell on credit to a saved customer, record the outstanding amount, and later accept a repayment. When disabled, checkout hides Credit and rejects credit orders. |
 | MAX_BOOKING_MINUTES | Additional duration ceiling for booking validation and slot search |
 
 Existing history, cancellation, status processing and unrelated invoicing remain available through their authorized APIs. Consider pending work and sold subscription obligations before disabling a destination. Mixed-store navigation keeps a link if any accessible active branch enables it. New transactions use the target store. Existing permission checks still apply.

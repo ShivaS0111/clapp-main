@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-30
 
-Root pending, backend `f67685f` and dashboard `5e48af8`. Local `clapp` is at V74. Backend 9090 is UP. Dashboard 5173 is serving Vite.
+Root `bd7c1c0`, backend `f67685f` and dashboard `5e48af8`. Local `clapp` is at V74. Backend 9090 is UP. Dashboard 5173 is serving Vite.
 
 Customer shop and signed-in dashboard bodies now stay within the header width. Customer Ramu checked `/customer/products`, `/customer/services` and `/customer/home` in dark and light theme. At 1887px, 2200px, 1440px and 390px the body stayed inside the header. Grid and list both stayed inside. System Admin checked `/businesses` and `/orders`. At 2200px both bodies matched the header. At 1920px and 390px they stayed inside. Express Saloons cards stayed inside the Express header. The cart stayed empty. Dark theme was left on `/businesses`.
 

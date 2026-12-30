@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-30
 
-- Revisions: root `main` `a6d7c2a`, backend `9660cc3` on `dec26-dev`, dashboard `54f0688` on `2026-08-09-8tt0`, design 1 `fb065a2` on `main`, design 2 `e9ab167` on `main`, website 3 `9cc7906` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `da48bc8`, backend `9660cc3` on `dec26-dev`, dashboard `54f0688` on `2026-08-09-8tt0`, design 1 `fb065a2` on `main`, design 2 `e9ab167` on `main`, website 3 `9cc7906` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: PostgreSQL Flyway V1 through V3. The local `clapp` database is at V3 with configuration seed data and no operational tenant rows.
 - PostgreSQL cutover: local development uses PostgreSQL 16. Business types, categories, brands, roles, permissions and role-permission grants loaded. Dashboard catalog, privilege and empty tenant screens opened. After a later restart the same seed counts and empty tenant screens remained. [Testing](TESTING.md#latest-postgresql-development-cutover-checks)
 - Customer credit: POS keeps Cash as the default tender. A saved customer can be sold on credit when `CREDIT` is enabled. Recording credit marks the order paid and keeps the unpaid amount on the customer ledger. Customer detail shows outstanding, recent entries and repayments. A printable credit statement is still absent. [Testing](TESTING.md#latest-pos-customer-credit-checks)

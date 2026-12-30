@@ -1,5 +1,11 @@
 # Testing
 
+### Latest website 3 checks
+
+2026-12-30. Backend `1d55253`, dashboard `78a9974` and website 3 `9cc7906`. Local `clapp` is at V76. `PublicSiteSettingServiceTest` passed, 3 tests. Dashboard typecheck and the navigation grouping test passed. Website 3 `npm run typecheck` and `npm run build` passed. Backend 9090 reported `/actuator/health` UP. Dashboard 5173 and website 3 5177 served Vite. `GET /api/public/site-settings` from origin 5177 returned Harbor, detailed content, and visitor switching on. Unauthenticated `GET /api/admin/site-settings` returned 401. A business owner `PUT` returned 403.
+
+Website 3 opened with detailed content, switched to Linen, then to regular content. Pricing, `/guides/create-business`, social and create-account loaded. Create account still loaded business types. System Admin opened `/public-site`, published Grove with regular content, and website 3 followed that choice after visitor overrides were cleared. Admin then locked visitor switching, and website 3 showed Theme: Grove and Regular content without switcher buttons. Defaults were restored to Harbor, detailed content, and visitor switching on. At 390px `/benefits` showed the Menu button, Harbor, detailed content and the longer benefit notes. A new signup was not created in this pass. Official social URLs were not added.
+
 ### Latest public site design checks
 
 2026-12-30. Design 1 `fb065a2` and design 2 `e9ab167`. Local `clapp` stayed at V75. Design 1 and design 2 `npm run typecheck` passed. Design 2 `npm run build` also passed. Backend 9090 stayed UP. Dashboard 5173, design 1 5174 and design 2 5176 served Vite. `GET /api/public/business-types` from origin 5176 returned 129 types, and the signup preflight allowed that origin.

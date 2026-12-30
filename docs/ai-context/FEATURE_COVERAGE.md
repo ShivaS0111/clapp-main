@@ -4,7 +4,7 @@ Current completed, partial, pending and deferred status for each feature is in [
 
 ### Public Clapp website
 
-Design 1 in `websites/1` on port 5174 and design 2 in `websites/2` on port 5176 show how a business benefits from Clapp, list the tools behind those benefits, show Launch pricing as open now, publish usage guides and promotions, and share page links. Create account loads public business types and creates the business with its owner. Sign in stays on the dashboard. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-public-site-design-checks)
+Design 1 in `websites/1` on port 5174, design 2 in `websites/2` on port 5176 and website 3 in `websites/3` on port 5177 show how a business benefits from Clapp, list the tools behind those benefits, show Launch pricing as open now, publish usage guides and promotions, and share page links. Website 3 can show regular or detailed content and Harbor, Linen, Ink or Grove. Clapp admin publishes the website 3 theme, content mode, and whether visitors may switch those choices. Create account loads public business types and creates the business with its owner. Sign in stays on the dashboard. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-website-3-checks)
 
 ### Account emails and password recovery
 

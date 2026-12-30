@@ -2,9 +2,9 @@
 
 ## Current checkpoint · 2026-12-30
 
-- Revisions: root `main` `30077b7`, backend `112bd79` on `dec26-dev`, dashboard `781be70` on `2026-08-09-8tt0`, design 1 `fb065a2` on `main`, design 2 `e9ab167` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
-- Schema: Flyway V1 through V75. The local `clapp` database is at V75.
-- Public sites: design 1 in `websites/1` on port 5174 and design 2 in `websites/2` on port 5176 show how a business benefits from selling, booking and running stores, show Launch as open now, share page links, and create a business account. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-public-site-design-checks)
+- Revisions: root `main` `30077b7`, backend `1d55253` on `dec26-dev`, dashboard `78a9974` on `2026-08-09-8tt0`, design 1 `fb065a2` on `main`, design 2 `e9ab167` on `main`, website 3 `9cc7906` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Schema: Flyway V1 through V76. The local `clapp` database is at V76.
+- Public sites: design 1 in `websites/1` on port 5174, design 2 in `websites/2` on port 5176 and website 3 in `websites/3` on port 5177 show how a business benefits from selling, booking and running stores, show Launch as open now, share page links, and create a business account. Clapp admin publishes website 3 theme and regular or detailed content. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-website-3-checks)
 - Account emails: account created, invite, password reset, account activate or deactivate, and staff-access emails are sent. An invite login must set a new password before other access. [Testing](TESTING.md#latest-account-email-checks)
 - Header width: customer shop and signed-in dashboard bodies stay within the header width. [Testing](TESTING.md#latest-header-width-checks)
 - Dark theme tiles: dashboard, permission, Express Saloons and customer catalog tiles use `#1b24219e`. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-dark-theme-tile-checks)

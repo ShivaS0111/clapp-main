@@ -2,7 +2,7 @@
 
 ### Public business signup
 
-Design 1 on port 5174 and design 2 on port 5176 load `GET /api/public/business-types` and post `POST /api/public/business-signup` with the business name, optional type, address and description, and the owner name, email, phone and password. Signup rejects an existing email, creates an active business, creates the owner, grants `BUSINESS_OWNER`, and sends the account-created email. The owner then signs in at the dashboard. [Testing](TESTING.md#latest-public-site-design-checks)
+Design 1 on port 5174, design 2 on port 5176 and website 3 on port 5177 load `GET /api/public/business-types` and post `POST /api/public/business-signup` with the business name, optional type, address and description, and the owner name, email, phone and password. Signup rejects an existing email, creates an active business, creates the owner, grants `BUSINESS_OWNER`, and sends the account-created email. The owner then signs in at the dashboard. Website 3 also loads `GET /api/public/site-settings`. Clapp admin reads and saves those settings on `/public-site` through `GET` and `PUT /api/admin/site-settings`. [Testing](TESTING.md#latest-website-3-checks)
 
 ### Account emails and password recovery
 

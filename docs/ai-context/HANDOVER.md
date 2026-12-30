@@ -6,7 +6,7 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
-Root `9ad73f5`, backend `9660cc3`, dashboard `54f0688`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is PostgreSQL at Flyway V3. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
+Root `a6d7c2a`, backend `9660cc3`, dashboard `54f0688`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is PostgreSQL at Flyway V3. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
 
 Local development now uses PostgreSQL. The previous MySQL database was backed up first. The fresh database keeps configuration seed data: 129 business types, 266 categories, 280 brands, 37 roles, 207 permissions, 715 role-permission grants, country, currency, platform GST defaults and public site settings. Businesses, stores, products, customers, orders, invoices and other operational tenant rows were not imported. One local System Admin remains so the dashboard can sign in. `/business-types`, `/categories`, the product brand filter, `/privileges`, `/user-role-permissions`, `/gst-settings`, `/public-site` and `/capabilities` loaded. Empty tenant screens stayed empty. Website 3 create-account still loaded public business types. A throwaway business type was created and then removed. A POS sale was not re-run because no store catalog is present. See [PostgreSQL development cutover checks](TESTING.md#latest-postgresql-development-cutover-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
 

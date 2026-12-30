@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### PostgreSQL development bootstrap
+
+Local development now uses a fresh PostgreSQL `clapp` database. Flyway V1 creates the schema, V2 installs seller notification triggers, and V3 loads configuration seed data. Business types, categories, brands, roles, permissions and role-permission grants are present. Businesses, stores, orders, invoices and general user accounts were not imported. [Testing](TESTING.md#latest-postgresql-development-cutover-checks)
+
 ### POS customer credit
 
 POS checkout still defaults to Cash. When Customer credit is enabled, a saved customer can be sold on CREDIT. Recording the credit receipt marks the order paid, adds the sale to the customer ledger, and lets the sale complete and invoice. Customer detail shows outstanding, recent credit entries and a repayment. Guest checkout cannot use credit. A printable customer credit statement is still absent. [Testing](TESTING.md#latest-pos-customer-credit-checks)

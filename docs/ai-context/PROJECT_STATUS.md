@@ -2,7 +2,7 @@
 
 ## Current checkpoint · 2026-12-30
 
-- Revisions: root `main` `97c66ee`, backend `78a4e4f` on `dec26-dev`, dashboard `54f0688` on `2026-08-09-8tt0`, design 1 `fb065a2` on `main`, design 2 `e9ab167` on `main`, website 3 `9cc7906` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `f8d9a54`, backend `78a4e4f` on `dec26-dev`, dashboard `54f0688` on `2026-08-09-8tt0`, design 1 `fb065a2` on `main`, design 2 `e9ab167` on `main`, website 3 `9cc7906` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V77. The local `clapp` database is at V77.
 - Customer credit: POS keeps Cash as the default tender. A saved customer can be sold on credit when `CREDIT` is enabled. Recording credit marks the order paid and keeps the unpaid amount on the customer ledger. Customer detail shows outstanding, recent entries and repayments. A printable credit statement is still absent. [Testing](TESTING.md#latest-pos-customer-credit-checks)
 - Public sites: design 1 in `websites/1` on port 5174, design 2 in `websites/2` on port 5176 and website 3 in `websites/3` on port 5177 show how a business benefits from selling, booking and running stores, show Launch as open now, share page links, and create a business account. Clapp admin publishes website 3 theme and regular or detailed content. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-website-3-checks)

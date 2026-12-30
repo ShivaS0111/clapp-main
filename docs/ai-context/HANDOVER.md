@@ -6,7 +6,7 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
-Root `97c66ee`, backend `78a4e4f`, dashboard `54f0688`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is at V77. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
+Root `f8d9a54`, backend `78a4e4f`, dashboard `54f0688`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is at V77. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
 
 POS checkout still defaults to Cash. When `CREDIT` is enabled, a saved customer can be sold on credit. Guest checkout cannot. Recording credit marks the order paid, keeps the unpaid amount on the customer ledger, and lets the sale complete and invoice. Customer detail shows the outstanding balance, recent credit entries and a repayment form. The customer list shows a credit amount only while a balance remains. Customer statements stay partial because there is no printable statement. Cashier credit sales used throwaway customer Credit Check 20261230. Order `#68` was repaid in parts, and order `#69` was repaid in full. Both sales completed. The receipt for order `#69` loaded after credit was recorded. Outstanding on that customer is ₹0.00. `/capabilities` showed Customer credit inheriting Enabled. At 390px Cash stayed selected and Credit stayed blocked for a guest.
 

@@ -6,7 +6,7 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
-Root `30077b7`, backend `1d55253`, dashboard `78a9974`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is at V76. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
+Root `07075b1`, backend `1d55253`, dashboard `78a9974`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is at V76. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
 
 Website 3 lives in `websites/3`. It shows regular or detailed content and four themes: Harbor, Linen, Ink and Grove. Clapp admin chooses the published theme, content mode, and whether visitors may switch those options on `/public-site`. Admin published Grove with regular content, website 3 followed that choice, then admin locked visitor switching and website 3 hid the switchers. Defaults were restored to Harbor, detailed content, and visitor switching on. Create account still loaded public business types. A new signup was not created in this pass. Official social URLs were not added.
 

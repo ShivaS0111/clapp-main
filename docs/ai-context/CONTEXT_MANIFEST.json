@@ -9,8 +9,8 @@
       "branch": "main",
       "baselineCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
       "lastAnalysisCommit": "541ed2a9461dff0a5298dac186cb8661b9104cdf",
-      "checkpointCommit": "3b950db2364c140be790740c2a7e77587d302268",
-      "workingTreeSummary": "Root context records the public Clapp website at backend 112bd79, dashboard 781be70 and public site e9cc289. Nested application repositories remain untracked containers. Update FEATURE_ANNEXURE.md whenever a feature is completed."
+      "checkpointCommit": "2cbc3bc1ae7bb11fe5e165e265b6de4481ed48f2",
+      "workingTreeSummary": "Root context records the public Clapp website benefit redesign at backend 112bd79, dashboard 781be70 and public site cfbc6c8. Nested application repositories remain untracked containers. Update FEATURE_ANNEXURE.md whenever a feature is completed."
     },
     {
       "id": "backend",
@@ -34,8 +34,8 @@
       "id": "public-site",
       "path": "clapp-site",
       "branch": "main",
-      "checkpointCommit": "e9cc2896dd0c010bccc930b7c61e84ebf54e1e44",
-      "workingTreeSummary": "Public site e9cc289 serves the separate Clapp website on port 5174 for product description, pricing, guides, promotions, sharing and business account signup. Official Facebook, Instagram and YouTube URLs stay unset until they are added."
+      "checkpointCommit": "cfbc6c8674c2090f2268f2f098658f8351b1abc5",
+      "workingTreeSummary": "Public site cfbc6c8 serves the separate Clapp website on port 5174 and shows the business benefits of selling, booking, stock, staff and customer visits, plus pricing, guides, promotions, sharing and business account signup. Official Facebook, Instagram and YouTube URLs stay unset until they are added."
     }
   ],
   "modules": [

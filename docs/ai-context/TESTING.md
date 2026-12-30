@@ -1,5 +1,9 @@
 # Testing
 
+### Latest public site benefit redesign checks
+
+2026-12-30. Public site `cfbc6c8`. Public site `npm run typecheck` passed after the redesign, and an earlier `npm run build` also passed. Public site 5174 served Vite. Home now leads with sell, book and run the store from one account. The sample preview switched from Bookings to Cash POS and stayed labeled as not live data. Benefits, `/features`, `/benefits`, pricing, guides, `/guides/create-business`, promotions, social and create-account all stated what the business gets. Pricing still showed Launch as Open now and Studio and Multi-store as Talk to us. The FAQ opened the answer for what happens after account creation. At 390px the header kept Sign in and Create account on one line. Create account still loaded business types. A new signup was not created in this pass. Official social URLs were not added.
+
 ### Latest public site checks
 
 2026-12-30. Backend `112bd79` and public site `e9cc289`. Local `clapp` stayed at V75. `PublicBusinessSignupServiceTest`, `BusinessEntityServiceImplTest` and `EmployeeServiceTest` passed, 45 tests. Public site `npm run typecheck` and `npm run build` passed. Backend 9090 reported `/actuator/health` UP. Dashboard 5173 and public site 5174 both served Vite. Local mail stayed in log mode.

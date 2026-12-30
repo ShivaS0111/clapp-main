@@ -6,6 +6,14 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
+Root `2cbc3bc`, backend `112bd79`, dashboard `781be70` and public site `cfbc6c8`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Public site 5174 is serving Vite.
+
+The public Clapp site is a separate website on port 5174. Home now leads with sell, book and run the store from one account, and the sample preview switches among bookings, cash POS, stock and stores. Benefits, pricing, guides, promotions, social and create-account state what the business gets. Pricing still showed Launch as Open now and Studio and Multi-store as Talk to us. The FAQ opened the answer for what happens after signup. At 390px the header stayed usable. A new signup was not created in this pass. Official social URLs were not added.
+
+See [public site benefit redesign checks](TESTING.md#latest-public-site-benefit-redesign-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-30
+
 Root `3b950db`, backend `112bd79`, dashboard `781be70` and public site `e9cc289`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Public site 5174 is serving Vite.
 
 The public Clapp site is a separate website on port 5174. Home, features, pricing, guides, promotions, social and create-account loaded. Pricing showed Launch as Open now and Studio and Multi-store as Talk to us. Share links used the page URL. `/social` said the official Facebook, Instagram and YouTube page links are not added yet. Create account created Site Reset Studio, reset the form, and logged the account-created email. A second signup with the same email was rejected. The new owner signed in as Business owner with no stores yet. Site Check Studio from the earlier signup remained. Official social URLs were not added. Inbox delivery was not attempted.

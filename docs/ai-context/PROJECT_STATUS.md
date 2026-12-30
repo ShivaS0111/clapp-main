@@ -2,9 +2,9 @@
 
 ## Current checkpoint · 2026-12-30
 
-- Revisions: root `main` `3b950db`, backend `112bd79` on `dec26-dev`, dashboard `781be70` on `2026-08-09-8tt0`, public site `e9cc289` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Revisions: root `main` `2cbc3bc`, backend `112bd79` on `dec26-dev`, dashboard `781be70` on `2026-08-09-8tt0`, public site `cfbc6c8` on `main`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
 - Schema: Flyway V1 through V75. The local `clapp` database is at V75.
-- Public site: the separate website on port 5174 describes Clapp, shows Launch as open now, shares page links, and creates a business account. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-public-site-checks)
+- Public site: the separate website on port 5174 shows how a business benefits from selling, booking and running stores, shows Launch as open now, shares page links, and creates a business account. Official Facebook, Instagram and YouTube URLs stay unset until they are added. [Testing](TESTING.md#latest-public-site-benefit-redesign-checks)
 - Account emails: account created, invite, password reset, account activate or deactivate, and staff-access emails are sent. An invite login must set a new password before other access. [Testing](TESTING.md#latest-account-email-checks)
 - Header width: customer shop and signed-in dashboard bodies stay within the header width. [Testing](TESTING.md#latest-header-width-checks)
 - Dark theme tiles: dashboard, permission, Express Saloons and customer catalog tiles use `#1b24219e`. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-dark-theme-tile-checks)

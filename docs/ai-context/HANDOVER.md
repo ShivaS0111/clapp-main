@@ -6,7 +6,7 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
-Root `2cbc3bc`, backend `112bd79`, dashboard `781be70` and public site `cfbc6c8`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Public site 5174 is serving Vite.
+Root `c6022e2`, backend `112bd79`, dashboard `781be70` and public site `cfbc6c8`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Public site 5174 is serving Vite.
 
 The public Clapp site is a separate website on port 5174. Home now leads with sell, book and run the store from one account, and the sample preview switches among bookings, cash POS, stock and stores. Benefits, pricing, guides, promotions, social and create-account state what the business gets. Pricing still showed Launch as Open now and Studio and Multi-store as Talk to us. The FAQ opened the answer for what happens after signup. At 390px the header stayed usable. A new signup was not created in this pass. Official social URLs were not added.
 

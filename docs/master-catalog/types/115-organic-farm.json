@@ -1,0 +1,1154 @@
+{
+  "businessTypeId": 115,
+  "businessTypeName": "Organic Farm",
+  "businessTypeStatus": 1,
+  "description": "Produces organic crops without synthetic inputs.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Organic Tomato 1 kg",
+      "description": "Certified or farm-declared organic tomatoes.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07020000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Potato 1 kg",
+      "description": "Organically grown table potatoes.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07019000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Onion 1 kg",
+      "description": "Organically grown onions without synthetic residue.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07031010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Carrot 500 g",
+      "description": "Washed organic carrots packed for retail.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07061000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Spinach Bunch",
+      "description": "Fresh organic spinach bunch from the day's harvest.",
+      "searchNames": [
+        "palak"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07097000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Coriander Bunch",
+      "description": "Fresh organic coriander leaves.",
+      "searchNames": [
+        "dhania patta"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07099990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Green Chilli 250 g",
+      "description": "Organically grown green chillies.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07096010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cucumber 1 kg",
+      "description": "Crisp organic cucumbers.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07070000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Bottle Gourd",
+      "description": "Organic bottle gourd sold by piece.",
+      "searchNames": [
+        "lauki"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07099300",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Brinjal 1 kg",
+      "description": "Organically grown brinjal.",
+      "searchNames": [
+        "baingan"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07093000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Okra 500 g",
+      "description": "Tender organic okra.",
+      "searchNames": [
+        "bhindi"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07099990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cauliflower",
+      "description": "Organic cauliflower head.",
+      "searchNames": [
+        "phool gobhi"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07041000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cabbage",
+      "description": "Organic cabbage head.",
+      "searchNames": [
+        "patta gobhi"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07049000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Banana Dozen",
+      "description": "Organically grown bananas sold by the dozen.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08039010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Mango Crate",
+      "description": "Seasonal organic mangoes.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08045020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Papaya",
+      "description": "Ripe organic papaya.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08072000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Guava 1 kg",
+      "description": "Organically grown guava.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08045010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Lemon 500 g",
+      "description": "Organic lemons for kitchen use.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08055000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Wheat Flour 5 kg",
+      "description": "Stone-ground organic wheat flour.",
+      "searchNames": [
+        "atta"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "11010000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Brown Rice 5 kg",
+      "description": "Unpolished organic brown rice.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10063090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Basmati Rice 5 kg",
+      "description": "Organic basmati rice packed for households.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10063020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Toor Dal 1 kg",
+      "description": "Organic pigeon pea dal.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07136000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Moong Dal 1 kg",
+      "description": "Organic split green gram.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07133100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Chana Dal 1 kg",
+      "description": "Organic Bengal gram dal.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07132000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Jaggery 1 kg",
+      "description": "Chemical-free jaggery from organic cane.",
+      "searchNames": [
+        "organic gur"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "17011310",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Honey 500 g",
+      "description": "Raw organic honey from farm apiaries.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "04090000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cold Pressed Coconut Oil 1 L",
+      "description": "Cold-pressed organic coconut oil.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "15131100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cold Pressed Groundnut Oil 1 L",
+      "description": "Wood-pressed organic groundnut oil.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "15081000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cold Pressed Mustard Oil 1 L",
+      "description": "Kachi ghani organic mustard oil.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "15149120",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cow Ghee 500 ml",
+      "description": "Farm cow ghee from the organic dairy.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04059020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cow Milk 1 L",
+      "description": "Fresh organic cow milk bottled daily.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Curd 400 g",
+      "description": "Set organic curd from farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04031000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Paneer 200 g",
+      "description": "Fresh organic paneer.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04061000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Country Eggs Pack of 6",
+      "description": "Organic country eggs from free-range hens.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "04072100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Turmeric Powder 200 g",
+      "description": "Stone-ground organic turmeric.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09103030",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Red Chilli Powder 200 g",
+      "description": "Organic red chilli powder.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09042211",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Coriander Powder 200 g",
+      "description": "Organic coriander powder.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09092200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Cumin Seed 200 g",
+      "description": "Whole organic cumin seed.",
+      "searchNames": [
+        "jeera"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09093129",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Black Pepper 100 g",
+      "description": "Whole organic black pepper.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09041130",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Green Tea 100 g",
+      "description": "Organic green tea leaves.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09021010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Vermicompost 5 kg",
+      "description": "Bagged organic vermicompost for home gardens.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Compost 20 kg",
+      "description": "Farm compost for kitchen gardens and pots.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Neem Oil 500 ml",
+      "description": "Cold-pressed neem oil for organic pest care.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "15159040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Panchagavya 1 L",
+      "description": "Farm-prepared panchagavya growth tonic.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Vegetable Seed Kit",
+      "description": "Open-pollinated organic vegetable seed kit.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "12099190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Millet Mix 1 kg",
+      "description": "Mixed organic millets for daily cooking.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10082900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Foxtail Millet 1 kg",
+      "description": "Organic foxtail millet grain.",
+      "searchNames": [
+        "kangni"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10082900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Peanut Butter 300 g",
+      "description": "Unsweetened organic peanut butter.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "20081100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Jaggery Powder 500 g",
+      "description": "Powdered organic jaggery.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "17011490",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Moringa Powder 100 g",
+      "description": "Dried organic moringa leaf powder.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "12119029",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Weekly Vegetable Basket",
+      "description": "Mixed organic vegetable basket packed for the week.",
+      "searchNames": [
+        "organic sabzi basket"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07099990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Fruit Basket",
+      "description": "Seasonal organic fruit basket.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08109090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Organic Farm Soil Testing",
+      "description": "Soil test focused on organic matter and micronutrients.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Farm Visit and Tour",
+      "description": "Guided visit of fields, compost yard and packing shed.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Home Delivery",
+      "description": "Doorstep delivery of organic produce and staples.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weekly Organic Basket Subscription Drop",
+      "description": "Scheduled weekly drop of the organic vegetable basket.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Kitchen Garden Setup",
+      "description": "Home visit to set up an organic kitchen garden.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Compost Making Workshop",
+      "description": "Hands-on workshop on household composting.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Certification Advisory",
+      "description": "Advisory on organic conversion and record keeping.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PGS Organic Group Inspection Support",
+      "description": "Support visit for participatory guarantee inspection.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Pest Advisory Visit",
+      "description": "Field or garden visit for organic pest management.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Organic Nutrition Consultation",
+      "description": "Video consult on organic pantry and seasonal produce.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Farm Stay Day Visit",
+      "description": "Day visit with farm meal and harvest experience.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Seedling Supply Visit",
+      "description": "Delivery and planting of organic vegetable seedlings.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cow Vaccination Visit Organic Dairy",
+      "description": "Vaccination visit for the farm's organic dairy herd.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bulk Organic Supply to Cafes",
+      "description": "Scheduled bulk supply of organic produce to cafes.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Residue Awareness Session",
+      "description": "Community session on organic labels and residue testing.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Custom Organic Gift Hamper Packing",
+      "description": "Packing of an organic gift hamper to order.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,1252 @@
+{
+  "products": [
+    {
+      "name": "Toor Dal 1 kg",
+      "description": "Polished toor dal for everyday sambar and dal.",
+      "searchNames": [
+        "kandi pappu",
+        "arhar dal",
+        "तुअर दाल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Moong Dal 1 kg",
+      "description": "Split yellow moong dal for khichdi and light curries.",
+      "searchNames": [
+        "pesara pappu",
+        "मूंग दाल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Chana Dal 1 kg",
+      "description": "Bengal gram dal for tadka and snacks.",
+      "searchNames": [
+        "senaga pappu",
+        "चना दाल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Urad Dal 1 kg",
+      "description": "Whole urad dal for idli, dosa and vada batter.",
+      "searchNames": [
+        "minapa pappu",
+        "उड़द दाल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Sona Masoori Rice 5 kg",
+      "description": "Everyday raw rice popular in South Indian homes.",
+      "searchNames": [
+        "biyyam",
+        "चावल",
+        "sona masuri"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1006"
+    },
+    {
+      "name": "Basmati Rice 1 kg",
+      "description": "Long-grain basmati rice for pulao and biryani.",
+      "searchNames": [
+        "basmati chawal",
+        "బాస్మతి"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1006"
+    },
+    {
+      "name": "Whole Wheat Atta 5 kg",
+      "description": "Stone-ground chakki atta for daily rotis.",
+      "searchNames": [
+        "godhuma pindi",
+        "गेहूं का आटा",
+        "aata"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1101"
+    },
+    {
+      "name": "Maida 1 kg",
+      "description": "Refined wheat flour for baking and snacks.",
+      "searchNames": [
+        "मैदा"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1101"
+    },
+    {
+      "name": "Rava 1 kg",
+      "description": "Bombay rava for upma, kesari and dosa.",
+      "searchNames": [
+        "sooji",
+        "suji",
+        "रवा",
+        "bombay rava"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1103"
+    },
+    {
+      "name": "Poha 500 g",
+      "description": "Thick poha for breakfast and snacks.",
+      "searchNames": [
+        "atukulu",
+        "पोहा",
+        "aval"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "Sugar 1 kg",
+      "description": "Refined white sugar for tea and cooking.",
+      "searchNames": [
+        "cheeni",
+        "panchadara",
+        "चीनी"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1701"
+    },
+    {
+      "name": "Jaggery 1 kg",
+      "description": "Natural cane jaggery block for sweets and tea.",
+      "searchNames": [
+        "bellam",
+        "गुड़",
+        "gur"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1701"
+    },
+    {
+      "name": "Iodised Salt 1 kg",
+      "description": "Iodised table salt for daily cooking.",
+      "searchNames": [
+        "uppu",
+        "नमक",
+        "namak"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2501"
+    },
+    {
+      "name": "Turmeric Powder 200 g",
+      "description": "Ground turmeric for curries and home remedies.",
+      "searchNames": [
+        "pasupu",
+        "हल्दी",
+        "haldi"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Red Chilli Powder 200 g",
+      "description": "Hot red chilli powder for Indian gravies.",
+      "searchNames": [
+        "karam",
+        "लाल मिर्च",
+        "mirchi powder"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0904"
+    },
+    {
+      "name": "Coriander Powder 200 g",
+      "description": "Roasted coriander powder for masala blends.",
+      "searchNames": [
+        "dhaniya powder",
+        "धनिया पाउडर"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0909"
+    },
+    {
+      "name": "Garam Masala 100 g",
+      "description": "Aromatic garam masala for finishing curries.",
+      "searchNames": [
+        "गरम मसाला"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Mustard Oil 1 L",
+      "description": "Kachi ghani mustard oil for cooking and pickles.",
+      "searchNames": [
+        "sarson tel",
+        "सरसों तेल",
+        "aavalu nune"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1514"
+    },
+    {
+      "name": "Sunflower Oil 1 L",
+      "description": "Refined sunflower oil for everyday frying.",
+      "searchNames": [
+        "sunflower nune",
+        "सूरजमुखी तेल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1512"
+    },
+    {
+      "name": "Cow Ghee 500 ml",
+      "description": "Pure cow ghee for sweets, dal and rice.",
+      "searchNames": [
+        "neyyi",
+        "घी",
+        "desi ghee"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "0405"
+    },
+    {
+      "name": "Tea Powder 500 g",
+      "description": "Strong CTC tea powder for daily chai.",
+      "searchNames": [
+        "chai patti",
+        "టీ పొడి",
+        "चाय पत्ती"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Beverages"
+      ],
+      "brands": [
+        "Tata Tea"
+      ],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Filter Coffee Powder 200 g",
+      "description": "South Indian filter coffee blend with chicory.",
+      "searchNames": [
+        "kaapi",
+        "फ़िल्टर कॉफ़ी"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Beverages"
+      ],
+      "brands": [
+        "Cothas"
+      ],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Tamarind 250 g",
+      "description": "Seedless tamarind for sambar, rasam and chutney.",
+      "searchNames": [
+        "chintapandu",
+        "इमली",
+        "imli"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0813"
+    },
+    {
+      "name": "Dry Coconut 1 pc",
+      "description": "Whole dry coconut for chutney and sweets.",
+      "searchNames": [
+        "kobbari",
+        "सूखा नारियल",
+        "kopra"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0801"
+    },
+    {
+      "name": "Parle-G Biscuits",
+      "description": "Classic glucose biscuits for tea time.",
+      "searchNames": [
+        "पारले जी"
+      ],
+      "categories": [
+        "Snacks",
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Parle"
+      ],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Marie Gold Biscuits",
+      "description": "Light tea biscuits for everyday snacking.",
+      "searchNames": [
+        "मारी गोल्ड"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Britannia"
+      ],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Good Day Cashew Cookies",
+      "description": "Butter cookies with cashew bits.",
+      "searchNames": [
+        "गुड डे"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Britannia"
+      ],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Aloo Bhujia 200 g",
+      "description": "Crispy potato bhujia namkeen.",
+      "searchNames": [
+        "आलू भुजिया"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Haldiram's"
+      ],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Mixture Namkeen 200 g",
+      "description": "South Indian mixture with sev and peanuts.",
+      "searchNames": [
+        "mixture",
+        "మిక్చర్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Toned Milk 500 ml",
+      "description": "Pasteurised toned milk pouch.",
+      "searchNames": [
+        "paalu",
+        "दूध",
+        "doodh"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0401"
+    },
+    {
+      "name": "Fresh Curd 400 g",
+      "description": "Set curd cup for meals and raita.",
+      "searchNames": [
+        "perugu",
+        "दही",
+        "dahi"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0403"
+    },
+    {
+      "name": "Paneer 200 g",
+      "description": "Fresh malai paneer block.",
+      "searchNames": [
+        "पनीर"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0406"
+    },
+    {
+      "name": "Table Butter 100 g",
+      "description": "Salted table butter for toast and cooking.",
+      "searchNames": [
+        "మక్ఖన్",
+        "मक्खन"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0405"
+    },
+    {
+      "name": "Lifebuoy Soap 125 g",
+      "description": "Germ-protection bathing soap.",
+      "searchNames": [
+        "సబ్బు",
+        "साबुन"
+      ],
+      "categories": [
+        "Bath & Body",
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Lifebuoy"
+      ],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Colgate Strong Teeth 200 g",
+      "description": "Daily fluoride toothpaste.",
+      "searchNames": [
+        "టూత్‌పేస్ట్",
+        "टूथपेस्ट"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Colgate"
+      ],
+      "hsnCode": "3306"
+    },
+    {
+      "name": "Clinic Plus Shampoo 175 ml",
+      "description": "Everyday family shampoo.",
+      "searchNames": [
+        "షాంపూ",
+        "शैम्पू"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Clinic Plus"
+      ],
+      "hsnCode": "3305"
+    },
+    {
+      "name": "Surf Excel Easy Wash 1 kg",
+      "description": "Detergent powder for bucket and machine wash.",
+      "searchNames": [
+        "డిటర్జెంట్",
+        "सर्फ"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Surf Excel"
+      ],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Vim Dishwash Bar",
+      "description": "Dishwash bar for utensils.",
+      "searchNames": [
+        "విమ్",
+        "विम"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Kitchenware"
+      ],
+      "brands": [
+        "Vim"
+      ],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Harpic Toilet Cleaner 500 ml",
+      "description": "Liquid toilet cleaner.",
+      "searchNames": [
+        "హార్పిక్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Harpic"
+      ],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Phenyl Floor Cleaner 1 L",
+      "description": "White phenyl for floor mopping.",
+      "searchNames": [
+        "ఫినాయిల్",
+        "फिनाइल"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Safety Matchbox Pack",
+      "description": "Household safety matchboxes.",
+      "searchNames": [
+        "माचिस",
+        "aggipetta",
+        "మ్యాచ్ బాక్స్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3605"
+    },
+    {
+      "name": "Camphor Tablets 50 g",
+      "description": "Camphor for puja and freshness.",
+      "searchNames": [
+        "karpuram",
+        "कपूर",
+        "kapoor"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2914"
+    },
+    {
+      "name": "Agarbatti Pack",
+      "description": "Incense sticks for daily puja.",
+      "searchNames": [
+        "अगरबत्ती",
+        "oodhuvathulu"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3307"
+    },
+    {
+      "name": "Classmate Notebook 172 pages",
+      "description": "Single-line school notebook.",
+      "searchNames": [
+        "నోట్‌బుక్",
+        "कॉपी"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Classmate"
+      ],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Reynolds Ball Pen",
+      "description": "Blue ballpoint pen for school and office.",
+      "searchNames": [
+        "పెన్",
+        "पेन"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [
+        "Reynolds"
+      ],
+      "hsnCode": "9608"
+    },
+    {
+      "name": "A4 Copier Paper 500 sheets",
+      "description": "White A4 paper ream for printing.",
+      "searchNames": [
+        "A4 paper"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4802"
+    },
+    {
+      "name": "Cerelac Wheat Apple 300 g",
+      "description": "Infant cereal for babies from 6 months.",
+      "searchNames": [
+        "సెరిలాక్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [
+        "Nestle"
+      ],
+      "hsnCode": "1901"
+    },
+    {
+      "name": "Pampers Pants Medium",
+      "description": "Baby diaper pants, medium size pack.",
+      "searchNames": [
+        "డైపర్",
+        "डायपर"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [
+        "Pampers"
+      ],
+      "hsnCode": "9619"
+    },
+    {
+      "name": "Bisleri Water 1 L",
+      "description": "Packaged drinking water bottle.",
+      "searchNames": [
+        "మంచినీళ్లు",
+        "पानी"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Bisleri"
+      ],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Thums Up 750 ml",
+      "description": "Strong cola soft drink.",
+      "searchNames": [
+        "థమ్స్ అప్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Thums Up"
+      ],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Steel Tiffin Box",
+      "description": "Two-tier stainless steel lunch box.",
+      "searchNames": [
+        "టిఫిన్ బాక్స్",
+        "टिफिन"
+      ],
+      "categories": [
+        "Kitchenware",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "7323"
+    },
+    {
+      "name": "Plastic Bucket 20 L",
+      "description": "Household water bucket with handle.",
+      "searchNames": [
+        "బకెట్",
+        "बाल्टी"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Cotton Bath Towel",
+      "description": "Absorbent cotton bath towel.",
+      "searchNames": [
+        "తువ్వాలు",
+        "तौलिया"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "LED Bulb 9 W",
+      "description": "Cool daylight LED bulb with B22 holder.",
+      "searchNames": [
+        "బల్బ్",
+        "बल्ब"
+      ],
+      "categories": [
+        "Electronics",
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "8539"
+    },
+    {
+      "name": "AA Battery Pack",
+      "description": "Alkaline AA batteries, pack of 4.",
+      "searchNames": [
+        "బ్యాటరీ",
+        "बैटरी"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Duracell"
+      ],
+      "hsnCode": "8506"
+    },
+    {
+      "name": "USB Charging Cable",
+      "description": "Type-C USB charging cable, 1 metre.",
+      "searchNames": [
+        "ఛార్జింగ్ కేబుల్"
+      ],
+      "categories": [
+        "Mobiles",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8544"
+    },
+    {
+      "name": "Men's Cotton Vest",
+      "description": "White cotton inner vest for daily wear.",
+      "searchNames": [
+        "బనియన్",
+        "बनियान"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Ladies Cotton Hanky Pack",
+      "description": "Soft cotton handkerchiefs, pack of 3.",
+      "searchNames": [
+        "చేతి రుమాలు",
+        "रूमाल"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6213"
+    },
+    {
+      "name": "School Water Bottle 750 ml",
+      "description": "Leak-proof plastic water bottle.",
+      "searchNames": [
+        "వాటర్ బాటిల్",
+        "पानी की बोतल"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Coconut Hair Oil 200 ml",
+      "description": "Pure coconut oil for hair and massage.",
+      "searchNames": [
+        "kobbari nune",
+        "नारियल तेल"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Parachute"
+      ],
+      "hsnCode": "1513"
+    },
+    {
+      "name": "Dettol Antiseptic 125 ml",
+      "description": "Antiseptic liquid for first aid and hygiene.",
+      "searchNames": [
+        "డెటాల్"
+      ],
+      "categories": [
+        "First Aid",
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Dettol"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Band-Aid Pack",
+      "description": "Adhesive bandages for minor cuts.",
+      "searchNames": [
+        "బ్యాండ్ ఎయిడ్"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [
+        "Band-Aid"
+      ],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Glucose Biscuits Family Pack",
+      "description": "Family pack of glucose biscuits.",
+      "searchNames": [
+        "గ్లూకోజ్ బిస్కెట్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Roasted Peanuts 200 g",
+      "description": "Salted roasted peanuts for snacking.",
+      "searchNames": [
+        "pallilu",
+        "मूंगफली",
+        "verkadalai"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2008"
+    },
+    {
+      "name": "Papad 200 g",
+      "description": "Urad papad for roasting or frying.",
+      "searchNames": [
+        "appadam",
+        "पापड़",
+        "appalam"
+      ],
+      "categories": [
+        "Snacks",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Pickle Mixed 400 g",
+      "description": "Mango and mixed vegetable pickle jar.",
+      "searchNames": [
+        "pachadi",
+        "अचार",
+        "achaar"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Priya"
+      ],
+      "hsnCode": "2001"
+    },
+    {
+      "name": "Tomato Ketchup 500 g",
+      "description": "Tomato ketchup squeeze bottle.",
+      "searchNames": [
+        "కెచప్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Kissan"
+      ],
+      "hsnCode": "2103"
+    },
+    {
+      "name": "Instant Noodles 4-pack",
+      "description": "Masala instant noodles family pack.",
+      "searchNames": [
+        "మ్యాగీ",
+        "मैगी"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Maggi"
+      ],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Idli Rava 1 kg",
+      "description": "Coarse rava for soft idlis.",
+      "searchNames": [
+        "idli ravva",
+        "इडली रवा"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1103"
+    },
+    {
+      "name": "Besan 500 g",
+      "description": "Gram flour for pakora, kadhi and sweets.",
+      "searchNames": [
+        "senaga pindi",
+        "बेसन"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1106"
+    },
+    {
+      "name": "Vermicelli 400 g",
+      "description": "Roasted vermicelli for upma and kheer.",
+      "searchNames": [
+        "semiya",
+        "सेवई",
+        "seviyan"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Coconut Chutney Powder 100 g",
+      "description": "Ready coconut chutney powder.",
+      "searchNames": [
+        "kobbari karam podi"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Sambar Powder 200 g",
+      "description": "Ready sambar masala powder.",
+      "searchNames": [
+        "sambar podi",
+        "सांबर मसाला"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Rasam Powder 100 g",
+      "description": "Ready rasam powder for South Indian meals.",
+      "searchNames": [
+        "rasam podi",
+        "रसम पाउडर"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Mustard Seeds 100 g",
+      "description": "Rai / aavalu for tempering.",
+      "searchNames": [
+        "aavalu",
+        "राई",
+        "rai"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1207"
+    },
+    {
+      "name": "Cumin Seeds 100 g",
+      "description": "Whole jeera for tempering and masala.",
+      "searchNames": [
+        "jeelakarra",
+        "जीरा",
+        "jeera"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0909"
+    },
+    {
+      "name": "Asafoetida 50 g",
+      "description": "Hing powder for dal and vegetable tadka.",
+      "searchNames": [
+        "inguva",
+        "हींग",
+        "hing"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1301"
+    },
+    {
+      "name": "Aluminium Foil 9 m",
+      "description": "Kitchen foil roll for packing and baking.",
+      "searchNames": [
+        "ఫాయిల్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7607"
+    },
+    {
+      "name": "Garbage Bags Medium",
+      "description": "Medium black garbage bags, pack of 30.",
+      "searchNames": [
+        "డస్ట్ బ్యాగ్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3923"
+    },
+    {
+      "name": "Mosquito Coil Pack",
+      "description": "Overnight mosquito coils, pack of 10.",
+      "searchNames": [
+        "దోమల కాయిల్",
+        "मच्छर अगरबत्ती"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    }
+  ],
+  "services": [
+    {
+      "name": "Gift Wrapping",
+      "description": "Wrap a purchased gift with paper, ribbon and a name tag.",
+      "searchNames": [
+        "gift pack",
+        "గిఫ్ట్ ర్యాపింగ్"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Home Delivery",
+      "description": "Deliver billed store items to a nearby home address.",
+      "searchNames": [
+        "హోమ్ డెలివరీ",
+        "घर डिलीवरी"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Ceiling Fan Installation",
+      "description": "Install a customer-purchased ceiling fan at home.",
+      "searchNames": [
+        "fan fitting"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Water Purifier Installation",
+      "description": "Install and test a home water purifier.",
+      "searchNames": [
+        "RO installation"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Mobile Tempered Glass Fitting",
+      "description": "Fit a tempered glass screen guard on a mobile phone.",
+      "searchNames": [
+        "screen guard"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Document Lamination",
+      "description": "Laminate A4 or ID-size documents at the counter.",
+      "searchNames": [
+        "lamination"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9989"
+    },
+    {
+      "name": "Photocopy and Print",
+      "description": "Black-and-white photocopy or print of customer documents.",
+      "searchNames": [
+        "xerox",
+        "జిరాక్స్"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9989"
+    }
+  ],
+  "packages": []
+}

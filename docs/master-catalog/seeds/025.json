@@ -1,0 +1,1011 @@
+{
+  "products": [
+    {
+      "name": "Tenant Welcome Kit",
+      "description": "Welcome folder with house rules, emergency numbers, meter reading sheet and society contacts.",
+      "searchNames": [
+        "tenant welcome pack"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Spare Key Set with Tags",
+      "description": "Tagged spare keys held by the property manager for emergency access.",
+      "searchNames": [
+        "spare keys"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "83017000"
+    },
+    {
+      "name": "RFID Access Card for Society Gate",
+      "description": "RFID access card issued to a tenant for society or building gates.",
+      "searchNames": [
+        "access card"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85235290"
+    },
+    {
+      "name": "Fire Extinguisher ABC 2 kg",
+      "description": "2 kg ABC fire extinguisher placed in a managed flat or common lobby.",
+      "searchNames": [
+        "fire extinguisher"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84241000"
+    },
+    {
+      "name": "Smoke Detector Battery Operated",
+      "description": "Battery smoke detector installed in a managed rental unit.",
+      "searchNames": [
+        "smoke detector"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85311020"
+    },
+    {
+      "name": "Digital Door Lock",
+      "description": "Digital door lock supplied and fitted for a managed apartment.",
+      "searchNames": [
+        "digital lock"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [
+        "Godrej"
+      ],
+      "hsnCode": "83014010"
+    },
+    {
+      "name": "Video Door Phone Indoor Unit",
+      "description": "Indoor video door phone unit for a managed flat.",
+      "searchNames": [
+        "video door phone"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85176960"
+    },
+    {
+      "name": "Water Leak Sensor",
+      "description": "Leak sensor placed under sinks or geysers in managed units.",
+      "searchNames": [
+        "leak sensor"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85318000"
+    },
+    {
+      "name": "Printed House Rules Board",
+      "description": "Printed house-rules board for PG, co-living or society notice areas.",
+      "searchNames": [
+        "house rules"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111090"
+    },
+    {
+      "name": "Move In Move Out Inventory Form Pad",
+      "description": "Printed inventory checklist pads used at tenant move-in and move-out.",
+      "searchNames": [
+        "inventory form"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Society Maintenance Receipt Book",
+      "description": "Receipt book for collecting society or landlord maintenance charges.",
+      "searchNames": [
+        "maintenance receipt"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "Common Area LED Bulb 9 W Pack",
+      "description": "Pack of LED bulbs for corridors and staircases in a managed building.",
+      "searchNames": [
+        "led bulb"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "85395200"
+    },
+    {
+      "name": "Dustbin Set for Common Area",
+      "description": "Wet and dry dustbins for a managed building's common area.",
+      "searchNames": [
+        "dustbin"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "First Aid Box for Building Office",
+      "description": "Stocked first-aid box kept at the property management office.",
+      "searchNames": [
+        "first aid box"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30065000"
+    }
+  ],
+  "services": [
+    {
+      "name": "Residential Property Management Monthly",
+      "description": "Monthly management of a rented flat covering rent, tenant issues and vendor coordination.",
+      "searchNames": [
+        "property management"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Landlord Rent Collection Service",
+      "description": "Collect monthly rent, issue receipts and follow up on delays.",
+      "searchNames": [
+        "rent collection"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Tenant Sourcing and Screening",
+      "description": "Advertise the unit, screen applicants and recommend a tenant.",
+      "searchNames": [
+        "tenant screening"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Tenant Onboarding and Move In",
+      "description": "Inventory, meter readings, key handover and society intimation at move-in.",
+      "searchNames": [
+        "tenant move in"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Tenant Move Out and Deposit Settlement",
+      "description": "Inspect the unit, note damages and recommend deposit deductions.",
+      "searchNames": [
+        "tenant move out"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Leave and License Renewal Coordination",
+      "description": "Renew leave and license, stamp and registration where applicable.",
+      "searchNames": [
+        "agreement renewal"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Police Verification Coordination",
+      "description": "Coordinate tenant police verification with local station requirements.",
+      "searchNames": [
+        "police verification"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Society Maintenance Payment Handling",
+      "description": "Pay society maintenance on behalf of an absentee landlord and share receipts.",
+      "searchNames": [
+        "society maintenance"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Utility Bill Payment Coordination",
+      "description": "Track electricity, water and gas bills and coordinate payments.",
+      "searchNames": [
+        "utility bills"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Property Tax Payment Coordination",
+      "description": "Remind and coordinate municipal property tax payments for an owner.",
+      "searchNames": [
+        "property tax payment"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Routine Property Inspection",
+      "description": "Periodic inspection of a vacant or tenanted unit with photo report.",
+      "searchNames": [
+        "property inspection"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Vacant Property Care Taking",
+      "description": "Lock-up checks, ventilation and basic upkeep of a vacant flat.",
+      "searchNames": [
+        "vacant property care"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Emergency Repair Coordination",
+      "description": "Coordinate plumber, electrician or locksmith for urgent tenant complaints.",
+      "searchNames": [
+        "emergency repair"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Plumbing Repair Visit Coordination",
+      "description": "Schedule and supervise a plumbing repair in a managed unit.",
+      "searchNames": [
+        "plumbing repair"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Electrical Repair Visit Coordination",
+      "description": "Schedule and supervise an electrical repair in a managed unit.",
+      "searchNames": [
+        "electrical repair"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "AC Service Coordination",
+      "description": "Book and supervise seasonal AC servicing for a managed flat.",
+      "searchNames": [
+        "ac service"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Pest Control Coordination",
+      "description": "Arrange periodic pest control for a managed unit or building.",
+      "searchNames": [
+        "pest control"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Deep Cleaning Before New Tenant",
+      "description": "Coordinate deep cleaning before a new tenant moves in.",
+      "searchNames": [
+        "deep cleaning"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Painting Coordination Between Tenancies",
+      "description": "Coordinate touch-up or full painting between tenancies.",
+      "searchNames": [
+        "rental painting"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Appliance Repair Coordination",
+      "description": "Coordinate repair of geyser, chimney, washing machine or refrigerator.",
+      "searchNames": [
+        "appliance repair"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Vendor Empanelment for Building",
+      "description": "Empanel plumbers, electricians, cleaners and security vendors.",
+      "searchNames": [
+        "vendor empanelment"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Housing Society Facility Management",
+      "description": "Manage housekeeping, security liaison and common-area upkeep for a society.",
+      "searchNames": [
+        "society facility management"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Apartment Association Accounting Support",
+      "description": "Maintain society books, bills and member outstanding statements.",
+      "searchNames": [
+        "society accounting"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "AGM Preparation Support",
+      "description": "Prepare agenda, accounts pack and minutes support for a society AGM.",
+      "searchNames": [
+        "society agm"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Common Area Housekeeping Supervision",
+      "description": "Supervise daily sweeping, mopping and waste collection in common areas.",
+      "searchNames": [
+        "housekeeping supervision"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Security Guard Roster Management",
+      "description": "Prepare guard rosters, attendance and visitor-log checks.",
+      "searchNames": [
+        "security roster"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Visitor and Delivery Desk Setup",
+      "description": "Set up visitor register, delivery log and gate pass process.",
+      "searchNames": [
+        "visitor management"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "CCTV Monitoring Coordination",
+      "description": "Check camera uptime and footage retention for a managed building.",
+      "searchNames": [
+        "cctv monitoring"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Lift AMC Coordination",
+      "description": "Coordinate lift AMC visits, breakdowns and statutory inspections.",
+      "searchNames": [
+        "lift amc"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "DG Set and Pump Maintenance Coordination",
+      "description": "Coordinate DG, water pump and STP vendor visits.",
+      "searchNames": [
+        "dg pump maintenance"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Water Tank Cleaning Coordination",
+      "description": "Schedule overhead and underground tank cleaning.",
+      "searchNames": [
+        "tank cleaning"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "STP Plant Coordination",
+      "description": "Coordinate STP operator visits and compliance sampling.",
+      "searchNames": [
+        "stp maintenance"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Garden and Landscape Upkeep Coordination",
+      "description": "Coordinate gardener visits for society lawns and planters.",
+      "searchNames": [
+        "garden upkeep"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Festival Decoration Coordination",
+      "description": "Coordinate common-area decoration for Diwali, Ganesh or Independence Day.",
+      "searchNames": [
+        "society decoration"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "PG and Hostel Property Management",
+      "description": "Manage beds, occupancy, house rules and vendor services for a PG.",
+      "searchNames": [
+        "pg management"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Co Living Operations Management",
+      "description": "Manage co-living occupancy, community issues and housekeeping.",
+      "searchNames": [
+        "coliving management"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Corporate Guest House Management",
+      "description": "Manage a company guest house including bookings and housekeeping.",
+      "searchNames": [
+        "guest house management"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "NRI Landlord Representation",
+      "description": "Act as local representative for an NRI landlord on rent, repairs and society matters.",
+      "searchNames": [
+        "nri landlord"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Absentee Owner Monthly Report",
+      "description": "Monthly photo and expense report for an owner living in another city.",
+      "searchNames": [
+        "owner report"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Rent Escalation and Renewal Negotiation",
+      "description": "Negotiate rent revision and renewal terms with the sitting tenant.",
+      "searchNames": [
+        "rent renewal"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Tenant Dispute Mediation",
+      "description": "Mediate noise, parking or maintenance disputes between tenant and landlord or society.",
+      "searchNames": [
+        "tenant dispute"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Eviction Notice Coordination",
+      "description": "Coordinate legal notice drafting with an advocate when a tenancy must end.",
+      "searchNames": [
+        "eviction notice"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Insurance Claim Coordination for Property",
+      "description": "Coordinate home insurance intimation and surveyor visit after damage.",
+      "searchNames": [
+        "property insurance claim"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Monsoon Preparedness Inspection",
+      "description": "Inspect terraces, drains and seepage risks before monsoon.",
+      "searchNames": [
+        "monsoon inspection"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Snag List After Builder Possession",
+      "description": "Prepare a snag list for a newly possessed flat before tenanting.",
+      "searchNames": [
+        "possession snags"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Furnishing Setup for Rental Flat",
+      "description": "Coordinate basic furnishing and appliances for a rental-ready flat.",
+      "searchNames": [
+        "rental furnishing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Inventory Audit of Furnished Flat",
+      "description": "Count and photograph furniture and appliances in a furnished rental.",
+      "searchNames": [
+        "furniture inventory"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Key Holding and Access Service",
+      "description": "Hold keys and provide accompanied access for vendors or viewings.",
+      "searchNames": [
+        "key holding"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Property Viewing Coordination",
+      "description": "Schedule and accompany prospective tenant or buyer viewings.",
+      "searchNames": [
+        "property viewing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Online Owner Portal Onboarding",
+      "description": "Onboard an owner to rent, ticket and document access on a portal.",
+      "searchNames": [
+        "owner portal"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Tenant Helpdesk Monthly",
+      "description": "Monthly tenant helpdesk for complaints, NOCs and society letters.",
+      "searchNames": [
+        "tenant helpdesk"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "NOC Letter Issuance for Tenant",
+      "description": "Issue landlord or manager NOC for passport, gas or society needs.",
+      "searchNames": [
+        "noc letter"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Parking Slot Allocation Support",
+      "description": "Coordinate society parking allotment for a managed unit.",
+      "searchNames": [
+        "parking allotment"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Pet Policy Coordination",
+      "description": "Coordinate society pet permissions and tenant undertakings.",
+      "searchNames": [
+        "pet policy"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Short Stay Listing Operations",
+      "description": "Manage calendar, guest check-in and cleaning for a short-stay flat.",
+      "searchNames": [
+        "airbnb management"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Guest Check In for Short Stay",
+      "description": "In-person guest check-in, ID capture and house briefing.",
+      "searchNames": [
+        "guest check in"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Linen and Consumable Restock",
+      "description": "Restock linen, toiletries and kitchen consumables for a managed stay unit.",
+      "searchNames": [
+        "linen restock"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Building Fire Drill Coordination",
+      "description": "Coordinate a society fire drill with security and residents.",
+      "searchNames": [
+        "fire drill"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Disaster Preparedness Briefing for Society",
+      "description": "Brief residents on earthquake, flood or cyclone preparedness.",
+      "searchNames": [
+        "disaster briefing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Energy Saving Audit for Common Areas",
+      "description": "Review common-area lighting, pumps and timers for savings.",
+      "searchNames": [
+        "energy audit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Vendor Invoice Verification",
+      "description": "Verify vendor invoices against work done before owner or society payment.",
+      "searchNames": [
+        "invoice verification"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Year End Property Accounts Pack",
+      "description": "Prepare annual rent, expense and TDS summary for an owner.",
+      "searchNames": [
+        "property accounts"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "997221"
+    },
+    {
+      "name": "TDS on Rent Coordination",
+      "description": "Remind tenants and owners about TDS on rent where applicable and share workings.",
+      "searchNames": [
+        "tds on rent"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997221"
+    },
+    {
+      "name": "Handover of Management to New Agency",
+      "description": "Structured handover of keys, deposits, tickets and vendor contacts.",
+      "searchNames": [
+        "management handover"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997221"
+    }
+  ],
+  "packages": []
+}

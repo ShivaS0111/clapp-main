@@ -1,0 +1,1072 @@
+{
+  "products": [
+    {
+      "name": "Espresso",
+      "description": "Single shot espresso.",
+      "searchNames": [
+        "ఎస్ప్రెసో"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Double Espresso",
+      "description": "Double shot espresso.",
+      "searchNames": [
+        "డబుల్ ఎస్ప్రెసో"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Americano",
+      "description": "Espresso with hot water.",
+      "searchNames": [
+        "అమెరికానో"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Cappuccino",
+      "description": "Espresso with steamed milk foam.",
+      "searchNames": [
+        "కాపుచినో",
+        "कैपुचिनो"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Cafe Latte",
+      "description": "Espresso with steamed milk.",
+      "searchNames": [
+        "లాట్టే",
+        "लाते"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Cafe Mocha",
+      "description": "Chocolate espresso with milk.",
+      "searchNames": [
+        "మోచా"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Flat White",
+      "description": "Espresso with microfoam milk.",
+      "searchNames": [
+        "ఫ్లాట్ వైట్"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Filter Coffee",
+      "description": "South Indian filter coffee.",
+      "searchNames": [
+        "ఫిల్టర్ కాఫీ",
+        "kaapi"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Cold Coffee",
+      "description": "Chilled blended coffee.",
+      "searchNames": [
+        "కోల్డ్ కాఫీ"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Iced Latte",
+      "description": "Espresso over ice and milk.",
+      "searchNames": [
+        "ఐస్డ్ లాట్టే"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Caramel Macchiato",
+      "description": "Vanilla milk with espresso and caramel.",
+      "searchNames": [
+        "మాకియాటో"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Hazelnut Latte",
+      "description": "Latte with hazelnut syrup.",
+      "searchNames": [
+        "హాజెల్‌నట్ లాట్టే"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Masala Chai",
+      "description": "Hot masala tea.",
+      "searchNames": [
+        "మసాలా చాయ్",
+        "चाय"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Ginger Tea",
+      "description": "Hot ginger tea.",
+      "searchNames": [
+        "అల్లం చాయ్",
+        "अदरक चाय"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Green Tea",
+      "description": "Hot green tea cup.",
+      "searchNames": [
+        "గ్రీన్ టీ"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Lemon Tea",
+      "description": "Hot lemon tea.",
+      "searchNames": [
+        "లెమన్ టీ"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Hot Chocolate",
+      "description": "Steamed hot chocolate.",
+      "searchNames": [
+        "హాట్ చాక్లెట్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "1806"
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "description": "Sweet or salted lime soda.",
+      "searchNames": [
+        "లైమ్ సోడా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Virgin Mojito",
+      "description": "Mint lime mojito without alcohol.",
+      "searchNames": [
+        "మొజిటో"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Mango Smoothie",
+      "description": "Chilled mango smoothie.",
+      "searchNames": [
+        "మామిడి స్మూతీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2009"
+    },
+    {
+      "name": "Oreo Shake",
+      "description": "Oreo milkshake.",
+      "searchNames": [
+        "ఓరియో షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Cold Chocolate",
+      "description": "Chilled chocolate drink.",
+      "searchNames": [
+        "కోల్డ్ చాక్లెట్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "1806"
+    },
+    {
+      "name": "Mineral Water",
+      "description": "Packaged drinking water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Veg Sandwich",
+      "description": "Grilled vegetable sandwich.",
+      "searchNames": [
+        "వెజ్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Cafe Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Cheese Sandwich",
+      "description": "Grilled cheese sandwich.",
+      "searchNames": [
+        "చీజ్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Cafe Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chicken Sandwich",
+      "description": "Grilled chicken sandwich.",
+      "searchNames": [
+        "చికెన్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Cafe Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Club Sandwich",
+      "description": "Triple-layer club sandwich.",
+      "searchNames": [
+        "క్లబ్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Paneer Tikka Sandwich",
+      "description": "Paneer tikka grilled sandwich.",
+      "searchNames": [
+        "పనీర్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Veg Burger",
+      "description": "Cafe veg burger with fries.",
+      "searchNames": [
+        "వెజ్ బర్గర్"
+      ],
+      "categories": [
+        "Cafe Food",
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken Burger",
+      "description": "Cafe chicken burger.",
+      "searchNames": [
+        "చికెన్ బర్గర్"
+      ],
+      "categories": [
+        "Cafe Food",
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "French Fries",
+      "description": "Salted french fries.",
+      "searchNames": [
+        "ఫ్రెంచ్ ఫ్రైస్"
+      ],
+      "categories": [
+        "Snacks",
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2004"
+    },
+    {
+      "name": "Peri Peri Fries",
+      "description": "Fries tossed in peri peri.",
+      "searchNames": [
+        "పెరి పెరి ఫ్రైస్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2004"
+    },
+    {
+      "name": "Garlic Bread",
+      "description": "Toasted garlic bread slices.",
+      "searchNames": [
+        "గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Cheese Garlic Bread",
+      "description": "Garlic bread with cheese.",
+      "searchNames": [
+        "చీజ్ గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Veg Puff",
+      "description": "Bakery vegetable puff.",
+      "searchNames": [
+        "వెజ్ పఫ్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Egg Puff",
+      "description": "Bakery egg puff.",
+      "searchNames": [
+        "ఎగ్ పఫ్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chicken Puff",
+      "description": "Bakery chicken puff.",
+      "searchNames": [
+        "చికెన్ పఫ్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Butter Croissant",
+      "description": "Flaky butter croissant.",
+      "searchNames": [
+        "క్రోసాంట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chocolate Muffin",
+      "description": "Cafe chocolate muffin.",
+      "searchNames": [
+        "మఫిన్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Blueberry Muffin",
+      "description": "Cafe blueberry muffin.",
+      "searchNames": [
+        "బ్లూబెర్రీ మఫిన్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Banana Bread Slice",
+      "description": "Slice of banana bread.",
+      "searchNames": [
+        "బనానా బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chocolate Brownie",
+      "description": "Fudgy chocolate brownie.",
+      "searchNames": [
+        "బ్రౌనీ"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Brownie with Ice Cream",
+      "description": "Warm brownie with vanilla scoop.",
+      "searchNames": [
+        "బ్రౌనీ విత్ ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "New York Cheesecake",
+      "description": "Slice of baked cheesecake.",
+      "searchNames": [
+        "చీజ్ కేక్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chocolate Truffle Pastry",
+      "description": "Chocolate truffle pastry slice.",
+      "searchNames": [
+        "ట్రఫుల్ పేస్ట్రీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Red Velvet Pastry",
+      "description": "Red velvet pastry slice.",
+      "searchNames": [
+        "రెడ్ వెల్వెట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Black Forest Pastry",
+      "description": "Black forest pastry slice.",
+      "searchNames": [
+        "బ్లాక్ ఫారెస్ట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Cookie",
+      "description": "Fresh baked chocolate chip cookie.",
+      "searchNames": [
+        "కుకీ"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Masala Maggi",
+      "description": "Cafe-style masala Maggi.",
+      "searchNames": [
+        "మసాలా మ్యాగీ"
+      ],
+      "categories": [
+        "Cafe Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Cheese Maggi",
+      "description": "Maggi with cheese.",
+      "searchNames": [
+        "చీజ్ మ్యాగీ"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "White Sauce Pasta",
+      "description": "Creamy white sauce pasta.",
+      "searchNames": [
+        "వైట్ సాస్ పాస్తా"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Red Sauce Pasta",
+      "description": "Tomato red sauce pasta.",
+      "searchNames": [
+        "రెడ్ సాస్ పాస్తా"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Penne Arrabbiata",
+      "description": "Spicy arrabbiata pasta.",
+      "searchNames": [
+        "అరబియాటా"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Veg Wrap",
+      "description": "Vegetable wrap with mayo.",
+      "searchNames": [
+        "వెజ్ ర్యాప్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken Wrap",
+      "description": "Chicken wrap with salad.",
+      "searchNames": [
+        "చికెన్ ర్యాప్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Caesar Salad",
+      "description": "Cafe Caesar salad.",
+      "searchNames": [
+        "సీజర్ సలాడ్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Tomato Soup",
+      "description": "Cafe tomato soup with bread.",
+      "searchNames": [
+        "టమాటా సూప్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "2104"
+    },
+    {
+      "name": "Sweet Corn Soup",
+      "description": "Creamy sweet corn soup.",
+      "searchNames": [
+        "స్వీట్ కార్న్ సూప్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "2104"
+    },
+    {
+      "name": "Masala Omelette",
+      "description": "Two-egg masala omelette with toast.",
+      "searchNames": [
+        "ఆమ్లెట్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Bread Butter Toast",
+      "description": "Toasted bread with butter.",
+      "searchNames": [
+        "బ్రెడ్ టోస్ట్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Pancake Stack",
+      "description": "Two pancakes with honey.",
+      "searchNames": [
+        "పాన్‌కేక్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Waffle with Maple",
+      "description": "Belgian waffle with maple syrup.",
+      "searchNames": [
+        "వాఫుల్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Idli Sambar",
+      "description": "Cafe breakfast idli with sambar.",
+      "searchNames": [
+        "ఇడ్లీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Masala Dosa",
+      "description": "Cafe breakfast masala dosa.",
+      "searchNames": [
+        "మసాలా దోశ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Filter Coffee Flask 500 ml",
+      "description": "Takeaway flask of filter coffee.",
+      "searchNames": [
+        "కాఫీ ఫ్లాస్క్"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Packed Cookies 200 g",
+      "description": "Cafe packed butter cookies.",
+      "searchNames": [
+        "కుకీస్ ప్యాక్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Coffee Beans 250 g",
+      "description": "House blend coffee beans.",
+      "searchNames": [
+        "కాఫీ బీన్స్"
+      ],
+      "categories": [
+        "Coffee & Tea"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Ground Coffee 250 g",
+      "description": "House blend ground coffee.",
+      "searchNames": [
+        "గ్రౌండ్ కాఫీ"
+      ],
+      "categories": [
+        "Coffee & Tea"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Tea Bags Box",
+      "description": "Assorted tea bags box.",
+      "searchNames": [
+        "టీ బ్యాగ్స్"
+      ],
+      "categories": [
+        "Coffee & Tea"
+      ],
+      "brands": [],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Chocolate Chip Cookie",
+      "description": "Large chocolate chip cookie.",
+      "searchNames": [
+        "చాక్లెట్ చిప్ కుకీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Cinnamon Roll",
+      "description": "Iced cinnamon roll.",
+      "searchNames": [
+        "సిన్నమన్ రోల్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Veg Quiche",
+      "description": "Slice of vegetable quiche.",
+      "searchNames": [
+        "కిష్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chicken Salad Bowl",
+      "description": "Grilled chicken salad bowl.",
+      "searchNames": [
+        "చికెన్ సలాడ్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Affogato",
+      "description": "Vanilla ice cream with espresso.",
+      "searchNames": [
+        "అఫోగాటో"
+      ],
+      "categories": [
+        "Ice Cream & Desserts",
+        "Coffee & Tea"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Iced Americano",
+      "description": "Espresso over ice.",
+      "searchNames": [
+        "ఐస్డ్ అమెరికానో"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Turmeric Latte",
+      "description": "Golden milk latte.",
+      "searchNames": [
+        "హల్దీ లాట్టే"
+      ],
+      "categories": [
+        "Coffee & Tea",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Peach Iced Tea",
+      "description": "Chilled peach iced tea.",
+      "searchNames": [
+        "ఐస్డ్ టీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Nutella Crepe",
+      "description": "Sweet crepe with Nutella.",
+      "searchNames": [
+        "క్రేప్"
+      ],
+      "categories": [
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    }
+  ],
+  "services": [
+    {
+      "name": "Table Reservation",
+      "description": "Reserve a cafe table for a given time.",
+      "searchNames": [
+        "table booking"
+      ],
+      "categories": [
+        "Cafe Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Home Delivery",
+      "description": "Deliver cafe orders nearby.",
+      "searchNames": [
+        "cafe delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Office Coffee Delivery",
+      "description": "Deliver flasks of coffee to a nearby office.",
+      "searchNames": [
+        "office coffee"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Birthday Table Setup",
+      "description": "Set up a small birthday table at the cafe.",
+      "searchNames": [
+        "birthday setup"
+      ],
+      "categories": [
+        "Cafe Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Private Cafe Booking",
+      "description": "Book the cafe space for a small gathering.",
+      "searchNames": [
+        "private booking"
+      ],
+      "categories": [
+        "Cafe Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Custom Cake Preorder",
+      "description": "Take a preorder for a celebration cake.",
+      "searchNames": [
+        "cake preorder"
+      ],
+      "categories": [
+        "Bakery Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Barista Workshop",
+      "description": "One-hour home barista workshop at the cafe.",
+      "searchNames": [
+        "barista class"
+      ],
+      "categories": [
+        "Cafe Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9992"
+    }
+  ],
+  "packages": []
+}

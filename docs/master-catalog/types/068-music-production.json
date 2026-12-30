@@ -1,0 +1,1307 @@
+{
+  "businessTypeId": 68,
+  "businessTypeName": "Music Production",
+  "businessTypeStatus": 1,
+  "description": "Records and produces music albums.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Studio Session Hour Card",
+      "description": "Prepaid card covering one hour of recording-studio time.",
+      "searchNames": [
+        "studio hour"
+      ],
+      "categories": [
+        "Music Production Services",
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "4907",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blank Audio CD Pack",
+      "description": "Pack of blank audio CDs for demo masters and client copies.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8523",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "USB Demo Drive 32GB",
+      "description": "USB drive pre-labelled for handing over demo mixes and stems.",
+      "searchNames": [
+        "demo pendrive"
+      ],
+      "categories": [
+        "Electronics",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "8523",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Studio Headphones",
+      "description": "Closed-back studio headphones for tracking and mix review.",
+      "searchNames": [
+        "studio headphone"
+      ],
+      "categories": [
+        "Audio Devices",
+        "Music Instruments"
+      ],
+      "brands": [
+        "Sony",
+        "Sennheiser",
+        "JBL"
+      ],
+      "hsnCode": "8518",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dynamic Vocal Microphone",
+      "description": "Dynamic vocal microphone for live tracking and scratch vocals.",
+      "searchNames": [
+        "vocal mic"
+      ],
+      "categories": [
+        "Microphones",
+        "Audio Devices"
+      ],
+      "brands": [
+        "Sennheiser"
+      ],
+      "hsnCode": "8518",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Condenser Microphone",
+      "description": "Large-diaphragm condenser microphone for studio vocals and acoustic instruments.",
+      "searchNames": [],
+      "categories": [
+        "Microphones",
+        "Audio Devices"
+      ],
+      "brands": [
+        "Sennheiser"
+      ],
+      "hsnCode": "8518",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microphone Pop Filter",
+      "description": "Pop filter for vocal recording sessions.",
+      "searchNames": [],
+      "categories": [
+        "Microphones",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8518",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "XLR Microphone Cable 5m",
+      "description": "Five-metre XLR cable for studio microphone hookup.",
+      "searchNames": [],
+      "categories": [
+        "Audio Devices",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8544",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Instrument Cable 3m",
+      "description": "Three-metre instrument cable for guitar or keyboard DI.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8544",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar String Set Acoustic",
+      "description": "Full set of acoustic guitar strings sold at the studio desk.",
+      "searchNames": [
+        "guitar strings"
+      ],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "9209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar String Set Electric",
+      "description": "Full set of electric guitar strings.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "9209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drum Stick Pair",
+      "description": "Matched pair of wooden drum sticks.",
+      "searchNames": [
+        "drumsticks"
+      ],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "9209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar Pick Pack",
+      "description": "Pack of mixed-thickness guitar picks.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Keyboard Sustain Pedal",
+      "description": "Sustain pedal for studio keyboard tracking.",
+      "searchNames": [],
+      "categories": [
+        "Keyboards",
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "9209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Studio Monitor Isolation Pads",
+      "description": "Pair of isolation pads for nearfield studio monitors.",
+      "searchNames": [],
+      "categories": [
+        "Audio Devices",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8518",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lyric Notebook",
+      "description": "Ruled notebook used for lyric drafts during writing sessions.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sheet Music Print Pack",
+      "description": "Printed lead sheets or piano-vocal scores from a finished arrangement.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "4904",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Album Artwork Print Proof",
+      "description": "Colour proof print of album cover artwork before final release.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "4911",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Physical Album CD",
+      "description": "Pressed CD of a studio-produced album or EP.",
+      "searchNames": [
+        "music cd"
+      ],
+      "categories": [
+        "Music Instruments",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "8523",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vinyl Record Pressing Copy",
+      "description": "Single vinyl copy of a studio release for the artist archive.",
+      "searchNames": [
+        "vinyl record"
+      ],
+      "categories": [
+        "Music Instruments",
+        "Collectibles"
+      ],
+      "brands": [],
+      "hsnCode": "8523",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Artist Merchandise T-Shirt",
+      "description": "T-shirt printed with the artist or album artwork.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6109",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "In-Ear Monitor Pair",
+      "description": "Basic in-ear monitors for tracking and rehearsal.",
+      "searchNames": [],
+      "categories": [
+        "Audio Devices",
+        "Music Instruments"
+      ],
+      "brands": [
+        "Sennheiser",
+        "JBL"
+      ],
+      "hsnCode": "8518",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Vocal Recording Session",
+      "description": "One-hour vocal tracking session with an engineer in the live room.",
+      "searchNames": [
+        "vocal recording"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Instrument Tracking Session",
+      "description": "One-hour instrument tracking session for guitar, keys, drums or percussion.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Full Band Recording Day",
+      "description": "Full-day live-band recording covering drums, bass, guitars and scratch vocals.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Podcast Recording Session",
+      "description": "Two-person podcast recording with treated room and backup files.",
+      "searchNames": [
+        "podcast recording"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Voice Over Recording",
+      "description": "Voice-over recording for ads, IVR, e-learning or narration.",
+      "searchNames": [
+        "voice over"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ADR and Dubbing Session",
+      "description": "Dialogue replacement and dubbing session locked to picture.",
+      "searchNames": [
+        "dubbing"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mixing Session",
+      "description": "Stereo mix session for a song, EP track or podcast episode.",
+      "searchNames": [
+        "audio mixing"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mastering Session",
+      "description": "Mastering of a mixed track for streaming, CD or broadcast delivery.",
+      "searchNames": [
+        "audio mastering"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stem Mixing for Film",
+      "description": "Stem mix delivery for film, ad or web picture.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Music Arrangement",
+      "description": "Arrangement of a song for band, orchestra or electronic production.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Beat Production",
+      "description": "Custom beat or backing-track production for a vocalist or rapper.",
+      "searchNames": [
+        "beat making"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lyric Writing Support",
+      "description": "Writing or polish of lyrics in Hindi, English or a regional language.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Melody Composition",
+      "description": "Original melody composition for a brief, ad or independent single.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jingle Production",
+      "description": "Short jingle production for radio, retail or brand films.",
+      "searchNames": [
+        "jingle"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Background Score Cue",
+      "description": "Background score cue composed and delivered for picture.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Session Musician Booking",
+      "description": "Booking of a session guitarist, drummer, flautist or tabla player.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Choir Recording Session",
+      "description": "Multi-voice choir or group vocal recording session.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Concert Multitrack Record",
+      "description": "On-location multitrack recording of a live concert or temple programme.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rehearsal Room Hour",
+      "description": "One-hour rehearsal room hire with basic PA.",
+      "searchNames": [
+        "rehearsal room"
+      ],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vocal Tuning and Editing",
+      "description": "Pitch correction, timing edit and comping of recorded vocals.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Noise Cleanup and Restoration",
+      "description": "Cleanup of hiss, hum, clicks and room noise from a recording.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Podcast Editing",
+      "description": "Edit, level and export of a recorded podcast episode.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Radio Edit Preparation",
+      "description": "Preparation of a radio edit with clean intro, outro and duration.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Streaming Delivery Prep",
+      "description": "Export of masters to streaming loudness and metadata requirements.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ISRC and Metadata Setup",
+      "description": "Assignment support for track titles, artist names and ISRC-ready metadata.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Album Sequencing",
+      "description": "Sequencing and gap planning for an EP or full album.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cover Song Production",
+      "description": "Full production of a licensed or original cover version.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Film Song Pre Production",
+      "description": "Pre-production session covering scratch, tempo map and guide vocals for a film song.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dolby Atmos Mix Consult",
+      "description": "Consultation and prep for an immersive Atmos music mix.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Remote Mix Review",
+      "description": "Online mix-review session with timestamped notes from the artist.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Studio Orientation for New Artists",
+      "description": "Orientation covering studio etiquette, file naming and session planning.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microphone Technique Coaching",
+      "description": "Short coaching on mic distance, plosives and headphone mix for vocalists.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Studio Setup Consult",
+      "description": "Consultation on room treatment, interface and monitoring for a home studio.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "On Location Interview Record",
+      "description": "Location recording of interviews with lav and backup recorder.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Audiobook Chapter Record",
+      "description": "Recording of one audiobook chapter with punch-in support.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Karaoke Track Preparation",
+      "description": "Preparation of a karaoke backing track from a finished production.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Remix Production",
+      "description": "Remix of an existing track for club, radio or social edits.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sound Logo Design",
+      "description": "Short sonic logo or mnemonic composed for a brand.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Foley Recording Session",
+      "description": "Foley recording of footsteps, cloth and props locked to picture.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Music Video Playback Session",
+      "description": "Studio playback and click-track session for a music-video shoot.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Artist Demo Package Session",
+      "description": "Half-day session covering two demo songs with a basic mix.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tabla and Percussion Overdub",
+      "description": "Overdub session for tabla, dholak or other Indian percussion.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "String Section Overdub",
+      "description": "Overdub session for violin or small string section.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mixing Recall Revision",
+      "description": "Recall of a stored mix for a client revision round.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Archive Tape Transfer",
+      "description": "Transfer of cassette or DAT archive material to digital files.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Loudness Check for Broadcast",
+      "description": "Loudness and peak check of a master against broadcast delivery specs.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Session File Backup and Delivery",
+      "description": "Backup of session files and delivery on drive or secure download.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Song Copyright Filing Support",
+      "description": "Paperwork support for lyric and composition copyright filing.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Producer Listening Session",
+      "description": "Producer listening and direction session before tracking begins.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Stream Audio Mix",
+      "description": "Live audio mix for a streamed concert or studio session.",
+      "searchNames": [],
+      "categories": [
+        "Music Production Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999613",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

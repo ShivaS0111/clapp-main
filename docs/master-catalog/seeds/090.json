@@ -1,0 +1,1045 @@
+{
+  "products": [
+    {
+      "name": "Fashion Sketchbook A4",
+      "description": "Hardbound sketchbook for fashion illustration.",
+      "searchNames": [
+        "sketchbook"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Classmate"
+      ],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Fashion Illustration Marker Set",
+      "description": "Alcohol markers for fashion sketches.",
+      "searchNames": [
+        "markers"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Camlin"
+      ],
+      "hsnCode": "9608"
+    },
+    {
+      "name": "Colour Pencil Set 24",
+      "description": "Colour pencils for fabric and skin tones.",
+      "searchNames": [
+        "colour pencils"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Camlin"
+      ],
+      "hsnCode": "9609"
+    },
+    {
+      "name": "Pattern Drafting Paper Roll",
+      "description": "Wide paper for pattern drafting.",
+      "searchNames": [
+        "drafting paper"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4802"
+    },
+    {
+      "name": "Muslin Cloth per metre",
+      "description": "Unbleached muslin for toiles.",
+      "searchNames": [
+        "muslin"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Calico Cloth per metre",
+      "description": "Calico for sample garments.",
+      "searchNames": [
+        "calico"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Dress Form Female",
+      "description": "Adjustable female dress form.",
+      "searchNames": [
+        "mannequin",
+        "dummy"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9618"
+    },
+    {
+      "name": "Dress Form Male",
+      "description": "Male dress form for menswear.",
+      "searchNames": [
+        "male dummy"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9618"
+    },
+    {
+      "name": "Mini Dress Form",
+      "description": "Table-top mini mannequin.",
+      "searchNames": [
+        "mini dummy"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9618"
+    },
+    {
+      "name": "Tailor Measuring Tape Studio",
+      "description": "Studio measuring tape.",
+      "searchNames": [
+        "tape"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9017"
+    },
+    {
+      "name": "French Curve Set",
+      "description": "French curves for pattern making.",
+      "searchNames": [
+        "french curve"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9017"
+    },
+    {
+      "name": "L-Square Ruler",
+      "description": "L-square for pattern drafting.",
+      "searchNames": [
+        "l square"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9017"
+    },
+    {
+      "name": "Hip Curve Ruler",
+      "description": "Hip curve for skirts and trousers.",
+      "searchNames": [
+        "hip curve"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9017"
+    },
+    {
+      "name": "Tracing Wheel Studio",
+      "description": "Serrated tracing wheel.",
+      "searchNames": [
+        "tracing wheel"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9017"
+    },
+    {
+      "name": "Dressmaker Pins Studio Box",
+      "description": "Pins for draping and fittings.",
+      "searchNames": [
+        "pins"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "7319"
+    },
+    {
+      "name": "Fabric Swatch Book Cotton",
+      "description": "Cotton swatch book for client selection.",
+      "searchNames": [
+        "swatches"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Silk Swatch Cards",
+      "description": "Silk and blend swatch cards.",
+      "searchNames": [
+        "silk swatch"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Colour Swatch Book",
+      "description": "Colour reference book for palettes.",
+      "searchNames": [
+        "colour book"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Mood Board Pins Pack",
+      "description": "Pins for mood boards.",
+      "searchNames": [
+        "board pins"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7319"
+    },
+    {
+      "name": "Cork Mood Board",
+      "description": "Cork board for design mood boards.",
+      "searchNames": [
+        "mood board"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4503"
+    },
+    {
+      "name": "Design Portfolio Folder A3",
+      "description": "A3 portfolio folder for sketches.",
+      "searchNames": [
+        "portfolio"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Garment Cover Studio",
+      "description": "Cover for finished couture garments.",
+      "searchNames": [
+        "garment bag"
+      ],
+      "categories": [
+        "Fashion",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Sample Garment Bag",
+      "description": "Bag for sample garments.",
+      "searchNames": [
+        "sample bag"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Hang Tags Pack of 50",
+      "description": "Blank hang tags for collections.",
+      "searchNames": [
+        "hang tag"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4821"
+    },
+    {
+      "name": "Care Labels Pack",
+      "description": "Wash care labels for garments.",
+      "searchNames": [
+        "care label"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5807"
+    },
+    {
+      "name": "Brand Woven Labels Pack",
+      "description": "Blank woven labels for branding.",
+      "searchNames": [
+        "brand label"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5807"
+    },
+    {
+      "name": "Tissue Paper Pack",
+      "description": "Tissue for packing couture pieces.",
+      "searchNames": [
+        "tissue"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4803"
+    },
+    {
+      "name": "Fabric Marker Pen",
+      "description": "Air-erase fabric marker.",
+      "searchNames": [
+        "fabric pen"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9608"
+    },
+    {
+      "name": "Tailor Chalk Studio",
+      "description": "Chalk for fittings.",
+      "searchNames": [
+        "chalk"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9609"
+    },
+    {
+      "name": "Lookbook Print Sample",
+      "description": "Printed lookbook of a studio collection.",
+      "searchNames": [
+        "lookbook"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Muslin Draping Fabric 5 m",
+      "description": "Five-metre muslin bundle for draping.",
+      "searchNames": [
+        "draping fabric"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Shoulder Pads Couture Pair",
+      "description": "Couture shoulder pads.",
+      "searchNames": [
+        "pads"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6117"
+    },
+    {
+      "name": "Invisible Zip Couture",
+      "description": "Fine invisible zip for couture dresses.",
+      "searchNames": [
+        "zip"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9607"
+    },
+    {
+      "name": "Silk Thread Spool",
+      "description": "Silk thread for couture finishing.",
+      "searchNames": [
+        "silk thread"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5006"
+    },
+    {
+      "name": "Beading Needle Pack",
+      "description": "Fine needles for beadwork.",
+      "searchNames": [
+        "beading needle"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "7319"
+    },
+    {
+      "name": "Sequin Mix Couture",
+      "description": "Sequins for couture embellishment.",
+      "searchNames": [
+        "sequins"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    }
+  ],
+  "services": [
+    {
+      "name": "Designer Blouse Stitching",
+      "description": "Studio designer blouse with fittings.",
+      "searchNames": [
+        "designer blouse"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Dress Stitching",
+      "description": "Custom dress stitching at the studio.",
+      "searchNames": [
+        "dress"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Saree Pico",
+      "description": "Saree pico finishing.",
+      "searchNames": [
+        "pico"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Saree Fall",
+      "description": "Saree fall attachment.",
+      "searchNames": [
+        "fall"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Custom Stitching",
+      "description": "Custom garment from client fabric.",
+      "searchNames": [
+        "custom stitch"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Alterations",
+      "description": "Couture and ready-wear alterations.",
+      "searchNames": [
+        "alter"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Design Consultation",
+      "description": "First design consultation for a custom outfit.",
+      "searchNames": [
+        "design consult"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Sketch to Sample",
+      "description": "Turn a client sketch into a sample garment.",
+      "searchNames": [
+        "sample making"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Bridal Wear Design",
+      "description": "Design and make a bridal lehenga or gown.",
+      "searchNames": [
+        "bridal design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 10080,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Couture Gown Making",
+      "description": "Made-to-measure couture gown.",
+      "searchNames": [
+        "gown"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 10080,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Custom Lehenga Design",
+      "description": "Design and stitch a custom lehenga set.",
+      "searchNames": [
+        "lehenga design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 10080,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Custom Saree Blouse Design",
+      "description": "Design a blouse to match a saree.",
+      "searchNames": [
+        "blouse design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Menswear Design Consult",
+      "description": "Design consultation for sherwani or suit.",
+      "searchNames": [
+        "menswear design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Kidswear Design",
+      "description": "Design and sample a kids outfit.",
+      "searchNames": [
+        "kids design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Costume Design for Stage",
+      "description": "Costume design for theatre or dance.",
+      "searchNames": [
+        "costume"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Collection Development",
+      "description": "Develop a small seasonal collection.",
+      "searchNames": [
+        "collection"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 20160,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Pattern Making Service",
+      "description": "Draft a pattern from measurements.",
+      "searchNames": [
+        "pattern"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Draping Session",
+      "description": "Drape muslin on a dress form with the client.",
+      "searchNames": [
+        "draping"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Fabric Selection Session",
+      "description": "Help the client choose fabric and trims.",
+      "searchNames": [
+        "fabric select"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Fitting Session Couture",
+      "description": "Couture fitting of a work-in-progress garment.",
+      "searchNames": [
+        "fitting"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Toile Fitting",
+      "description": "Fit a muslin toile before cutting fashion fabric.",
+      "searchNames": [
+        "toile"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Final Fitting",
+      "description": "Final fitting and finishing notes.",
+      "searchNames": [
+        "final trial"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Runway Styling",
+      "description": "Style looks for a runway or presentation.",
+      "searchNames": [
+        "runway"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Photoshoot Styling",
+      "description": "Style garments for a lookbook shoot.",
+      "searchNames": [
+        "styling"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Mood Board Creation",
+      "description": "Create a mood board for a collection or outfit.",
+      "searchNames": [
+        "moodboard"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Tech Pack Preparation",
+      "description": "Prepare a tech pack for production.",
+      "searchNames": [
+        "tech pack"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Size Grading Service",
+      "description": "Grade a pattern across sizes.",
+      "searchNames": [
+        "grading"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Embroidery Design",
+      "description": "Design embroidery placement and motif.",
+      "searchNames": [
+        "embroidery design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Surface Ornamentation",
+      "description": "Plan beads, sequins and applique on a garment.",
+      "searchNames": [
+        "ornamentation"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Capsule Collection Design",
+      "description": "Design a five-look capsule.",
+      "searchNames": [
+        "capsule"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 10080,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Uniform Design",
+      "description": "Design staff or school uniforms.",
+      "searchNames": [
+        "uniform design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Resort Wear Design",
+      "description": "Design resort and vacation wear.",
+      "searchNames": [
+        "resort wear"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Indo Western Design",
+      "description": "Design indo-western outfits.",
+      "searchNames": [
+        "indo western"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Maternity Wear Design",
+      "description": "Design maternity occasion wear.",
+      "searchNames": [
+        "maternity design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Plus Size Design",
+      "description": "Design plus-size custom garments.",
+      "searchNames": [
+        "plus size design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Sustainable Fashion Consult",
+      "description": "Consult on fabric waste and sustainable making.",
+      "searchNames": [
+        "sustainable fashion"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Colour Consultation Fashion",
+      "description": "Personal colour consultation for wardrobe.",
+      "searchNames": [
+        "colour consult"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Personal Wardrobe Edit",
+      "description": "Edit and plan a client's wardrobe.",
+      "searchNames": [
+        "wardrobe edit"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Lookbook Shoot Coordination",
+      "description": "Coordinate a small lookbook shoot.",
+      "searchNames": [
+        "lookbook shoot"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Sample Stitching",
+      "description": "Stitch a sample from studio pattern.",
+      "searchNames": [
+        "sample stitch"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Beadwork on Couture",
+      "description": "Hand beadwork on a couture garment.",
+      "searchNames": [
+        "beadwork"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Print Design for Fabric",
+      "description": "Design a print to be placed on fabric.",
+      "searchNames": [
+        "print design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Textile Design Consult",
+      "description": "Consult on weave, print and surface for a line.",
+      "searchNames": [
+        "textile design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Accessory Design Consult",
+      "description": "Design bags or jewellery to match a collection.",
+      "searchNames": [
+        "accessory design"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Online Design Review",
+      "description": "Video review of sketches and fittings.",
+      "searchNames": [
+        "online consult"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Home Measurement Visit",
+      "description": "Take measurements at the client's home.",
+      "searchNames": [
+        "home measurement"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998822"
+    }
+  ],
+  "packages": []
+}

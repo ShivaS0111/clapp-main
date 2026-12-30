@@ -1,0 +1,991 @@
+{
+  "products": [
+    {
+      "name": "OPC 53 Grade Cement 50 kg Bag",
+      "description": "Ordinary Portland Cement 53 grade bag used for RCC and structural concrete.",
+      "searchNames": [
+        "cement",
+        "opc cement"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "UltraTech"
+      ],
+      "hsnCode": "25232910"
+    },
+    {
+      "name": "PPC Cement 50 kg Bag",
+      "description": "Portland Pozzolana Cement bag commonly used for plaster and masonry.",
+      "searchNames": [
+        "ppc cement"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "ACC"
+      ],
+      "hsnCode": "25232930"
+    },
+    {
+      "name": "TMT Steel Bar Fe 500D 12 mm",
+      "description": "Fe 500D TMT reinforcement bar, 12 mm, sold per tonne or cut length for RCC work.",
+      "searchNames": [
+        "tmt bar",
+        "sariya"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Tata Tiscon"
+      ],
+      "hsnCode": "72142090"
+    },
+    {
+      "name": "TMT Steel Bar Fe 500D 8 mm",
+      "description": "Fe 500D TMT bar, 8 mm, used for stirrups and light reinforcement.",
+      "searchNames": [
+        "8mm tmt"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "JSW Neosteel"
+      ],
+      "hsnCode": "72142090"
+    },
+    {
+      "name": "River Sand per Brass",
+      "description": "Construction sand supplied per brass for concrete and masonry, subject to local availability.",
+      "searchNames": [
+        "reti",
+        "sand"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "25059000"
+    },
+    {
+      "name": "M Sand per Brass",
+      "description": "Manufactured sand supplied per brass as an alternative to river sand.",
+      "searchNames": [
+        "m sand"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "25171010"
+    },
+    {
+      "name": "20 mm Coarse Aggregate per Brass",
+      "description": "20 mm crushed stone aggregate for RCC concrete.",
+      "searchNames": [
+        "gitti",
+        "aggregate"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "25171010"
+    },
+    {
+      "name": "Red Clay Bricks per Thousand",
+      "description": "Standard red clay bricks supplied per thousand for masonry walls.",
+      "searchNames": [
+        "eent",
+        "bricks"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "69041000"
+    },
+    {
+      "name": "AAC Block 600x200x150 mm",
+      "description": "Autoclaved aerated concrete block for faster masonry with better insulation.",
+      "searchNames": [
+        "aac block"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "68101190"
+    },
+    {
+      "name": "Ready Mix Concrete M25 per Cubic Metre",
+      "description": "M25 ready-mix concrete delivered by transit mixer for slabs and columns.",
+      "searchNames": [
+        "rmc",
+        "ready mix"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "38245010"
+    },
+    {
+      "name": "Vitrified Floor Tile 600x600 mm",
+      "description": "Double-charge vitrified tile for residential and commercial flooring.",
+      "searchNames": [
+        "floor tile"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Kajaria"
+      ],
+      "hsnCode": "69072100"
+    },
+    {
+      "name": "Ceramic Wall Tile 300x450 mm",
+      "description": "Ceramic wall tile for bathrooms and kitchens.",
+      "searchNames": [
+        "wall tile"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Somany"
+      ],
+      "hsnCode": "69072300"
+    },
+    {
+      "name": "Asian Paints Apex Exterior Emulsion 20 L",
+      "description": "Exterior emulsion paint for weather protection of plastered walls.",
+      "searchNames": [
+        "exterior paint"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Asian Paints"
+      ],
+      "hsnCode": "32091090"
+    },
+    {
+      "name": "Birla White WallCare Putty 40 kg",
+      "description": "White cement-based wall putty for interior and exterior finishing.",
+      "searchNames": [
+        "wall putty"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Birla White"
+      ],
+      "hsnCode": "32141000"
+    },
+    {
+      "name": "CPVC Pipe 1 inch per Length",
+      "description": "CPVC plumbing pipe for hot and cold water lines.",
+      "searchNames": [
+        "cpvc pipe"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Astral"
+      ],
+      "hsnCode": "39172390"
+    },
+    {
+      "name": "PVC SWR Pipe 110 mm per Length",
+      "description": "SWR drainage pipe for soil and waste lines.",
+      "searchNames": [
+        "swr pipe"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Supreme"
+      ],
+      "hsnCode": "39172390"
+    },
+    {
+      "name": "Electrical Copper Wire 2.5 sq mm Coil",
+      "description": "FR copper house wire coil for lighting and power circuits.",
+      "searchNames": [
+        "house wire"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Polycab"
+      ],
+      "hsnCode": "85444999"
+    },
+    {
+      "name": "Modular Switch and Socket Set",
+      "description": "Modular switch, socket and plate set for a typical room.",
+      "searchNames": [
+        "modular switch"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Anchor"
+      ],
+      "hsnCode": "85365090"
+    },
+    {
+      "name": "Waterproofing Chemical 20 L",
+      "description": "Integral or coating waterproofing chemical for terraces and wet areas.",
+      "searchNames": [
+        "waterproofing chemical"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Dr. Fixit"
+      ],
+      "hsnCode": "38244090"
+    },
+    {
+      "name": "Construction Binding Wire 18 Gauge",
+      "description": "Annealed binding wire used to tie reinforcement bars.",
+      "searchNames": [
+        "binding wire"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "72172010"
+    },
+    {
+      "name": "Shuttering Plywood 12 mm Sheet",
+      "description": "Film-faced or commercial plywood sheet used for concrete shuttering.",
+      "searchNames": [
+        "shuttering ply"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44123390"
+    },
+    {
+      "name": "GI Binding and Scaffolding Pipe 40 mm",
+      "description": "Mild steel scaffolding pipe used for staging on site.",
+      "searchNames": [
+        "scaffolding pipe"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "73063090"
+    },
+    {
+      "name": "Safety Helmet ISI Marked",
+      "description": "ISI-marked construction safety helmet for site workers and visitors.",
+      "searchNames": [
+        "safety helmet"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "65061010"
+    },
+    {
+      "name": "Construction Safety Jacket Reflective",
+      "description": "High-visibility reflective jacket for site staff.",
+      "searchNames": [
+        "safety jacket"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "62113300"
+    },
+    {
+      "name": "Wheelbarrow Heavy Duty",
+      "description": "Steel wheelbarrow for moving sand, mortar and debris on site.",
+      "searchNames": [
+        "wheelbarrow"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "87168020"
+    },
+    {
+      "name": "Concrete Cover Block Pack",
+      "description": "Cover blocks to maintain reinforcement cover in RCC members.",
+      "searchNames": [
+        "cover block"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "68109990"
+    },
+    {
+      "name": "Tile Adhesive 20 kg Bag",
+      "description": "Polymer tile adhesive for vitrified and ceramic tiles.",
+      "searchNames": [
+        "tile adhesive"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Roff"
+      ],
+      "hsnCode": "32149090"
+    },
+    {
+      "name": "White Cement 5 kg Bag",
+      "description": "White cement for tile joints, POP finishing and decorative work.",
+      "searchNames": [
+        "white cement"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Birla White"
+      ],
+      "hsnCode": "25232100"
+    },
+    {
+      "name": "Aluminium Sliding Window per Sq Ft",
+      "description": "Powder-coated aluminium sliding window fabricated to opening size.",
+      "searchNames": [
+        "aluminium window"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "76101000"
+    },
+    {
+      "name": "Flush Door 32 mm with Frame",
+      "description": "Flush door shutter with wooden frame for internal rooms.",
+      "searchNames": [
+        "flush door"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "44182010"
+    },
+    {
+      "name": "CP Bathroom Fitting Set",
+      "description": "Chrome-plated basin mixer, health faucet and angle valves for one bathroom.",
+      "searchNames": [
+        "bathroom fittings"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Jaquar"
+      ],
+      "hsnCode": "84818090"
+    },
+    {
+      "name": "LED Panel Light 18 W",
+      "description": "Recessed LED panel light for site offices and completed interiors.",
+      "searchNames": [
+        "panel light"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "94054200"
+    },
+    {
+      "name": "Water Storage Tank 1000 L Triple Layer",
+      "description": "1000 litre triple-layer overhead water tank.",
+      "searchNames": [
+        "water tank"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Sintex"
+      ],
+      "hsnCode": "39251000"
+    },
+    {
+      "name": "Construction Debris Bag Heavy Duty",
+      "description": "Heavy-duty debris bag for segregated construction waste.",
+      "searchNames": [
+        "debris bag"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39232990"
+    }
+  ],
+  "services": [
+    {
+      "name": "Residential House Construction Turnkey",
+      "description": "Turnkey construction of an independent house from foundation to finishing.",
+      "searchNames": [
+        "ghar construction",
+        "house construction"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Villa Construction Contract",
+      "description": "Villa construction covering structure, MEP and agreed finishes.",
+      "searchNames": [
+        "villa construction"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Apartment Building RCC Structure Work",
+      "description": "RCC frame construction for a low-rise apartment building.",
+      "searchNames": [
+        "rcc structure"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Commercial Building Construction",
+      "description": "Construction of a shop, office or mixed-use commercial building.",
+      "searchNames": [
+        "commercial construction"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995412"
+    },
+    {
+      "name": "Warehouse and Godown Construction",
+      "description": "Industrial shed or godown construction with flooring and basic services.",
+      "searchNames": [
+        "godown construction"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995412"
+    },
+    {
+      "name": "Foundation and Footing Work",
+      "description": "Excavation, PCC, footings and plinth beam work for a new building.",
+      "searchNames": [
+        "foundation work"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Brick Masonry Wall Construction",
+      "description": "Brick or block masonry for internal and external walls.",
+      "searchNames": [
+        "masonry work"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "RCC Slab Casting",
+      "description": "Shuttering, reinforcement and concreting of a floor slab.",
+      "searchNames": [
+        "slab casting"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Internal Plastering Work",
+      "description": "Cement plaster on internal walls and ceilings.",
+      "searchNames": [
+        "plaster"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "External Plastering and Elevation Finish",
+      "description": "External plaster, grooves and elevation finishing.",
+      "searchNames": [
+        "external plaster"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Flooring Tile Installation",
+      "description": "Supply coordination and laying of vitrified or ceramic floor tiles.",
+      "searchNames": [
+        "tile flooring"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Bathroom Waterproofing and Tiling",
+      "description": "Wet-area waterproofing, slope and wall-floor tiling for bathrooms.",
+      "searchNames": [
+        "bathroom waterproofing"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Terrace Waterproofing Treatment",
+      "description": "Terrace cleaning, crack filling and waterproof coating or membrane.",
+      "searchNames": [
+        "terrace waterproofing"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Electrical Wiring for New Building",
+      "description": "Concealed electrical wiring, DB, earthing and fixture points.",
+      "searchNames": [
+        "electrical wiring"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Plumbing and Sanitary Installation",
+      "description": "Water supply, drainage and sanitary fixture installation.",
+      "searchNames": [
+        "plumbing work"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Painting Interior and Exterior",
+      "description": "Putty, primer and paint for interior and exterior surfaces.",
+      "searchNames": [
+        "painting work"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "False Ceiling Installation",
+      "description": "Gypsum or POP false ceiling with lighting cut-outs.",
+      "searchNames": [
+        "false ceiling"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Compound Wall and Gate Construction",
+      "description": "Boundary wall, coping and MS or aluminium gate installation.",
+      "searchNames": [
+        "compound wall"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Septic Tank and Soak Pit Construction",
+      "description": "Septic tank and soak pit construction where municipal sewer is unavailable.",
+      "searchNames": [
+        "septic tank"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Borewell Coordination and Pump Room",
+      "description": "Civil work for pump room and coordination of borewell services.",
+      "searchNames": [
+        "pump room"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Site Survey and Setting Out",
+      "description": "Plot measurement, levels and setting out of building lines.",
+      "searchNames": [
+        "site survey"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Soil Testing Coordination",
+      "description": "Arrange soil investigation and interpret bearing capacity for foundation design.",
+      "searchNames": [
+        "soil test"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Structural Design Coordination",
+      "description": "Coordinate structural drawings, bar bending schedules and site queries.",
+      "searchNames": [
+        "structural design"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Building Plan Sanction Assistance",
+      "description": "Prepare and follow up municipal building plan sanction documents.",
+      "searchNames": [
+        "plan sanction"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Construction Project Management",
+      "description": "Supervise contractors, quality, billing and schedule for an owner.",
+      "searchNames": [
+        "pmc construction"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Quantity Survey and BOQ Preparation",
+      "description": "Prepare bill of quantities and material estimates from drawings.",
+      "searchNames": [
+        "boq"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Material Testing of Concrete Cubes",
+      "description": "Cast, cure and test concrete cubes for compressive strength.",
+      "searchNames": [
+        "cube test"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Scaffolding Erection and Dismantling",
+      "description": "Erect and later dismantle scaffolding for elevation or repair work.",
+      "searchNames": [
+        "scaffolding"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Demolition of Existing Structure",
+      "description": "Controlled demolition and debris removal of an old structure.",
+      "searchNames": [
+        "demolition"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Earthwork and Site Levelling",
+      "description": "Cut, fill and level a plot before foundation work.",
+      "searchNames": [
+        "site levelling"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Paver Block Driveway Laying",
+      "description": "Lay interlocking paver blocks for driveway or parking.",
+      "searchNames": [
+        "paver blocks"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Staircase and Railing Installation",
+      "description": "RCC or steel staircase finishing with MS or SS railing.",
+      "searchNames": [
+        "staircase railing"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Aluminium Window and Door Installation",
+      "description": "Fabricate and install aluminium windows, ventilators and doors.",
+      "searchNames": [
+        "window installation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Rainwater Harvesting Pit Construction",
+      "description": "Construct a rainwater harvesting pit and recharge arrangement.",
+      "searchNames": [
+        "rainwater harvesting"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Fire Fighting Line Installation",
+      "description": "Install hydrant or sprinkler piping as per fire NOC drawings.",
+      "searchNames": [
+        "fire fighting"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995412"
+    },
+    {
+      "name": "Lift Shaft Civil Work",
+      "description": "Civil work for lift pit, shaft and machine room.",
+      "searchNames": [
+        "lift shaft"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Handover Snag Rectification",
+      "description": "Close snag list items before owner handover.",
+      "searchNames": [
+        "snag list"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    },
+    {
+      "name": "Post Construction Deep Cleaning",
+      "description": "Debris removal and deep cleaning after civil work.",
+      "searchNames": [
+        "site cleaning"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Onsite Construction Consultation",
+      "description": "Site visit to advise on quality, materials and next-stage planning.",
+      "searchNames": [
+        "site consultation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Labour Contractor Supply for Civil Work",
+      "description": "Supply skilled masons, bar benders and helpers for a defined civil package.",
+      "searchNames": [
+        "civil labour"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998519"
+    },
+    {
+      "name": "Night Concrete Pour Supervision",
+      "description": "Supervise a night or early-morning concrete pour for slabs or rafts.",
+      "searchNames": [
+        "night concreting"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411"
+    }
+  ],
+  "packages": []
+}

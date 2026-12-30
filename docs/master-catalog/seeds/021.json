@@ -1,0 +1,1008 @@
+{
+  "products": [
+    {
+      "name": "Fortinet FortiGate 40F Firewall Appliance",
+      "description": "Entry FortiGate firewall appliance for a small office with UTM licensing options.",
+      "searchNames": [
+        "fortigate",
+        "firewall"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Fortinet"
+      ],
+      "hsnCode": "85176290"
+    },
+    {
+      "name": "Sophos XGS 87 Firewall Appliance",
+      "description": "Sophos XGS desktop firewall for branch offices with optional Xstream protection.",
+      "searchNames": [
+        "sophos firewall"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Sophos"
+      ],
+      "hsnCode": "85176290"
+    },
+    {
+      "name": "Cisco Meraki MX Security Appliance",
+      "description": "Cloud-managed Meraki MX appliance for site-to-site VPN and content filtering.",
+      "searchNames": [
+        "meraki mx"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Cisco"
+      ],
+      "hsnCode": "85176290"
+    },
+    {
+      "name": "TP-Link Omada VPN Router",
+      "description": "Business VPN router used for small Indian offices that need site-to-site tunnels.",
+      "searchNames": [
+        "vpn router"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "TP-Link"
+      ],
+      "hsnCode": "85176290"
+    },
+    {
+      "name": "YubiKey 5 NFC Security Key",
+      "description": "Hardware security key for phishing-resistant MFA on admin and developer accounts.",
+      "searchNames": [
+        "yubikey",
+        "security key"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Yubico"
+      ],
+      "hsnCode": "84717090"
+    },
+    {
+      "name": "Bitdefender GravityZone Business License",
+      "description": "Endpoint protection license for Windows and Mac business devices.",
+      "searchNames": [
+        "antivirus license"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Bitdefender"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Seqrite Endpoint Security License",
+      "description": "Indian Seqrite endpoint security license commonly used by SMEs and institutions.",
+      "searchNames": [
+        "seqrite",
+        "quick heal business"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Seqrite"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Microsoft Defender for Business License",
+      "description": "Microsoft Defender for Business seat for endpoint detection on Microsoft 365 tenants.",
+      "searchNames": [
+        "defender for business"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "CrowdStrike Falcon Go License",
+      "description": "CrowdStrike Falcon Go endpoint license for small teams needing EDR.",
+      "searchNames": [
+        "crowdstrike"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "CrowdStrike"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "NordLayer Business VPN License",
+      "description": "Business VPN seat for remote staff accessing office applications securely.",
+      "searchNames": [
+        "business vpn"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "NordLayer"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "KeePassXC Password Manager License Pack",
+      "description": "Organisation password manager rollout pack with shared vault guidance.",
+      "searchNames": [
+        "password manager"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Hikvision IP CCTV Camera 4 MP",
+      "description": "4 MP IP camera supplied as part of a physical security bundle for offices.",
+      "searchNames": [
+        "cctv camera"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [
+        "Hikvision"
+      ],
+      "hsnCode": "85258900"
+    },
+    {
+      "name": "Hikvision 8 Channel NVR",
+      "description": "8-channel NVR for recording office or warehouse CCTV footage.",
+      "searchNames": [
+        "nvr"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Hikvision"
+      ],
+      "hsnCode": "85219090"
+    },
+    {
+      "name": "APC Back-UPS 1100VA",
+      "description": "UPS to keep firewall, NVR and core switch online during short power cuts.",
+      "searchNames": [
+        "ups"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "APC"
+      ],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "Encrypted USB Drive 64 GB",
+      "description": "Hardware-encrypted USB drive for transferring sensitive audit evidence.",
+      "searchNames": [
+        "encrypted pendrive"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85235100"
+    },
+    {
+      "name": "Printed Information Security Policy Pack",
+      "description": "Printed acceptable-use, password, backup and incident policies for staff acknowledgement.",
+      "searchNames": [
+        "security policy"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Security Awareness Poster Set",
+      "description": "Office posters covering phishing, password hygiene and visitor handling.",
+      "searchNames": [
+        "security posters"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111090"
+    },
+    {
+      "name": "Laptop Privacy Screen 14 inch",
+      "description": "Privacy filter for laptops used in open offices and client sites.",
+      "searchNames": [
+        "privacy filter"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90019090"
+    }
+  ],
+  "services": [
+    {
+      "name": "Vulnerability Assessment and Penetration Testing",
+      "description": "Scoped VAPT of web, mobile or network assets with a findings report and retest.",
+      "searchNames": [
+        "vapt",
+        "penetration testing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Web Application Security Testing",
+      "description": "Authenticated and unauthenticated testing of a website or web app against common OWASP risks.",
+      "searchNames": [
+        "web app pentest"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Mobile Application Security Testing",
+      "description": "Security testing of Android or iOS apps covering storage, APIs and transport.",
+      "searchNames": [
+        "mobile app pentest"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "API Security Assessment",
+      "description": "Review API authentication, authorisation, rate limits and data exposure.",
+      "searchNames": [
+        "api security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Network Penetration Test",
+      "description": "Internal or external network test of exposed services, with safe exploitation of confirmed weaknesses.",
+      "searchNames": [
+        "network pentest"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Wireless Network Security Assessment",
+      "description": "Assess office Wi-Fi encryption, guest isolation and rogue access points.",
+      "searchNames": [
+        "wifi security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Cloud Security Posture Review",
+      "description": "Review AWS, Azure or GCP accounts for public storage, IAM sprawl and logging gaps.",
+      "searchNames": [
+        "cloud security review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Microsoft 365 Security Hardening",
+      "description": "Harden Microsoft 365 identity, mail, sharing and admin roles for an SME tenant.",
+      "searchNames": [
+        "m365 security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Google Workspace Security Hardening",
+      "description": "Harden Google Workspace admin, 2-step verification, sharing and alert rules.",
+      "searchNames": [
+        "google workspace security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Firewall Installation and Configuration",
+      "description": "Install and configure a branch firewall with VPN, filtering and logging.",
+      "searchNames": [
+        "firewall setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Site to Site VPN Setup",
+      "description": "Configure encrypted tunnels between office, warehouse and cloud networks.",
+      "searchNames": [
+        "site to site vpn"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Remote Access VPN Rollout",
+      "description": "Roll out MFA-protected remote access VPN for staff working from home.",
+      "searchNames": [
+        "remote vpn"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Endpoint Detection and Response Rollout",
+      "description": "Deploy EDR agents, tune alerts and train the client IT contact.",
+      "searchNames": [
+        "edr rollout"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Antivirus Deployment for Office PCs",
+      "description": "Install and centrally manage antivirus on office desktops and laptops.",
+      "searchNames": [
+        "antivirus setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Security Operations Centre Monitoring",
+      "description": "Monthly SOC monitoring of firewall, endpoint and cloud alerts with incident notes.",
+      "searchNames": [
+        "soc monitoring"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Managed Detection and Response Retainer",
+      "description": "MDR retainer covering alert triage, containment guidance and monthly reporting.",
+      "searchNames": [
+        "mdr"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Incident Response Retainer",
+      "description": "Retainer for rapid response if ransomware, mailbox compromise or data leak is suspected.",
+      "searchNames": [
+        "incident response"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Ransomware Readiness Assessment",
+      "description": "Review backups, privileged access and recovery drills against ransomware scenarios.",
+      "searchNames": [
+        "ransomware readiness"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Phishing Simulation Campaign",
+      "description": "Authorised phishing simulation with staff results and follow-up training.",
+      "searchNames": [
+        "phishing simulation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Security Awareness Training for Staff",
+      "description": "Classroom or online training on phishing, passwords, USB and social engineering.",
+      "searchNames": [
+        "security awareness"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "ISO 27001 Gap Assessment",
+      "description": "Gap assessment against ISO 27001 controls with a remediation roadmap.",
+      "searchNames": [
+        "iso 27001"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "ISO 27001 Implementation Support",
+      "description": "Policy, risk register and control implementation support toward certification.",
+      "searchNames": [
+        "iso implementation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "SOC 2 Readiness Assessment",
+      "description": "Readiness review for SOC 2 trust services criteria for a SaaS or IT services firm.",
+      "searchNames": [
+        "soc 2"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "DPDP Act Privacy Readiness Review",
+      "description": "Review personal data processing against India's Digital Personal Data Protection Act duties.",
+      "searchNames": [
+        "dpdp",
+        "data protection"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "PCI DSS Gap Assessment",
+      "description": "Gap assessment for merchants or processors handling card data.",
+      "searchNames": [
+        "pci dss"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "RBI Cyber Security Framework Review",
+      "description": "Review controls expected of banks, NBFCs or payment firms under RBI cyber guidelines.",
+      "searchNames": [
+        "rbi cyber audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "CERT-In Directions Compliance Review",
+      "description": "Review log retention, incident reporting and time sync practices against CERT-In directions.",
+      "searchNames": [
+        "cert-in compliance"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Secure Code Review",
+      "description": "Manual and tool-assisted review of application source for injection, auth and secrets issues.",
+      "searchNames": [
+        "secure code review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "DevSecOps Pipeline Setup",
+      "description": "Add SAST, dependency scanning and secret scanning to the build pipeline.",
+      "searchNames": [
+        "devsecops"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Secrets Management Setup",
+      "description": "Move API keys and passwords into a vault with rotation and access logging.",
+      "searchNames": [
+        "secrets vault"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Identity and Access Review",
+      "description": "Review user, admin and vendor access and remove stale or excessive rights.",
+      "searchNames": [
+        "access review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Privileged Access Management Setup",
+      "description": "Introduce just-in-time admin access and session logging for critical systems.",
+      "searchNames": [
+        "pam"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Multi Factor Authentication Rollout",
+      "description": "Enforce MFA on email, VPN, cloud consoles and admin panels.",
+      "searchNames": [
+        "mfa rollout"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Email Security Gateway Setup",
+      "description": "Configure anti-phishing, SPF, DKIM, DMARC and attachment sandboxing.",
+      "searchNames": [
+        "email security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316"
+    },
+    {
+      "name": "DMARC Implementation",
+      "description": "Move a domain from DMARC monitor to quarantine or reject with reporting.",
+      "searchNames": [
+        "dmarc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Data Loss Prevention Policy Setup",
+      "description": "Configure DLP rules for email, USB and cloud sharing of sensitive files.",
+      "searchNames": [
+        "dlp"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Backup Encryption and Immutable Storage",
+      "description": "Encrypt backups and store immutable copies to support recovery after an attack.",
+      "searchNames": [
+        "immutable backup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998315"
+    },
+    {
+      "name": "Log Collection and SIEM Onboarding",
+      "description": "Onboard key logs to a SIEM with baseline alerts and retention.",
+      "searchNames": [
+        "siem"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316"
+    },
+    {
+      "name": "CCTV and Physical Access Review",
+      "description": "Review camera coverage, visitor logs and server-room access for an office.",
+      "searchNames": [
+        "physical security review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Red Team Exercise",
+      "description": "Authorised adversary simulation against people, process and technology with an executive debrief.",
+      "searchNames": [
+        "red team"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Tabletop Incident Response Exercise",
+      "description": "Facilitated tabletop covering ransomware, data leak and vendor compromise scenarios.",
+      "searchNames": [
+        "tabletop exercise"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Vendor Security Assessment",
+      "description": "Questionnaire and evidence review of a critical SaaS or outsourcing vendor.",
+      "searchNames": [
+        "vendor security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Secure Software Development Lifecycle Advisory",
+      "description": "Introduce threat modelling, secure coding and release gates into the SDLC.",
+      "searchNames": [
+        "ssdlc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Threat Modelling Workshop",
+      "description": "Workshop to identify assets, threats and mitigations for a new application.",
+      "searchNames": [
+        "threat modelling"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Dark Web Credential Monitoring",
+      "description": "Monitor leaked corporate emails and credentials and notify the client IT team.",
+      "searchNames": [
+        "dark web monitoring"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Brand Abuse and Fake App Monitoring",
+      "description": "Watch for lookalike domains, fake apps and social impersonation of the brand.",
+      "searchNames": [
+        "brand protection"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Website Security Header Hardening",
+      "description": "Add CSP, HSTS and related headers and retest the public website.",
+      "searchNames": [
+        "security headers"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "SSL TLS Configuration Review",
+      "description": "Review certificate, protocol and cipher configuration on public services.",
+      "searchNames": [
+        "tls review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Patch Management Programme Setup",
+      "description": "Define patch windows, tooling and reporting for servers and endpoints.",
+      "searchNames": [
+        "patch management"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Secure Configuration Baseline",
+      "description": "Apply CIS-style baselines to Windows, Linux and network devices.",
+      "searchNames": [
+        "cis baseline"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998316"
+    },
+    {
+      "name": "Cyber Insurance Control Readiness",
+      "description": "Map current controls to typical Indian cyber insurance questionnaires.",
+      "searchNames": [
+        "cyber insurance"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Forensic Evidence Collection Support",
+      "description": "Preserve logs and disk images after a suspected compromise for later investigation.",
+      "searchNames": [
+        "digital forensics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Onsite Security Assessment Visit",
+      "description": "Onsite visit covering server room, Wi-Fi, endpoints and staff practices.",
+      "searchNames": [
+        "onsite security audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Monthly Vulnerability Scan",
+      "description": "Authenticated monthly scan of agreed hosts with a delta report.",
+      "searchNames": [
+        "vulnerability scan"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Security Architecture Review",
+      "description": "Review network segmentation, identity and logging for a new office or product.",
+      "searchNames": [
+        "security architecture"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "CISO Advisory Retainer",
+      "description": "Part-time CISO advisory covering risk, vendors, incidents and board updates.",
+      "searchNames": [
+        "virtual ciso"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "OT ICS Security Assessment",
+      "description": "Assess plant or building control networks for segmentation and remote access risk.",
+      "searchNames": [
+        "ics security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998346"
+    },
+    {
+      "name": "IoT Device Security Review",
+      "description": "Review cameras, biometric devices and smart locks for default credentials and firmware.",
+      "searchNames": [
+        "iot security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998346"
+    }
+  ],
+  "packages": []
+}

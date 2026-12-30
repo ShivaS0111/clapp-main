@@ -1,0 +1,847 @@
+{
+  "products": [
+    {
+      "name": "City Bus Smart Card",
+      "description": "Rechargeable smart card for city bus travel.",
+      "searchNames": [
+        "bus pass card"
+      ],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "85235290"
+    },
+    {
+      "name": "Student Bus Pass Card",
+      "description": "Photo student card used with a monthly bus pass.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "85235290"
+    },
+    {
+      "name": "Printed City Bus Timetable",
+      "description": "Printed timetable booklet for city bus routes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "City Bus Route Map",
+      "description": "Folded route map of city bus and feeder services.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49059910"
+    },
+    {
+      "name": "Luggage Tag for Bus Travel",
+      "description": "Tag for checked luggage on intercity buses.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "48211090"
+    }
+  ],
+  "services": [
+    {
+      "name": "City Ordinary Bus Ticket",
+      "description": "Single journey ticket on an ordinary city bus.",
+      "searchNames": [
+        "city bus"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "City AC Bus Ticket",
+      "description": "Single journey ticket on a city AC bus.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "City Electric Bus Ticket",
+      "description": "Single journey ticket on a city electric bus.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Metro Single Journey Token",
+      "description": "Single journey metro token or QR ticket.",
+      "searchNames": [
+        "metro ticket"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Metro Return Journey",
+      "description": "Return metro journey on the same day.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Suburban Train Second Class",
+      "description": "Second class suburban train ticket.",
+      "searchNames": [
+        "local train"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Suburban Train First Class",
+      "description": "First class suburban train ticket.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Monthly Bus Pass General",
+      "description": "Monthly unlimited city bus pass for general public.",
+      "searchNames": [
+        "monthly pass"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Monthly Student Bus Pass",
+      "description": "Monthly city bus pass for students.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Monthly Senior Citizen Bus Pass",
+      "description": "Monthly city bus pass for senior citizens.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Daily City Bus Pass",
+      "description": "One-day unlimited city bus pass.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Weekly City Bus Pass",
+      "description": "Seven-day city bus pass.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Quarterly Bus Pass",
+      "description": "Three-month city bus pass.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Annual Bus Pass",
+      "description": "Twelve-month city bus pass.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Tourist Hop On Hop Off Day",
+      "description": "Day ticket for a tourist hop-on hop-off circuit.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Airport Express Bus Ticket",
+      "description": "Ticket on the airport express bus.",
+      "searchNames": [
+        "airport bus"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Intercity Ordinary Bus Ticket",
+      "description": "Ordinary intercity STU bus ticket.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Intercity Deluxe Bus Ticket",
+      "description": "Deluxe intercity bus ticket.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Intercity AC Seater Ticket",
+      "description": "AC seater intercity bus ticket.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Intercity AC Sleeper Ticket",
+      "description": "AC sleeper intercity bus ticket.",
+      "searchNames": [
+        "sleeper bus"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Intercity Semi Sleeper Ticket",
+      "description": "Semi-sleeper intercity bus ticket.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Ladies Special Bus Pass",
+      "description": "Pass or ticket on a ladies special city service.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "School Bus Monthly Seat",
+      "description": "Monthly school bus seat on a fixed route.",
+      "searchNames": [
+        "school bus"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Staff Bus Contract Monthly",
+      "description": "Monthly staff bus contract for a company.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Charter Bus Half Day",
+      "description": "Charter bus for a half-day group trip.",
+      "searchNames": [
+        "bus hire"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996422"
+    },
+    {
+      "name": "Charter Bus Full Day",
+      "description": "Charter bus for a full-day group trip.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 600,
+      "visitLocation": "HOME",
+      "sacCode": "996422"
+    },
+    {
+      "name": "Mini Bus Charter Half Day",
+      "description": "Mini bus charter for a half-day group.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996422"
+    },
+    {
+      "name": "Tempo Traveller Public Hire",
+      "description": "Tempo traveller hire operated as public group transport.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996422"
+    },
+    {
+      "name": "Last Mile Feeder Bus",
+      "description": "Feeder bus between metro station and neighbourhood.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Park and Ride Shuttle",
+      "description": "Shuttle from a park-and-ride lot to the city centre.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Night City Bus Ticket",
+      "description": "Ticket on a night city bus service.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Festival Special Bus Service",
+      "description": "Special bus service for a festival crowd.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Darshan Special Bus",
+      "description": "Special bus to a temple or darshan site.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Interstate STU Bus Ticket",
+      "description": "Interstate state-transport bus ticket.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Extra Luggage Charge Bus",
+      "description": "Charge for extra luggage on an intercity bus.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Reserved Seat Intercity",
+      "description": "Reserved seat on an intercity bus.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Wheelchair Boarding Assistance",
+      "description": "Assistance boarding a bus or metro with a wheelchair.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Lost and Found Handling",
+      "description": "Register and recover lost articles on public transport.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Group Booking 20 Passengers",
+      "description": "Group booking for 20 passengers on a bus.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996422"
+    },
+    {
+      "name": "Group Booking 40 Passengers",
+      "description": "Group booking for 40 passengers on a bus.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996422"
+    },
+    {
+      "name": "School Picnic Bus Hire",
+      "description": "Bus hire for a school picnic day.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996422"
+    },
+    {
+      "name": "Corporate Shuttle Hourly",
+      "description": "Hourly corporate shuttle between office and station.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996411"
+    },
+    {
+      "name": "IT Park Shuttle Monthly",
+      "description": "Monthly shuttle between IT park and metro.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Hospital Shuttle Service",
+      "description": "Shuttle between hospital campus and transit points.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Railway Station Feeder",
+      "description": "Feeder bus between railway station and city points.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Metro Feeder Bus",
+      "description": "Feeder bus connecting neighbourhoods to metro.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Smart Card Issue",
+      "description": "Issue a new city travel smart card.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Smart Card Recharge",
+      "description": "Recharge a city travel smart card.",
+      "searchNames": [
+        "card recharge"
+      ],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 5,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Tourist City Circuit Ticket",
+      "description": "Ticket covering a listed city tourist circuit.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Heritage Circuit Bus",
+      "description": "Bus ticket on a heritage monument circuit.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Hill Station STU Ticket",
+      "description": "State transport ticket to a hill station.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Ghat Road Bus Service",
+      "description": "Bus ticket on a ghat road route.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Rural Feeder Bus Ticket",
+      "description": "Ticket on a rural feeder bus.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Market Day Special Bus",
+      "description": "Special bus on weekly market day.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Exam Special Bus Service",
+      "description": "Extra buses on public examination days.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Online Intercity Bus Booking",
+      "description": "Book an intercity bus seat online.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Counter Intercity Bus Booking",
+      "description": "Book an intercity bus seat at the depot counter.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Bus Pass Renewal",
+      "description": "Renew a monthly or quarterly bus pass.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Concession Pass Issue",
+      "description": "Issue a concession pass after document check.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Charter Bus Interstate Day",
+      "description": "Interstate charter bus for a full day.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996422"
+    },
+    {
+      "name": "Volvo Multi Axle Ticket",
+      "description": "Ticket on a multi-axle Volvo intercity coach.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "Sleeper Lower Berth Ticket",
+      "description": "Lower berth ticket on an AC sleeper coach.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "996421"
+    },
+    {
+      "name": "City Bus Day Tour Pass",
+      "description": "Day pass covering listed city sightseeing buses.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Depot Enquiry and Reservation",
+      "description": "Counter help for routes, timings and reservations.",
+      "searchNames": [],
+      "categories": [
+        "Public Transport Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996411"
+    }
+  ],
+  "packages": []
+}

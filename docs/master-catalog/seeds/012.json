@@ -1,0 +1,1086 @@
+{
+  "products": [
+    {
+      "name": "Kingfisher Premium 650 ml",
+      "description": "Kingfisher premium lager bottle.",
+      "searchNames": [
+        "కింగ్‌ఫిషర్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Kingfisher"
+      ],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Kingfisher Ultra 650 ml",
+      "description": "Kingfisher Ultra beer.",
+      "searchNames": [
+        "కింగ్‌ఫిషర్ అల్ట్రా"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Kingfisher"
+      ],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Budweiser 650 ml",
+      "description": "Budweiser lager.",
+      "searchNames": [
+        "బడ్‌వైజర్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Budweiser"
+      ],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Bira 91 White 650 ml",
+      "description": "Bira 91 wheat beer.",
+      "searchNames": [
+        "బీరా"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Bira 91"
+      ],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Carlsberg 650 ml",
+      "description": "Carlsberg lager.",
+      "searchNames": [
+        "కార్ల్స్‌బర్గ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Carlsberg"
+      ],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Tuborg 650 ml",
+      "description": "Tuborg lager.",
+      "searchNames": [
+        "టుబోర్గ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Tuborg"
+      ],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Heineken 330 ml",
+      "description": "Heineken beer bottle.",
+      "searchNames": [
+        "హైనికెన్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Heineken"
+      ],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Draught Beer Pint",
+      "description": "Fresh draught beer pint.",
+      "searchNames": [
+        "డ్రాఫ్ట్ బీర్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Draught Beer Tower",
+      "description": "Draught beer tower for a table.",
+      "searchNames": [
+        "బీర్ టవర్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2203"
+    },
+    {
+      "name": "Old Monk Rum 60 ml",
+      "description": "Peg of Old Monk rum.",
+      "searchNames": [
+        "ఓల్డ్ మాంక్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Old Monk"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Old Monk Rum 180 ml",
+      "description": "Large Old Monk rum.",
+      "searchNames": [
+        "ఓల్డ్ మాంక్ లార్జ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Old Monk"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Bacardi White Rum 60 ml",
+      "description": "Peg of Bacardi white rum.",
+      "searchNames": [
+        "బకార్డి"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Bacardi"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Blenders Pride 60 ml",
+      "description": "Peg of Blenders Pride whisky.",
+      "searchNames": [
+        "బ్లెండర్స్ ప్రైడ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Blenders Pride"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Royal Stag 60 ml",
+      "description": "Peg of Royal Stag whisky.",
+      "searchNames": [
+        "రాయల్ స్టాగ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Royal Stag"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "McDowell's No.1 60 ml",
+      "description": "Peg of McDowell's whisky.",
+      "searchNames": [
+        "మెక్డోవెల్స్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "McDowell's"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Signature Whisky 60 ml",
+      "description": "Peg of Signature whisky.",
+      "searchNames": [
+        "సిగ్నేచర్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Signature"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Black Dog 60 ml",
+      "description": "Peg of Black Dog whisky.",
+      "searchNames": [
+        "బ్లాక్ డాగ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Black Dog"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Black Label 60 ml",
+      "description": "Peg of Johnnie Walker Black Label.",
+      "searchNames": [
+        "బ్లాక్ లేబుల్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Johnnie Walker"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Red Label 60 ml",
+      "description": "Peg of Johnnie Walker Red Label.",
+      "searchNames": [
+        "రెడ్ లేబుల్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Johnnie Walker"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Smirnoff Vodka 60 ml",
+      "description": "Peg of Smirnoff vodka.",
+      "searchNames": [
+        "స్మిర్నాఫ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Smirnoff"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Absolut Vodka 60 ml",
+      "description": "Peg of Absolut vodka.",
+      "searchNames": [
+        "అబ్సొల్యూట్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Absolut"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Greater Than Gin 60 ml",
+      "description": "Peg of Greater Than gin.",
+      "searchNames": [
+        "జిన్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Greater Than"
+      ],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Old Monk with Coke",
+      "description": "Old Monk rum with cola.",
+      "searchNames": [
+        "రమ్ కోక్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Whisky Soda",
+      "description": "Whisky with soda.",
+      "searchNames": [
+        "విస్కీ సోడా"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Vodka Orange",
+      "description": "Vodka with orange juice.",
+      "searchNames": [
+        "వోడ్కా ఆరెంజ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Mojito",
+      "description": "Classic mint mojito.",
+      "searchNames": [
+        "మొజిటో"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Whisky Sour",
+      "description": "Whisky sour cocktail.",
+      "searchNames": [
+        "విస్కీ సవర్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Long Island Iced Tea",
+      "description": "Long Island iced tea cocktail.",
+      "searchNames": [
+        "లాంగ్ ఐలాండ్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Cosmopolitan",
+      "description": "Cosmopolitan cocktail.",
+      "searchNames": [
+        "కాస్మోపాలిటన్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Margarita",
+      "description": "Classic margarita.",
+      "searchNames": [
+        "మార్గరీటా"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Pina Colada",
+      "description": "Pina colada cocktail.",
+      "searchNames": [
+        "పినా కొలాడా"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "Gin and Tonic",
+      "description": "Gin and tonic.",
+      "searchNames": [
+        "జిన్ టానిక్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2208"
+    },
+    {
+      "name": "House Red Wine Glass",
+      "description": "Glass of house red wine.",
+      "searchNames": [
+        "రెడ్ వైన్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2204"
+    },
+    {
+      "name": "House White Wine Glass",
+      "description": "Glass of house white wine.",
+      "searchNames": [
+        "వైట్ వైన్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2204"
+    },
+    {
+      "name": "Sula Red Wine Bottle",
+      "description": "Bottle of Sula red wine.",
+      "searchNames": [
+        "సులా వైన్"
+      ],
+      "categories": [
+        "Alcoholic Beverages"
+      ],
+      "brands": [
+        "Sula"
+      ],
+      "hsnCode": "2204"
+    },
+    {
+      "name": "Virgin Mojito",
+      "description": "Virgin mojito.",
+      "searchNames": [
+        "వర్జిన్ మొజిటో"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "description": "Lime soda.",
+      "searchNames": [
+        "లైమ్ సోడా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Soft Drink",
+      "description": "Chilled soft drink.",
+      "searchNames": [
+        "కూల్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Mineral Water",
+      "description": "Packaged water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Red Bull",
+      "description": "Energy drink can.",
+      "searchNames": [
+        "రెడ్ బుల్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Red Bull"
+      ],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Peanuts Masala",
+      "description": "Masala peanuts.",
+      "searchNames": [
+        "మసాలా పల్లీలు"
+      ],
+      "categories": [
+        "Snacks",
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2008"
+    },
+    {
+      "name": "French Fries",
+      "description": "Bar french fries.",
+      "searchNames": [
+        "ఫ్రైస్"
+      ],
+      "categories": [
+        "Snacks",
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2004"
+    },
+    {
+      "name": "Chicken Wings",
+      "description": "Spicy chicken wings.",
+      "searchNames": [
+        "చికెన్ వింగ్స్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken 65",
+      "description": "Chicken 65 starter.",
+      "searchNames": [
+        "చికెన్ 65"
+      ],
+      "categories": [
+        "Bar Food",
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chilli Chicken",
+      "description": "Chilli chicken dry.",
+      "searchNames": [
+        "చిల్లీ చికెన్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Gobi Manchurian",
+      "description": "Gobi manchurian.",
+      "searchNames": [
+        "గోబీ మంచూరియా"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Paneer Tikka",
+      "description": "Paneer tikka.",
+      "searchNames": [
+        "పనీర్ టిక్కా"
+      ],
+      "categories": [
+        "Bar Food",
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken Tikka",
+      "description": "Chicken tikka.",
+      "searchNames": [
+        "చికెన్ టిక్కా"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Fish Fingers",
+      "description": "Fried fish fingers.",
+      "searchNames": [
+        "ఫిష్ ఫింగర్స్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Apollo Fish",
+      "description": "Apollo fish.",
+      "searchNames": [
+        "అపోలో ఫిష్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Prawns Fry",
+      "description": "Prawns fry.",
+      "searchNames": [
+        "రొయ్యల వేపుడు"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Mutton Seekh Kebab",
+      "description": "Mutton seekh kebab.",
+      "searchNames": [
+        "సీఖ్ కబాబ్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Tandoori Chicken Half",
+      "description": "Half tandoori chicken.",
+      "searchNames": [
+        "తందూరీ చికెన్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken Lollipop",
+      "description": "Chicken lollipop.",
+      "searchNames": [
+        "చికెన్ లాలీపాప్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Veg Spring Roll",
+      "description": "Veg spring rolls.",
+      "searchNames": [
+        "స్ప్రింగ్ రోల్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken Spring Roll",
+      "description": "Chicken spring rolls.",
+      "searchNames": [
+        "చికెన్ స్ప్రింగ్ రోల్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Nachos with Salsa",
+      "description": "Nachos with salsa and cheese.",
+      "searchNames": [
+        "నాచోస్"
+      ],
+      "categories": [
+        "Bar Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Loaded Fries",
+      "description": "Fries with cheese and chicken.",
+      "searchNames": [
+        "లోడెడ్ ఫ్రైస్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2004"
+    },
+    {
+      "name": "Onion Rings",
+      "description": "Onion rings.",
+      "searchNames": [
+        "ఆనియన్ రింగ్స్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Cheese Garlic Bread",
+      "description": "Cheese garlic bread.",
+      "searchNames": [
+        "గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Veg Pizza",
+      "description": "Bar veg pizza.",
+      "searchNames": [
+        "వెజ్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza",
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chicken Pizza",
+      "description": "Bar chicken pizza.",
+      "searchNames": [
+        "చికెన్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza",
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chicken Burger",
+      "description": "Bar chicken burger.",
+      "searchNames": [
+        "చికెన్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Veg Burger",
+      "description": "Bar veg burger.",
+      "searchNames": [
+        "వెజ్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken Fried Rice",
+      "description": "Chicken fried rice.",
+      "searchNames": [
+        "చికెన్ ఫ్రైడ్ రైస్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Hakka Noodles",
+      "description": "Hakka noodles.",
+      "searchNames": [
+        "హక్కా నూడుల్స్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Chicken Biryani",
+      "description": "Chicken biryani.",
+      "searchNames": [
+        "చికెన్ బిర్యానీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Butter Chicken",
+      "description": "Butter chicken with naan.",
+      "searchNames": [
+        "బటర్ చికెన్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Butter Naan",
+      "description": "Butter naan.",
+      "searchNames": [
+        "బటర్ నాన్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Green Salad",
+      "description": "Bar green salad.",
+      "searchNames": [
+        "సలాడ్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken Shawarma Plate",
+      "description": "Chicken shawarma plate.",
+      "searchNames": [
+        "షవర్మా"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Mutton Curry",
+      "description": "Mutton curry.",
+      "searchNames": [
+        "మటన్ కర్రీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Egg Bhurji",
+      "description": "Egg bhurji with bread.",
+      "searchNames": [
+        "ఎగ్ భుర్జీ"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Chicken Soup",
+      "description": "Chicken soup.",
+      "searchNames": [
+        "చికెన్ సూప్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2104"
+    },
+    {
+      "name": "Brownie with Ice Cream",
+      "description": "Brownie with ice cream.",
+      "searchNames": [
+        "బ్రౌనీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Ice Cream Scoop",
+      "description": "Ice cream scoop.",
+      "searchNames": [
+        "ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Chicken Platter",
+      "description": "Mixed chicken starter platter.",
+      "searchNames": [
+        "చికెన్ ప్లాటర్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Veg Platter",
+      "description": "Mixed veg starter platter.",
+      "searchNames": [
+        "వెజ్ ప్లాటర్"
+      ],
+      "categories": [
+        "Bar Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    }
+  ],
+  "services": [
+    {
+      "name": "Table Reservation",
+      "description": "Reserve a pub table for a given time.",
+      "searchNames": [
+        "table booking"
+      ],
+      "categories": [
+        "Bar Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Private Party Booking",
+      "description": "Book a private area for a party.",
+      "searchNames": [
+        "private party"
+      ],
+      "categories": [
+        "Bar Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Live Music Night Cover",
+      "description": "Cover charge for a live music night.",
+      "searchNames": [
+        "live music"
+      ],
+      "categories": [
+        "Bar Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "9996"
+    },
+    {
+      "name": "Birthday Table Setup",
+      "description": "Decorate a table for a birthday.",
+      "searchNames": [
+        "birthday setup"
+      ],
+      "categories": [
+        "Bar Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Bar Catering",
+      "description": "Cater drinks and starters for a private event.",
+      "searchNames": [
+        "bar catering"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Takeaway Packing",
+      "description": "Pack food for takeaway.",
+      "searchNames": [
+        "parcel"
+      ],
+      "categories": [
+        "Bar Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "DJ Night Cover",
+      "description": "Cover charge for a DJ night.",
+      "searchNames": [
+        "DJ night"
+      ],
+      "categories": [
+        "Bar Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "9996"
+    }
+  ],
+  "packages": []
+}

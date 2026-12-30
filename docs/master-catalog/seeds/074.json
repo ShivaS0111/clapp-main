@@ -1,0 +1,836 @@
+{
+  "products": [
+    {
+      "name": "Stall Seat Play Ticket",
+      "description": "Stall-category ticket for a staged play.",
+      "searchNames": [
+        "play ticket",
+        "natak ticket"
+      ],
+      "categories": [
+        "Theater Tickets",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Dress Circle Play Ticket",
+      "description": "Dress-circle ticket for a staged play.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Balcony Play Ticket",
+      "description": "Balcony ticket for a staged play.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Box Seat Play Ticket",
+      "description": "Private box ticket for a staged play.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Student Play Ticket",
+      "description": "Discounted play ticket for a student with valid ID.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Senior Citizen Play Ticket",
+      "description": "Discounted play ticket for a senior citizen.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Preview Show Ticket",
+      "description": "Ticket for a preview performance before opening night.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Opening Night Play Ticket",
+      "description": "Ticket for opening night of a new production.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Matinee Play Ticket",
+      "description": "Ticket for an afternoon matinee performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Weekend Evening Play Ticket",
+      "description": "Ticket for a weekend evening performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Children Play Ticket",
+      "description": "Ticket for a children's theatre performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Family Four Play Pack",
+      "description": "Ticket pack for four guests at the same performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Season Theater Pass",
+      "description": "Season pass covering four productions at the theater.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Dance Recital Ticket",
+      "description": "Ticket for a classical or contemporary dance recital.",
+      "searchNames": [
+        "dance show ticket"
+      ],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Musical Theater Ticket",
+      "description": "Ticket for a musical theatre performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Play Programme Booklet",
+      "description": "Printed programme booklet for the current production.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Production Poster Print",
+      "description": "Poster print of the current production.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Theater Souvenir Mug",
+      "description": "Ceramic mug printed with the theater logo.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6912"
+    },
+    {
+      "name": "Theater T-Shirt",
+      "description": "T-shirt printed with the current production artwork.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Interval Tea Cup",
+      "description": "Cup of tea sold during the interval.",
+      "searchNames": [
+        "interval chai"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2101"
+    },
+    {
+      "name": "Interval Coffee Cup",
+      "description": "Cup of coffee sold during the interval.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2101"
+    },
+    {
+      "name": "Interval Samosa",
+      "description": "Samosa sold at the interval counter.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190590"
+    },
+    {
+      "name": "Interval Sandwich",
+      "description": "Vegetarian sandwich sold at the interval counter.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "210690"
+    },
+    {
+      "name": "Mineral Water Theater",
+      "description": "Sealed drinking-water bottle sold in the foyer.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "220110"
+    },
+    {
+      "name": "Script Book of Play",
+      "description": "Published script book of a staged play.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    }
+  ],
+  "services": [
+    {
+      "name": "Theater Hall Hire",
+      "description": "Hire of the theater auditorium for a visiting production or recital.",
+      "searchNames": [
+        "auditorium hire"
+      ],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Rehearsal Space Hire",
+      "description": "Hire of a rehearsal room with mirrors and basic lights.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Stage Management for Visiting Troupe",
+      "description": "Stage manager support for a visiting theatre troupe.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Lighting Design for Play",
+      "description": "Lighting design, focus and operation for a play.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Sound Design for Play",
+      "description": "Sound cues, playback and operator for a play.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Set Construction Support",
+      "description": "Workshop support for building flats, doors and platforms.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Costume Hire for Production",
+      "description": "Hire of period or character costumes for a production.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Prop Hire for Production",
+      "description": "Hire of furniture and hand props for a production.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Makeup for Stage Actors",
+      "description": "Stage make-up for actors before a performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services",
+        "Beauty & Personal Care"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Wig and Hair for Stage",
+      "description": "Wig fitting and hair dressing for a stage role.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Box Office Support Theater",
+      "description": "Box-office support for a visiting production.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Ushering for Performance",
+      "description": "Ushering and late-seating management for a performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Front of House Management",
+      "description": "Front-of-house management covering foyer, interval and guest queries.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Accessible Seating Theater",
+      "description": "Reserved accessible seating and companion support.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Audio Description for Play",
+      "description": "Live audio description for a scheduled performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Captioned Performance Support",
+      "description": "Open caption support for a scheduled performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Sign Language Interpreted Play",
+      "description": "Sign-language interpreted performance slot.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "School Matinee Hosting",
+      "description": "Hosting of a school matinee with teacher briefing.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Drama Workshop for Students",
+      "description": "Weekend drama workshop covering voice, movement and improvisation.",
+      "searchNames": [
+        "drama workshop"
+      ],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Acting Class Term",
+      "description": "Term enrolment for weekly acting classes.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Voice and Speech Class",
+      "description": "Class on stage voice, diction and projection.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Dance Rehearsal Slot",
+      "description": "Rehearsal slot for a dance company on the theater stage.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Play Reading Evening",
+      "description": "Hosted play-reading evening with scripts and a moderator.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Director Talk After Show",
+      "description": "Post-show talk with the director and cast.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Private Performance Booking",
+      "description": "Private performance booking for a school, company or family.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Festival Slot for Troupe",
+      "description": "Festival slot allocation for a visiting theatre troupe.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Technical Rehearsal Slot",
+      "description": "Technical rehearsal slot with lights, sound and cues.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Dress Rehearsal Slot",
+      "description": "Dress rehearsal slot with full costume and crew.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Set Storage Between Shows",
+      "description": "Storage of sets and props between performances.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Wardrobe Maintenance",
+      "description": "Steaming, repair and laundry of stage costumes.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Programme Printing Coordination",
+      "description": "Coordination of programme booklet printing for a production.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Poster and Lobby Display",
+      "description": "Lobby display of posters, stills and sponsor boards.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Photography of Production",
+      "description": "Production photography for publicity stills.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Archival Video of Play",
+      "description": "Archival video recording of a performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Live Stream of Play",
+      "description": "Live stream of a play for remote audiences.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Interval Catering Theater",
+      "description": "Interval tea, coffee and snack service for a booked group.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Green Room for Cast",
+      "description": "Green-room allocation and call-board support for the cast.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Child Actor Chaperone Support",
+      "description": "Chaperone support for child actors during rehearsal and show.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Fight Choreography Rehearsal",
+      "description": "Supervised stage-combat rehearsal for a production.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Dialect Coaching",
+      "description": "Dialect coaching for a stage role.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Play Translation Support",
+      "description": "Translation or surtitle preparation of a play script.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Surtitle Operation",
+      "description": "Operation of surtitles during a performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Community Theater Showcase",
+      "description": "Hosting of a community theatre showcase evening.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Puppet Show Hosting",
+      "description": "Hosting of a puppet-theatre performance for families.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Poetry Recitation Evening",
+      "description": "Hosting of a poetry and storytelling evening.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Classical Dance Lighting Plot",
+      "description": "Special lighting plot for Bharatanatyam, Kathak or Odissi recitals.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Ticket Exchange Desk",
+      "description": "Exchange of tickets to another performance date when permitted.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Group Booking Theater",
+      "description": "Group booking for schools, clubs or offices.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Membership Enrollment Theater",
+      "description": "Enrolment into the theater membership with priority booking.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Foyer Exhibition Setup",
+      "description": "Setup of a foyer exhibition of production photographs or costumes.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Backstage Tour Theater",
+      "description": "Guided backstage tour after a performance.",
+      "searchNames": [],
+      "categories": [
+        "Theater Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    }
+  ],
+  "packages": []
+}

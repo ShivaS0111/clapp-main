@@ -1,0 +1,1246 @@
+{
+  "businessTypeId": 100,
+  "businessTypeName": "Resort",
+  "businessTypeStatus": 1,
+  "description": "Luxury vacation destination with amenities.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Garden Cottage Stay",
+      "description": "Catalog name for a garden cottage stay at the resort.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool View Room Stay",
+      "description": "Catalog name for a pool-view room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lake View Room Stay",
+      "description": "Catalog name for a lake-view room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Luxury Villa Stay",
+      "description": "Catalog name for a luxury villa stay with private sit-out.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Villa Stay",
+      "description": "Catalog name for a family villa stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Honeymoon Suite Stay",
+      "description": "Catalog name for a honeymoon suite stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tent Cottage Stay",
+      "description": "Catalog name for a tented cottage stay on resort grounds.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Breakfast Buffet Coupon",
+      "description": "Coupon for one guest at the resort breakfast buffet.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lunch Buffet Coupon",
+      "description": "Coupon for one guest at the resort lunch buffet.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dinner Buffet Coupon",
+      "description": "Coupon for one guest at the resort dinner buffet.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Barbecue Dinner Coupon",
+      "description": "Coupon for the outdoor barbecue dinner.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water 1 L",
+      "description": "Sealed mineral water bottle from the resort shop.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Coconut Water",
+      "description": "Tender coconut served at the pool bar.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0801",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mocktail Glass",
+      "description": "House mocktail from the pool bar.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Chai Flask",
+      "description": "Flask of masala chai for villa service.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2101",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Club Sandwich",
+      "description": "Club sandwich from all-day dining.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grilled Fish Platter",
+      "description": "Catch-of-the-day grilled fish platter.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Tikka",
+      "description": "Tandoor paneer tikka from the restaurant.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fruit Basket Villa",
+      "description": "Seasonal fruit basket placed in a villa.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0810",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Resort Spa Oil 100 ml",
+      "description": "Aromatic massage oil sold at the spa desk.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Resort Bathrobe",
+      "description": "Cotton bathrobe sold as a retail amenity.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool Towel",
+      "description": "Resort pool towel sold or replaced at the desk.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sun Hat",
+      "description": "Wide-brim sun hat sold at the activity shop.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "6505",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sunscreen SPF 50",
+      "description": "Travel sunscreen tube sold at the pool shop.",
+      "searchNames": [],
+      "categories": [
+        "Skincare",
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Insect Repellent Lotion",
+      "description": "Lotion for evening outdoor dining.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "3808",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Resort T-Shirt",
+      "description": "Cotton resort T-shirt sold in the boutique.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Handmade Soap Bar",
+      "description": "Local handmade soap sold in the boutique.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "3401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spice Gift Box",
+      "description": "Regional spice gift box from the boutique.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Honey Jar 250 g",
+      "description": "Local honey jar sold in the boutique.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "0409",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Activity Pack",
+      "description": "Crayons and activity sheets for child guests.",
+      "searchNames": [],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9503",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga Mat Hire Token",
+      "description": "Token for a yoga mat used on the lawn.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Snorkel Set",
+      "description": "Mask and snorkel set sold at the water-sports desk.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waterproof Phone Pouch",
+      "description": "Pouch sold for pool and boat trips.",
+      "searchNames": [],
+      "categories": [
+        "Accessories",
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Picnic Basket Meal",
+      "description": "Packed picnic meal for a lawn or trail outing.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Celebration Cake 1 kg",
+      "description": "Celebration cake ordered for a villa or restaurant.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flower Garland Welcome",
+      "description": "Fresh welcome garland for arriving guests.",
+      "searchNames": [],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "0603",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Airport Pickup SUV",
+      "description": "SUV transfer from the airport to the resort.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Drop SUV",
+      "description": "SUV transfer from the resort to the airport.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Railway Station Pickup",
+      "description": "Car pickup from the nearest railway station.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laundry Wash and Iron",
+      "description": "Wash and iron of guest clothing.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "999711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Express Laundry",
+      "description": "Priority laundry returned the same day.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dry Cleaning Service",
+      "description": "Dry cleaning of formal and delicate wear.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "999711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ayurvedic Massage 60 min",
+      "description": "Full-body Ayurvedic massage at the resort spa.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swedish Massage 60 min",
+      "description": "Swedish massage at the resort spa.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Foot Reflexology",
+      "description": "Foot reflexology session at the spa.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Couple Spa Session",
+      "description": "Side-by-side spa session for two guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga Session Lawn",
+      "description": "Guided morning yoga on the resort lawn.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nature Walk Guided",
+      "description": "Guided nature walk on resort trails.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998555",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Boat Ride Hour",
+      "description": "Hourly boat ride on the resort lake or backwater.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kayak Hire Hour",
+      "description": "Hourly kayak hire with life jacket.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cycling Trail Hour",
+      "description": "Hourly hire of a trail bicycle.",
+      "searchNames": [],
+      "categories": [
+        "Cycling"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swimming Pool Day Pass",
+      "description": "Day pool access for a visiting guest.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Club Half Day",
+      "description": "Supervised kids club activities for half a day.",
+      "searchNames": [],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Babysitting Hour",
+      "description": "In-villa babysitting for one hour.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Banquet Lawn Hire Evening",
+      "description": "Evening hire of the banquet lawn.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Conference Hall Half Day",
+      "description": "Half-day hire of the resort conference hall.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wedding Mandap Setup",
+      "description": "Basic mandap and seating setup on the lawn.",
+      "searchNames": [],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998399",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "DJ Evening Package",
+      "description": "DJ and sound for an evening lawn event.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Campfire Evening",
+      "description": "Hosted campfire with seating on the grounds.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Barbecue Grill Setup",
+      "description": "Chef-attended barbecue grill for a villa group.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "In-Villa Dining",
+      "description": "Plated dinner served inside the villa.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Private Candlelight Dinner",
+      "description": "Private dinner setup for two on the lawn or deck.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Extra Bed Setup",
+      "description": "Extra bed placed in a cottage or villa.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Early Check-in",
+      "description": "Early room or villa access before standard time.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Late Check-out",
+      "description": "Late hold of a cottage or villa.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Doctor on Call",
+      "description": "On-call physician visit to a guest villa.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Meet and Greet",
+      "description": "Staff meet-and-greet at the airport arrival hall.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Village Tour",
+      "description": "Half-day guided visit to a nearby village.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998555",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Photography Session Hour",
+      "description": "On-property photography session for one hour.",
+      "searchNames": [],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998387",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parking Day Charge",
+      "description": "Day parking for a guest vehicle.",
+      "searchNames": [],
+      "categories": [
+        "Automotive"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996743",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pet Friendly Villa Clean",
+      "description": "Extra housekeeping after a pet stay.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Honeymoon Room Decor",
+      "description": "Flower and linen decor setup for a honeymoon stay.",
+      "searchNames": [],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998399",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fishing Trip Half Day",
+      "description": "Guided half-day fishing trip from the resort.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998555",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cooking Class Regional",
+      "description": "Resort chef class on a regional dish.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

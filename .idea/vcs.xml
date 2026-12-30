@@ -4,5 +4,8 @@
     <mapping directory="$PROJECT_DIR$" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/ClappN" vcs="Git" />
     <mapping directory="$PROJECT_DIR$/clapp-dashboard" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/websites/1" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/websites/2" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/websites/3" vcs="Git" />
   </component>
 </project>

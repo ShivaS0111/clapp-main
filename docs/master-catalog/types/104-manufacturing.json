@@ -1,0 +1,1215 @@
+{
+  "businessTypeId": 104,
+  "businessTypeName": "Manufacturing",
+  "businessTypeStatus": 1,
+  "description": "Produces goods from raw materials.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Mild Steel Angle 25 mm",
+      "description": "25 mm mild-steel angle sold by length for fabrication.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7216",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mild Steel Angle 40 mm",
+      "description": "40 mm mild-steel angle for frames and brackets.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7216",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mild Steel Flat Bar 25x5",
+      "description": "25 by 5 mm mild-steel flat bar.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7216",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mild Steel Round Bar 12 mm",
+      "description": "12 mm mild-steel round bar.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7214",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GI Sheet 0.8 mm",
+      "description": "0.8 mm galvanised iron sheet for ducts and covers.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7210",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CR Sheet 1.2 mm",
+      "description": "1.2 mm cold-rolled sheet for panels.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aluminium Angle 25 mm",
+      "description": "25 mm aluminium angle for light frames.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7604",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stainless Steel Sheet 304",
+      "description": "304-grade stainless sheet for food-grade covers.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7219",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MS Bracket 100 mm",
+      "description": "Fabricated 100 mm mild-steel mounting bracket.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7326",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MS Bracket 150 mm",
+      "description": "Fabricated 150 mm mild-steel mounting bracket.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7326",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Foundation Bolt M16",
+      "description": "M16 foundation bolt with nut and washer.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7318",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hex Bolt M10 Pack",
+      "description": "Pack of M10 hex bolts with nuts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7318",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hex Nut M10 Pack",
+      "description": "Pack of M10 hex nuts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7318",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Washer M10 Pack",
+      "description": "Pack of M10 plain washers.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7318",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anchor Fastener M10",
+      "description": "M10 expansion anchor fastener.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7318",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MS Clamp 50 mm",
+      "description": "50 mm mild-steel pipe clamp.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7326",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pipe Flange 50 mm",
+      "description": "50 mm mild-steel pipe flange.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MS Pipe 25 mm",
+      "description": "25 mm mild-steel pipe sold by length.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7306",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GI Pipe 25 mm",
+      "description": "25 mm galvanised pipe sold by length.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7306",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cable Tray 100 mm",
+      "description": "100 mm perforated cable tray length.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "7308",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Control Panel Enclosure",
+      "description": "Empty sheet-metal enclosure for a control panel.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8538",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Machine Guard Mesh",
+      "description": "Welded mesh guard panel for machines.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7314",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Conveyor Roller 50 mm",
+      "description": "50 mm conveyor roller with shaft.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8431",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Idler Pulley 100 mm",
+      "description": "100 mm idler pulley for belt drives.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8483",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "V Belt A Section",
+      "description": "A-section V belt for industrial drives.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pillow Block Bearing UCP 204",
+      "description": "UCP 204 pillow block bearing unit.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8483",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shaft Coupling 24 mm",
+      "description": "24 mm jaw shaft coupling.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8483",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gear Spur 20 Tooth",
+      "description": "20-tooth mild-steel spur gear.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8483",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sprocket 12 Tooth",
+      "description": "12-tooth chain sprocket.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8483",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Roller Chain 08B",
+      "description": "08B roller chain sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7315",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hydraulic Hose 1/2 inch",
+      "description": "Half-inch hydraulic hose assembly.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4009",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pneumatic Cylinder 32 mm",
+      "description": "32 mm bore pneumatic cylinder.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8412",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Solenoid Valve 24 V",
+      "description": "24 V solenoid valve for air lines.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pressure Gauge 0-10 bar",
+      "description": "Dial pressure gauge 0 to 10 bar.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9026",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Industrial Caster 100 mm",
+      "description": "100 mm swivel caster with brake.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tool Box Steel",
+      "description": "Lockable steel tool box.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "7326",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Welding Electrode 3.15 mm",
+      "description": "3.15 mm mild-steel welding electrodes, 5 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8311",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cutting Disc 4 inch",
+      "description": "4-inch abrasive cutting disc.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "6804",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grinding Disc 4 inch",
+      "description": "4-inch abrasive grinding disc.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "6804",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Helmet",
+      "description": "Industrial safety helmet.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "6506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Gloves Pair",
+      "description": "Leather-palm industrial gloves.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "6116",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Goggles",
+      "description": "Clear industrial safety goggles.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ear Plug Pack",
+      "description": "Foam ear plugs for shop-floor use.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Machine Oil 1 L",
+      "description": "General machine lubricating oil, 1 litre.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "2710",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cutting Oil 1 L",
+      "description": "Soluble cutting oil, 1 litre.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "2710",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rust Preventive Spray",
+      "description": "Aerosol rust preventive for finished parts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "CNC Turning Job Work",
+      "description": "Job-work turning of customer-supplied or mill blanks.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CNC Milling Job Work",
+      "description": "Job-work milling of plates, pockets and profiles.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Conventional Lathe Job Work",
+      "description": "Lathe turning job work for shafts and bushes.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sheet Metal Cutting",
+      "description": "Shearing and cutting of customer sheet to size.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sheet Metal Bending",
+      "description": "Press-brake bending of cut sheet parts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MIG Welding Job Work",
+      "description": "MIG welding of frames, brackets and assemblies.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TIG Welding Job Work",
+      "description": "TIG welding of stainless and thin sheet.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Arc Welding Job Work",
+      "description": "Manual arc welding for structural joints.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laser Cutting Job Work",
+      "description": "Laser cutting of sheet profiles from drawings.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Powder Coating Job Work",
+      "description": "Powder coating of fabricated metal parts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spray Painting Job Work",
+      "description": "Industrial spray painting of assemblies.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Galvanising Coordination",
+      "description": "Coordination of hot-dip galvanising for fabricated lots.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Assembly Job Work",
+      "description": "Mechanical assembly of customer kits.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Machine Installation",
+      "description": "On-site installation of a supplied machine.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998739",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Machine Commissioning",
+      "description": "On-site commissioning and trial run of installed equipment.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998739",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Preventive Maintenance Visit",
+      "description": "Scheduled maintenance visit for installed machines.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Breakdown Repair Visit",
+      "description": "On-site breakdown diagnosis and repair.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "On-site Welding Repair",
+      "description": "Field welding repair of plant structures.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drawing and Detailing",
+      "description": "Shop drawing and detailing from a customer sketch.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Prototype Fabrication",
+      "description": "One-off prototype fabrication from an approved drawing.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Quality Inspection Report",
+      "description": "Dimensional inspection report for a finished lot.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Material Cutting to Length",
+      "description": "Cutting of bars, pipes and angles to ordered lengths.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Thread Cutting Job Work",
+      "description": "Threading of rods and pipes to specification.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Balancing of Rotors",
+      "description": "Dynamic balancing of rotors and pulleys.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hydraulic Hose Crimping",
+      "description": "Crimping of hose ends to customer lengths.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Panel Wiring Job Work",
+      "description": "Wiring of a control panel to a given schematic.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Electronics"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998873",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pickup of Job Work Lot",
+      "description": "Collection of a customer job-work lot from site.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Delivery of Finished Lot",
+      "description": "Delivery of a finished fabrication lot to site.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

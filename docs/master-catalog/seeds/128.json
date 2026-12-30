@@ -1,0 +1,732 @@
+{
+  "products": [
+    {
+      "name": "Board Resolution Template Pack",
+      "description": "Template pack of common board resolutions.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Share Transfer Form Kit",
+      "description": "Share transfer form kit.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Minutes Book Company",
+      "description": "Minutes book for company meetings.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "Register of Members Book",
+      "description": "Register of members book.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "Share Certificate Blank Pack",
+      "description": "Blank share certificate forms.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Due Diligence Checklist Corporate",
+      "description": "Corporate due diligence checklist.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Term Sheet Template",
+      "description": "Investment term sheet template.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "SHA Template Pack",
+      "description": "Shareholders agreement template pack.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "ESOP Scheme Template",
+      "description": "ESOP scheme template document.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Corporate Secretarial Calendar",
+      "description": "Secretarial compliance calendar.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49100000"
+    },
+    {
+      "name": "Valuation Working Paper USB",
+      "description": "USB with valuation working papers.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100"
+    },
+    {
+      "name": "M and A Process Playbook",
+      "description": "Playbook for a typical M and A process.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "KYC Document Folder Corporate",
+      "description": "KYC folder for company filings.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Board Pack Folder",
+      "description": "Folder for board meeting packs.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    }
+  ],
+  "services": [
+    {
+      "name": "Corporate Advisory Consultation",
+      "description": "Consultation on structure, funding or transactions.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Online Corporate Advisory Session",
+      "description": "Video advisory session for promoters.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Company Incorporation Advisory",
+      "description": "Advisory and filing support for company incorporation.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "LLP Incorporation Advisory",
+      "description": "Advisory for LLP incorporation.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Business Restructuring Advisory",
+      "description": "Advisory on merger, demerger or hive-off.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Merger Scheme Support",
+      "description": "Support for a merger scheme and filings.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Acquisition Due Diligence Corporate",
+      "description": "Due diligence for an acquisition.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Sell Side Advisory",
+      "description": "Sell-side advisory for a business sale.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Buy Side Advisory",
+      "description": "Buy-side advisory for an acquisition.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Valuation of Business",
+      "description": "Business valuation for transaction or compliance.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Valuation of Shares",
+      "description": "Share valuation for transfer or ESOP.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Fairness Opinion Support",
+      "description": "Support for a fairness opinion process.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Fundraising Advisory Seed",
+      "description": "Advisory for a seed fundraising round.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Fundraising Advisory Series A",
+      "description": "Advisory for a Series A round.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Term Sheet Negotiation Support",
+      "description": "Support to negotiate an investment term sheet.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "SHA Negotiation Support",
+      "description": "Support to negotiate a shareholders agreement.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "ESOP Scheme Design",
+      "description": "Design of an ESOP scheme.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Cap Table Management Advisory",
+      "description": "Advisory on cap table and dilution.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Board Governance Advisory",
+      "description": "Advisory on board composition and charters.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Independent Director Search Support",
+      "description": "Support to identify independent directors.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Secretarial Compliance Monthly",
+      "description": "Monthly secretarial compliance support.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Annual ROC Filing Support",
+      "description": "Support for annual ROC filings.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Board Meeting Coordination",
+      "description": "Coordination of board meeting papers and minutes.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "AGM Coordination",
+      "description": "Coordination of annual general meeting.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "EGM Coordination",
+      "description": "Coordination of extraordinary general meeting.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Share Transfer Processing",
+      "description": "Processing of share transfer documents.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Share Allotment Filing",
+      "description": "Filing support for share allotment.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Increase of Authorised Capital",
+      "description": "Support to increase authorised capital.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Change of Registered Office",
+      "description": "Support for change of registered office.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Director Appointment Filing",
+      "description": "Filing support for director appointment.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Director Resignation Filing",
+      "description": "Filing support for director resignation.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "DIN KYC Support",
+      "description": "Support for director KYC.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Related Party Transaction Advisory",
+      "description": "Advisory on related party approvals.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "FEMA Compliance Advisory",
+      "description": "Advisory on FEMA filings for FDI or ODI.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "FDI Reporting Support",
+      "description": "Support for FDI reporting filings.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "ODI Advisory",
+      "description": "Advisory on overseas direct investment.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Joint Venture Structuring",
+      "description": "Structuring of a joint venture.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Family Settlement Advisory Corporate",
+      "description": "Advisory on family settlement of business interests.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Succession Planning Corporate",
+      "description": "Succession planning for promoter families.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Insolvency Advisory Pre Pack",
+      "description": "Pre-pack insolvency advisory.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Debt Restructuring Advisory",
+      "description": "Advisory on debt restructuring with lenders.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Working Capital Advisory",
+      "description": "Advisory on working capital limits and covenants.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Credit Rating Advisory",
+      "description": "Advisory ahead of a credit rating exercise.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "IPO Readiness Assessment",
+      "description": "Readiness assessment for an IPO.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "SME Exchange Listing Advisory",
+      "description": "Advisory on SME exchange listing.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Private Equity Readiness Review",
+      "description": "Readiness review for private equity investment.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Post Deal Integration Advisory",
+      "description": "Advisory after a completed transaction.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Shareholder Dispute Advisory",
+      "description": "Advisory on shareholder disputes.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Corporate Retainer Month",
+      "description": "Monthly corporate advisory retainer.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Site Visit Corporate Diligence",
+      "description": "Site visit as part of corporate diligence.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Virtual Data Room Setup",
+      "description": "Setup of a virtual data room for a deal.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Information Memorandum Preparation",
+      "description": "Preparation of an information memorandum.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    }
+  ],
+  "packages": []
+}

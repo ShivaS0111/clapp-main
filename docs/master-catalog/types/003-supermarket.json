@@ -1,0 +1,2589 @@
+{
+  "businessTypeId": 3,
+  "businessTypeName": "Supermarket",
+  "businessTypeStatus": 1,
+  "description": "Large retail store offering diverse consumer goods.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Hair Rubber Bands",
+      "description": "Pack of stretch hair rubber bands for everyday tying.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Rubber Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 1,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Tic-Tac Hair Clips",
+      "description": "Coloured tic-tac hair clips for daily styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Tic-Tac Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 2,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Clutches",
+      "description": "Plastic hair clutches for holding longer hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Clutches"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 3,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Designer Hair Clips",
+      "description": "Decorative designer hair clips for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Designer Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 80.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 4,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Black Hair Pins",
+      "description": "Black hair pins for secure everyday styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Black Hair Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 5,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Bobby Pins",
+      "description": "Metal bobby pins for neat hair setting.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Bobby Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 6,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "U-Pins",
+      "description": "U-shaped hair pins for buns and traditional styles.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "U-Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 7,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Small",
+      "description": "Small elastic hair bands for light hold.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Small"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 8,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Black",
+      "description": "Black elastic hair bands for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Black"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 9,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Colourful Hair Bands",
+      "description": "Assorted colourful hair bands.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Colourful Hair Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 10,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Scrunchies",
+      "description": "Fabric scrunchies in assorted colours.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Scrunchies"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 11,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kids Hair Accessories",
+      "description": "Hair clips and bands suited for children.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Kids Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 50.0,
+      "mrp": 80.0,
+      "source": "live",
+      "sourceId": 12,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Jada Billalu",
+      "description": "Traditional jada billalu hair ornaments for braids.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Jada Billalu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 150.0,
+      "mrp": 220.0,
+      "source": "live",
+      "sourceId": 13,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Savaralu",
+      "description": "Traditional savaralu hair accessory for braided hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Savaralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 180.0,
+      "mrp": 260.0,
+      "source": "live",
+      "sourceId": 14,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Jewellery",
+      "description": "Decorative hair jewellery for festive styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 180.0,
+      "source": "live",
+      "sourceId": 15,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Surya Chandralu",
+      "description": "Surya chandralu hair ornaments for traditional looks.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Surya Chandralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 160.0,
+      "mrp": 240.0,
+      "source": "live",
+      "sourceId": 16,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Maang Tikka",
+      "description": "Maang tikka forehead jewellery for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Maang Tikka"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 17,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Combs",
+      "description": "Pocket-size combs for daily grooming.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 18,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Combs",
+      "description": "Full-size combs for everyday hair care.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 19,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Wide-Tooth Combs",
+      "description": "Wide-tooth combs for detangling.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Wide-Tooth Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 20,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Mirrors",
+      "description": "Compact pocket mirrors.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 21,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Mirrors",
+      "description": "Handheld large mirrors for dressing.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 90.0,
+      "mrp": 140.0,
+      "source": "live",
+      "sourceId": 22,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Regular Bindis",
+      "description": "Everyday round bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Regular Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 23,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Fancy Bindis",
+      "description": "Decorative fancy bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Fancy Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 24,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sindoor",
+      "description": "Sindoor for traditional daily use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Sindoor"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 25,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kumkum",
+      "description": "Kumkum for daily and festive use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Kumkum"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 26,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mehendi Cones",
+      "description": "Ready-to-use mehendi cones.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Mehendi Cones"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 27,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Safety Pins",
+      "description": "Assorted safety pins for clothing and draping.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Safety Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 30.0,
+      "source": "live",
+      "sourceId": 28,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Saree Pins",
+      "description": "Saree pins for securing pleats and pallu.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Saree Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 29,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Cutters",
+      "description": "Everyday nail cutters.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Cutters"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 65.0,
+      "source": "live",
+      "sourceId": 30,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish",
+      "description": "Nail polish in popular shades.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 60.0,
+      "mrp": 99.0,
+      "source": "live",
+      "sourceId": 31,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish Remover",
+      "description": "Nail polish remover for home use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish Remover"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 55.0,
+      "mrp": 85.0,
+      "source": "live",
+      "sourceId": 32,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Wallets",
+      "description": "Small daily-use wallets.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Wallets"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 33,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Wash",
+      "description": "Daily face wash for regular cleansing.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Wash"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 149.0,
+      "source": "live",
+      "sourceId": 34,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Cream",
+      "description": "Everyday face cream for routine care.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Cream"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 175.0,
+      "source": "live",
+      "sourceId": 35,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Moisturizer",
+      "description": "Daily moisturizer for face and skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Moisturizer"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 36,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sunscreen",
+      "description": "Sunscreen lotion for daytime protection.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Sunscreen"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 37,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Body Lotion",
+      "description": "Body lotion for daily moisturising.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Body Lotion"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 38,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Glow & Lovely",
+      "description": "Glow & Lovely face cream for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Glow & Lovely"
+      ],
+      "brands": [
+        "Glow & Lovely"
+      ],
+      "hsnCode": null,
+      "amount": 85.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 39,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lipstick",
+      "description": "Lipstick in everyday and festive shades.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lipstick"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 40,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Gloss",
+      "description": "Shiny lip gloss for daily makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Gloss"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 41,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Liner",
+      "description": "Lip liner pencil for defined lips.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Liner"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 129.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 42,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kajal",
+      "description": "Kajal for everyday eye definition.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Kajal"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 150.0,
+      "source": "live",
+      "sourceId": 43,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Eyeliner",
+      "description": "Liquid or pencil eyeliner.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Eyeliner"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 44,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mascara",
+      "description": "Mascara for everyday lashes.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Mascara"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 45,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Foundation",
+      "description": "Foundation for even skin tone.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Foundation"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 375.0,
+      "source": "live",
+      "sourceId": 46,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Compact Powder",
+      "description": "Compact powder for daily touch-up.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Compact Powder"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 250.0,
+      "source": "live",
+      "sourceId": 47,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Concealer",
+      "description": "Concealer for covering spots and dark circles.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Concealer"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 48,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Blush",
+      "description": "Blush for a natural cheek colour.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Blush"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 49,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Highlighter",
+      "description": "Highlighter for a soft glow.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Highlighter"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 225.0,
+      "mrp": 349.0,
+      "source": "live",
+      "sourceId": 50,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Brushes",
+      "description": "Brush set for applying makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Brushes"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 399.0,
+      "source": "live",
+      "sourceId": 51,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Sponges",
+      "description": "Makeup sponges for blending.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Sponges"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 79.0,
+      "mrp": 129.0,
+      "source": "live",
+      "sourceId": 52,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Tomato 1 kg",
+      "description": "Fresh hybrid tomatoes for daily cooking.",
+      "searchNames": [
+        "tamata",
+        "టమాటా",
+        "टमाटर"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0702",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onion 1 kg",
+      "description": "Fresh onions for tadka and gravies.",
+      "searchNames": [
+        "ullipaya",
+        "ఉల్లిపాయ",
+        "प्याज"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0703",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Potato 1 kg",
+      "description": "Fresh potatoes for curries and fries.",
+      "searchNames": [
+        "bangaladumpa",
+        "బంగాళాదుంప",
+        "आलू"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0701",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Green Chilli 250 g",
+      "description": "Fresh green chillies.",
+      "searchNames": [
+        "pachi mirchi",
+        "हरी मिर्च"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0709",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coriander Bunch",
+      "description": "Fresh coriander leaves bunch.",
+      "searchNames": [
+        "kothimeera",
+        "ధనియా",
+        "dhaniya"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0709",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curry Leaves Bunch",
+      "description": "Fresh curry leaves for tempering.",
+      "searchNames": [
+        "karivepaku",
+        "करी पत्ता"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0709",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Banana Dozen",
+      "description": "Ripe yellow bananas, one dozen.",
+      "searchNames": [
+        "arati pandu",
+        "केला",
+        "kela"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0803",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Apple 1 kg",
+      "description": "Fresh Shimla apples.",
+      "searchNames": [
+        "apple",
+        "सेब"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0808",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pomegranate 1 kg",
+      "description": "Fresh pomegranate fruit.",
+      "searchNames": [
+        "danimma",
+        "अनार",
+        "anar"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0810",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coconut Fresh 1 pc",
+      "description": "Fresh coconut for chutney and cooking.",
+      "searchNames": [
+        "kobbari kaya",
+        "नारियल"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0801",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toor Dal 1 kg",
+      "description": "Supermarket pack of toor dal.",
+      "searchNames": [
+        "kandi pappu",
+        "तुअर दाल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Moong Dal 1 kg",
+      "description": "Yellow moong dal supermarket pack.",
+      "searchNames": [
+        "pesara pappu",
+        "मूंग दाल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rajma 500 g",
+      "description": "Kashmiri rajma for curry.",
+      "searchNames": [
+        "రాజ్మా",
+        "राजमा"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kabuli Chana 500 g",
+      "description": "White chickpeas for chole.",
+      "searchNames": [
+        "శనగలు",
+        "काबुली चना",
+        "chole"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sona Masoori Rice 10 kg",
+      "description": "Family bag of Sona Masoori rice.",
+      "searchNames": [
+        "biyyam",
+        "चावल"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1006",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Basmati Rice 5 kg",
+      "description": "Aged basmati rice family pack.",
+      "searchNames": [
+        "basmati",
+        "బాస్మతి"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Daawat"
+      ],
+      "hsnCode": "1006",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Whole Wheat Atta 10 kg",
+      "description": "Family pack chakki atta.",
+      "searchNames": [
+        "godhuma pindi",
+        "आटा"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Aashirvaad"
+      ],
+      "hsnCode": "1101",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sugar 5 kg",
+      "description": "Family pack refined sugar.",
+      "searchNames": [
+        "cheeni",
+        "चीनी"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1701",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Iodised Salt 1 kg",
+      "description": "Iodised salt pack.",
+      "searchNames": [
+        "uppu",
+        "नमक"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2501",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sunflower Oil 5 L",
+      "description": "Family jar of refined sunflower oil.",
+      "searchNames": [
+        "sunflower oil",
+        "సన్‌ఫ్లవర్ ఆయిల్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Fortune"
+      ],
+      "hsnCode": "1512",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Groundnut Oil 1 L",
+      "description": "Filtered groundnut oil.",
+      "searchNames": [
+        "verusenaga nune",
+        "मूंगफली तेल"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1508",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cow Ghee 1 L",
+      "description": "Cow ghee jar for cooking and sweets.",
+      "searchNames": [
+        "neyyi",
+        "घी"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Full Cream Milk 1 L",
+      "description": "Full cream milk tetra pack.",
+      "searchNames": [
+        "paalu",
+        "दूध"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toned Milk 1 L",
+      "description": "Toned milk pouch.",
+      "searchNames": [
+        "టోన్డ్ మిల్క్"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Heritage"
+      ],
+      "hsnCode": "0401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curd 1 kg",
+      "description": "Family pack set curd.",
+      "searchNames": [
+        "perugu",
+        "दही"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "0403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buttermilk 200 ml",
+      "description": "Spiced buttermilk pouch.",
+      "searchNames": [
+        "majjiga",
+        "छाछ"
+      ],
+      "categories": [
+        "Dairy Products",
+        "Beverages"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer 500 g",
+      "description": "Fresh paneer family pack.",
+      "searchNames": [
+        "పనీర్",
+        "पनीर"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0406",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Slices 200 g",
+      "description": "Processed cheese slices.",
+      "searchNames": [
+        "చీజ్ స్లైస్"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0406",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Brown Bread",
+      "description": "Whole wheat sandwich bread loaf.",
+      "searchNames": [
+        "బ్రెడ్",
+        "ब्रेड"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [
+        "Britannia"
+      ],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "White Sandwich Bread",
+      "description": "Soft white sandwich bread.",
+      "searchNames": [
+        "sandwich bread"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pav Pack",
+      "description": "Soft pav buns, pack of 6.",
+      "searchNames": [
+        "పావ్",
+        "पाव"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Eggs Tray of 12",
+      "description": "Farm eggs, tray of 12.",
+      "searchNames": [
+        "gudlu",
+        "అండాలు",
+        "अंडे",
+        "anda"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0407",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Curry Cut 1 kg",
+      "description": "Fresh chicken curry cut.",
+      "searchNames": [
+        "kodi",
+        "चिकन"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0207",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rohu Fish 1 kg",
+      "description": "Fresh rohu fish cleaned on request.",
+      "searchNames": [
+        "rohitha",
+        "रोहू"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Frozen Green Peas 500 g",
+      "description": "Frozen green peas pack.",
+      "searchNames": [
+        "బఠానీలు",
+        "मटर"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Safal"
+      ],
+      "hsnCode": "0710",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Frozen Sweet Corn 500 g",
+      "description": "Frozen sweet corn kernels.",
+      "searchNames": [
+        "స్వీట్ కార్న్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0710",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vanilla Ice Cream 700 ml",
+      "description": "Family tub of vanilla ice cream.",
+      "searchNames": [
+        "ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Dairy Products",
+        "Ice Cream & Desserts"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tea Powder 1 kg",
+      "description": "Family pack CTC tea.",
+      "searchNames": [
+        "chai",
+        "చాయ్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Red Label"
+      ],
+      "hsnCode": "0902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Instant Coffee 50 g",
+      "description": "Instant coffee jar.",
+      "searchNames": [
+        "కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Nescafe"
+      ],
+      "hsnCode": "2101",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bournvita 500 g",
+      "description": "Chocolate health drink mix.",
+      "searchNames": [
+        "బోర్న్‌విటా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Bournvita"
+      ],
+      "hsnCode": "1806",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Horlicks 500 g",
+      "description": "Malted health drink.",
+      "searchNames": [
+        "హార్లిక్స్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Horlicks"
+      ],
+      "hsnCode": "1901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Real Mixed Fruit Juice 1 L",
+      "description": "Packed mixed fruit juice.",
+      "searchNames": [
+        "జ్యూస్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Real"
+      ],
+      "hsnCode": "2009",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coca-Cola 2 L",
+      "description": "Family cola bottle.",
+      "searchNames": [
+        "కోక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Coca-Cola"
+      ],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water 1 L",
+      "description": "Packaged drinking water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Kinley"
+      ],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parle-G Family Pack",
+      "description": "Family pack of glucose biscuits.",
+      "searchNames": [
+        "పార్లే జి"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Parle"
+      ],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hide and Seek Biscuits",
+      "description": "Chocolate chip cookies.",
+      "searchNames": [
+        "హైడ్ అండ్ సీక్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Parle"
+      ],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lays Classic Salted",
+      "description": "Classic salted potato chips.",
+      "searchNames": [
+        "లేస్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Lays"
+      ],
+      "hsnCode": "2005",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kurkure Masala Munch",
+      "description": "Crunchy masala snack.",
+      "searchNames": [
+        "కుర్కురే"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Kurkure"
+      ],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Haldiram Bhujia 400 g",
+      "description": "Family pack aloo bhujia.",
+      "searchNames": [
+        "భుజియా"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Haldiram's"
+      ],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dark Fantasy Choco Fills",
+      "description": "Chocolate filled cookies.",
+      "searchNames": [
+        "డార్క్ ఫాంటసీ"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Sunfeast"
+      ],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tomato Ketchup 1 kg",
+      "description": "Family ketchup bottle.",
+      "searchNames": [
+        "కెచప్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Kissan"
+      ],
+      "hsnCode": "2103",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mixed Pickle 500 g",
+      "description": "Avakaya-style mixed pickle.",
+      "searchNames": [
+        "avakaya",
+        "అవకాయ",
+        "अचार"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Priya"
+      ],
+      "hsnCode": "2001",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Papad 400 g",
+      "description": "Family pack of papads.",
+      "searchNames": [
+        "appadam",
+        "पापड़"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ready Sambar Powder 200 g",
+      "description": "Sambar masala supermarket pack.",
+      "searchNames": [
+        "sambar podi"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Masala 100 g",
+      "description": "Ready chicken masala powder.",
+      "searchNames": [
+        "చికెన్ మసాలా"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [
+        "Everest"
+      ],
+      "hsnCode": "0910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garam Masala 100 g",
+      "description": "Blended garam masala.",
+      "searchNames": [
+        "గరం మసాలా"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [
+        "MDH"
+      ],
+      "hsnCode": "0910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Turmeric Powder 500 g",
+      "description": "Family pack turmeric powder.",
+      "searchNames": [
+        "pasupu",
+        "हल्दी"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Red Chilli Powder 500 g",
+      "description": "Family pack chilli powder.",
+      "searchNames": [
+        "karam podi",
+        "लाल मिर्च"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0904",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Poha 1 kg",
+      "description": "Thick poha family pack.",
+      "searchNames": [
+        "atukulu",
+        "पोहा"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1904",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vermicelli 800 g",
+      "description": "Family pack roasted vermicelli.",
+      "searchNames": [
+        "semiya",
+        "सेवई"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Instant Noodles Family Pack",
+      "description": "Masala noodles family pack.",
+      "searchNames": [
+        "మ్యాగీ"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Maggi"
+      ],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pasta 500 g",
+      "description": "Durum wheat pasta.",
+      "searchNames": [
+        "పాస్తా"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Oats 1 kg",
+      "description": "Rolled oats for breakfast.",
+      "searchNames": [
+        "ఓట్స్"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Health & Wellness"
+      ],
+      "brands": [
+        "Quaker"
+      ],
+      "hsnCode": "1104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corn Flakes 875 g",
+      "description": "Breakfast corn flakes.",
+      "searchNames": [
+        "కార్న్ ఫ్లేక్స్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Kellogg's"
+      ],
+      "hsnCode": "1904",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Honey 500 g",
+      "description": "Natural honey squeeze bottle.",
+      "searchNames": [
+        "తేనె",
+        "शहद"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Dabur"
+      ],
+      "hsnCode": "0409",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Peanut Butter 350 g",
+      "description": "Creamy peanut butter jar.",
+      "searchNames": [
+        "పీనట్ బటర్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2008",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Almonds 250 g",
+      "description": "Premium almonds pack.",
+      "searchNames": [
+        "బాదం",
+        "बादाम"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "0802",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cashew 250 g",
+      "description": "Whole cashew nuts.",
+      "searchNames": [
+        "జీడిపప్పు",
+        "काजू",
+        "kaju"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "0801",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Raisins 200 g",
+      "description": "Seedless raisins.",
+      "searchNames": [
+        "ఎండు ద్రాక్ష",
+        "किशमिश",
+        "kismis"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0806",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Surf Excel 2 kg",
+      "description": "Family detergent pack.",
+      "searchNames": [
+        "సర్ఫ్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Surf Excel"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rin Bar",
+      "description": "Laundry soap bar.",
+      "searchNames": [
+        "రిన్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Rin"
+      ],
+      "hsnCode": "3401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Comfort Fabric Conditioner 860 ml",
+      "description": "After-wash fabric conditioner.",
+      "searchNames": [
+        "కంఫర్ట్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Comfort"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vim Liquid 500 ml",
+      "description": "Dishwash liquid gel.",
+      "searchNames": [
+        "విమ్ లిక్విడ్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Vim"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lizol Floor Cleaner 975 ml",
+      "description": "Disinfectant floor cleaner.",
+      "searchNames": [
+        "లిజోల్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Lizol"
+      ],
+      "hsnCode": "3808",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Harpic 1 L",
+      "description": "Toilet cleaner family bottle.",
+      "searchNames": [
+        "హార్పిక్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Harpic"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Colin Glass Cleaner 500 ml",
+      "description": "Glass and surface cleaner.",
+      "searchNames": [
+        "కోలిన్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Colin"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dove Soap 3-pack",
+      "description": "Moisturising bathing soap pack.",
+      "searchNames": [
+        "డవ్ సబ్బు"
+      ],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [
+        "Dove"
+      ],
+      "hsnCode": "3401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Head and Shoulders 340 ml",
+      "description": "Anti-dandruff shampoo.",
+      "searchNames": [
+        "హెడ్ అండ్ షోల్డర్స్"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Head & Shoulders"
+      ],
+      "hsnCode": "3305",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Colgate MaxFresh 150 g",
+      "description": "Gel toothpaste.",
+      "searchNames": [
+        "కోల్గేట్"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Colgate"
+      ],
+      "hsnCode": "3306",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Whisper Ultra Pads",
+      "description": "Sanitary pads pack.",
+      "searchNames": [
+        "విస్పర్"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Whisper"
+      ],
+      "hsnCode": "9619",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pampers Pants Large",
+      "description": "Baby diaper pants large.",
+      "searchNames": [
+        "పాంపర్స్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [
+        "Pampers"
+      ],
+      "hsnCode": "9619",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cerelac Rice 300 g",
+      "description": "Infant rice cereal.",
+      "searchNames": [
+        "సెరిలాక్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [
+        "Nestle"
+      ],
+      "hsnCode": "1901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dettol Handwash 200 ml",
+      "description": "Liquid handwash refill.",
+      "searchNames": [
+        "హ్యాండ్ వాష్"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Dettol"
+      ],
+      "hsnCode": "3401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tissue Paper Box",
+      "description": "Facial tissue box.",
+      "searchNames": [
+        "టిష్యూ"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "4818",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aluminium Foil Roll",
+      "description": "Kitchen foil for packing.",
+      "searchNames": [
+        "ఫాయిల్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7607",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Home Delivery",
+      "description": "Deliver a supermarket bill to a nearby home.",
+      "searchNames": [
+        "grocery delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gift Wrapping",
+      "description": "Wrap supermarket gift hampers at the counter.",
+      "searchNames": [
+        "hamper wrap"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Freezer Item Packing",
+      "description": "Pack frozen items with ice gel for travel.",
+      "searchNames": [
+        "frozen packing"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9985",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bulk Order Packing",
+      "description": "Pack a bulk grocery order into crates or bags.",
+      "searchNames": [
+        "bulk packing"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9985",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Express Checkout Assistance",
+      "description": "Help pack and bill a large trolley quickly.",
+      "searchNames": [
+        "trolley help"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

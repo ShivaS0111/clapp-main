@@ -1,0 +1,908 @@
+{
+  "products": [
+    {
+      "name": "JEE Main Mathematics Module",
+      "description": "Printed module covering JEE Main mathematics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [
+        "FIITJEE"
+      ],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "JEE Main Physics Module",
+      "description": "Printed module covering JEE Main physics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "JEE Main Chemistry Module",
+      "description": "Printed module covering JEE Main chemistry.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "NEET Biology Module",
+      "description": "Printed module covering NEET biology.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [
+        "Aakash Institute"
+      ],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "NEET Physics Module",
+      "description": "Printed module covering NEET physics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "NEET Chemistry Module",
+      "description": "Printed module covering NEET chemistry.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "UPSC Prelims GS Book",
+      "description": "General studies book for UPSC prelims.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "Bank PO Quantitative Aptitude Book",
+      "description": "Quantitative aptitude book for bank exams.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "SSC CGL Reasoning Book",
+      "description": "Reasoning book for SSC CGL.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "CAT Quantitative Aptitude Book",
+      "description": "QA book for CAT preparation.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "GATE Computer Science Notes",
+      "description": "Printed GATE CS notes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "Class 10 Board Maths Guide",
+      "description": "Board exam guide for class 10 mathematics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "Class 12 Board Physics Guide",
+      "description": "Board exam guide for class 12 physics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "Previous Year Papers JEE",
+      "description": "Compiled previous-year JEE papers with keys.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "Previous Year Papers NEET",
+      "description": "Compiled previous-year NEET papers with keys.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "OMR Practice Sheets Pack",
+      "description": "OMR sheets for mock tests.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Coaching Notebook",
+      "description": "Notebook branded for coaching class notes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [
+        "Navneet"
+      ],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Formula Handbook PCM",
+      "description": "Pocket handbook of physics, chemistry and maths formulae.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010"
+    },
+    {
+      "name": "Current Affairs Monthly Magazine",
+      "description": "Monthly current affairs magazine for competitive exams.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49029010"
+    },
+    {
+      "name": "Doubt Register",
+      "description": "Register used to log doubts for faculty.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    }
+  ],
+  "services": [
+    {
+      "name": "JEE Main classroom batch",
+      "description": "Classroom batch for JEE Main mathematics, physics and chemistry.",
+      "searchNames": [
+        "JEE coaching"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "JEE Advanced classroom batch",
+      "description": "Classroom batch focused on JEE Advanced.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "NEET classroom batch",
+      "description": "Classroom batch for NEET physics, chemistry and biology.",
+      "searchNames": [
+        "NEET coaching"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Foundation batch class 9",
+      "description": "Foundation batch for class 9 science and maths.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Foundation batch class 10",
+      "description": "Foundation batch for class 10 science and maths.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Class 11 PCM coaching",
+      "description": "Coaching for class 11 physics, chemistry and maths.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Class 12 PCM coaching",
+      "description": "Coaching for class 12 physics, chemistry and maths.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Class 11 PCB coaching",
+      "description": "Coaching for class 11 physics, chemistry and biology.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Class 12 PCB coaching",
+      "description": "Coaching for class 12 physics, chemistry and biology.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "UPSC prelims batch",
+      "description": "Classroom batch for UPSC prelims GS and CSAT.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "UPSC mains batch",
+      "description": "Classroom batch for UPSC mains papers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Bank PO batch",
+      "description": "Batch for IBPS and SBI PO exams.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "SSC CGL batch",
+      "description": "Batch for SSC CGL tier papers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "CAT preparation batch",
+      "description": "Batch for CAT quantitative, DILR and VARC.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "GATE CS batch",
+      "description": "Batch for GATE computer science.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "CLAT preparation batch",
+      "description": "Batch for CLAT legal aptitude and GK.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "CUET preparation batch",
+      "description": "Batch for CUET domain and general tests.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "NDA preparation batch",
+      "description": "Batch for NDA mathematics and GAT.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Class 10 board crash course",
+      "description": "Crash course for class 10 boards.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Class 12 board crash course",
+      "description": "Crash course for class 12 boards.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Weekend JEE batch",
+      "description": "Weekend classroom batch for JEE.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Evening NEET batch",
+      "description": "Weekday evening NEET batch.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Online live JEE class",
+      "description": "Live online class for a JEE batch.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Online live NEET class",
+      "description": "Live online class for a NEET batch.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Recorded lecture month access",
+      "description": "One-month access to recorded coaching lectures.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Doubt clearing session",
+      "description": "Faculty doubt-clearing session.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "One-to-one tuition mathematics",
+      "description": "Private mathematics tuition.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "One-to-one tuition physics",
+      "description": "Private physics tuition.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "One-to-one tuition chemistry",
+      "description": "Private chemistry tuition.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "One-to-one tuition biology",
+      "description": "Private biology tuition.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Home tuition visit",
+      "description": "Tutor visit to the student's home.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Weekly mock test JEE",
+      "description": "Weekly JEE-pattern mock test with ranking.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Weekly mock test NEET",
+      "description": "Weekly NEET-pattern mock test with ranking.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 200,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "All India test series JEE",
+      "description": "Enrolment in a JEE all-India test series.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "All India test series NEET",
+      "description": "Enrolment in a NEET all-India test series.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 200,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Answer writing practice UPSC",
+      "description": "Mains answer-writing practice with evaluation.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Interview guidance UPSC",
+      "description": "Mock personality test for UPSC.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Parent progress meeting",
+      "description": "Meeting with parents on test scores and attendance.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Batch admission counseling",
+      "description": "Counseling on batch level and schedule.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Scholarship test sitting",
+      "description": "Sitting of the centre's scholarship test.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Crash course last 60 days JEE",
+      "description": "Sixty-day crash course before JEE.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Crash course last 60 days NEET",
+      "description": "Sixty-day crash course before NEET.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Revision batch boards",
+      "description": "Revision batch before board exams.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Mental ability class",
+      "description": "Class on mental ability and olympiad-style questions.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Spoken English for interviews",
+      "description": "Spoken English module for campus and job interviews.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Study skills workshop",
+      "description": "Workshop on notes, revision and exam temperament.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Hybrid coaching class",
+      "description": "Class attended in centre or by live stream.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Test analysis session",
+      "description": "Faculty analysis of a mock test paper.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Rank improvement batch",
+      "description": "Batch for repeaters targeting a better rank.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Dropper full-year JEE programme",
+      "description": "Full-year classroom programme for JEE droppers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Dropper full-year NEET programme",
+      "description": "Full-year classroom programme for NEET droppers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Library study hall hour",
+      "description": "Supervised study-hall hour at the centre.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Printed test series dispatch",
+      "description": "Dispatch of printed test papers to a home address.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Career stream counseling",
+      "description": "Counseling on PCM, PCB and commerce streams.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Demo class competitive exam",
+      "description": "Demo class for a listed competitive-exam batch.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Mentor check-in weekly",
+      "description": "Weekly mentor check-in on targets and backlog.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    }
+  ],
+  "packages": []
+}

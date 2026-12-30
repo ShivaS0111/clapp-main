@@ -1,0 +1,666 @@
+{
+  "products": [
+    {
+      "name": "Standard Guest Room Stay",
+      "description": "Catalog name for a standard bed-and-breakfast guest room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Deluxe Guest Room Stay",
+      "description": "Catalog name for a deluxe guest room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Family Guest Room Stay",
+      "description": "Catalog name for a family guest room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Garden Cottage Stay",
+      "description": "Catalog name for a garden cottage stay at the B&B.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Attic Room Stay",
+      "description": "Catalog name for an attic guest room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Continental Breakfast Coupon",
+      "description": "Coupon for the house continental breakfast.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Indian Breakfast Coupon",
+      "description": "Coupon for a cooked Indian breakfast plate.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Packed Breakfast Box",
+      "description": "Takeaway breakfast for early trains.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Homemade Jam Jar",
+      "description": "House jam jar sold at the breakfast table.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "2007"
+    },
+    {
+      "name": "Homemade Pickle Jar",
+      "description": "House pickle jar sold to departing guests.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2001"
+    },
+    {
+      "name": "Filter Coffee Flask",
+      "description": "Flask of filter coffee for the room.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2101"
+    },
+    {
+      "name": "Masala Chai Pot",
+      "description": "Pot of masala chai for two.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2101"
+    },
+    {
+      "name": "Fresh Juice Glass",
+      "description": "Seasonal fresh juice at breakfast.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2009"
+    },
+    {
+      "name": "Mineral Water 1 L",
+      "description": "Sealed water bottle from the pantry.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Banana Bread Slice",
+      "description": "House banana bread slice sold at tea time.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Cookie Plate",
+      "description": "Plate of homemade cookies.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Fruit Bowl",
+      "description": "Seasonal fruit bowl for the guest room.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "0810"
+    },
+    {
+      "name": "Evening Soup Bowl",
+      "description": "Light evening soup served to staying guests.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2104"
+    },
+    {
+      "name": "Packed Lunch Box",
+      "description": "Packed lunch for a day out.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Guest Soap Bar",
+      "description": "Handmade guest soap sold as a spare amenity.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Bath Towel Spare",
+      "description": "Spare bath towel sold or replaced.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Bedroom Slippers",
+      "description": "Guest slippers sold at reception.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402"
+    },
+    {
+      "name": "Local Honey Jar",
+      "description": "Local honey jar sold in the pantry.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "0409"
+    },
+    {
+      "name": "Herbal Tea Tin",
+      "description": "Tin of local herbal tea.",
+      "searchNames": [],
+      "categories": [
+        "Beverages",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "City Guide Booklet",
+      "description": "Printed neighbourhood guide.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Postcard Pack",
+      "description": "Local postcard pack.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4909"
+    },
+    {
+      "name": "Travel Adapter",
+      "description": "Plug adapter sold for overseas guests.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8536"
+    },
+    {
+      "name": "Umbrella",
+      "description": "Guest umbrella sold on rainy days.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "6601"
+    },
+    {
+      "name": "Toiletry Kit",
+      "description": "Toothbrush, paste and soap kit.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Homemade Granola Pack",
+      "description": "House granola pack for breakfast or travel.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "Flower Posy",
+      "description": "Small flower posy for a guest room.",
+      "searchNames": [],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "0603"
+    },
+    {
+      "name": "B&B Recipe Card Set",
+      "description": "Printed recipe cards from the house kitchen.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    }
+  ],
+  "services": [
+    {
+      "name": "Airport Pickup Sedan",
+      "description": "Sedan pickup from the airport to the B&B.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Airport Drop Sedan",
+      "description": "Sedan drop from the B&B to the airport.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Railway Station Pickup",
+      "description": "Pickup from the railway station.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Laundry Wash and Iron",
+      "description": "Wash and iron of guest clothes.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Express Laundry",
+      "description": "Same-day laundry for staying guests.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Breakfast Service",
+      "description": "Sit-down breakfast in the dining room.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Packed Lunch Prep",
+      "description": "Packed lunch prepared for a day trip.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Evening Tea Service",
+      "description": "Evening tea and snacks in the lounge.",
+      "searchNames": [],
+      "categories": [
+        "Beverages",
+        "Snacks"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Packed Dinner",
+      "description": "Simple packed dinner for late arrivals.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Early Check-in",
+      "description": "Early access to the guest room.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Late Check-out",
+      "description": "Late hold of the guest room.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Extra Bed Setup",
+      "description": "Extra bed placed in a family room.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Luggage Storage Day",
+      "description": "Day storage of bags.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Neighbourhood Walking Tour",
+      "description": "Host-led walk of nearby streets and markets.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998555"
+    },
+    {
+      "name": "Bicycle Hire Day",
+      "description": "Day hire of a bicycle.",
+      "searchNames": [],
+      "categories": [
+        "Cycling"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "997212"
+    },
+    {
+      "name": "Packed Picnic Basket",
+      "description": "Picnic basket prepared for a park outing.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Packed Breakfast Delivery",
+      "description": "Breakfast tray delivered to the guest room.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Ironing Service",
+      "description": "Ironing of shirts and dresses.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Doctor on Call",
+      "description": "On-call doctor visit arranged for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Parking Day Charge",
+      "description": "Day parking for a guest car.",
+      "searchNames": [],
+      "categories": [
+        "Automotive"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996743"
+    },
+    {
+      "name": "Airport Night Pickup",
+      "description": "Late-night airport pickup.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Celebration Cake Order",
+      "description": "Cake ordered for a guest celebration.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Flower Room Setup",
+      "description": "Flower setup in a guest room.",
+      "searchNames": [],
+      "categories": [
+        "Decor"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    },
+    {
+      "name": "Packed High Tea",
+      "description": "High tea tray for the lounge or garden.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Beverages"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Wake-up Call",
+      "description": "Morning wake-up for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Local Temple Drop",
+      "description": "Short drop to a nearby temple or shrine.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Packed Tiffin for Train",
+      "description": "Travel tiffin packed for a train journey.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Garden High Tea",
+      "description": "High tea served in the garden.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Beverages"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Pet Stay Clean",
+      "description": "Extra clean after a pet-friendly stay.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Welcome Drink",
+      "description": "Arrival welcome drink.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    }
+  ],
+  "packages": []
+}

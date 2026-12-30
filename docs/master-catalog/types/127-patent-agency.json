@@ -1,0 +1,1155 @@
+{
+  "businessTypeId": 127,
+  "businessTypeName": "Patent Agency",
+  "businessTypeStatus": 1,
+  "description": "Helps register and protect intellectual property.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Patent Specification Template Pack",
+      "description": "Template pack for patent specification drafting.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Application Checklist",
+      "description": "Checklist booklet for trademark filing.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copyright Application Checklist",
+      "description": "Checklist booklet for copyright filing.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Design Registration Checklist",
+      "description": "Checklist booklet for design registration.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IP Docket Folder",
+      "description": "Docket folder for IP applications.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Invention Disclosure Form Pad",
+      "description": "Invention disclosure form pad.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Prior Art Search Worksheet",
+      "description": "Worksheet for prior art search notes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Watch Report Binder",
+      "description": "Binder for trademark watch reports.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IP Assignment Deed Template",
+      "description": "Template IP assignment deed.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NDA Template for Inventors",
+      "description": "NDA template for inventor discussions.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patent Drawing Sheet Pack",
+      "description": "Drawing sheets for patent figures.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IP Awareness Poster",
+      "description": "Poster on patents, trademarks and copyright.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49111010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Startup IP Starter Kit",
+      "description": "Starter kit of IP checklists for startups.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Madrid Protocol Guide Booklet",
+      "description": "Booklet on international trademark filing.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "IP Consultation",
+      "description": "Consultation on patents, trademarks, designs or copyright.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online IP Consultation",
+      "description": "Video consultation on intellectual property.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patentability Search",
+      "description": "Patentability and prior art search.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Freedom to Operate Search",
+      "description": "Freedom-to-operate search for a product.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Provisional Patent Drafting",
+      "description": "Drafting of a provisional patent specification.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Complete Patent Drafting",
+      "description": "Drafting of a complete patent specification.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patent Filing India",
+      "description": "Filing of an Indian patent application.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PCT International Filing",
+      "description": "Filing of a PCT international application.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patent Examination Request",
+      "description": "Filing of a request for examination.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patent Office Action Reply",
+      "description": "Drafting of a reply to a patent office action.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patent Hearing Representation",
+      "description": "Representation at a patent hearing.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patent Renewal Fee Payment",
+      "description": "Payment and docketing of patent renewal fees.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patent Annuity Watch",
+      "description": "Watch service for patent annuity due dates.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Search",
+      "description": "Trademark availability search.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Filing One Class",
+      "description": "Filing of a trademark in one class.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Filing Multi Class",
+      "description": "Filing of a trademark in multiple classes.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Examination Reply",
+      "description": "Reply to a trademark examination report.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Opposition Filing",
+      "description": "Filing of a trademark opposition.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Opposition Defence",
+      "description": "Defence of a trademark opposition.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Hearing Representation",
+      "description": "Representation at a trademark hearing.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Renewal",
+      "description": "Renewal of a registered trademark.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Assignment Recordal",
+      "description": "Recordal of trademark assignment.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Watch Service Month",
+      "description": "Monthly trademark watch service.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copyright Registration Filing",
+      "description": "Filing of a copyright application.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Design Registration Filing",
+      "description": "Filing of an industrial design application.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Design Search",
+      "description": "Search of registered designs.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geographical Indication Advisory",
+      "description": "Advisory on GI registration.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IP Assignment Drafting",
+      "description": "Drafting of an IP assignment deed.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IP License Agreement Drafting",
+      "description": "Drafting of an IP licence agreement.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Technology Transfer Advisory",
+      "description": "Advisory on technology transfer terms.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Startup IP Portfolio Review",
+      "description": "Review of a startup IP portfolio.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Employee Invention Policy Drafting",
+      "description": "Drafting of an employee invention policy.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trade Secret Protection Advisory",
+      "description": "Advisory on trade secret controls.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IP Due Diligence",
+      "description": "IP due diligence for investment or acquisition.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patent Landscape Study",
+      "description": "Patent landscape study for a technology area.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Madrid Trademark Filing",
+      "description": "International trademark filing under Madrid Protocol.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "US Patent Filing Coordination",
+      "description": "Coordination of a US patent filing.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "EPO Patent Filing Coordination",
+      "description": "Coordination of a European patent filing.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copyright Infringement Notice",
+      "description": "Drafting of a copyright infringement notice.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trademark Infringement Notice",
+      "description": "Drafting of a trademark infringement notice.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Domain Name Dispute Advisory",
+      "description": "Advisory on domain name disputes.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IP Valuation Support",
+      "description": "Support for IP valuation inputs.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inventor Workshop",
+      "description": "Workshop on invention disclosure and filing.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "University IP Cell Support",
+      "description": "Support for a university IP cell filing.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MSME IP Filing Support",
+      "description": "IP filing support under MSME facilitation.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Visit IP Consultation",
+      "description": "IP consultation at the client's office.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IP Docket Status Report",
+      "description": "Status report on pending IP applications.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Annual IP Retainer",
+      "description": "Annual retainer for IP filings and watch.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Software Copyright Filing Support",
+      "description": "Support for software copyright filing.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Logo Trademark Filing",
+      "description": "Filing of a logo as a trademark.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Collective Mark Advisory",
+      "description": "Advisory on collective or certification marks.",
+      "searchNames": [],
+      "categories": [
+        "Intellectual Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

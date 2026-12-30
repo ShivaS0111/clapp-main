@@ -1,0 +1,1172 @@
+{
+  "businessTypeId": 123,
+  "businessTypeName": "Tax Consultant",
+  "businessTypeStatus": 1,
+  "description": "Advises on tax planning and compliance.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Income Tax Return Checklist Booklet",
+      "description": "Printed checklist for individual ITR filing.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Invoice Book",
+      "description": "Printed GST invoice book for small businesses.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tax Deduction Voucher Pad",
+      "description": "TDS voucher pad for deductors.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Form 16 Stationery Folder",
+      "description": "Folder for Form 16 and salary papers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Rate Chart Poster",
+      "description": "Printed GST rate chart for shops.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49111010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Advance Tax Calendar Card",
+      "description": "Calendar card of advance tax due dates.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49100000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Accounting Ledger Book",
+      "description": "Ledger book for small business accounts.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cash Book Register",
+      "description": "Cash book register for daily receipts.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Purchase Register Book",
+      "description": "Purchase register for GST records.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sales Register Book",
+      "description": "Sales register for GST records.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tax Computation Template USB",
+      "description": "USB with tax computation spreadsheets.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PAN Application Form Kit",
+      "description": "Stationery kit for PAN application support.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TAN Application Form Kit",
+      "description": "Stationery kit for TAN application support.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Investment Proof Folder",
+      "description": "Folder for 80C and other investment proofs.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Income Tax Consultation",
+      "description": "Consultation on income tax liability and filing.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Tax Consultation",
+      "description": "Video consultation on tax notices or planning.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ITR Filing Salaried",
+      "description": "Filing of ITR for a salaried individual.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ITR Filing Business",
+      "description": "Filing of ITR for a proprietor or professional.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ITR Filing Capital Gains",
+      "description": "ITR filing with capital gains schedules.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ITR Filing NRI",
+      "description": "ITR filing for a non-resident Indian.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Revised Return Filing",
+      "description": "Filing of a revised income tax return.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Belated Return Filing",
+      "description": "Filing of a belated income tax return.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tax Planning Session",
+      "description": "Session on deductions, exemptions and timing.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Advance Tax Computation",
+      "description": "Computation of advance tax instalments.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TDS Return Filing 24Q",
+      "description": "Filing of quarterly TDS return 24Q.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TDS Return Filing 26Q",
+      "description": "Filing of quarterly TDS return 26Q.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TDS Return Filing 27Q",
+      "description": "Filing of quarterly TDS return 27Q.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TCS Return Filing",
+      "description": "Filing of TCS returns.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Form 16 Generation Support",
+      "description": "Support to generate and issue Form 16.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Form 16A Generation Support",
+      "description": "Support to generate Form 16A certificates.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Registration",
+      "description": "GST registration filing for a new taxpayer.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Amendment",
+      "description": "Amendment of GST registration particulars.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Cancellation",
+      "description": "GST registration cancellation filing.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GSTR-1 Filing",
+      "description": "Monthly or quarterly GSTR-1 filing.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GSTR-3B Filing",
+      "description": "Monthly or quarterly GSTR-3B filing.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GSTR-9 Annual Return",
+      "description": "GST annual return GSTR-9 filing.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GSTR-9C Reconciliation",
+      "description": "GST reconciliation statement support.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Refund Application",
+      "description": "Preparation of a GST refund application.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Notice Reply",
+      "description": "Drafting of a reply to a GST notice.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Income Tax Notice Reply",
+      "description": "Drafting of a reply to an income tax notice.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Income Tax Scrutiny Support",
+      "description": "Support during income tax scrutiny.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tax Audit Support 44AB",
+      "description": "Support for tax audit under section 44AB.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bookkeeping Monthly",
+      "description": "Monthly bookkeeping for a small business.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Accounting Finalisation Year End",
+      "description": "Year-end finalisation of accounts.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PAN Application Assistance",
+      "description": "Assistance with PAN application.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TAN Application Assistance",
+      "description": "Assistance with TAN application.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Professional Tax Registration",
+      "description": "Professional tax registration support.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Professional Tax Return",
+      "description": "Professional tax return filing.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lower TDS Certificate Application",
+      "description": "Application for a lower or nil TDS certificate.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "15CA 15CB Certification Support",
+      "description": "Support for Form 15CA and 15CB.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Transfer Pricing Documentation Support",
+      "description": "Support for transfer pricing documentation.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Startup Tax Exemption Advisory",
+      "description": "Advisory on startup tax holiday eligibility.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Capital Gains Property Advisory",
+      "description": "Advisory on property sale capital gains.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Loan Tax Benefit Review",
+      "description": "Review of home loan interest and principal benefits.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "HUF Tax Consultation",
+      "description": "Consultation on HUF formation and taxation.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Partnership Firm Tax Filing",
+      "description": "Tax filing for a partnership firm.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Company Tax Filing Support",
+      "description": "Support for company income tax return.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trust Tax Filing Support",
+      "description": "Tax filing support for a trust.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "E-way Bill Advisory",
+      "description": "Advisory on e-way bill generation and compliance.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Input Credit Review",
+      "description": "Review of GST input tax credit claims.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tax Health Check SME",
+      "description": "Tax health check for a small or medium enterprise.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Visit Tax Document Pickup",
+      "description": "Home or office pickup of tax documents.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monthly GST Retainer",
+      "description": "Monthly retainer for GST filings.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998232",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Annual Tax Retainer Individual",
+      "description": "Annual retainer for individual tax compliance.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Appeal Drafting CIT Appeals",
+      "description": "Drafting of an appeal before CIT Appeals.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rectification Application Filing",
+      "description": "Filing of a rectification application.",
+      "searchNames": [],
+      "categories": [
+        "Tax Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998231",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,751 @@
+{
+  "products": [
+    {
+      "name": "Paracetamol Tablets 500 mg Strip",
+      "description": "Strip of paracetamol 500 mg tablets for fever and pain.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Paracetamol Syrup 60 ml",
+      "description": "Paediatric paracetamol syrup, 60 ml bottle.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Ibuprofen Tablets 400 mg Strip",
+      "description": "Strip of ibuprofen 400 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Diclofenac Gel 30 g",
+      "description": "Diclofenac topical gel, 30 g tube.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Aceclofenac Tablets Strip",
+      "description": "Strip of aceclofenac tablets for pain.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Cetirizine Tablets 10 mg Strip",
+      "description": "Strip of cetirizine 10 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Levocetirizine Tablets Strip",
+      "description": "Strip of levocetirizine tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Cough Syrup 100 ml",
+      "description": "OTC cough syrup, 100 ml bottle.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Ambroxol Syrup 100 ml",
+      "description": "Ambroxol cough syrup, 100 ml bottle.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "ORS Sachet Pack of 10",
+      "description": "Pack of 10 oral rehydration sachets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Antacid Tablets Strip",
+      "description": "Strip of chewable antacid tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Omeprazole Capsules Strip",
+      "description": "Strip of omeprazole 20 mg capsules.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Pantoprazole Tablets Strip",
+      "description": "Strip of pantoprazole 40 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Domperidone Tablets Strip",
+      "description": "Strip of domperidone tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Ondansetron Tablets Strip",
+      "description": "Strip of ondansetron 4 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Amoxicillin Capsules 500 mg Strip",
+      "description": "Strip of amoxicillin 500 mg capsules.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30041090"
+    },
+    {
+      "name": "Azithromycin Tablets 500 mg Strip",
+      "description": "Strip of azithromycin 500 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30042099"
+    },
+    {
+      "name": "Ciprofloxacin Tablets Strip",
+      "description": "Strip of ciprofloxacin 500 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30042099"
+    },
+    {
+      "name": "Metronidazole Tablets Strip",
+      "description": "Strip of metronidazole 400 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Albendazole Tablets Strip",
+      "description": "Strip of albendazole 400 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Metformin Tablets 500 mg Strip",
+      "description": "Strip of metformin 500 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Glimepiride Tablets Strip",
+      "description": "Strip of glimepiride tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Amlodipine Tablets 5 mg Strip",
+      "description": "Strip of amlodipine 5 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Telmisartan Tablets 40 mg Strip",
+      "description": "Strip of telmisartan 40 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Atorvastatin Tablets 10 mg Strip",
+      "description": "Strip of atorvastatin 10 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Aspirin Tablets 75 mg Strip",
+      "description": "Strip of aspirin 75 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Salbutamol Inhaler",
+      "description": "Salbutamol metered-dose inhaler.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Montelukast Tablets Strip",
+      "description": "Strip of montelukast 10 mg tablets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Vitamin C Tablets Bottle",
+      "description": "Bottle of vitamin C chewable tablets.",
+      "searchNames": [],
+      "categories": [
+        "Supplements",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30045090"
+    },
+    {
+      "name": "Vitamin D3 Sachet",
+      "description": "Vitamin D3 oral sachet.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30045090"
+    },
+    {
+      "name": "Calcium plus D3 Tablets Bottle",
+      "description": "Bottle of calcium and vitamin D3 tablets.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30045090"
+    },
+    {
+      "name": "Iron Folic Acid Tablets Strip",
+      "description": "Strip of iron and folic acid tablets.",
+      "searchNames": [],
+      "categories": [
+        "Supplements",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30045090"
+    },
+    {
+      "name": "Multivitamin Capsules Bottle",
+      "description": "Bottle of multivitamin capsules.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30045090"
+    },
+    {
+      "name": "Zinc Tablets Strip",
+      "description": "Strip of zinc sulphate tablets.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30045090"
+    },
+    {
+      "name": "B Complex Tablets Strip",
+      "description": "Strip of vitamin B-complex tablets.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30045090"
+    },
+    {
+      "name": "Antiseptic Cream 20 g",
+      "description": "Antiseptic cream, 20 g tube.",
+      "searchNames": [],
+      "categories": [
+        "First Aid",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Povidone Iodine Solution 100 ml",
+      "description": "Povidone iodine solution, 100 ml.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Clotrimazole Cream 15 g",
+      "description": "Clotrimazole antifungal cream, 15 g.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Calamine Lotion 100 ml",
+      "description": "Calamine lotion, 100 ml bottle.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Hydrocortisone Cream 15 g",
+      "description": "Hydrocortisone 1 percent cream, 15 g.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Ciprofloxacin Eye Drops 10 ml",
+      "description": "Ciprofloxacin eye drops, 10 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Carboxymethylcellulose Eye Drops",
+      "description": "Lubricating eye drops, 10 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Normal Saline Nasal Drops",
+      "description": "Saline nasal drops, 10 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Glucose Powder 100 g",
+      "description": "Oral glucose powder, 100 g pack.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "1702"
+    },
+    {
+      "name": "Surgical Spirit 100 ml",
+      "description": "Surgical spirit, 100 ml bottle.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "2207"
+    },
+    {
+      "name": "Hydrogen Peroxide 100 ml",
+      "description": "Hydrogen peroxide solution, 100 ml.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "2847"
+    },
+    {
+      "name": "Absorbent Cotton 100 g",
+      "description": "Absorbent cotton roll, 100 g.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Gauze Bandage 5 cm",
+      "description": "Sterile gauze bandage, 5 cm.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Adhesive Bandage Pack",
+      "description": "Pack of adhesive wound bandages.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Disposable Syringe 5 ml",
+      "description": "Sterile disposable syringe, 5 ml.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90183100"
+    },
+    {
+      "name": "Empty Gelatin Capsule Pack",
+      "description": "Empty hard gelatin capsules for filling.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "96020010"
+    },
+    {
+      "name": "Tablet Blister Foil Roll",
+      "description": "Aluminium blister foil roll for packing.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7607"
+    }
+  ],
+  "services": [
+    {
+      "name": "Contract Tablet Manufacturing",
+      "description": "Contract manufacture of a buyer tablet formulation.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Contract Capsule Filling",
+      "description": "Contract filling of hard capsules for a buyer.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Contract Syrup Manufacturing",
+      "description": "Contract manufacture of an oral liquid.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Contract Ointment Manufacturing",
+      "description": "Contract manufacture of a topical ointment or cream.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Contract Sachet Filling",
+      "description": "Contract filling of powder sachets such as ORS.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Blister Packing Job Work",
+      "description": "Blister packing of tablets or capsules.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Bottle Packing Job Work",
+      "description": "Bottle packing and labelling of finished medicines.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Batch Coding and Labelling",
+      "description": "Batch number, expiry and label application.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Stability Study",
+      "description": "Accelerated or real-time stability study for a batch.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Assay and Dissolution Testing",
+      "description": "QC assay and dissolution testing of a finished batch.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Microbial Limit Test",
+      "description": "Microbial limit testing of a finished product.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Method Validation Support",
+      "description": "Analytical method validation support for a buyer SKU.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Artwork and Pack Insert Review",
+      "description": "Review of carton artwork and pack insert text.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Pilot Batch Trial",
+      "description": "Pilot batch trial of a buyer formulation.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Warehouse Storage Month",
+      "description": "Licensed warehouse storage of finished goods for a month.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996721"
+    },
+    {
+      "name": "Cold Chain Storage Day",
+      "description": "Cold-room storage of temperature-sensitive goods.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996721"
+    },
+    {
+      "name": "Pickup of Packing Material",
+      "description": "Collection of buyer packing material for a job.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Delivery of Finished Batch",
+      "description": "Delivery of a released finished batch to a buyer.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Cleaning Validation Support",
+      "description": "Equipment cleaning validation support for a product changeover.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Regulatory Dossier Support",
+      "description": "Support compiling a product dossier for a buyer.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    }
+  ],
+  "packages": []
+}

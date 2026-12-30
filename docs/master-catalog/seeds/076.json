@@ -1,0 +1,946 @@
+{
+  "products": [
+    {
+      "name": "4T Engine Oil 1 Litre",
+      "description": "One-litre four-stroke engine oil for scooters and motorcycles.",
+      "searchNames": [
+        "bike engine oil",
+        "engine oil"
+      ],
+      "categories": [
+        "Oils & Fluids",
+        "Bike Accessories"
+      ],
+      "brands": [
+        "Castrol",
+        "Mobil 1"
+      ],
+      "hsnCode": "271019"
+    },
+    {
+      "name": "4T Engine Oil 900 ml",
+      "description": "900 ml four-stroke engine oil pack commonly used in commuter bikes.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids",
+        "Bike Accessories"
+      ],
+      "brands": [
+        "Castrol"
+      ],
+      "hsnCode": "271019"
+    },
+    {
+      "name": "Gear Oil 120 ml",
+      "description": "Gear oil pack for scooter final drive.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids",
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "271019"
+    },
+    {
+      "name": "Front Fork Oil 150 ml",
+      "description": "Front fork oil for motorcycle suspension service.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids",
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "271019"
+    },
+    {
+      "name": "Chain Lubricant Spray",
+      "description": "Chain lubricant spray for motorcycle drive chains.",
+      "searchNames": [
+        "chain lube"
+      ],
+      "categories": [
+        "Oils & Fluids",
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "3403"
+    },
+    {
+      "name": "Oil Filter Bike",
+      "description": "Spin-on or cartridge oil filter for compatible motorcycles.",
+      "searchNames": [
+        "bike oil filter"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "842123"
+    },
+    {
+      "name": "Air Filter Bike",
+      "description": "Replacement air filter element for scooters and motorcycles.",
+      "searchNames": [
+        "bike air filter"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "842131"
+    },
+    {
+      "name": "Spark Plug Bike",
+      "description": "Standard spark plug for petrol two-wheelers.",
+      "searchNames": [
+        "spark plug"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [
+        "Bosch Automotive"
+      ],
+      "hsnCode": "8511"
+    },
+    {
+      "name": "Brake Shoe Set Drum",
+      "description": "Drum brake shoe set for commuter motorcycles and scooters.",
+      "searchNames": [
+        "brake shoe"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "870830"
+    },
+    {
+      "name": "Disc Brake Pad Set Bike",
+      "description": "Front disc brake pad set for motorcycles.",
+      "searchNames": [
+        "disc pad"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "870830"
+    },
+    {
+      "name": "Clutch Plate Set Bike",
+      "description": "Clutch plate set for geared motorcycles.",
+      "searchNames": [
+        "clutch plate"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "870893"
+    },
+    {
+      "name": "Drive Chain 428",
+      "description": "428 drive chain for commuter motorcycles.",
+      "searchNames": [
+        "bike chain"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "731511"
+    },
+    {
+      "name": "Chain Sprocket Kit",
+      "description": "Front and rear sprocket kit matched to a commuter motorcycle.",
+      "searchNames": [
+        "sprocket"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "848390"
+    },
+    {
+      "name": "Clutch Cable Bike",
+      "description": "Replacement clutch cable for geared motorcycles.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "870899"
+    },
+    {
+      "name": "Accelerator Cable Bike",
+      "description": "Replacement accelerator cable for scooters and motorcycles.",
+      "searchNames": [
+        "throttle cable"
+      ],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "870899"
+    },
+    {
+      "name": "Brake Cable Bike",
+      "description": "Replacement front or rear brake cable.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "870899"
+    },
+    {
+      "name": "Two Wheeler Battery 12V",
+      "description": "12-volt maintenance-free battery for scooters and motorcycles.",
+      "searchNames": [
+        "bike battery"
+      ],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [
+        "Exide"
+      ],
+      "hsnCode": "8507"
+    },
+    {
+      "name": "Tubeless Tyre 90/90-12",
+      "description": "Tubeless scooter tyre size 90/90-12.",
+      "searchNames": [
+        "scooter tyre"
+      ],
+      "categories": [
+        "Tyres",
+        "Bike Accessories"
+      ],
+      "brands": [
+        "MRF Sports"
+      ],
+      "hsnCode": "4011"
+    },
+    {
+      "name": "Tubeless Tyre 100/90-17",
+      "description": "Tubeless motorcycle tyre size 100/90-17.",
+      "searchNames": [
+        "bike tyre"
+      ],
+      "categories": [
+        "Tyres",
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4011"
+    },
+    {
+      "name": "Tube Type Tyre 2.75-18",
+      "description": "Tube-type motorcycle tyre size 2.75-18.",
+      "searchNames": [],
+      "categories": [
+        "Tyres",
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4011"
+    },
+    {
+      "name": "Inner Tube 18 Inch",
+      "description": "Inner tube for 18-inch motorcycle wheels.",
+      "searchNames": [
+        "bike tube"
+      ],
+      "categories": [
+        "Tyres",
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4013"
+    },
+    {
+      "name": "Headlight Bulb Bike",
+      "description": "Halogen headlight bulb for two-wheelers.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "8539"
+    },
+    {
+      "name": "Indicator Bulb Bike",
+      "description": "Indicator bulb pair for two-wheelers.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8539"
+    },
+    {
+      "name": "Horn Bike 12V",
+      "description": "12-volt horn for scooters and motorcycles.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "851230"
+    },
+    {
+      "name": "Side Mirror Pair Bike",
+      "description": "Pair of rear-view mirrors for two-wheelers.",
+      "searchNames": [
+        "bike mirror"
+      ],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "700910"
+    },
+    {
+      "name": "Clutch Lever Bike",
+      "description": "Replacement clutch lever for geared motorcycles.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "870899"
+    },
+    {
+      "name": "Brake Lever Bike",
+      "description": "Replacement brake lever for scooters and motorcycles.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "870899"
+    },
+    {
+      "name": "Self Motor Brush Set",
+      "description": "Starter-motor brush set for two-wheelers.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "8511"
+    },
+    {
+      "name": "Fuel Filter Bike",
+      "description": "Inline fuel filter for petrol two-wheelers.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "842123"
+    },
+    {
+      "name": "Bike Polish 200 ml",
+      "description": "Body polish for motorcycle paint and plastic panels.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "3405"
+    },
+    {
+      "name": "Puncture Repair Kit Bike",
+      "description": "Tubeless puncture repair kit with strips and tools.",
+      "searchNames": [],
+      "categories": [
+        "Bike Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "4016"
+    },
+    {
+      "name": "Bicycle Tube 26 Inch",
+      "description": "Inner tube for a 26-inch bicycle wheel.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Cycling"
+      ],
+      "brands": [],
+      "hsnCode": "4013"
+    },
+    {
+      "name": "Bicycle Brake Pad Pair",
+      "description": "V-brake pad pair for bicycles.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Cycling"
+      ],
+      "brands": [],
+      "hsnCode": "871494"
+    },
+    {
+      "name": "Bicycle Chain",
+      "description": "Replacement chain for geared bicycles.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Cycling"
+      ],
+      "brands": [],
+      "hsnCode": "731511"
+    }
+  ],
+  "services": [
+    {
+      "name": "General Bike Service",
+      "description": "Periodic service covering oil, filters, chain, brakes and a safety check.",
+      "searchNames": [
+        "bike service",
+        "two wheeler service"
+      ],
+      "categories": [
+        "Bike Workshop Services",
+        "Automotive"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Engine Oil Change Bike",
+      "description": "Drain and refill of engine oil with a basic leak check.",
+      "searchNames": [
+        "oil change bike"
+      ],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Scooter Gear Oil Change",
+      "description": "Replacement of scooter final-drive gear oil.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Air Filter Cleaning Bike",
+      "description": "Cleaning or replacement of the two-wheeler air filter.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Spark Plug Replacement Bike",
+      "description": "Spark plug inspection and replacement.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Chain Cleaning and Lubrication",
+      "description": "Cleaning, slack adjustment and lubrication of the drive chain.",
+      "searchNames": [
+        "chain service"
+      ],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Chain Sprocket Replacement",
+      "description": "Replacement of worn chain and sprocket set.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Clutch Cable Replacement Bike",
+      "description": "Replacement and free-play setting of the clutch cable.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Accelerator Cable Replacement Bike",
+      "description": "Replacement and free-play setting of the accelerator cable.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Drum Brake Service Bike",
+      "description": "Cleaning, adjustment and shoe check of drum brakes.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Disc Brake Pad Replacement Bike",
+      "description": "Replacement of front disc brake pads and fluid top-up.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Clutch Plate Replacement Bike",
+      "description": "Replacement of clutch plates on a geared motorcycle.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Carburettor Cleaning Bike",
+      "description": "Carburettor removal, cleaning and idle setting.",
+      "searchNames": [
+        "carburetor cleaning"
+      ],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Fuel Injector Cleaning Bike",
+      "description": "Cleaning and check of a fuel-injected two-wheeler.",
+      "searchNames": [
+        "fi cleaning"
+      ],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Battery Replacement Bike",
+      "description": "Battery testing and replacement on a scooter or motorcycle.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Self Start Repair Bike",
+      "description": "Diagnosis and repair of self-start and starter-relay faults.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Headlight and Indicator Repair",
+      "description": "Repair of headlight, indicator and horn electrical faults.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Puncture Repair Tubeless Bike",
+      "description": "Tubeless puncture repair on a scooter or motorcycle tyre.",
+      "searchNames": [
+        "puncture"
+      ],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Tube Puncture Repair Bike",
+      "description": "Inner-tube puncture repair and refit.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Tyre Replacement Bike",
+      "description": "Removal, fitment and balancing check of a two-wheeler tyre.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Front Fork Oil Service",
+      "description": "Front fork oil replacement and leak check.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Rear Shock Absorber Check",
+      "description": "Inspection and replacement advice for rear shock absorbers.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Wheel Bearing Replacement Bike",
+      "description": "Replacement of front or rear wheel bearings.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Tappet Setting Bike",
+      "description": "Valve tappet clearance setting on a motorcycle engine.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Engine Compression Test Bike",
+      "description": "Compression test to diagnose engine health.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Engine Overhaul Bike",
+      "description": "Top or full engine overhaul for a two-wheeler.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Clutch Overhaul Bike",
+      "description": "Clutch basket and plate overhaul.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Gearbox Repair Bike",
+      "description": "Gearbox inspection and repair for jumping or hard gears.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Bike Wash and Polish",
+      "description": "Foam wash, chain wipe and body polish.",
+      "searchNames": [
+        "bike wash"
+      ],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Pickup and Drop Bike Service",
+      "description": "Pickup and drop of the two-wheeler for workshop service.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Roadside Breakdown Bike",
+      "description": "On-site help for puncture, battery or minor starting trouble.",
+      "searchNames": [
+        "bike breakdown"
+      ],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Insurance Claim Estimate Bike",
+      "description": "Damage estimate and photos for a two-wheeler insurance claim.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Denting and Painting Bike Panel",
+      "description": "Dent repair and paint of a fuel tank or side panel.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Silencer Replacement Bike",
+      "description": "Replacement of a damaged silencer or exhaust.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Handlebar and Lever Alignment",
+      "description": "Alignment of handlebar, levers and mirrors after a fall.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Speedometer Cable or Sensor Repair",
+      "description": "Repair of speedometer cable or wheel-speed sensor faults.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Coolant Top Up Bike",
+      "description": "Coolant level check and top-up on liquid-cooled bikes.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Radiator Flush Bike",
+      "description": "Radiator flush and coolant refill on liquid-cooled motorcycles.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Bicycle General Service",
+      "description": "Bicycle service covering brakes, gears, chain and tyre pressure.",
+      "searchNames": [
+        "cycle service"
+      ],
+      "categories": [
+        "Bike Workshop Services",
+        "Cycling"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Bicycle Puncture Repair",
+      "description": "Puncture repair on a bicycle tyre or tube.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services",
+        "Cycling"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Bicycle Gear Tuning",
+      "description": "Front and rear derailleur tuning on a geared bicycle.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services",
+        "Cycling"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Bicycle Brake Adjustment",
+      "description": "Brake pad and cable adjustment on a bicycle.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services",
+        "Cycling"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Pre Purchase Bike Inspection",
+      "description": "Inspection of a used two-wheeler before purchase.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "PUC Assistance Bike",
+      "description": "Assistance preparing the two-wheeler for a pollution check.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Battery Jump Start Bike",
+      "description": "Jump start of a discharged two-wheeler battery.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Wiring Harness Repair Bike",
+      "description": "Repair of damaged wiring, couplers and fuse issues.",
+      "searchNames": [],
+      "categories": [
+        "Bike Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    }
+  ],
+  "packages": []
+}

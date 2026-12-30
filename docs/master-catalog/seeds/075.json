@@ -1,0 +1,846 @@
+{
+  "products": [
+    {
+      "name": "Mobile Monthly Streaming Plan",
+      "description": "One-month streaming plan for a single mobile screen.",
+      "searchNames": [
+        "mobile plan",
+        "ott plan"
+      ],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [
+        "Netflix"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Basic Monthly Streaming Plan",
+      "description": "One-month streaming plan for one HD screen.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Standard Monthly Streaming Plan",
+      "description": "One-month streaming plan for two screens in Full HD.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Premium Monthly Streaming Plan",
+      "description": "One-month streaming plan for four screens in 4K.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Mobile Quarterly Streaming Plan",
+      "description": "Three-month streaming plan for a single mobile screen.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Standard Quarterly Streaming Plan",
+      "description": "Three-month streaming plan for two screens.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Premium Quarterly Streaming Plan",
+      "description": "Three-month streaming plan for four screens in 4K.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Standard Annual Streaming Plan",
+      "description": "Twelve-month streaming plan for two screens.",
+      "searchNames": [
+        "yearly ott"
+      ],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Premium Annual Streaming Plan",
+      "description": "Twelve-month streaming plan for four screens in 4K.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Sports Add On Monthly",
+      "description": "Monthly add-on for live sports channels on the streaming service.",
+      "searchNames": [
+        "sports pack"
+      ],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Kids Profile Add On",
+      "description": "Add-on enabling extra kids profiles and parental controls.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Extra Screen Add On",
+      "description": "Add-on allowing one extra simultaneous stream.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Movie Rental 48 Hours",
+      "description": "48-hour rental of a newly released movie.",
+      "searchNames": [
+        "movie rent"
+      ],
+      "categories": [
+        "Streaming Plans",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Movie Purchase Digital",
+      "description": "Digital purchase of a movie for the account library.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "TV Episode Purchase",
+      "description": "Digital purchase of a single TV episode.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Season Purchase Digital",
+      "description": "Digital purchase of a full TV season.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Live Concert Stream Ticket",
+      "description": "Ticket to a scheduled live concert stream.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Live Sports Match Pass",
+      "description": "Pass to a single live sports match stream.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Gift Subscription 3 Months",
+      "description": "Gift code for a three-month standard streaming plan.",
+      "searchNames": [
+        "ott gift"
+      ],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Gift Subscription 12 Months",
+      "description": "Gift code for a twelve-month standard streaming plan.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Offline Download Pass",
+      "description": "Pass enabling extra offline downloads on mobile devices.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "4K Upgrade Month",
+      "description": "One-month upgrade from HD to 4K streaming quality.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Regional Language Pack",
+      "description": "Add-on pack focused on a regional-language catalogue.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Anime Catalogue Pack",
+      "description": "Add-on pack focused on anime titles.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Streaming Gift Card 500",
+      "description": "Prepaid gift card worth 500 rupees for plans or rentals.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Streaming Gift Card 1000",
+      "description": "Prepaid gift card worth 1000 rupees for plans or rentals.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Plans"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    }
+  ],
+  "services": [
+    {
+      "name": "Account Setup Assistance",
+      "description": "Assisted creation of a streaming account, profile and payment method.",
+      "searchNames": [
+        "ott setup"
+      ],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Plan Upgrade Support",
+      "description": "Assisted upgrade from a lower plan to a higher plan.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Plan Downgrade Support",
+      "description": "Assisted downgrade of plan at the next billing cycle.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Subscription Cancellation",
+      "description": "Assisted cancellation and confirmation of end date.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Payment Failure Resolution",
+      "description": "Resolution of failed UPI, card or wallet subscription payments.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Device Activation Help",
+      "description": "Help activating the streaming app on TV, phone or laptop.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Smart TV App Setup",
+      "description": "Home or remote setup of the streaming app on a smart TV.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Firestick App Setup",
+      "description": "Setup of the streaming app on a Fire TV Stick or similar dongle.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Parental Control Setup",
+      "description": "Setup of PIN, kids profiles and content ratings.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Profile Creation Help",
+      "description": "Creation of additional viewer profiles on the account.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Watchlist Transfer Help",
+      "description": "Help moving watch history notes and watchlist titles after a device change.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Playback Error Troubleshooting",
+      "description": "Troubleshooting of buffering, error codes and audio sync issues.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Subtitle and Audio Track Help",
+      "description": "Help selecting subtitles and alternate audio tracks.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Download Issue Support",
+      "description": "Support for failed offline downloads on mobile.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Account Recovery",
+      "description": "Recovery of a locked or forgotten streaming account.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Password Reset Assistance",
+      "description": "Assisted password reset and session logout from other devices.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Concurrent Stream Limit Help",
+      "description": "Explanation and fix when the household hits the screen limit.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Gift Code Redemption Help",
+      "description": "Help redeeming a gift subscription or gift card.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Refund Request Handling",
+      "description": "Logged handling of an eligible refund request.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Invoice and GST Receipt",
+      "description": "Issue of subscription invoice and GST receipt.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Content Request Logging",
+      "description": "Logging of a viewer request for a missing film or series.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Accessibility Feature Setup",
+      "description": "Setup of audio description, larger subtitles and high-contrast captions.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Live Event Reminder Setup",
+      "description": "Setup of reminders for a live sports or concert stream.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Casting to TV Help",
+      "description": "Help casting from phone to TV on the same Wi-Fi.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Household Device Limit Review",
+      "description": "Review of signed-in devices and removal of unused ones.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Student Plan Verification",
+      "description": "Verification of student eligibility for a discounted plan.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Family Sharing Setup",
+      "description": "Setup of family sharing within plan rules.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Billing Cycle Change",
+      "description": "Change of billing date or cycle where the plan allows it.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "UPI Autopay Setup",
+      "description": "Setup of UPI autopay for monthly renewal.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Card Update on Account",
+      "description": "Update of the saved card used for renewal.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Region Catalogue Guidance",
+      "description": "Guidance on catalogue differences when travelling.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "New Release Notification Setup",
+      "description": "Setup of alerts for new episodes and film premieres.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Kids Viewing Report",
+      "description": "Walkthrough of kids profile viewing activity for a parent.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Data Saver Mode Setup",
+      "description": "Setup of mobile data-saver streaming quality.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "HDR Compatibility Check",
+      "description": "Check whether the viewer's TV and plan support HDR playback.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Dolby Audio Setup Help",
+      "description": "Help enabling Dolby audio on a supported TV or soundbar.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "App Reinstall Guidance",
+      "description": "Guided reinstall of the streaming app after a device reset.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Outage Credit Request",
+      "description": "Logged request for service credit after a confirmed outage.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Content Rating Dispute",
+      "description": "Review of a disputed age rating on a title.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Creator Channel Onboarding",
+      "description": "Onboarding of an independent creator channel onto the platform.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Partner Content Upload Support",
+      "description": "Support for a content partner uploading a licensed title.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Subtitle File Ingest",
+      "description": "Ingest and timing check of a partner subtitle file.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Live Stream Encoder Setup",
+      "description": "Setup of encoder settings for a partner live event.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Ad Supported Plan Switch",
+      "description": "Switch between ad-supported and ad-free plans.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Watch Party Hosting Help",
+      "description": "Help starting a watch party with remote friends.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Recommendation Preference Reset",
+      "description": "Reset of recommendation preferences on a profile.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Language Preference Setup",
+      "description": "Setup of preferred audio and subtitle languages.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Smart Speaker Voice Setup",
+      "description": "Setup of voice search for the streaming app on a smart speaker.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Hotel Room TV Activation",
+      "description": "Temporary activation of the streaming app on a hotel TV.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Corporate Bulk Subscription",
+      "description": "Setup of bulk subscriptions for a company or hostel.",
+      "searchNames": [],
+      "categories": [
+        "Streaming Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    }
+  ],
+  "packages": []
+}

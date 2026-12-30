@@ -1,0 +1,822 @@
+{
+  "products": [
+    {
+      "name": "Event Invitation Card Pack",
+      "description": "Printed invitation cards for a wedding, conference or birthday event.",
+      "searchNames": [
+        "invitation cards"
+      ],
+      "categories": [
+        "Event Supplies",
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4909"
+    },
+    {
+      "name": "Event Entry Wristband Pack",
+      "description": "Pack of colour-coded entry wristbands for guest access control.",
+      "searchNames": [
+        "wristbands"
+      ],
+      "categories": [
+        "Event Supplies",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    },
+    {
+      "name": "Lanyard and ID Card Set",
+      "description": "Lanyard with printed delegate ID card for conferences.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    },
+    {
+      "name": "Table Number Stand",
+      "description": "Freestanding table number used for banquet seating.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    },
+    {
+      "name": "Welcome Standee Print",
+      "description": "Printed welcome standee for the event entrance.",
+      "searchNames": [
+        "standee"
+      ],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Stage Backdrop Flex Print",
+      "description": "Flex backdrop print sized for a small stage or photo wall.",
+      "searchNames": [
+        "flex banner"
+      ],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Balloon Decoration Kit",
+      "description": "Balloon, ribbon and tape kit for a birthday or inauguration.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Fresh Flower Centrepiece",
+      "description": "Fresh flower centrepiece for a banquet table.",
+      "searchNames": [
+        "table flowers"
+      ],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "0603"
+    },
+    {
+      "name": "LED Fairy Light String",
+      "description": "Warm LED fairy-light string for venue decoration.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "9405"
+    },
+    {
+      "name": "Disposable Banquet Plate Pack",
+      "description": "Pack of disposable plates for outdoor or high-volume catering.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "4823"
+    },
+    {
+      "name": "Paper Napkin Pack",
+      "description": "Pack of paper napkins for buffet and high-tea service.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "4818"
+    },
+    {
+      "name": "Mineral Water Case",
+      "description": "Case of sealed drinking-water bottles for delegates.",
+      "searchNames": [],
+      "categories": [
+        "Beverages",
+        "Event Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "220110"
+    },
+    {
+      "name": "Tea and Coffee Flask Set",
+      "description": "Insulated flasks for tea and coffee service at a conference.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "9617"
+    },
+    {
+      "name": "Conference Notepad",
+      "description": "Branded notepad issued in a delegate kit.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies",
+        "Event Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Delegate Pen",
+      "description": "Ball pen issued with a conference kit.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies",
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "9608"
+    },
+    {
+      "name": "Event Tote Bag",
+      "description": "Cloth tote bag printed for delegates or wedding guests.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Photo Booth Prop Kit",
+      "description": "Handheld props and frames for a wedding or corporate photo booth.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Rangoli Colour Pack",
+      "description": "Colour powder pack for entrance rangoli at traditional events.",
+      "searchNames": [
+        "rangoli"
+      ],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "3213"
+    },
+    {
+      "name": "Diya and Candle Set",
+      "description": "Decorative diyas and candles for evening events.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "3406"
+    },
+    {
+      "name": "Gift Hamper Box",
+      "description": "Empty gift hamper box used for return gifts.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "4819"
+    },
+    {
+      "name": "Return Gift Pack",
+      "description": "Ready return-gift pack with a sweet box and a small keepsake.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "210690"
+    },
+    {
+      "name": "Crowd Barrier Tape Roll",
+      "description": "Printed barrier tape roll for queue and VIP path marking.",
+      "searchNames": [],
+      "categories": [
+        "Event Supplies",
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3919"
+    }
+  ],
+  "services": [
+    {
+      "name": "Wedding Planning Consultation",
+      "description": "Consultation covering venue, vendors, budget and a draft wedding timeline.",
+      "searchNames": [
+        "wedding planner"
+      ],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Full Wedding Coordination",
+      "description": "On-day coordination of a wedding covering vendors, rituals and guest flow.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Reception Event Management",
+      "description": "Management of a wedding reception covering stage, catering and guest seating.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Engagement Ceremony Planning",
+      "description": "Planning and on-day coordination of an engagement ceremony.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Birthday Party Management",
+      "description": "Planning and hosting of a birthday party with decor, cake and activities.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Corporate Conference Management",
+      "description": "End-to-end conference management covering registration, AV and hospitality.",
+      "searchNames": [
+        "conference management"
+      ],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Product Launch Event",
+      "description": "Management of a product launch covering stage, media and guest handling.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Annual Day Event Management",
+      "description": "School or company annual-day management covering stage, prizes and seating.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Exhibition Stall Coordination",
+      "description": "Coordination of stall design, logistics and staffing for a trade exhibition.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Venue Recce and Shortlist",
+      "description": "Site visit and shortlist of venues against capacity, parking and budget.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Vendor Sourcing and Booking",
+      "description": "Sourcing and booking of caterers, decorators, photographers and artists.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Event Budget Planning",
+      "description": "Preparation of a line-item event budget with vendor estimates.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Guest RSVP Management",
+      "description": "RSVP tracking, reminder calls and final headcount for catering.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Stage and Mandap Setup",
+      "description": "Setup of stage, mandap or backdrop as per the event design.",
+      "searchNames": [],
+      "categories": [
+        "Event Services",
+        "Decor"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Floral Decoration Service",
+      "description": "On-site floral decoration for entrance, stage and tables.",
+      "searchNames": [],
+      "categories": [
+        "Event Services",
+        "Decor"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Theme Decoration Service",
+      "description": "Theme decoration for birthdays, festivals or brand events.",
+      "searchNames": [],
+      "categories": [
+        "Event Services",
+        "Decor"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Lighting Design for Event",
+      "description": "Event lighting design covering stage wash, ambient and facade lights.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Sound System for Event",
+      "description": "PA system, microphones and operator for speeches and performances.",
+      "searchNames": [],
+      "categories": [
+        "Event Services",
+        "Audio Devices"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "LED Wall Setup",
+      "description": "LED wall hire, content playback and technician support.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Live Streaming of Event",
+      "description": "Live stream of a wedding, conference or launch to remote guests.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Event Photography",
+      "description": "Full-event photography coverage with edited digital delivery.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Event Videography",
+      "description": "Full-event videography with a highlight film.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Candid Wedding Photography",
+      "description": "Candid photography coverage for wedding rituals and reception.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Anchor and Emcee Service",
+      "description": "Bilingual anchor for sangeet, conference or award night.",
+      "searchNames": [
+        "emcee"
+      ],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999629"
+    },
+    {
+      "name": "DJ and Dance Floor Service",
+      "description": "DJ, dance-floor lighting and playlist for sangeet or after-party.",
+      "searchNames": [],
+      "categories": [
+        "Event Services",
+        "DJ Equipment"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Live Band Booking",
+      "description": "Booking and coordination of a live band for a reception or corporate night.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Catering Coordination",
+      "description": "Menu finalisation, tasting coordination and on-day catering supervision.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Hospitality Desk Setup",
+      "description": "Welcome desk, rooming list and guest assistance for outstation visitors.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Transport Coordination",
+      "description": "Coordination of guest pickups, buses and VIP cars.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Valet Parking Coordination",
+      "description": "Valet desk setup and vehicle handling for a large event.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Security and Bouncer Deployment",
+      "description": "Deployment of security staff and a crowd-control plan.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Invitation Design and Dispatch",
+      "description": "Design of invitations and dispatch by print, courier or digital card.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Seating Plan Preparation",
+      "description": "Preparation of a banquet seating plan from the final guest list.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998596"
+    },
+    {
+      "name": "On Day Event Coordination",
+      "description": "On-day coordinator covering timeline, vendors and client communication.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Festival Event Management",
+      "description": "Management of Diwali, Navratri or Christmas community events.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Religious Ceremony Coordination",
+      "description": "Coordination of puja, havan or church ceremony logistics.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Award Night Production",
+      "description": "Production of an award night covering scripts, trophies and stage cues.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Team Outing Management",
+      "description": "Planning of a corporate team outing with travel, games and meals.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Virtual Event Hosting",
+      "description": "Hosting of a virtual conference with registration, streaming and Q and A.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Hybrid Event Production",
+      "description": "Production of a hybrid event with in-room audience and remote attendees.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Permit and License Coordination",
+      "description": "Coordination of music, police and venue permissions for a public event.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Power Backup for Event",
+      "description": "Generator and power-backup arrangement for outdoor or large indoor events.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Portable Toilet and Water Setup",
+      "description": "Setup of portable toilets and drinking-water points for outdoor events.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Cleanup After Event",
+      "description": "Post-event cleanup of venue, waste and leftover decor.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Artist Green Room Management",
+      "description": "Green-room hospitality and call-time management for performers.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Kids Zone Management",
+      "description": "Supervised kids zone with games and attendants during a wedding or fair.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Photo Booth Operation",
+      "description": "Staffed photo booth with prints or digital sharing.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Fireworks Coordination",
+      "description": "Coordination of licensed cold-fire or outdoor fireworks where permitted.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Event Insurance Coordination",
+      "description": "Coordination of event liability insurance paperwork with the insurer.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998596"
+    },
+    {
+      "name": "Post Event Report",
+      "description": "Delivery of attendance, vendor and photo report after the event.",
+      "searchNames": [],
+      "categories": [
+        "Event Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998596"
+    }
+  ],
+  "packages": []
+}

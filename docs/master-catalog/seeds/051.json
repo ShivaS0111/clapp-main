@@ -1,0 +1,853 @@
+{
+  "products": [
+    {
+      "name": "Courier Envelope A4",
+      "description": "Tamper-evident A4 envelope for documents and certificates.",
+      "searchNames": [
+        "document envelope"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48171000"
+    },
+    {
+      "name": "Courier Envelope A5",
+      "description": "Small envelope for letters, cards and thin documents.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48171000"
+    },
+    {
+      "name": "Bubble Mailer Small",
+      "description": "Padded bubble mailer for mobiles, jewellery and small parts.",
+      "searchNames": [
+        "bubble envelope"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48194000"
+    },
+    {
+      "name": "Bubble Mailer Medium",
+      "description": "Medium padded mailer for cosmetics and accessories.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48194000"
+    },
+    {
+      "name": "Corrugated Box Small 6x4x4",
+      "description": "Small 3-ply box for ecommerce parcels.",
+      "searchNames": [
+        "small courier box"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Corrugated Box Medium 12x10x8",
+      "description": "Medium carton for apparel and household parcels.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Corrugated Box Large 18x12x12",
+      "description": "Large carton for bulk or fragile courier consignments.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Packing Tape 2 inch",
+      "description": "Brown BOPP packing tape roll for sealing cartons.",
+      "searchNames": [
+        "cello tape packing"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39191000"
+    },
+    {
+      "name": "Bubble Wrap Roll 1 m",
+      "description": "Air bubble wrap roll for fragile packing at the counter.",
+      "searchNames": [
+        "bubble wrap"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Fragile Sticker Pack",
+      "description": "Handle-with-care stickers for glass and electronics.",
+      "searchNames": [
+        "fragile label"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48211090"
+    },
+    {
+      "name": "Address Label Sheet",
+      "description": "Printable address labels for walk-in courier bookings.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48211020"
+    },
+    {
+      "name": "Thermocol Sheet Pack",
+      "description": "Thermocol sheets used to cushion electronics in cartons.",
+      "searchNames": [
+        "thermocol"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39211100"
+    },
+    {
+      "name": "Plastic Courier Bag 10x12",
+      "description": "Tamper-proof plastic courier bag for apparel shipments.",
+      "searchNames": [
+        "courier polybag"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39232100"
+    },
+    {
+      "name": "Stretch Film Mini Roll",
+      "description": "Small stretch film roll for bundling walk-in parcels.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39201019"
+    }
+  ],
+  "services": [
+    {
+      "name": "Local Document Courier",
+      "description": "Same-city delivery of letters and documents.",
+      "searchNames": [
+        "local courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Local Parcel up to 500 g",
+      "description": "Same-city parcel delivery up to 500 grams.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Local Parcel up to 1 kg",
+      "description": "Same-city parcel delivery up to 1 kg.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Local Parcel up to 2 kg",
+      "description": "Same-city parcel delivery up to 2 kg.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Local Parcel up to 5 kg",
+      "description": "Same-city parcel delivery up to 5 kg.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Domestic Surface Parcel 1 kg",
+      "description": "Surface courier of a 1 kg parcel to another Indian city.",
+      "searchNames": [
+        "surface courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Domestic Air Parcel 1 kg",
+      "description": "Air courier of a 1 kg parcel to another Indian city.",
+      "searchNames": [
+        "air courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Domestic Surface Parcel 5 kg",
+      "description": "Surface courier of a 5 kg parcel interstate.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Domestic Air Parcel 5 kg",
+      "description": "Air courier of a 5 kg parcel interstate.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Overnight Express Document",
+      "description": "Overnight document delivery between metro cities.",
+      "searchNames": [
+        "overnight courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Same Day City Express",
+      "description": "Pickup and delivery inside the city on the same day.",
+      "searchNames": [
+        "same day courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Hyperlocal 2 Hour Delivery",
+      "description": "Two-hour city delivery of a small parcel.",
+      "searchNames": [
+        "hyperlocal"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Cash on Delivery Parcel",
+      "description": "Collect payment from the consignee and remit to the shipper.",
+      "searchNames": [
+        "COD courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Reverse Pickup Return",
+      "description": "Pickup a return parcel from the customer and send it back.",
+      "searchNames": [
+        "reverse pickup"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "International Document Courier",
+      "description": "Export document courier to a listed overseas destination.",
+      "searchNames": [
+        "international courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "International Parcel 2 kg",
+      "description": "Export parcel up to 2 kg with customs invoice support.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Ecommerce Seller Pickup",
+      "description": "Daily pickup of marketplace orders from a seller location.",
+      "searchNames": [
+        "seller pickup"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Home Pickup Booking",
+      "description": "Collect the parcel from the sender's home or office.",
+      "searchNames": [
+        "pickup from home"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Drop at Courier Hub",
+      "description": "Walk-in drop of a booked parcel at the branch hub.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Parcel Insurance Add-on",
+      "description": "Declare value and add transit insurance on a courier booking.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Signature Proof of Delivery",
+      "description": "Capture consignee signature and share POD.",
+      "searchNames": [
+        "POD courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "OTP Delivery Confirmation",
+      "description": "Deliver only after the consignee shares the OTP.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Pharmacy Medicine Courier",
+      "description": "City delivery of packed medicines with cold pouch if needed.",
+      "searchNames": [
+        "medicine courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Legal Document Courier",
+      "description": "Tracked delivery of court, registry or agreement papers.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Passport and Visa Courier",
+      "description": "Secure courier of passport or visa packets.",
+      "searchNames": [
+        "passport courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Cheque Collection Courier",
+      "description": "Collect cheques from customers and deliver to the office.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Bank Document Courier",
+      "description": "Branch-to-branch or customer document movement for banks.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Student Certificate Courier",
+      "description": "Tracked delivery of marksheets and certificates.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Bulk Booking 20 Parcels",
+      "description": "Counter booking of 20 or more parcels on one docket.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Monthly Courier Account",
+      "description": "Credit account with monthly billing for regular shippers.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Packing at Counter",
+      "description": "Pack a walk-in item with box, wrap and tape before booking.",
+      "searchNames": [
+        "courier packing"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Fragile Handling Surcharge",
+      "description": "Extra handling for glass, electronics or artwork.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Remote Area Delivery",
+      "description": "Delivery to a listed ODA or remote pin code.",
+      "searchNames": [
+        "ODA delivery"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Hold at Branch Collection",
+      "description": "Hold the parcel at the branch for consignee collection.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Address Correction Reattempt",
+      "description": "Correct the address and reattempt delivery.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Sunday Delivery City",
+      "description": "Sunday delivery slot inside city limits.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Evening Delivery Slot",
+      "description": "Delivery between 6 pm and 9 pm in the city.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "International Express 1 kg",
+      "description": "Priority overseas express for a 1 kg parcel.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Customs Invoice Preparation",
+      "description": "Prepare a commercial invoice for an export courier.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Track and Trace Support",
+      "description": "Share live tracking and delivery status for a docket.",
+      "searchNames": [
+        "courier tracking"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "To-Pay Freight Booking",
+      "description": "Book a parcel with freight payable by the consignee.",
+      "searchNames": [
+        "to pay courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Prepaid Docket Booking",
+      "description": "Book a parcel with freight paid by the sender.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Multi Piece Shipment",
+      "description": "Book several boxes under one consignee and docket.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Jewellery Secure Courier",
+      "description": "High-value jewellery movement with extra checks.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Laptop Secure Courier",
+      "description": "Padded courier of a laptop with declared value.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Return to Origin Handling",
+      "description": "Process undelivered parcels back to the sender.",
+      "searchNames": [
+        "RTO"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Warehouse to Customer Parcel",
+      "description": "Dispatch packed orders from a seller warehouse.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Intercity Document Bag",
+      "description": "Overnight bag of mixed documents to another city office.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Festival Gift Courier",
+      "description": "Gift packing and delivery of sweets or hampers in city.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Cold Pouch Medicine Add-on",
+      "description": "Add a gel-pack pouch for temperature-sensitive medicines.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Open Box Delivery Check",
+      "description": "Allow the consignee to inspect contents at delivery.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "HOME",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Locker Pickup Parcel",
+      "description": "Deliver a parcel to a listed pickup locker or point.",
+      "searchNames": [],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Student Luggage Courier",
+      "description": "Send a student's trunk or suitcase to a hostel city.",
+      "searchNames": [
+        "luggage courier"
+      ],
+      "categories": [
+        "Courier Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    }
+  ],
+  "packages": []
+}

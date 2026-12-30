@@ -1,0 +1,1579 @@
+{
+  "businessTypeId": 32,
+  "businessTypeName": "Hospital",
+  "businessTypeStatus": 1,
+  "description": "Provides comprehensive medical and surgical services.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Paracetamol 650 mg Tablet Strip",
+      "description": "Generic paracetamol 650 mg tablets sold from the hospital pharmacy.",
+      "searchNames": [
+        "paracetamol 650"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cetirizine Syrup 60 ml",
+      "description": "Cetirizine syrup for children, dispensed from hospital pharmacy.",
+      "searchNames": [
+        "cetirizine syrup"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ORS Sachet Hospital Pack",
+      "description": "ORS sachets stocked at the hospital pharmacy counter.",
+      "searchNames": [
+        "ors sachet"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ondansetron 4 mg Tablet Strip",
+      "description": "Generic ondansetron tablets for nausea, dispensed against prescription.",
+      "searchNames": [
+        "ondansetron"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pantoprazole Injection Vial",
+      "description": "Pantoprazole injection stocked for inpatient and emergency use, sold on prescription.",
+      "searchNames": [
+        "pantoprazole injection"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Normal Saline 500 ml Bottle",
+      "description": "0.9% sodium chloride IV fluid bottle.",
+      "searchNames": [
+        "ns bottle",
+        "saline"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ringer Lactate 500 ml Bottle",
+      "description": "Ringer lactate IV fluid bottle.",
+      "searchNames": [
+        "rl bottle"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IV Cannula 20G",
+      "description": "Sterile IV cannula for hospital procedures.",
+      "searchNames": [
+        "iv cannula"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90183990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IV Set with Air Vent",
+      "description": "Disposable IV infusion set.",
+      "searchNames": [
+        "iv set"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90183990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Disposable Syringe 10 ml Pack",
+      "description": "Sterile 10 ml syringes from hospital stores.",
+      "searchNames": [
+        "10ml syringe"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90183100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Surgical Gloves Sterile Pair",
+      "description": "Sterile surgical gloves.",
+      "searchNames": [
+        "surgical gloves"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "40151100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Examination Gloves Box",
+      "description": "Non-sterile examination gloves.",
+      "searchNames": [
+        "exam gloves"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "40151900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Surgical Face Mask Box",
+      "description": "Hospital surgical masks.",
+      "searchNames": [
+        "hospital mask"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "63079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Povidone Iodine Solution 500 ml",
+      "description": "Antiseptic solution used in wards and sold from pharmacy.",
+      "searchNames": [
+        "betadine solution"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sterile Gauze Roll",
+      "description": "Sterile gauze roll for dressings.",
+      "searchNames": [
+        "gauze roll"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crepe Bandage 15 cm",
+      "description": "Wide crepe bandage for orthopaedic support.",
+      "searchNames": [
+        "crepe bandage 15cm"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "POP Bandage 6 inch",
+      "description": "Plaster of Paris bandage for fracture immobilisation.",
+      "searchNames": [
+        "pop bandage"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "30059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Digital Thermometer Hospital Grade",
+      "description": "Digital thermometer for ward and home use.",
+      "searchNames": [
+        "hospital thermometer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90251990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pulse Oximeter Hospital Use",
+      "description": "Pulse oximeter sold or issued for home monitoring after discharge.",
+      "searchNames": [
+        "spo2 monitor"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90181990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Glucometer Hospital Pack",
+      "description": "Glucometer kit for diabetic patients at discharge.",
+      "searchNames": [
+        "hospital glucometer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90278090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nebulizer Machine",
+      "description": "Nebulizer for home respiratory care after discharge.",
+      "searchNames": [
+        "hospital nebulizer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90192010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wheelchair Folding",
+      "description": "Folding wheelchair available from hospital equipment counter.",
+      "searchNames": [
+        "wheelchair"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "87131090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Walking Stick Adjustable",
+      "description": "Adjustable walking stick for post-operative mobility.",
+      "searchNames": [
+        "walking stick"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90211000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Walker Folding",
+      "description": "Folding walker for elderly or post-surgery patients.",
+      "searchNames": [
+        "walker"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90211000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cervical Collar Soft",
+      "description": "Soft cervical collar for neck support.",
+      "searchNames": [
+        "cervical collar"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90211000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Knee Support Brace",
+      "description": "Knee support brace sold from hospital orthotics counter.",
+      "searchNames": [
+        "knee brace"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90211000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Adult Diaper Pack",
+      "description": "Adult diapers for bedridden patients.",
+      "searchNames": [
+        "adult diaper"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "96190010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Underpad Disposable Pack",
+      "description": "Disposable underpads for inpatient and home care.",
+      "searchNames": [
+        "underpad"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "96190010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Urine Pot Male",
+      "description": "Male urine pot for ward and home care.",
+      "searchNames": [
+        "urine pot"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "39249090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bed Pan Female",
+      "description": "Bed pan for ward and home care.",
+      "searchNames": [
+        "bed pan"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "39249090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multivitamin Syrup 200 ml",
+      "description": "Multivitamin syrup for paediatric discharge advice.",
+      "searchNames": [
+        "multivitamin syrup"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "21069099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Incentive Spirometer",
+      "description": "Incentive spirometer for post-operative lung exercise.",
+      "searchNames": [
+        "spirometer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90192090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Hospital OPD General Medicine Consultation",
+      "description": "Outpatient general medicine consultation at the hospital.",
+      "searchNames": [
+        "opd consultation"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Emergency Consultation",
+      "description": "Emergency department consultation and initial stabilisation.",
+      "searchNames": [
+        "casualty",
+        "emergency"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paediatric OPD Consultation",
+      "description": "Hospital paediatric outpatient consultation.",
+      "searchNames": [
+        "paediatric opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Obstetrics OPD Consultation",
+      "description": "Antenatal or gynaecology outpatient consultation at hospital.",
+      "searchNames": [
+        "obstetrics opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Orthopaedic OPD Consultation",
+      "description": "Orthopaedic outpatient consultation for injury or joint disease.",
+      "searchNames": [
+        "ortho opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "General Surgery OPD Consultation",
+      "description": "Surgical outpatient consultation and pre-operative advice.",
+      "searchNames": [
+        "surgery opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cardiology OPD Consultation",
+      "description": "Cardiology outpatient consultation.",
+      "searchNames": [
+        "cardiology opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neurology OPD Consultation",
+      "description": "Neurology outpatient consultation.",
+      "searchNames": [
+        "neurology opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Oncology OPD Consultation",
+      "description": "Oncology outpatient consultation and treatment planning discussion.",
+      "searchNames": [
+        "cancer opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dermatology OPD Consultation",
+      "description": "Dermatology outpatient consultation at hospital.",
+      "searchNames": [
+        "skin opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ENT OPD Consultation",
+      "description": "ENT outpatient consultation at hospital.",
+      "searchNames": [
+        "ent opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ophthalmology OPD Consultation",
+      "description": "Eye outpatient consultation at hospital.",
+      "searchNames": [
+        "eye opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pulmonology OPD Consultation",
+      "description": "Chest medicine outpatient consultation.",
+      "searchNames": [
+        "chest opd"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Teleconsultation",
+      "description": "Video consultation with a hospital specialist.",
+      "searchNames": [
+        "hospital teleconsult"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inpatient Admission General Ward",
+      "description": "General ward admission day covering bed, nursing and routine monitoring.",
+      "searchNames": [
+        "ward admission"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inpatient Admission Private Room",
+      "description": "Private room admission day with nursing care.",
+      "searchNames": [
+        "private room admission"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ICU Care Day",
+      "description": "Intensive care unit day including monitoring and critical nursing.",
+      "searchNames": [
+        "icu"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NICU Care Day",
+      "description": "Neonatal intensive care day for newborns.",
+      "searchNames": [
+        "nicu"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Day Care Procedure Sitting",
+      "description": "Day-care admission for a short procedure without overnight stay.",
+      "searchNames": [
+        "day care"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Normal Delivery Package Coordination",
+      "description": "Coordination of normal delivery admission, labour room and postnatal stay.",
+      "searchNames": [
+        "normal delivery"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Caesarean Delivery Package Coordination",
+      "description": "Coordination of caesarean admission, surgery and postnatal stay.",
+      "searchNames": [
+        "c section"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Minor OT Procedure",
+      "description": "Minor operation theatre procedure such as suturing or abscess drainage.",
+      "searchNames": [
+        "minor ot"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Major Surgery Coordination",
+      "description": "Coordination of planned major surgery including pre-op workup.",
+      "searchNames": [
+        "major surgery"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anaesthesia Consultation Pre Op",
+      "description": "Pre-anaesthesia check for planned surgery.",
+      "searchNames": [
+        "pac"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital ECG",
+      "description": "ECG at hospital diagnostics with report.",
+      "searchNames": [
+        "hospital ecg"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital 2D Echo",
+      "description": "2D echocardiography with cardiologist report.",
+      "searchNames": [
+        "echo"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Treadmill Test TMT",
+      "description": "Treadmill stress test under supervision.",
+      "searchNames": [
+        "tmt"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital X Ray",
+      "description": "Digital X-ray at hospital radiology.",
+      "searchNames": [
+        "hospital xray"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Ultrasound",
+      "description": "Ultrasound scan at hospital radiology.",
+      "searchNames": [
+        "hospital ultrasound"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CT Scan",
+      "description": "CT scan at hospital radiology with report.",
+      "searchNames": [
+        "ct scan"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MRI Scan",
+      "description": "MRI scan at hospital radiology with report.",
+      "searchNames": [
+        "mri"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Laboratory CBC",
+      "description": "Complete blood count at hospital laboratory.",
+      "searchNames": [
+        "hospital cbc"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Laboratory LFT",
+      "description": "Liver function test at hospital laboratory.",
+      "searchNames": [
+        "lft"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Laboratory KFT",
+      "description": "Kidney function test at hospital laboratory.",
+      "searchNames": [
+        "kft"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Laboratory HbA1c",
+      "description": "HbA1c test for diabetes monitoring.",
+      "searchNames": [
+        "hba1c"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Physiotherapy Inpatient Session",
+      "description": "Bedside or department physiotherapy for admitted patients.",
+      "searchNames": [
+        "hospital physiotherapy"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Physiotherapy Outpatient Session",
+      "description": "Outpatient physiotherapy session at hospital.",
+      "searchNames": [
+        "opd physiotherapy"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dialysis Session",
+      "description": "Haemodialysis session at hospital dialysis unit.",
+      "searchNames": [
+        "dialysis"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chemotherapy Day Care Sitting",
+      "description": "Supervised chemotherapy day-care sitting as planned by oncology.",
+      "searchNames": [
+        "chemotherapy"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blood Transfusion Sitting",
+      "description": "Supervised blood transfusion after grouping and cross match.",
+      "searchNames": [
+        "blood transfusion"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ambulance Pickup within City",
+      "description": "Hospital ambulance pickup within city limits.",
+      "searchNames": [
+        "hospital ambulance"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "999315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Nursing after Discharge",
+      "description": "Home nurse visit after hospital discharge for dressing or vitals.",
+      "searchNames": [
+        "post discharge nursing"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Discharge Summary and Counselling",
+      "description": "Discharge counselling covering medicines, diet and follow-up.",
+      "searchNames": [
+        "discharge counselling"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Health Check Master Package",
+      "description": "Hospital master health check with labs, imaging and physician review.",
+      "searchNames": [
+        "master health checkup"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vaccination Clinic Visit",
+      "description": "Hospital vaccination clinic visit for adult or child vaccines.",
+      "searchNames": [
+        "hospital vaccination"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Diet Counselling Inpatient",
+      "description": "Dietitian counselling for admitted or discharged patients.",
+      "searchNames": [
+        "hospital diet counselling"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lactation Counselling",
+      "description": "Lactation counselling for new mothers.",
+      "searchNames": [
+        "breastfeeding counselling"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Endoscopy Diagnostic",
+      "description": "Diagnostic upper GI endoscopy at hospital.",
+      "searchNames": [
+        "endoscopy"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Colonoscopy Diagnostic",
+      "description": "Diagnostic colonoscopy at hospital.",
+      "searchNames": [
+        "colonoscopy"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "EEG Recording",
+      "description": "EEG recording at hospital neurophysiology.",
+      "searchNames": [
+        "eeg"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PFT Lung Function Test",
+      "description": "Pulmonary function test at hospital.",
+      "searchNames": [
+        "pft"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999317",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

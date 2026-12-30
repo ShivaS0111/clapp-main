@@ -1,0 +1,763 @@
+{
+  "products": [
+    {
+      "name": "HDPE Crate 20 L",
+      "description": "20 litre HDPE crate for storage and logistics.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39231090"
+    },
+    {
+      "name": "HDPE Crate 40 L",
+      "description": "40 litre HDPE crate.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39231090"
+    },
+    {
+      "name": "Plastic Pallet 1200x1000",
+      "description": "Plastic pallet, 1200 by 1000 mm.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39239090"
+    },
+    {
+      "name": "Storage Box 25 L",
+      "description": "25 litre plastic storage box with lid.",
+      "searchNames": [],
+      "categories": [
+        "Storage",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "Storage Box 50 L",
+      "description": "50 litre plastic storage box with lid.",
+      "searchNames": [],
+      "categories": [
+        "Storage",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "Plastic Bucket 16 L",
+      "description": "16 litre household plastic bucket.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "Plastic Mug 1 L",
+      "description": "1 litre plastic mug.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "Plastic Tub 20 L",
+      "description": "20 litre plastic washing tub.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "Water Drum 50 L",
+      "description": "50 litre plastic water drum.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39233090"
+    },
+    {
+      "name": "Water Drum 200 L",
+      "description": "200 litre plastic water drum.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39233090"
+    },
+    {
+      "name": "PET Bottle 1 L Pack",
+      "description": "Pack of empty 1 litre PET bottles.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39233090"
+    },
+    {
+      "name": "PET Bottle 500 ml Pack",
+      "description": "Pack of empty 500 ml PET bottles.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39233090"
+    },
+    {
+      "name": "HDPE Bottle 1 L",
+      "description": "Empty 1 litre HDPE bottle.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39233090"
+    },
+    {
+      "name": "Plastic Jerry Can 5 L",
+      "description": "5 litre plastic jerry can.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39233090"
+    },
+    {
+      "name": "Plastic Jerry Can 20 L",
+      "description": "20 litre plastic jerry can.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39233090"
+    },
+    {
+      "name": "Food Container 750 ml",
+      "description": "750 ml plastic food container with lid.",
+      "searchNames": [],
+      "categories": [
+        "Kitchenware",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39241090"
+    },
+    {
+      "name": "Food Container Set of 3",
+      "description": "Set of three plastic food containers.",
+      "searchNames": [],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "39241090"
+    },
+    {
+      "name": "Lunch Box Plastic",
+      "description": "Plastic lunch box with compartments.",
+      "searchNames": [],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "39241090"
+    },
+    {
+      "name": "Water Bottle 1 L Plastic",
+      "description": "1 litre reusable plastic water bottle.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "39241090"
+    },
+    {
+      "name": "Plastic Plate Pack",
+      "description": "Pack of plastic dinner plates.",
+      "searchNames": [],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "39241090"
+    },
+    {
+      "name": "Plastic Glass Pack",
+      "description": "Pack of plastic drinking glasses.",
+      "searchNames": [],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "39241090"
+    },
+    {
+      "name": "Plastic Spoon Pack",
+      "description": "Pack of plastic spoons.",
+      "searchNames": [],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "39241090"
+    },
+    {
+      "name": "Dustbin 10 L",
+      "description": "10 litre plastic dustbin.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "Dustbin 60 L",
+      "description": "60 litre plastic dustbin with lid.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "Clothes Hanger Pack",
+      "description": "Pack of plastic clothes hangers.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "39249090"
+    },
+    {
+      "name": "Plastic Chair Armless",
+      "description": "Armless moulded plastic chair.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Chairs"
+      ],
+      "brands": [],
+      "hsnCode": "94018000"
+    },
+    {
+      "name": "Plastic Chair with Arms",
+      "description": "Moulded plastic chair with arms.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Chairs"
+      ],
+      "brands": [],
+      "hsnCode": "94018000"
+    },
+    {
+      "name": "Plastic Stool",
+      "description": "Moulded plastic stool.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94018000"
+    },
+    {
+      "name": "Plastic Table Square",
+      "description": "Moulded plastic square table.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Tables"
+      ],
+      "brands": [],
+      "hsnCode": "94037000"
+    },
+    {
+      "name": "PVC Pipe 20 mm",
+      "description": "20 mm PVC pipe sold by length.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39172390"
+    },
+    {
+      "name": "PVC Pipe 25 mm",
+      "description": "25 mm PVC pipe sold by length.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39172390"
+    },
+    {
+      "name": "PVC Pipe 50 mm",
+      "description": "50 mm PVC pipe sold by length.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39172390"
+    },
+    {
+      "name": "CPVC Pipe 20 mm",
+      "description": "20 mm CPVC pipe sold by length.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39172390"
+    },
+    {
+      "name": "PVC Elbow 25 mm",
+      "description": "25 mm PVC elbow fitting.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39174000"
+    },
+    {
+      "name": "PVC Tee 25 mm",
+      "description": "25 mm PVC tee fitting.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39174000"
+    },
+    {
+      "name": "PVC Coupler 25 mm",
+      "description": "25 mm PVC coupler.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39174000"
+    },
+    {
+      "name": "Garden Hose 15 m",
+      "description": "15 metre plastic garden hose.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "39173990"
+    },
+    {
+      "name": "Plastic Sheet 2 mm",
+      "description": "2 mm plastic sheet sold by size.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Acrylic Sheet 3 mm",
+      "description": "3 mm clear acrylic sheet.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39205111"
+    },
+    {
+      "name": "Corrugated Plastic Sheet",
+      "description": "Corrugated plastic sheet for signage.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Stretch Film Roll",
+      "description": "LLDPE stretch film roll.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39201019"
+    },
+    {
+      "name": "Garbage Bag Roll",
+      "description": "Roll of plastic garbage bags.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "39232100"
+    },
+    {
+      "name": "Carry Bag Pack",
+      "description": "Pack of plastic carry bags.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "39232100"
+    },
+    {
+      "name": "Zip Lock Pouch Pack",
+      "description": "Pack of zip-lock plastic pouches.",
+      "searchNames": [],
+      "categories": [
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39232100"
+    },
+    {
+      "name": "Bubble Wrap Roll",
+      "description": "Protective bubble wrap roll.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Plastic Cap 28 mm Pack",
+      "description": "Pack of 28 mm plastic bottle caps.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39235010"
+    },
+    {
+      "name": "Plastic Handle for Crate",
+      "description": "Replacement handle for HDPE crates.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Cable Clip Pack",
+      "description": "Pack of plastic cable clips.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Plastic Electrical Junction Box",
+      "description": "Plastic electrical junction box.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85381010"
+    },
+    {
+      "name": "PVC Conduit 20 mm",
+      "description": "20 mm PVC electrical conduit.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39172390"
+    }
+  ],
+  "services": [
+    {
+      "name": "Injection Moulding Job Work",
+      "description": "Injection moulding of customer or house moulds.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Blow Moulding Job Work",
+      "description": "Blow moulding of bottles and hollow parts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Extrusion Job Work",
+      "description": "Extrusion of pipes, profiles or sheets.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Rotomoulding Job Work",
+      "description": "Rotational moulding of tanks and large parts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Thermoforming Job Work",
+      "description": "Thermoforming of trays and covers.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Plastic Welding Job Work",
+      "description": "Welding of plastic tanks and fabrications.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Pad Printing Job Work",
+      "description": "Pad printing of logos on plastic parts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Hot Stamping Job Work",
+      "description": "Hot stamping of marks on plastic parts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Screen Printing on Plastics",
+      "description": "Screen printing on crates, bottles or sheets.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Mould Trial Run",
+      "description": "Trial run of a customer mould on the press.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Mould Maintenance",
+      "description": "Cleaning and maintenance of injection moulds.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Colour Matching of Granules",
+      "description": "Colour matching of plastic granules to a sample.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Material Testing Report",
+      "description": "Melt-flow or basic material test report.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Pipe Installation",
+      "description": "On-site installation of PVC or CPVC piping.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Water Tank Installation",
+      "description": "On-site installation of a plastic water tank.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Crate Custom Branding",
+      "description": "Branding of crates with a buyer mark.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Prototype Mould Making",
+      "description": "Making of a prototype mould for a new part.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Assembly of Plastic Kits",
+      "description": "Assembly of moulded parts into finished kits.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Packing of Finished Parts",
+      "description": "Counting and packing of finished plastic parts.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Pickup of Granules or Moulds",
+      "description": "Collection of customer granules or moulds.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Delivery of Moulded Lot",
+      "description": "Delivery of a finished moulded lot.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Recycling of Scrap Plastic",
+      "description": "Reprocessing of clean plastic scrap into granules.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    }
+  ],
+  "packages": []
+}

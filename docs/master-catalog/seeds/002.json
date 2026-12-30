@@ -1,0 +1,1179 @@
+{
+  "products": [
+    {
+      "name": "Redmi 13C 128 GB",
+      "description": "Budget Android smartphone with 50 MP camera.",
+      "searchNames": [
+        "రెడ్మీ",
+        "रेडमी"
+      ],
+      "categories": [
+        "Mobiles",
+        "Electronics"
+      ],
+      "brands": [
+        "Redmi"
+      ],
+      "hsnCode": "8517"
+    },
+    {
+      "name": "Samsung Galaxy A15",
+      "description": "Mid-range Samsung phone with AMOLED display.",
+      "searchNames": [
+        "శామ్సంగ్ ఫోన్"
+      ],
+      "categories": [
+        "Mobiles"
+      ],
+      "brands": [
+        "Samsung"
+      ],
+      "hsnCode": "8517"
+    },
+    {
+      "name": "boAt Airdopes 141",
+      "description": "True wireless earbuds with long battery.",
+      "searchNames": [
+        "ఇయర్‌బడ్స్",
+        "ईयरबड्स"
+      ],
+      "categories": [
+        "Audio Devices",
+        "Accessories"
+      ],
+      "brands": [
+        "boAt"
+      ],
+      "hsnCode": "8518"
+    },
+    {
+      "name": "Noise ColorFit Pulse",
+      "description": "Fitness smartwatch with heart-rate tracking.",
+      "searchNames": [
+        "స్మార్ట్ వాచ్"
+      ],
+      "categories": [
+        "Wearables"
+      ],
+      "brands": [
+        "Noise"
+      ],
+      "hsnCode": "8517"
+    },
+    {
+      "name": "HP 15s Laptop i3",
+      "description": "Everyday laptop for study and office work.",
+      "searchNames": [
+        "ల్యాప్‌టాప్",
+        "लैपटॉप"
+      ],
+      "categories": [
+        "Laptops"
+      ],
+      "brands": [
+        "HP"
+      ],
+      "hsnCode": "8471"
+    },
+    {
+      "name": "Logitech Wireless Mouse",
+      "description": "Compact wireless mouse with USB receiver.",
+      "searchNames": [
+        "మౌస్"
+      ],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [
+        "Logitech"
+      ],
+      "hsnCode": "8471"
+    },
+    {
+      "name": "SanDisk 64 GB Pendrive",
+      "description": "USB 3.0 flash drive for files and backups.",
+      "searchNames": [
+        "పెన్ డ్రైవ్"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "SanDisk"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Mi Power Bank 10000 mAh",
+      "description": "Portable charger for phones.",
+      "searchNames": [
+        "పవర్ బ్యాంక్"
+      ],
+      "categories": [
+        "Mobiles",
+        "Accessories"
+      ],
+      "brands": [
+        "Mi"
+      ],
+      "hsnCode": "8507"
+    },
+    {
+      "name": "Amazon Fire TV Stick",
+      "description": "Streaming stick for smart TV apps.",
+      "searchNames": [
+        "ఫైర్ స్టిక్"
+      ],
+      "categories": [
+        "Electronics",
+        "Smart Home Devices"
+      ],
+      "brands": [
+        "Amazon"
+      ],
+      "hsnCode": "8528"
+    },
+    {
+      "name": "Canon PIXMA Printer",
+      "description": "All-in-one inkjet printer for home use.",
+      "searchNames": [
+        "ప్రింటర్"
+      ],
+      "categories": [
+        "Electronics",
+        "Office Supplies"
+      ],
+      "brands": [
+        "Canon"
+      ],
+      "hsnCode": "8443"
+    },
+    {
+      "name": "Men's Slim Fit Jeans",
+      "description": "Stretch denim jeans for casual wear.",
+      "searchNames": [
+        "జీన్స్",
+        "जींस"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Women's Cotton Kurti",
+      "description": "Printed cotton kurti for daily wear.",
+      "searchNames": [
+        "కుర్తీ",
+        "कुर्ती"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6211"
+    },
+    {
+      "name": "Kids School Uniform Set",
+      "description": "Shirt and trouser set for school.",
+      "searchNames": [
+        "స్కూల్ యూనిఫాం"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Cotton Saree",
+      "description": "Daily-wear cotton saree with blouse piece.",
+      "searchNames": [
+        "చీర",
+        "साड़ी",
+        "cheera"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Men's Formal Shirt",
+      "description": "Full-sleeve formal shirt for office.",
+      "searchNames": [
+        "ఫార్మల్ షర్ట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6205"
+    },
+    {
+      "name": "Sports Running Shoes",
+      "description": "Lightweight running shoes for men and women.",
+      "searchNames": [
+        "రన్నింగ్ షూస్"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6404"
+    },
+    {
+      "name": "Leather Wallet",
+      "description": "Bifold leather wallet with card slots.",
+      "searchNames": [
+        "పర్స్",
+        "बटुआ"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Laptop Backpack",
+      "description": "Padded backpack with laptop sleeve.",
+      "searchNames": [
+        "బ్యాక్‌ప్యాక్"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Cabin Trolley Bag",
+      "description": "20-inch cabin trolley for short trips.",
+      "searchNames": [
+        "ట్రాలీ బ్యాగ్"
+      ],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Non-stick Tawa",
+      "description": "Flat non-stick tawa for dosa and roti.",
+      "searchNames": [
+        "తవా",
+        "तवा"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7615"
+    },
+    {
+      "name": "Pressure Cooker 3 L",
+      "description": "Aluminium pressure cooker for daily cooking.",
+      "searchNames": [
+        "ప్రెషర్ కుక్కర్",
+        "कुकर"
+      ],
+      "categories": [
+        "Kitchenware",
+        "Appliances"
+      ],
+      "brands": [
+        "Prestige"
+      ],
+      "hsnCode": "7615"
+    },
+    {
+      "name": "Mixer Grinder 750 W",
+      "description": "Three-jar mixer grinder for Indian kitchens.",
+      "searchNames": [
+        "మిక్సీ",
+        "मिक्सर"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Bajaj"
+      ],
+      "hsnCode": "8509"
+    },
+    {
+      "name": "Electric Kettle 1.5 L",
+      "description": "Stainless steel kettle for tea and noodles.",
+      "searchNames": [
+        "కెటిల్"
+      ],
+      "categories": [
+        "Appliances",
+        "Kitchenware"
+      ],
+      "brands": [
+        "Prestige"
+      ],
+      "hsnCode": "8516"
+    },
+    {
+      "name": "Ceiling Fan 1200 mm",
+      "description": "High-speed ceiling fan for living rooms.",
+      "searchNames": [
+        "సీలింగ్ ఫ్యాన్"
+      ],
+      "categories": [
+        "Appliances",
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Havells"
+      ],
+      "hsnCode": "8414"
+    },
+    {
+      "name": "Room Heater",
+      "description": "Oil-filled room heater for winter.",
+      "searchNames": [
+        "రూమ్ హీటర్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8516"
+    },
+    {
+      "name": "Study Table Lamp",
+      "description": "LED study lamp with adjustable neck.",
+      "searchNames": [
+        "స్టడీ ల్యాంప్"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "9405"
+    },
+    {
+      "name": "Cotton Bedsheet Double",
+      "description": "Double-bed cotton bedsheet with two pillow covers.",
+      "searchNames": [
+        "బెడ్ షీట్",
+        "चादर"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Memory Foam Pillow",
+      "description": "Cervical memory foam pillow.",
+      "searchNames": [
+        "దిండు",
+        "तकिया"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "9404"
+    },
+    {
+      "name": "Wall Clock",
+      "description": "Silent quartz wall clock for home.",
+      "searchNames": [
+        "గోడ గడియారం"
+      ],
+      "categories": [
+        "Decor",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "9105"
+    },
+    {
+      "name": "Photo Frame Set",
+      "description": "Set of three photo frames for walls.",
+      "searchNames": [
+        "ఫోటో ఫ్రేమ్"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "4414"
+    },
+    {
+      "name": "Yoga Mat 6 mm",
+      "description": "Anti-skid yoga and exercise mat.",
+      "searchNames": [
+        "యోగా మ్యాట్"
+      ],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Dumbbell Pair 5 kg",
+      "description": "Pair of 5 kg rubber dumbbells.",
+      "searchNames": [
+        "డంబెల్స్"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Cricket Bat Kashmir Willow",
+      "description": "Kashmir willow cricket bat for practice.",
+      "searchNames": [
+        "క్రికెట్ బ్యాట్"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Football Size 5",
+      "description": "Training football, size 5.",
+      "searchNames": [
+        "ఫుట్‌బాల్"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Class 10 Maths Guide",
+      "description": "CBSE class 10 mathematics guidebook.",
+      "searchNames": [
+        "మ్యాథ్స్ గైడ్"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "English Dictionary",
+      "description": "Pocket English dictionary for students.",
+      "searchNames": [
+        "డిక్షనరీ"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Kids Colouring Book",
+      "description": "Picture colouring book for young children.",
+      "searchNames": [
+        "కలరింగ్ బుక్"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "4903"
+    },
+    {
+      "name": "Remote Control Car",
+      "description": "Battery remote-control toy car.",
+      "searchNames": [
+        "రిమోట్ కార్"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Building Blocks Set",
+      "description": "Plastic building blocks for kids.",
+      "searchNames": [
+        "బ్లాక్స్"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Baby Stroller",
+      "description": "Foldable baby stroller with canopy.",
+      "searchNames": [
+        "బేబీ స్ట్రోలర్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "8715"
+    },
+    {
+      "name": "Baby Feeding Bottle",
+      "description": "BPA-free feeding bottle, 250 ml.",
+      "searchNames": [
+        "ఫీడింగ్ బాటిల్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Dog Dry Food 3 kg",
+      "description": "Adult dog dry food pack.",
+      "searchNames": [
+        "డాగ్ ఫుడ్"
+      ],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [
+        "Pedigree"
+      ],
+      "hsnCode": "2309"
+    },
+    {
+      "name": "Cat Litter 5 kg",
+      "description": "Clumping cat litter bag.",
+      "searchNames": [
+        "క్యాట్ లిట్టర్"
+      ],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "2530"
+    },
+    {
+      "name": "Indoor Money Plant",
+      "description": "Potted money plant for home or office.",
+      "searchNames": [
+        "మనీ ప్లాంట్"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Garden Hose 15 m",
+      "description": "Flexible garden hose with spray nozzle.",
+      "searchNames": [
+        "గార్డెన్ హోస్"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3917"
+    },
+    {
+      "name": "Car Phone Holder",
+      "description": "Dashboard mobile holder for cars.",
+      "searchNames": [
+        "కార్ హోల్డర్"
+      ],
+      "categories": [
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8708"
+    },
+    {
+      "name": "Bike Helmet ISI",
+      "description": "ISI-marked open-face bike helmet.",
+      "searchNames": [
+        "హెల్మెట్"
+      ],
+      "categories": [
+        "Bike Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6506"
+    },
+    {
+      "name": "Engine Oil 1 L",
+      "description": "4T engine oil for motorcycles.",
+      "searchNames": [
+        "ఇంజిన్ ఆయిల్"
+      ],
+      "categories": [
+        "Oils & Fluids"
+      ],
+      "brands": [
+        "Castrol"
+      ],
+      "hsnCode": "2710"
+    },
+    {
+      "name": "Office Chair",
+      "description": "Mesh office chair with lumbar support.",
+      "searchNames": [
+        "ఆఫీస్ కుర్చీ"
+      ],
+      "categories": [
+        "Furniture",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9401"
+    },
+    {
+      "name": "Plastic Storage Box 50 L",
+      "description": "Lidded storage box for clothes and toys.",
+      "searchNames": [
+        "స్టోరేజ్ బాక్స్"
+      ],
+      "categories": [
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "3923"
+    },
+    {
+      "name": "Vitamin C Face Serum",
+      "description": "Daily vitamin C serum for dull skin.",
+      "searchNames": [
+        "ఫేస్ సీరమ్"
+      ],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [
+        "Minimalist"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Sunscreen SPF 50",
+      "description": "Broad-spectrum sunscreen gel.",
+      "searchNames": [
+        "సన్‌స్క్రీన్"
+      ],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [
+        "Neutrogena"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Lakme Compact Powder",
+      "description": "Everyday compact powder.",
+      "searchNames": [
+        "కాంపాక్ట్"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Maybelline Kajal",
+      "description": "Smudge-resistant kajal pencil.",
+      "searchNames": [
+        "కాజల్",
+        "काजल"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Perfume 100 ml",
+      "description": "Everyday eau de parfum spray.",
+      "searchNames": [
+        "పెర్ఫ్యూమ్"
+      ],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [
+        "Fogg"
+      ],
+      "hsnCode": "3303"
+    },
+    {
+      "name": "Whey Protein 1 kg",
+      "description": "Chocolate whey protein powder.",
+      "searchNames": [
+        "ప్రోటీన్"
+      ],
+      "categories": [
+        "Supplements",
+        "Health & Wellness"
+      ],
+      "brands": [
+        "MuscleBlaze"
+      ],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Digital Thermometer",
+      "description": "Digital body thermometer.",
+      "searchNames": [
+        "థర్మామీటర్"
+      ],
+      "categories": [
+        "Medical Equipment",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "9025"
+    },
+    {
+      "name": "BP Monitor",
+      "description": "Automatic blood pressure monitor.",
+      "searchNames": [
+        "బీపీ మానిటర్"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Omron"
+      ],
+      "hsnCode": "9018"
+    },
+    {
+      "name": "Gold Plated Necklace",
+      "description": "Fashion gold-plated necklace for occasions.",
+      "searchNames": [
+        "నెక్లెస్"
+      ],
+      "categories": [
+        "Fashion Jewelry",
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Silver Anklet Pair",
+      "description": "Pair of silver-tone anklets.",
+      "searchNames": [
+        "పట్టీలు",
+        "पायल"
+      ],
+      "categories": [
+        "Silver Jewelry",
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7113"
+    },
+    {
+      "name": "Acoustic Guitar",
+      "description": "Beginner acoustic guitar with bag.",
+      "searchNames": [
+        "గిటార్"
+      ],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "9202"
+    },
+    {
+      "name": "Bluetooth Speaker",
+      "description": "Portable Bluetooth speaker.",
+      "searchNames": [
+        "బ్లూటూత్ స్పీకర్"
+      ],
+      "categories": [
+        "Audio Devices"
+      ],
+      "brands": [
+        "JBL"
+      ],
+      "hsnCode": "8518"
+    },
+    {
+      "name": "Gaming Controller",
+      "description": "Wireless game controller for PC.",
+      "searchNames": [
+        "గేమ్ కంట్రోలర్"
+      ],
+      "categories": [
+        "Gaming Consoles",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9504"
+    },
+    {
+      "name": "Smart LED Strip",
+      "description": "Wi-Fi LED strip light for rooms.",
+      "searchNames": [
+        "LED స్ట్రిప్"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "9405"
+    },
+    {
+      "name": "CCTV Camera WiFi",
+      "description": "Indoor Wi-Fi security camera.",
+      "searchNames": [
+        "సీసీటీవీ"
+      ],
+      "categories": [
+        "Smart Home Devices",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8525"
+    },
+    {
+      "name": "Windows 11 Home License",
+      "description": "Retail Windows 11 Home digital license.",
+      "searchNames": [
+        "విండోస్ లైసెన్స్"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Antivirus 1 Year",
+      "description": "One-year antivirus subscription key.",
+      "searchNames": [
+        "యాంటీవైరస్"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Quick Heal"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Organic Honey 500 g",
+      "description": "Raw organic honey jar.",
+      "searchNames": [
+        "తేనె",
+        "शहद"
+      ],
+      "categories": [
+        "Organic Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0409"
+    },
+    {
+      "name": "Green Tea 25 bags",
+      "description": "Green tea bags for daily wellness.",
+      "searchNames": [
+        "గ్రీన్ టీ"
+      ],
+      "categories": [
+        "Beverages",
+        "Health & Wellness"
+      ],
+      "brands": [
+        "Tetley"
+      ],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Almonds 500 g",
+      "description": "California almonds pack.",
+      "searchNames": [
+        "బాదం",
+        "बादाम",
+        "badam"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "0802"
+    },
+    {
+      "name": "Basmati Rice 5 kg Online Pack",
+      "description": "Aged basmati rice family pack.",
+      "searchNames": [
+        "బాస్మతి రైస్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "India Gate"
+      ],
+      "hsnCode": "1006"
+    },
+    {
+      "name": "Stainless Water Bottle 1 L",
+      "description": "Insulated steel water bottle.",
+      "searchNames": [
+        "స్టీల్ బాటిల్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7323"
+    },
+    {
+      "name": "Men's Analog Watch",
+      "description": "Everyday analog wrist watch.",
+      "searchNames": [
+        "వాచ్"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "9102"
+    },
+    {
+      "name": "Women's Handbag",
+      "description": "Everyday faux-leather handbag.",
+      "searchNames": [
+        "హ్యాండ్ బ్యాగ్"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Kids Raincoat",
+      "description": "Waterproof raincoat for school children.",
+      "searchNames": [
+        "రెయిన్ కోట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6201"
+    },
+    {
+      "name": "Table Fan",
+      "description": "High-speed table fan for desks.",
+      "searchNames": [
+        "టేబుల్ ఫ్యాన్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8414"
+    },
+    {
+      "name": "Iron Box",
+      "description": "Dry iron for daily clothes.",
+      "searchNames": [
+        "ఐరన్ బాక్స్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "8516"
+    },
+    {
+      "name": "Extension Board 4 Socket",
+      "description": "Surge-protected extension board.",
+      "searchNames": [
+        "ఎక్స్‌టెన్షన్ బోర్డ్"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8536"
+    },
+    {
+      "name": "HDMI Cable 2 m",
+      "description": "High-speed HDMI cable for TV and laptop.",
+      "searchNames": [
+        "HDMI కేబుల్"
+      ],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8544"
+    },
+    {
+      "name": "Wireless Keyboard",
+      "description": "Compact wireless keyboard.",
+      "searchNames": [
+        "కీబోర్డ్"
+      ],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8471"
+    }
+  ],
+  "services": [
+    {
+      "name": "Standard Home Delivery",
+      "description": "Ship an order to the customer address in 3 to 5 days.",
+      "searchNames": [
+        "home delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Express Delivery",
+      "description": "Same-day or next-day delivery in serviceable cities.",
+      "searchNames": [
+        "express shipping"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Cash on Delivery Handling",
+      "description": "Collect payment at the doorstep for eligible orders.",
+      "searchNames": [
+        "COD"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Easy Return Pickup",
+      "description": "Pick up a return from the customer address.",
+      "searchNames": [
+        "return pickup"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Appliance Installation",
+      "description": "Install a delivered appliance at the customer home.",
+      "searchNames": [
+        "installation"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Laptop Setup",
+      "description": "Unbox, update and set up a new laptop online or at home.",
+      "searchNames": [
+        "laptop setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Gift Wrap and Message",
+      "description": "Gift-wrap an order and add a printed message card.",
+      "searchNames": [
+        "gift wrap"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Product Assembly",
+      "description": "Assemble furniture or fitness equipment at home.",
+      "searchNames": [
+        "assembly"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    }
+  ],
+  "packages": []
+}

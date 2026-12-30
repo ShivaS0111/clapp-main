@@ -1,0 +1,1517 @@
+{
+  "businessTypeId": 83,
+  "businessTypeName": "Security Services",
+  "businessTypeStatus": 1,
+  "description": "Provides security and surveillance.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Dome CCTV Camera 2 MP",
+      "description": "Indoor dome camera with night vision for shops and homes.",
+      "searchNames": [
+        "dome camera"
+      ],
+      "categories": [
+        "Cameras",
+        "Smart Home Devices"
+      ],
+      "brands": [
+        "Hikvision"
+      ],
+      "hsnCode": "8525",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bullet CCTV Camera 2 MP",
+      "description": "Outdoor bullet camera with IR night vision.",
+      "searchNames": [
+        "bullet camera"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [
+        "Hikvision"
+      ],
+      "hsnCode": "8525",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PTZ CCTV Camera",
+      "description": "Pan-tilt-zoom camera for parking and large yards.",
+      "searchNames": [
+        "ptz camera"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [
+        "CP Plus"
+      ],
+      "hsnCode": "8525",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wi-Fi Indoor Camera",
+      "description": "App-view indoor camera for homes and small shops.",
+      "searchNames": [
+        "wifi camera"
+      ],
+      "categories": [
+        "Cameras",
+        "Smart Home Devices"
+      ],
+      "brands": [
+        "CP Plus"
+      ],
+      "hsnCode": "8525",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "DVR 4 Channel",
+      "description": "Four-channel digital video recorder for analog cameras.",
+      "searchNames": [
+        "dvr"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [
+        "CP Plus"
+      ],
+      "hsnCode": "8521",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "DVR 8 Channel",
+      "description": "Eight-channel DVR for small offices and societies.",
+      "searchNames": [
+        "8 channel dvr"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [
+        "Hikvision"
+      ],
+      "hsnCode": "8521",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NVR 8 Channel",
+      "description": "Eight-channel network video recorder for IP cameras.",
+      "searchNames": [
+        "nvr"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [
+        "Hikvision"
+      ],
+      "hsnCode": "8521",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Surveillance Hard Disk 1 TB",
+      "description": "24x7 hard disk rated for CCTV recording.",
+      "searchNames": [
+        "cctv hdd"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "hsnCode": "8471",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Surveillance Hard Disk 2 TB",
+      "description": "2 TB disk for longer CCTV retention.",
+      "searchNames": [
+        "2tb hdd"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "hsnCode": "8471",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CCTV Cable 90 m Coil",
+      "description": "3+1 CCTV cable coil for camera wiring.",
+      "searchNames": [
+        "cctv wire"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8544",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "BNC Connector Pack of 10",
+      "description": "BNC connectors for analog camera cables.",
+      "searchNames": [
+        "bnc"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CCTV Power Supply 8 Channel",
+      "description": "Central power supply box for eight cameras.",
+      "searchNames": [
+        "camera power"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8504",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "12V Camera Adapter",
+      "description": "Single camera 12V adapter.",
+      "searchNames": [
+        "adapter"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8504",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Video Door Phone Kit",
+      "description": "Indoor monitor and outdoor camera doorbell kit.",
+      "searchNames": [
+        "vdp"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8517",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wireless Doorbell Camera",
+      "description": "Battery doorbell with phone alerts.",
+      "searchNames": [
+        "doorbell camera"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8517",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Biometric Attendance Device",
+      "description": "Fingerprint and card attendance terminal.",
+      "searchNames": [
+        "biometric"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8471",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RFID Access Card Pack of 10",
+      "description": "Proximity cards for office access control.",
+      "searchNames": [
+        "access card"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8523",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Access Control Controller",
+      "description": "Door controller for card and PIN entry.",
+      "searchNames": [
+        "access panel"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8537",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Magnetic Door Lock 600 lb",
+      "description": "Electromagnetic lock for office glass and wooden doors.",
+      "searchNames": [
+        "em lock"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8301",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electric Strike Lock",
+      "description": "Electric strike for metal and wooden doors.",
+      "searchNames": [
+        "strike lock"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8301",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Alarm Siren 12V",
+      "description": "Loud siren for burglar alarm panels.",
+      "searchNames": [
+        "siren"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8531",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PIR Motion Sensor",
+      "description": "Passive infrared sensor for indoor alarm zones.",
+      "searchNames": [
+        "motion sensor"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8531",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Door Magnetic Contact",
+      "description": "Reed switch for door and window alarm loops.",
+      "searchNames": [
+        "door sensor"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8531",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Panic Button",
+      "description": "Wall panic button for shops and cash counters.",
+      "searchNames": [
+        "emergency button"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8531",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Walkie Talkie Pair",
+      "description": "Two-way radios for guards and event staff.",
+      "searchNames": [
+        "wireless set"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8517",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Security Torch Rechargeable",
+      "description": "High-beam torch for night patrol.",
+      "searchNames": [
+        "torch"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8513",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guard Baton",
+      "description": "Standard duty baton for security staff.",
+      "searchNames": [
+        "lathi"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Security Guard Uniform Set",
+      "description": "Shirt and trouser set for security personnel.",
+      "searchNames": [
+        "guard dress"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Reflective Safety Jacket",
+      "description": "High-visibility jacket for night duty and parking.",
+      "searchNames": [
+        "reflective jacket"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6110",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guard Cap with Badge",
+      "description": "Peaked cap for security uniforms.",
+      "searchNames": [
+        "guard cap"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6505",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ID Card Holder with Lanyard",
+      "description": "Holder and lanyard for staff and visitor cards.",
+      "searchNames": [
+        "id holder"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Visitor Register Book",
+      "description": "Bound register for gate visitor entries.",
+      "searchNames": [
+        "visitor book"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Classmate"
+      ],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Boom Barrier Remote",
+      "description": "Spare remote for a parking boom barrier.",
+      "searchNames": [
+        "barrier remote"
+      ],
+      "categories": [
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "8526",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Smoke Detector",
+      "description": "Battery smoke alarm for homes and shops.",
+      "searchNames": [
+        "smoke alarm"
+      ],
+      "categories": [
+        "Smart Home Devices",
+        "Safety Equipment"
+      ],
+      "brands": [
+        "Honeywell"
+      ],
+      "hsnCode": "8531",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fire Extinguisher 2 kg",
+      "description": "ABC dry powder extinguisher for homes and offices.",
+      "searchNames": [
+        "fire cylinder"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "8424",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Helmet",
+      "description": "Hard hat for site security and construction gates.",
+      "searchNames": [
+        "helmet"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Handheld Metal Detector",
+      "description": "Wand detector for events and building entry.",
+      "searchNames": [
+        "metal detector"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "8543",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guard Whistle with Lanyard",
+      "description": "Loud whistle for traffic and gate duty.",
+      "searchNames": [
+        "whistle"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Cone Pack of 4",
+      "description": "Traffic cones for parking and event lanes.",
+      "searchNames": [
+        "cone"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Padlock Heavy Duty",
+      "description": "Hardened padlock for gates and shutters.",
+      "searchNames": [
+        "tala"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Godrej Interio"
+      ],
+      "hsnCode": "8301",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Security Guard Day Shift 8 Hours",
+      "description": "Trained unarmed guard for daytime gate or lobby duty.",
+      "searchNames": [
+        "day guard"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Security Guard Night Shift 8 Hours",
+      "description": "Night-duty guard for homes, shops and sites.",
+      "searchNames": [
+        "night guard"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Security Guard 12 Hour Shift",
+      "description": "Twelve-hour guard posting for societies and offices.",
+      "searchNames": [
+        "12 hour guard"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lady Security Guard Shift",
+      "description": "Female guard for malls, hospitals and events.",
+      "searchNames": [
+        "lady guard"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Armed Security Guard Shift",
+      "description": "Licensed armed guard for cash and high-risk sites.",
+      "searchNames": [
+        "armed guard"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Residential Society Security Month",
+      "description": "Monthly guard deployment for a housing society gate.",
+      "searchNames": [
+        "society security"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 43200,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Office Security Month",
+      "description": "Monthly lobby and floor security for an office.",
+      "searchNames": [
+        "office security"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 43200,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mall Floor Security Shift",
+      "description": "Floor marshal for a retail mall during trading hours.",
+      "searchNames": [
+        "mall security"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Security Shift",
+      "description": "Guard for hospital entry, casualty and parking.",
+      "searchNames": [
+        "hospital security"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Gate Security Shift",
+      "description": "Gate and dispersal duty for a school day.",
+      "searchNames": [
+        "school security"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Warehouse Security Shift",
+      "description": "Yard and dock security for a warehouse.",
+      "searchNames": [
+        "warehouse guard"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Construction Site Security Shift",
+      "description": "Night and day watch for a construction site.",
+      "searchNames": [
+        "site security"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ATM Security Shift",
+      "description": "Guard posting at an ATM kiosk.",
+      "searchNames": [
+        "atm guard"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Event Security per Guard",
+      "description": "One guard for a wedding, concert or exhibition shift.",
+      "searchNames": [
+        "event guard"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wedding Security Package",
+      "description": "Gate, parking and gift-table security for a wedding.",
+      "searchNames": [
+        "wedding security"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Festival Crowd Control Shift",
+      "description": "Crowd marshals for festivals and public events.",
+      "searchNames": [
+        "crowd control"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bouncer Service per Person",
+      "description": "Door supervisor for pubs, clubs and private parties.",
+      "searchNames": [
+        "bouncer"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bodyguard Service Day",
+      "description": "Close protection officer for a full day.",
+      "searchNames": [
+        "bodyguard"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "BOTH",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "VIP Escort Service",
+      "description": "Escort and venue security for a VIP visit.",
+      "searchNames": [
+        "vip security"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cash Van Escort",
+      "description": "Armed escort for cash movement between sites.",
+      "searchNames": [
+        "cash escort"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Night Patrol Visit",
+      "description": "Scheduled night patrol of a street or campus.",
+      "searchNames": [
+        "night patrol"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parking Attendant Shift",
+      "description": "Attendant for office or event parking.",
+      "searchNames": [
+        "parking attendant"
+      ],
+      "categories": [
+        "Automotive"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gate Management Shift",
+      "description": "Visitor logging and gate control for one shift.",
+      "searchNames": [
+        "gate duty"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CCTV Installation 4 Camera",
+      "description": "Supply-fit of four cameras, DVR and basic cabling.",
+      "searchNames": [
+        "cctv install"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CCTV Installation 8 Camera",
+      "description": "Eight-camera CCTV installation for a home or shop.",
+      "searchNames": [
+        "8 camera cctv"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CCTV Annual Maintenance",
+      "description": "Yearly cleaning, recording check and cable inspection.",
+      "searchNames": [
+        "cctv amc"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CCTV Health Check Visit",
+      "description": "One-time check of cameras, recording and playback.",
+      "searchNames": [
+        "cctv service"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Alarm System Installation",
+      "description": "Fit of panel, sensors and siren for a home or shop.",
+      "searchNames": [
+        "alarm install"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Access Control Installation",
+      "description": "Card or biometric door access installation.",
+      "searchNames": [
+        "access control"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Biometric Attendance Setup",
+      "description": "Install and enrol staff on an attendance device.",
+      "searchNames": [
+        "biometric setup"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Video Door Phone Installation",
+      "description": "Fit indoor monitor and outdoor unit.",
+      "searchNames": [
+        "vdp install"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Intercom Installation",
+      "description": "Wiring and handsets for a small intercom system.",
+      "searchNames": [
+        "intercom"
+      ],
+      "categories": [
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fire Alarm Installation",
+      "description": "Smoke detectors and hooter installation for a floor.",
+      "searchNames": [
+        "fire alarm"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Boom Barrier Installation",
+      "description": "Parking boom barrier supply and fit.",
+      "searchNames": [
+        "boom barrier"
+      ],
+      "categories": [
+        "Automotive"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electric Fence Installation",
+      "description": "Perimeter electric fence for a plot or warehouse.",
+      "searchNames": [
+        "electric fence"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Remote CCTV Monitoring Month",
+      "description": "Monthly remote viewing and alert response.",
+      "searchNames": [
+        "remote monitoring"
+      ],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "durationMinutes": 43200,
+      "visitLocation": "ONLINE",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Visitor Management Setup",
+      "description": "Digital visitor log and badge printing setup.",
+      "searchNames": [
+        "visitor system"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Security Audit Visit",
+      "description": "Site survey and written security recommendations.",
+      "searchNames": [
+        "security audit"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guard Training Batch",
+      "description": "Basic training batch for newly hired guards.",
+      "searchNames": [
+        "guard training"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lost and Found Desk Shift",
+      "description": "Staffed lost-and-found desk for events and malls.",
+      "searchNames": [
+        "lost and found"
+      ],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998521",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

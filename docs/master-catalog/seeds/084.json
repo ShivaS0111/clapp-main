@@ -1,0 +1,1043 @@
+{
+  "products": [
+    {
+      "name": "Bermuda Lawn Grass Roll",
+      "description": "Ready lawn grass roll for patching or new lawns.",
+      "searchNames": [
+        "lawn grass",
+        "doob"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Lawn Grass Seed Pack 500 g",
+      "description": "Seed mix for overseeding a home lawn.",
+      "searchNames": [
+        "grass seed"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "1209"
+    },
+    {
+      "name": "Marigold Seed Pack",
+      "description": "Seasonal marigold seeds for beds and pots.",
+      "searchNames": [
+        "genda"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "1209"
+    },
+    {
+      "name": "Vegetable Seed Combo",
+      "description": "Tomato, chilli, spinach and coriander seed sachets.",
+      "searchNames": [
+        "sabzi seeds"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "1209"
+    },
+    {
+      "name": "Potting Soil 5 kg",
+      "description": "Ready potting mix for indoor and balcony plants.",
+      "searchNames": [
+        "potting mix"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "2530"
+    },
+    {
+      "name": "Cocopeat Block 5 kg",
+      "description": "Compressed cocopeat for pots and grow bags.",
+      "searchNames": [
+        "coco peat"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "1404"
+    },
+    {
+      "name": "Vermicompost 5 kg",
+      "description": "Worm compost for beds, pots and lawns.",
+      "searchNames": [
+        "vermi compost"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "3101"
+    },
+    {
+      "name": "Organic Cow Manure 10 kg",
+      "description": "Dried cow manure for garden beds.",
+      "searchNames": [
+        "gobar khad"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3101"
+    },
+    {
+      "name": "NPK Fertilizer 1 kg",
+      "description": "Balanced NPK granules for lawns and shrubs.",
+      "searchNames": [
+        "fertilizer"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3105"
+    },
+    {
+      "name": "Neem Cake Powder 1 kg",
+      "description": "Neem cake for soil pest care and feeding.",
+      "searchNames": [
+        "neem khali"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "2306"
+    },
+    {
+      "name": "Bone Meal 1 kg",
+      "description": "Phosphorus feed for flowering plants.",
+      "searchNames": [
+        "haddi khad"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3101"
+    },
+    {
+      "name": "Garden Hose 15 m",
+      "description": "Flexible hose with nozzle for watering.",
+      "searchNames": [
+        "pipe"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3917"
+    },
+    {
+      "name": "Watering Can 5 L",
+      "description": "Plastic can for pots and balcony plants.",
+      "searchNames": [
+        "watering cane"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Garden Sprayer 2 L",
+      "description": "Hand pump sprayer for fertiliser and pesticide.",
+      "searchNames": [
+        "spray pump"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "8424"
+    },
+    {
+      "name": "Pruning Shears",
+      "description": "Bypass secateurs for roses and hedges.",
+      "searchNames": [
+        "secateur",
+        "qainchi"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "8201"
+    },
+    {
+      "name": "Hedge Shear Long Handle",
+      "description": "Long-handle shear for hedge trimming.",
+      "searchNames": [
+        "hedge cutter"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "8201"
+    },
+    {
+      "name": "Garden Trowel",
+      "description": "Hand trowel for planting and weeding.",
+      "searchNames": [
+        "khurpi"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "8201"
+    },
+    {
+      "name": "Hand Fork",
+      "description": "Three-prong fork for loosening pot soil.",
+      "searchNames": [
+        "garden fork"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "8201"
+    },
+    {
+      "name": "Garden Gloves Pair",
+      "description": "Grip gloves for planting and pruning.",
+      "searchNames": [
+        "gardening gloves"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "6116"
+    },
+    {
+      "name": "Lawn Mower Blade Spare",
+      "description": "Replacement blade for a standard rotary mower.",
+      "searchNames": [
+        "mower blade"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "8208"
+    },
+    {
+      "name": "Plastic Planter 8 inch",
+      "description": "Everyday plastic pot for indoor plants.",
+      "searchNames": [
+        "gamla"
+      ],
+      "categories": [
+        "Planters",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Plastic Planter 12 inch",
+      "description": "Large plastic pot for palms and shrubs.",
+      "searchNames": [
+        "bada gamla"
+      ],
+      "categories": [
+        "Planters"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Terracotta Pot 10 inch",
+      "description": "Clay pot for tulsi, roses and herbs.",
+      "searchNames": [
+        "mitti gamla"
+      ],
+      "categories": [
+        "Planters"
+      ],
+      "brands": [],
+      "hsnCode": "6914"
+    },
+    {
+      "name": "Ceramic Planter Decorative",
+      "description": "Glazed ceramic planter for living rooms.",
+      "searchNames": [
+        "ceramic pot"
+      ],
+      "categories": [
+        "Planters",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "6913"
+    },
+    {
+      "name": "Hanging Planter with Chain",
+      "description": "Hanging pot for balcony railings.",
+      "searchNames": [
+        "hanging pot"
+      ],
+      "categories": [
+        "Planters"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Grow Bag 12x12 Pack of 5",
+      "description": "Fabric grow bags for terrace vegetables.",
+      "searchNames": [
+        "grow bag"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "6305"
+    },
+    {
+      "name": "Solar Garden Light Stake",
+      "description": "Solar stake light for pathways and lawns.",
+      "searchNames": [
+        "solar light"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "9405"
+    },
+    {
+      "name": "Drip Irrigation Kit Balcony",
+      "description": "Starter drip kit for 20 pots.",
+      "searchNames": [
+        "drip kit"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "8424"
+    },
+    {
+      "name": "Sprinkler Head Adjustable",
+      "description": "Lawn sprinkler head for hose fitting.",
+      "searchNames": [
+        "sprinkler"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "8424"
+    },
+    {
+      "name": "Garden Mulch Bag 10 kg",
+      "description": "Wood mulch for beds and moisture retention.",
+      "searchNames": [
+        "mulch"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "4401"
+    },
+    {
+      "name": "Decorative Pebbles 5 kg",
+      "description": "Washed pebbles for pots and pathways.",
+      "searchNames": [
+        "pebbles"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "2517"
+    },
+    {
+      "name": "Garden Edging Roll 5 m",
+      "description": "Plastic edging for lawn and bed borders.",
+      "searchNames": [
+        "lawn edging"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3925"
+    },
+    {
+      "name": "Artificial Grass Mat 1 sq m",
+      "description": "Synthetic turf tile for balconies and play areas.",
+      "searchNames": [
+        "artificial lawn"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "5703"
+    },
+    {
+      "name": "Money Plant in Pot",
+      "description": "Pothos money plant in a nursery pot.",
+      "searchNames": [
+        "money plant"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Snake Plant in Pot",
+      "description": "Sansevieria in a nursery pot for indoor corners.",
+      "searchNames": [
+        "snake plant"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Areca Palm in Pot",
+      "description": "Areca palm for living rooms and offices.",
+      "searchNames": [
+        "areca palm"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Tulsi Plant in Pot",
+      "description": "Holy basil plant in a terracotta pot.",
+      "searchNames": [
+        "tulsi"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Rose Plant Grafted",
+      "description": "Grafted rose plant ready for garden beds.",
+      "searchNames": [
+        "rose"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Hibiscus Plant",
+      "description": "Flowering hibiscus for hedges and pots.",
+      "searchNames": [
+        "gudhal"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Bougainvillea Plant",
+      "description": "Bougainvillea for walls, gates and terraces.",
+      "searchNames": [
+        "bougainvillea"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Jade Plant in Pot",
+      "description": "Jade succulent for desks and balconies.",
+      "searchNames": [
+        "jade"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    },
+    {
+      "name": "Boston Fern in Pot",
+      "description": "Fern for shaded balconies and bathrooms.",
+      "searchNames": [
+        "fern"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "0602"
+    }
+  ],
+  "services": [
+    {
+      "name": "Garden Design Consultation",
+      "description": "On-site visit and planting plan for a home garden or terrace.",
+      "searchNames": [
+        "landscape design"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Lawn Laying per 100 sq ft",
+      "description": "Soil prep and grass laying for a new lawn patch.",
+      "searchNames": [
+        "lawn install"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Lawn Care"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Lawn Mowing Visit",
+      "description": "Mowing and edge trim of a home lawn.",
+      "searchNames": [
+        "grass cutting"
+      ],
+      "categories": [
+        "Lawn Care"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Hedge Trimming Visit",
+      "description": "Shape and trim of hedges and boundary shrubs.",
+      "searchNames": [
+        "hedge cut"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Tree Pruning Small Tree",
+      "description": "Prune a small garden tree for shape and safety.",
+      "searchNames": [
+        "tree cutting"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Tree Pruning Large Tree",
+      "description": "Ladder pruning of a large compound tree.",
+      "searchNames": [
+        "large tree prune"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Plantation of Shrubs",
+      "description": "Planting of supplied or client shrubs in prepared beds.",
+      "searchNames": [
+        "plant install"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Terrace Garden Setup",
+      "description": "Planters, soil and planting for a terrace garden.",
+      "searchNames": [
+        "terrace garden"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Balcony Garden Setup",
+      "description": "Compact planter layout for an apartment balcony.",
+      "searchNames": [
+        "balcony garden"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Vertical Garden Installation",
+      "description": "Wall planter system with plants and drip line.",
+      "searchNames": [
+        "vertical garden"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Drip Irrigation Installation",
+      "description": "Drip lines and timers for beds and pots.",
+      "searchNames": [
+        "drip install"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Sprinkler System Installation",
+      "description": "Pop-up or hose sprinklers for a lawn.",
+      "searchNames": [
+        "sprinkler install"
+      ],
+      "categories": [
+        "Lawn Care"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Garden Lighting Installation",
+      "description": "Path and accent lights for a garden.",
+      "searchNames": [
+        "garden lights"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Monthly Garden Maintenance",
+      "description": "Monthly mowing, weeding, watering check and feeding.",
+      "searchNames": [
+        "garden amc"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Weed Removal Visit",
+      "description": "Hand weeding of beds, lawns and pathways.",
+      "searchNames": [
+        "weed removal"
+      ],
+      "categories": [
+        "Lawn Care"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Soil Preparation Bed",
+      "description": "Digging, manure mix and levelling of a planting bed.",
+      "searchNames": [
+        "soil prep"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Mulching of Garden Beds",
+      "description": "Spread mulch on beds after planting.",
+      "searchNames": [
+        "mulching"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Rock Garden Setup",
+      "description": "Stone, gravel and drought plants for a rockery.",
+      "searchNames": [
+        "rockery"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Decor"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Garden Fountain Installation",
+      "description": "Small fountain or water bowl install with pump.",
+      "searchNames": [
+        "fountain"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Decor"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Fountain Maintenance Visit",
+      "description": "Clean pump, basin and water of a garden fountain.",
+      "searchNames": [
+        "fountain service"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Pathway Laying per 10 ft",
+      "description": "Stone or paver garden pathway laying.",
+      "searchNames": [
+        "garden path"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Pergola Installation",
+      "description": "Wooden or metal pergola for a terrace or lawn.",
+      "searchNames": [
+        "pergola"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Outdoor Furniture"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Gazebo Installation",
+      "description": "Garden gazebo assembly and anchoring.",
+      "searchNames": [
+        "gazebo"
+      ],
+      "categories": [
+        "Outdoor Furniture"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Fence Line Planting",
+      "description": "Climbers and shrubs along a compound fence.",
+      "searchNames": [
+        "fence plants"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Office Indoor Plant Maintenance",
+      "description": "Weekly watering and care of office indoor plants.",
+      "searchNames": [
+        "office plants"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Society Garden Maintenance Month",
+      "description": "Monthly care of a housing society garden.",
+      "searchNames": [
+        "society garden"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 43200,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Seasonal Flower Bed Planting",
+      "description": "Seasonal annuals planted in prepared beds.",
+      "searchNames": [
+        "flower bed"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Compost Pit Setup",
+      "description": "Home compost bin or pit setup with starter mix.",
+      "searchNames": [
+        "compost"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Garden Pest Spray Visit",
+      "description": "Spray of garden plants for aphids and caterpillars.",
+      "searchNames": [
+        "plant pest spray"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Tree Transplantation Small",
+      "description": "Dig and replant a small tree within the site.",
+      "searchNames": [
+        "tree shift"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Leaf Clearing Visit",
+      "description": "Rake and clear fallen leaves from lawns and paths.",
+      "searchNames": [
+        "leaf cleanup"
+      ],
+      "categories": [
+        "Lawn Care"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Potting and Repotting Service",
+      "description": "Repot indoor plants with fresh mix.",
+      "searchNames": [
+        "repotting"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Indoor Plant Maintenance Visit",
+      "description": "Dust, water and feed indoor plants at home.",
+      "searchNames": [
+        "indoor plant care"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Bonsai Care Session",
+      "description": "Prune, wire and feed a bonsai plant.",
+      "searchNames": [
+        "bonsai"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Kitchen Garden Setup",
+      "description": "Grow bags and vegetable planting for a kitchen garden.",
+      "searchNames": [
+        "veg garden"
+      ],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Hydroponic Starter Setup",
+      "description": "Small hydroponic unit with seedlings and nutrients.",
+      "searchNames": [
+        "hydroponics"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Artificial Grass Laying",
+      "description": "Base prep and laying of artificial turf.",
+      "searchNames": [
+        "artificial grass install"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Garden Cleanup After Event",
+      "description": "Clear debris and restore lawn after a function.",
+      "searchNames": [
+        "garden cleanup"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Rain Garden Setup",
+      "description": "Drainage bed with plants for monsoon runoff.",
+      "searchNames": [
+        "rain garden"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    },
+    {
+      "name": "Landscape Site Survey",
+      "description": "Measure and photograph a site before landscape work.",
+      "searchNames": [
+        "site survey"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998712"
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,713 @@
+{
+  "products": [
+    {
+      "name": "Wheat Flour 5 kg",
+      "description": "Packed wheat flour, 5 kg bag.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1101"
+    },
+    {
+      "name": "Wheat Flour 10 kg",
+      "description": "Packed wheat flour, 10 kg bag.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1101"
+    },
+    {
+      "name": "Rice Flour 1 kg",
+      "description": "Packed rice flour, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1102"
+    },
+    {
+      "name": "Besan 1 kg",
+      "description": "Packed gram flour, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1106"
+    },
+    {
+      "name": "Rava 1 kg",
+      "description": "Packed sooji rava, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1103"
+    },
+    {
+      "name": "Poha 1 kg",
+      "description": "Packed beaten rice, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "Toor Dal 1 kg",
+      "description": "Packed toor dal, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Moong Dal 1 kg",
+      "description": "Packed moong dal, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Chana Dal 1 kg",
+      "description": "Packed chana dal, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Urad Dal 1 kg",
+      "description": "Packed urad dal, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Turmeric Powder 200 g",
+      "description": "Packed turmeric powder, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Chilli Powder 200 g",
+      "description": "Packed red chilli powder, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0904"
+    },
+    {
+      "name": "Coriander Powder 200 g",
+      "description": "Packed coriander powder, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0909"
+    },
+    {
+      "name": "Cumin Seeds 200 g",
+      "description": "Packed cumin seeds, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0909"
+    },
+    {
+      "name": "Garam Masala 100 g",
+      "description": "Packed garam masala blend, 100 g.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Sambar Powder 200 g",
+      "description": "Packed sambar masala, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Mustard Seeds 200 g",
+      "description": "Packed mustard seeds, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1207"
+    },
+    {
+      "name": "Asafoetida 50 g",
+      "description": "Packed asafoetida, 50 g.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1301"
+    },
+    {
+      "name": "Iodised Salt 1 kg",
+      "description": "Packed iodised salt, 1 kg.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2501"
+    },
+    {
+      "name": "Sugar 1 kg",
+      "description": "Packed refined sugar, 1 kg.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1701"
+    },
+    {
+      "name": "Jaggery Block 1 kg",
+      "description": "Packed jaggery block, 1 kg.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "1701"
+    },
+    {
+      "name": "Sunflower Oil 1 L",
+      "description": "Packed refined sunflower oil, 1 litre.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1512"
+    },
+    {
+      "name": "Groundnut Oil 1 L",
+      "description": "Packed groundnut oil, 1 litre.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1508"
+    },
+    {
+      "name": "Mustard Oil 1 L",
+      "description": "Packed mustard oil, 1 litre.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "1514"
+    },
+    {
+      "name": "Mango Pickle 400 g",
+      "description": "Packed mango pickle, 400 g jar.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2001"
+    },
+    {
+      "name": "Lemon Pickle 400 g",
+      "description": "Packed lemon pickle, 400 g jar.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2001"
+    },
+    {
+      "name": "Mixed Vegetable Pickle 400 g",
+      "description": "Packed mixed pickle, 400 g jar.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2001"
+    },
+    {
+      "name": "Tomato Ketchup 500 g",
+      "description": "Packed tomato ketchup, 500 g bottle.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2103"
+    },
+    {
+      "name": "Chilli Sauce 200 g",
+      "description": "Packed chilli sauce, 200 g bottle.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2103"
+    },
+    {
+      "name": "Soy Sauce 200 ml",
+      "description": "Packed soy sauce, 200 ml bottle.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2103"
+    },
+    {
+      "name": "Fruit Jam Mixed 500 g",
+      "description": "Packed mixed fruit jam, 500 g jar.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2007"
+    },
+    {
+      "name": "Tomato Puree 1 kg",
+      "description": "Packed tomato puree, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2002"
+    },
+    {
+      "name": "Potato Chips 50 g",
+      "description": "Packed potato chips, 50 g pouch.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2005"
+    },
+    {
+      "name": "Namkeen Mixture 200 g",
+      "description": "Packed namkeen mixture, 200 g pouch.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Bhujia 200 g",
+      "description": "Packed bhujia, 200 g pouch.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Roasted Peanuts 200 g",
+      "description": "Packed roasted peanuts, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2008"
+    },
+    {
+      "name": "Glucose Biscuits 200 g",
+      "description": "Packed glucose biscuits, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Marie Biscuits 200 g",
+      "description": "Packed marie biscuits, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Instant Noodles 70 g",
+      "description": "Packed instant noodles, 70 g pack.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Vermicelli 400 g",
+      "description": "Packed wheat vermicelli, 400 g.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Papad Pack 200 g",
+      "description": "Packed urad papad, 200 g.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Frozen Green Peas 500 g",
+      "description": "Packed frozen green peas, 500 g.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0710"
+    },
+    {
+      "name": "Frozen Sweet Corn 500 g",
+      "description": "Packed frozen sweet corn, 500 g.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0710"
+    },
+    {
+      "name": "Frozen Paratha Pack",
+      "description": "Packed frozen parathas, 5 pieces.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Ready Curry Paste 200 g",
+      "description": "Packed curry paste, 200 g pouch.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2103"
+    },
+    {
+      "name": "Instant Soup Mix 50 g",
+      "description": "Packed instant soup mix, 50 g.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2104"
+    },
+    {
+      "name": "Drinking Water 1 L",
+      "description": "Packed drinking water, 1 litre bottle.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Mango Drink 200 ml",
+      "description": "Packed mango drink, 200 ml tetra.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Spice Gift Box",
+      "description": "Assorted spice gift box for retail.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Organic Turmeric 100 g",
+      "description": "Packed organic turmeric powder, 100 g.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    }
+  ],
+  "services": [
+    {
+      "name": "Contract Spice Grinding",
+      "description": "Grinding and packing of customer spice lots.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Contract Flour Milling",
+      "description": "Milling and packing of customer grain lots.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Private Label Packing",
+      "description": "Packing of finished food under a buyer brand.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Pouch Filling Job Work",
+      "description": "Form-fill-seal packing of dry foods.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Bottle Filling Job Work",
+      "description": "Filling of sauces, oils or drinks into bottles.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Jar Filling Job Work",
+      "description": "Filling of pickles and jams into jars.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Frozen Packing Job Work",
+      "description": "Packing of frozen vegetables or ready foods.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Blending of Masala",
+      "description": "Blending of a buyer masala formula into a finished mix.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Roasting Job Work",
+      "description": "Roasting of nuts or spices for a buyer.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Labelling and Coding",
+      "description": "Batch coding and labelling of packed goods.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Shelf Life Study",
+      "description": "Shelf-life observation report for a packed SKU.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Microbiology Test Report",
+      "description": "Microbiology test report for a food lot.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Nutritional Labelling Assist",
+      "description": "Preparation of a nutritional panel from lab values.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Recipe Scale-up Trial",
+      "description": "Pilot batch scale-up of a buyer food recipe.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998814"
+    },
+    {
+      "name": "Cold Storage Day",
+      "description": "Day cold storage of a packed food lot.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996721"
+    },
+    {
+      "name": "Pickup of Raw Material",
+      "description": "Collection of buyer raw material for processing.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Delivery of Finished Goods",
+      "description": "Delivery of packed finished goods to a buyer.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "FSSAI Label Review",
+      "description": "Review of pack labels against FSSAI declaration needs.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    }
+  ],
+  "packages": []
+}

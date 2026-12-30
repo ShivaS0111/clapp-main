@@ -1,0 +1,1127 @@
+{
+  "products": [
+    {
+      "name": "Studio Whey Protein 1 kg",
+      "description": "Studio-sold whey protein.",
+      "searchNames": [
+        "whey"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [
+        "MuscleBlaze"
+      ],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Studio Creatine 250 g",
+      "description": "Creatine for coached strength clients.",
+      "searchNames": [
+        "creatine"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Studio BCAA 200 g",
+      "description": "BCAA for coached sessions.",
+      "searchNames": [
+        "bcaa"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Studio Pre Workout 150 g",
+      "description": "Pre-workout for coached lifts.",
+      "searchNames": [
+        "pre workout"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Collagen Peptides 200 g",
+      "description": "Collagen for joints and recovery.",
+      "searchNames": [
+        "collagen"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Electrolyte Sachets Pack",
+      "description": "Electrolyte sachets.",
+      "searchNames": [
+        "electrolyte"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Protein Cookie Pack",
+      "description": "Protein cookies.",
+      "searchNames": [
+        "protein cookie"
+      ],
+      "categories": [
+        "Supplements",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Almonds 250 g",
+      "description": "Raw almonds.",
+      "searchNames": [
+        "badam"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "0802"
+    },
+    {
+      "name": "Greek Yogurt Cup",
+      "description": "High-protein yogurt cup.",
+      "searchNames": [
+        "yogurt"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "0403"
+    },
+    {
+      "name": "Studio Shaker 600 ml",
+      "description": "Studio shaker bottle.",
+      "searchNames": [
+        "shaker"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Studio Yoga Mat",
+      "description": "Mat for mobility and core work.",
+      "searchNames": [
+        "mat"
+      ],
+      "categories": [
+        "Yoga Mats",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Mini Resistance Bands Set",
+      "description": "Mini bands for glute and rehab work.",
+      "searchNames": [
+        "mini bands"
+      ],
+      "categories": [
+        "Resistance Bands"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Long Resistance Band",
+      "description": "Long band for assisted pull-ups and mobility.",
+      "searchNames": [
+        "loop band"
+      ],
+      "categories": [
+        "Resistance Bands"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Studio Dumbbell 2.5 kg Pair",
+      "description": "Light dumbbells for form work.",
+      "searchNames": [
+        "light dumbbell"
+      ],
+      "categories": [
+        "Dumbbells"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Studio Dumbbell 7.5 kg Pair",
+      "description": "Mid-weight dumbbells.",
+      "searchNames": [
+        "dumbbell 7.5"
+      ],
+      "categories": [
+        "Dumbbells"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Adjustable Dumbbell Set",
+      "description": "Adjustable dumbbell pair.",
+      "searchNames": [
+        "adjustable dumbbell"
+      ],
+      "categories": [
+        "Dumbbells",
+        "Fitness Equipment"
+      ],
+      "brands": [
+        "PowerMax"
+      ],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Kettlebell 12 kg",
+      "description": "12 kg kettlebell.",
+      "searchNames": [
+        "kettlebell 12"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Medicine Ball 4 kg",
+      "description": "4 kg medicine ball.",
+      "searchNames": [
+        "med ball"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Slam Ball 6 kg",
+      "description": "6 kg slam ball.",
+      "searchNames": [
+        "slam ball"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Foam Roller Studio",
+      "description": "Recovery foam roller.",
+      "searchNames": [
+        "foam roller"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Massage Ball",
+      "description": "Trigger-point massage ball.",
+      "searchNames": [
+        "lacrosse ball"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Yoga Block Pair",
+      "description": "Foam yoga blocks.",
+      "searchNames": [
+        "blocks"
+      ],
+      "categories": [
+        "Yoga Mats"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Yoga Strap",
+      "description": "Stretch strap.",
+      "searchNames": [
+        "strap"
+      ],
+      "categories": [
+        "Yoga Mats"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Lifting Belt Studio",
+      "description": "Belt for coached heavy lifts.",
+      "searchNames": [
+        "belt"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "4203"
+    },
+    {
+      "name": "Wrist Wraps Studio",
+      "description": "Wrist wraps.",
+      "searchNames": [
+        "wraps"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Gym Gloves Studio",
+      "description": "Training gloves.",
+      "searchNames": [
+        "gloves"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6116"
+    },
+    {
+      "name": "Heart Rate Chest Strap",
+      "description": "Chest strap heart-rate monitor.",
+      "searchNames": [
+        "hr strap"
+      ],
+      "categories": [
+        "Wearables",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9029"
+    },
+    {
+      "name": "Skipping Rope Studio",
+      "description": "Studio skipping rope.",
+      "searchNames": [
+        "rope"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Agility Ladder",
+      "description": "Agility ladder.",
+      "searchNames": [
+        "ladder"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Cones Pack of 10",
+      "description": "Marker cones for drills.",
+      "searchNames": [
+        "cones"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Studio Water Bottle",
+      "description": "Studio branded water bottle.",
+      "searchNames": [
+        "bottle"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Studio Towel",
+      "description": "Studio towel.",
+      "searchNames": [
+        "towel"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Studio Gym Bag",
+      "description": "Compact studio bag.",
+      "searchNames": [
+        "bag"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Training Log Notebook",
+      "description": "Notebook for workout logs.",
+      "searchNames": [
+        "log book"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Classmate"
+      ],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Posture Tape Roll",
+      "description": "Kinesiology tape for posture cues.",
+      "searchNames": [
+        "kinesio"
+      ],
+      "categories": [
+        "First Aid",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Ankle Support Pair",
+      "description": "Ankle supports.",
+      "searchNames": [
+        "ankle support"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    }
+  ],
+  "services": [
+    {
+      "name": "One-on-One PT Session 60 min",
+      "description": "Private personal training hour.",
+      "searchNames": [
+        "personal training"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "PT Session 30 min",
+      "description": "Short personal training session.",
+      "searchNames": [
+        "30 min pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "PT Session 45 min",
+      "description": "Forty-five minute personal training.",
+      "searchNames": [
+        "45 min pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Partner PT Session",
+      "description": "Two clients with one trainer.",
+      "searchNames": [
+        "partner training"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Initial Fitness Assessment",
+      "description": "Movement, strength and goal assessment.",
+      "searchNames": [
+        "assessment"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Goal Setting Consultation",
+      "description": "Consult to set training goals.",
+      "searchNames": [
+        "goal consult"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Strength PT Session",
+      "description": "Coached strength session.",
+      "searchNames": [
+        "strength pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Fat Loss PT Session",
+      "description": "Coached fat-loss session.",
+      "searchNames": [
+        "fat loss pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Hypertrophy PT Session",
+      "description": "Muscle-building session.",
+      "searchNames": [
+        "hypertrophy"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Posture Correction Session",
+      "description": "Posture and desk-job correction.",
+      "searchNames": [
+        "posture"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Mobility PT Session",
+      "description": "Private mobility session.",
+      "searchNames": [
+        "mobility pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Rehab PT Session",
+      "description": "Return-to-training rehab session.",
+      "searchNames": [
+        "rehab pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Senior PT Session",
+      "description": "Personal training for seniors.",
+      "searchNames": [
+        "senior pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Athlete PT Session",
+      "description": "Sport-specific personal training.",
+      "searchNames": [
+        "athlete pt"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Wedding Prep PT Program",
+      "description": "Eight-week wedding fitness program.",
+      "searchNames": [
+        "wedding fitness"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 43200,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Corporate PT Session",
+      "description": "On-site or studio session for office staff.",
+      "searchNames": [
+        "corporate pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Home PT Session",
+      "description": "Trainer at the client's home.",
+      "searchNames": [
+        "home training"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Online PT Session",
+      "description": "Live video personal training.",
+      "searchNames": [
+        "online training"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Nutrition Coaching Session",
+      "description": "One-to-one nutrition coaching.",
+      "searchNames": [
+        "nutrition"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Meal Plan Preparation",
+      "description": "Custom meal plan for training goals.",
+      "searchNames": [
+        "meal plan"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Progress Review Session",
+      "description": "Review measurements and program.",
+      "searchNames": [
+        "progress review"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Body Fat Test Studio",
+      "description": "Caliper or scanner body-fat test.",
+      "searchNames": [
+        "body fat"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "InBody Scan",
+      "description": "InBody composition scan.",
+      "searchNames": [
+        "inbody"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Flexibility Test",
+      "description": "Sit-and-reach and mobility screen.",
+      "searchNames": [
+        "flexibility"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Strength Test Session",
+      "description": "Baseline squat, hinge and push tests.",
+      "searchNames": [
+        "strength test"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "PT Pack 8 Sessions",
+      "description": "Eight personal training sessions.",
+      "searchNames": [
+        "8 session pack"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "PT Pack 12 Sessions",
+      "description": "Twelve personal training sessions.",
+      "searchNames": [
+        "12 session pack"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "PT Pack 24 Sessions",
+      "description": "Twenty-four personal training sessions.",
+      "searchNames": [
+        "24 session pack"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Monthly Unlimited PT",
+      "description": "Unlimited coached sessions for one month.",
+      "searchNames": [
+        "unlimited pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 43200,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Quarterly PT Program",
+      "description": "Three-month coached program.",
+      "searchNames": [
+        "quarterly pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 129600,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Trial PT Session",
+      "description": "Introductory personal training session.",
+      "searchNames": [
+        "trial pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Morning Slot PT",
+      "description": "Early-morning personal training.",
+      "searchNames": [
+        "morning pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Evening Slot PT",
+      "description": "Evening personal training.",
+      "searchNames": [
+        "evening pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Weekend PT Session",
+      "description": "Saturday or Sunday personal training.",
+      "searchNames": [
+        "weekend pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Kids PT Session",
+      "description": "One-to-one training for children.",
+      "searchNames": [
+        "kids pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Teen PT Session",
+      "description": "One-to-one training for teenagers.",
+      "searchNames": [
+        "teen pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Prenatal PT Session",
+      "description": "Personal training during pregnancy.",
+      "searchNames": [
+        "prenatal pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Postnatal PT Session",
+      "description": "Personal training after delivery.",
+      "searchNames": [
+        "postnatal pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Desk Job Mobility Session",
+      "description": "Mobility for desk workers.",
+      "searchNames": [
+        "desk mobility"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Back Pain Strength Session",
+      "description": "Strength work for non-acute back discomfort.",
+      "searchNames": [
+        "back strength"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Knee Friendly Training",
+      "description": "Low-impact knee-friendly training.",
+      "searchNames": [
+        "knee training"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Core Stability Session",
+      "description": "Private core stability session.",
+      "searchNames": [
+        "core pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Olympic Lift Coaching",
+      "description": "Snatch and clean coaching.",
+      "searchNames": [
+        "olympic lifting"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Powerlifting Coaching",
+      "description": "Squat, bench and deadlift coaching.",
+      "searchNames": [
+        "powerlifting"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Running Form Coaching",
+      "description": "Running gait and drill coaching.",
+      "searchNames": [
+        "running form"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Marathon Prep Session",
+      "description": "Coached marathon preparation run or gym session.",
+      "searchNames": [
+        "marathon"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Functional PT Session",
+      "description": "Private functional training.",
+      "searchNames": [
+        "functional pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "TRX PT Session",
+      "description": "Private TRX session.",
+      "searchNames": [
+        "trx pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Kettlebell PT Session",
+      "description": "Private kettlebell session.",
+      "searchNames": [
+        "kettlebell pt"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Boxing Fitness PT",
+      "description": "Pad work and boxing fitness with a coach.",
+      "searchNames": [
+        "boxing pt"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Stretch Therapy Session",
+      "description": "Assisted stretch session.",
+      "searchNames": [
+        "assisted stretch"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Studio Membership Month",
+      "description": "Monthly access to train with studio equipment.",
+      "searchNames": [
+        "studio membership"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 43200,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    }
+  ],
+  "packages": []
+}

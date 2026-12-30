@@ -1,0 +1,1503 @@
+{
+  "businessTypeId": 78,
+  "businessTypeName": "Electrical Services",
+  "businessTypeStatus": 1,
+  "description": "Provides electrical installation and repair.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Copper Wire 1.0 sq mm 90m",
+      "description": "90-metre coil of 1.0 sq mm copper house wire.",
+      "searchNames": [
+        "house wire"
+      ],
+      "categories": [
+        "Electrical Supplies",
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Schneider Electric"
+      ],
+      "hsnCode": "8544",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copper Wire 1.5 sq mm 90m",
+      "description": "90-metre coil of 1.5 sq mm copper house wire.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [
+        "Schneider Electric"
+      ],
+      "hsnCode": "8544",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copper Wire 2.5 sq mm 90m",
+      "description": "90-metre coil of 2.5 sq mm copper house wire for power points.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8544",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copper Wire 4.0 sq mm 90m",
+      "description": "90-metre coil of 4.0 sq mm copper wire for AC and geyser circuits.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8544",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Switch 6A",
+      "description": "6-amp modular switch for lights and fans.",
+      "searchNames": [
+        "switch"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [
+        "Schneider Electric"
+      ],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Switch 16A",
+      "description": "16-amp modular switch for power sockets.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Socket 6A",
+      "description": "6-amp modular socket.",
+      "searchNames": [
+        "socket"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Socket 16A",
+      "description": "16-amp modular power socket.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Switch Socket Combined 6A",
+      "description": "Combined 6-amp switch and socket plate.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Face Plate 8 Module",
+      "description": "8-module modular face plate.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8538",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MCB Single Pole 16A",
+      "description": "16-amp single-pole MCB for lighting circuits.",
+      "searchNames": [
+        "mcb"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [
+        "Schneider Electric",
+        "ABB"
+      ],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MCB Single Pole 32A",
+      "description": "32-amp single-pole MCB for power circuits.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [
+        "Schneider Electric"
+      ],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RCCB 40A 30mA",
+      "description": "40-amp 30 mA residual-current circuit breaker.",
+      "searchNames": [
+        "rccb",
+        "elcb"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Distribution Board 8 Way",
+      "description": "8-way SPN distribution board.",
+      "searchNames": [
+        "db box"
+      ],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8537",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Bulb 9W",
+      "description": "9-watt LED bulb with B22 base.",
+      "searchNames": [
+        "led bulb"
+      ],
+      "categories": [
+        "Electrical Supplies",
+        "Electronics"
+      ],
+      "brands": [
+        "Philips",
+        "Syska",
+        "Crompton"
+      ],
+      "hsnCode": "8539",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Bulb 12W",
+      "description": "12-watt LED bulb with B22 base.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies",
+        "Electronics"
+      ],
+      "brands": [
+        "Philips",
+        "Syska"
+      ],
+      "hsnCode": "8539",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Tube Light 20W",
+      "description": "20-watt LED batten tube light.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies",
+        "Electronics"
+      ],
+      "brands": [
+        "Philips",
+        "Crompton"
+      ],
+      "hsnCode": "8539",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ceiling Fan 1200 mm",
+      "description": "1200 mm ceiling fan.",
+      "searchNames": [
+        "ceiling fan"
+      ],
+      "categories": [
+        "Electrical Supplies",
+        "Appliances"
+      ],
+      "brands": [
+        "Crompton",
+        "Bajaj Electricals"
+      ],
+      "hsnCode": "8414",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exhaust Fan 150 mm",
+      "description": "150 mm exhaust fan for kitchen or bathroom.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies",
+        "Appliances"
+      ],
+      "brands": [
+        "Crompton"
+      ],
+      "hsnCode": "8414",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ceiling Rose",
+      "description": "Ceiling rose for pendant light points.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Angle Holder Batten",
+      "description": "Batten angle holder for bulbs.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Extension Board 4 Socket",
+      "description": "4-socket extension board with surge protection.",
+      "searchNames": [
+        "extension board"
+      ],
+      "categories": [
+        "Electrical Supplies",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PVC Conduit Pipe 25 mm",
+      "description": "25 mm PVC conduit pipe for concealed wiring.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Junction Box PVC",
+      "description": "PVC junction box for concealed wiring.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8538",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Insulation Tape Roll",
+      "description": "PVC insulation tape roll.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3919",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cable Clip Pack",
+      "description": "Pack of cable clips for surface wiring.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Doorbell Switch",
+      "description": "Ding-dong doorbell with switch.",
+      "searchNames": [
+        "calling bell"
+      ],
+      "categories": [
+        "Electrical Supplies",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8531",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inverter Battery 150Ah",
+      "description": "150 Ah tubular inverter battery.",
+      "searchNames": [
+        "inverter battery"
+      ],
+      "categories": [
+        "Electrical Supplies",
+        "Electronics"
+      ],
+      "brands": [
+        "Exide"
+      ],
+      "hsnCode": "8507",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Voltage Stabilizer 4 kVA",
+      "description": "4 kVA voltage stabilizer for home AC or main line.",
+      "searchNames": [
+        "stabilizer"
+      ],
+      "categories": [
+        "Electrical Supplies",
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8504",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MCB Blank Plate",
+      "description": "Blank plate for unused modular slots.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8538",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fan Regulator Modular",
+      "description": "Modular fan regulator.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Night Lamp",
+      "description": "Plug-in LED night lamp.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Supplies",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "9405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "House Wiring Fault Finding",
+      "description": "Tracing of tripping, sparking or dead-circuit faults in home wiring.",
+      "searchNames": [
+        "electrical fault",
+        "wiring problem"
+      ],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "New Light Point Installation",
+      "description": "Installation of a new light point with switch and holder.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "New Fan Point Installation",
+      "description": "Installation of a new ceiling-fan point with regulator.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ceiling Fan Installation",
+      "description": "Fitting and balancing of a ceiling fan.",
+      "searchNames": [
+        "fan fitting"
+      ],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ceiling Fan Repair",
+      "description": "Repair of noisy, slow or non-starting ceiling fans.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exhaust Fan Installation",
+      "description": "Installation of a kitchen or bathroom exhaust fan.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Switchboard Replacement",
+      "description": "Replacement of a damaged switchboard with modular switches.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Socket Repair or Replacement",
+      "description": "Repair or replacement of a loose or burnt socket.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MCB Replacement",
+      "description": "Replacement of a tripped or burnt MCB.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RCCB Installation",
+      "description": "Installation of an RCCB for earth-leakage protection.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Distribution Board Upgrade",
+      "description": "Upgrade of a home distribution board and circuit labelling.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inverter Installation",
+      "description": "Installation of a home inverter with battery and changeover.",
+      "searchNames": [
+        "inverter fitting"
+      ],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inverter Battery Replacement",
+      "description": "Replacement and connection of an inverter battery.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inverter Repair Visit",
+      "description": "On-site diagnosis of inverter charging or backup faults.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geyser Power Point Installation",
+      "description": "Installation of a dedicated geyser power point.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geyser Installation Electrical",
+      "description": "Electrical connection and earthing check for a storage geyser.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "AC Power Point Installation",
+      "description": "Installation of a dedicated AC power point with MCB.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Voltage Stabilizer Installation",
+      "description": "Installation of a voltage stabilizer for AC or main line.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Earthing Pit Check",
+      "description": "Check of home earthing continuity and pit condition.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "New Earthing Installation",
+      "description": "Installation of a new earthing pit for a home or shop.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Doorbell Installation",
+      "description": "Installation of a doorbell and switch.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Light Installation",
+      "description": "Installation of LED bulbs, battens or panels.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "False Ceiling Light Fitting",
+      "description": "Cutting and fitting of recessed lights in a false ceiling.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chandelier Installation",
+      "description": "Assembly and hanging of a chandelier or heavy decorative light.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tube Light Replacement",
+      "description": "Replacement of a failed tube light or batten.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Main Line Fuse Repair",
+      "description": "Repair of main fuse, kitkat or incoming supply issues.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Three Phase Connection Check",
+      "description": "Check of three-phase supply, neutral and phase sequence.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shop Wiring Repair",
+      "description": "Repair of shop lighting, signage and socket circuits.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Cabling for Workstations",
+      "description": "Power and data point cabling for office workstations.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CCTV Power Point Installation",
+      "description": "Power-point installation for CCTV cameras and DVR.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Washing Machine Point Installation",
+      "description": "Installation of a washing-machine power and water-adjacent point.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Chimney Electrical Point",
+      "description": "Electrical point installation for a kitchen chimney.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Water Pump Starter Repair",
+      "description": "Repair of a domestic water-pump starter and capacitor.",
+      "searchNames": [
+        "motor starter"
+      ],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Submersible Pump Wiring",
+      "description": "Wiring and starter connection for a submersible pump.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Generator Changeover Installation",
+      "description": "Installation of a manual or automatic generator changeover.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Solar Inverter Electrical Hookup",
+      "description": "AC-side hookup of a rooftop solar inverter to the home board.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Smart Switch Installation",
+      "description": "Installation of Wi-Fi smart switches and app pairing.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services",
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Video Door Phone Installation",
+      "description": "Installation of a video door phone and indoor monitor.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electric Meter Board Repair",
+      "description": "Repair of meter-board connections and cut-out issues.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Appliance Earthing Check",
+      "description": "Earthing and leakage check of geyser, fridge and washing machine.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Festival Lighting Installation",
+      "description": "Temporary decorative lighting installation for festivals.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electrical Safety Audit Home",
+      "description": "Home electrical safety audit covering load, earthing and old wiring.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rewiring of One Room",
+      "description": "Rewiring of one room including points, switches and testing.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Full Home Rewiring Survey",
+      "description": "Survey and estimate for full-home rewiring.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Emergency Night Electrical Visit",
+      "description": "Emergency visit for sparking, burning smell or complete power loss.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MCB Tripping Diagnosis",
+      "description": "Diagnosis of repeated MCB or RCCB tripping.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fan Capacitor Replacement",
+      "description": "Replacement of a ceiling-fan capacitor.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Intercom Wiring Repair",
+      "description": "Repair of apartment intercom wiring and handset.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Name Board Light Repair",
+      "description": "Repair of shop name-board lighting and timers.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lift Lobby Light Repair",
+      "description": "Repair of apartment lobby and staircase lighting.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "EV Charger Point Survey",
+      "description": "Survey and estimate for a home EV charger power point.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Annual Electrical Maintenance Visit",
+      "description": "Scheduled maintenance visit covering boards, fans and loose points.",
+      "searchNames": [],
+      "categories": [
+        "Electrical Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995461",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

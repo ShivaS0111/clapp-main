@@ -1,0 +1,1101 @@
+{
+  "businessTypeId": 118,
+  "businessTypeName": "Dairy Farm",
+  "businessTypeStatus": 1,
+  "description": "Produces milk and dairy products.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Fresh Cow Milk 500 ml",
+      "description": "Farm-fresh cow milk packed the same morning.",
+      "searchNames": [
+        "gai ka doodh"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Cow Milk 1 L",
+      "description": "One-litre pack of farm-fresh cow milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Buffalo Milk 1 L",
+      "description": "Farm-fresh buffalo milk with higher fat.",
+      "searchNames": [
+        "bhains ka doodh"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toned Milk 1 L",
+      "description": "Toned farm milk standardised for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Full Cream Milk 1 L",
+      "description": "Full-cream farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "A2 Cow Milk 1 L",
+      "description": "A2 cow milk from the farm herd.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Raw Milk Can 10 L",
+      "description": "Bulk raw milk sold in a 10 litre can.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Curd 200 g",
+      "description": "Set curd from farm milk.",
+      "searchNames": [
+        "dahi"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04031000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Curd 400 g",
+      "description": "Family pack of farm curd.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04031000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Curd 1 kg",
+      "description": "Bulk farm curd for households and sweet shops.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04031000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buttermilk 500 ml",
+      "description": "Spiced or plain farm buttermilk.",
+      "searchNames": [
+        "chaas"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04039010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lassi Sweet 200 ml",
+      "description": "Sweet lassi made from farm curd.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04039010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lassi Salted 200 ml",
+      "description": "Salted lassi made from farm curd.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04039010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Paneer 200 g",
+      "description": "Fresh paneer pressed from farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04061000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Paneer 500 g",
+      "description": "Half-kilo pack of farm paneer.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04061000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Paneer 1 kg",
+      "description": "Bulk paneer for restaurants.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04061000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cow Ghee 200 ml",
+      "description": "Clarified cow ghee from farm butter.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04059020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cow Ghee 500 ml",
+      "description": "Half-litre jar of farm cow ghee.",
+      "searchNames": [
+        "desi ghee"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04059020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cow Ghee 1 L",
+      "description": "One-litre tin of farm cow ghee.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04059020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buffalo Ghee 500 ml",
+      "description": "Buffalo ghee with a rich aroma.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04059020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "White Butter 200 g",
+      "description": "Fresh white butter churned from farm cream.",
+      "searchNames": [
+        "makhan"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04051000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "White Butter 500 g",
+      "description": "Family pack of farm white butter.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04051000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Table Butter Salted 100 g",
+      "description": "Salted table butter from farm cream.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04051000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Cream 200 ml",
+      "description": "Fresh dairy cream for sweets and cooking.",
+      "searchNames": [
+        "malai"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Khoya 250 g",
+      "description": "Fresh khoya for mithai and cooking.",
+      "searchNames": [
+        "mawa"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04029190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Khoya 1 kg",
+      "description": "Bulk khoya for sweet shops.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04029190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chhena 500 g",
+      "description": "Fresh chhena for rasgulla and sandesh.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04061000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flavoured Milk Badam 200 ml",
+      "description": "Badam flavoured farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04029990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flavoured Milk Chocolate 200 ml",
+      "description": "Chocolate flavoured farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04029990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shrikhand 200 g",
+      "description": "Sweet strained yogurt shrikhand.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04039090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mishti Doi 100 g",
+      "description": "Sweet set mishti doi cup.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04039090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Slice Farm Pack",
+      "description": "Farm-made cheese slices.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04063000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mozzarella Farm 200 g",
+      "description": "Fresh farm mozzarella.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04061000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kulfi Malai Stick",
+      "description": "Malai kulfi made from farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "21050000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ice Cream Vanilla Cup",
+      "description": "Vanilla ice cream from farm dairy.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "21050000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Colostrum Milk First Day",
+      "description": "First-day colostrum milk sold for household use.",
+      "searchNames": [
+        "khees"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Skimmed Milk Powder 500 g",
+      "description": "Skimmed milk powder from farm dairy.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04021010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Milch Cow",
+      "description": "Milch cow sold from the dairy herd.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "01022910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Milch Buffalo",
+      "description": "Milch buffalo sold from the dairy herd.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "01023900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Dairy Calf",
+      "description": "Dairy calf sold for herd replacement.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "01022910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Farmyard Manure Dairy Trolley",
+      "description": "Dairy farmyard manure sold by trolley.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vermicompost Dairy 25 kg",
+      "description": "Vermicompost made from dairy manure.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cattle Dung Cake Bundle Dairy",
+      "description": "Dried dung cakes from the dairy yard.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "44013900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Green Fodder Dairy Bundle",
+      "description": "Fresh fodder cut from dairy farm plots.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "12149000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Whey 1 L",
+      "description": "Fresh whey leftover from paneer making.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04041090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ghee Residue 200 g",
+      "description": "Ghee residue sold for cooking.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04059020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Milk Peda 250 g",
+      "description": "Milk peda made in the farm dairy kitchen.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "17049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kalakand 250 g",
+      "description": "Kalakand sweet made from farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "17049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Basundi 250 g",
+      "description": "Thickened sweet basundi.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04029990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rabri 250 g",
+      "description": "Slow-cooked rabri from farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04029990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buttermilk Bulk 5 L",
+      "description": "Bulk buttermilk can for events.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04039010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Tikka Ready Pack",
+      "description": "Marinated paneer tikka pack from farm paneer.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04061000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Daily Milk Home Delivery",
+      "description": "Morning doorstep delivery of farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Evening Milk Home Delivery",
+      "description": "Evening doorstep delivery of farm milk.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dairy Cattle Vaccination Visit",
+      "description": "Vaccination visit for the dairy herd or customer cattle.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dairy Cattle Deworming Visit",
+      "description": "Deworming visit for dairy cattle.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Artificial Insemination Dairy Visit",
+      "description": "Doorstep AI service for dairy cows and buffaloes.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pregnancy Diagnosis Cattle Visit",
+      "description": "On-farm pregnancy diagnosis for dairy animals.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mastitis Check Farm Visit",
+      "description": "Udder health check and mastitis screening.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Milk Quality Testing",
+      "description": "Fat, SNF and adulteration check of a milk sample.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bulk Dairy Supply to Hotels",
+      "description": "Scheduled bulk supply of milk, curd and paneer.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dairy Farm Visit and Tour",
+      "description": "Guided visit of sheds, milking and processing.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cattle Feed Advisory Dairy",
+      "description": "Ration advisory for milch animals.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Calf Rearing Advisory",
+      "description": "Advisory on calf feeding and housing.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Dairy Subscription Setup",
+      "description": "Online setup of a monthly milk subscription.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Festival Sweet Dairy Order Packing",
+      "description": "Packing of paneer, khoya and sweets for festivals.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Emergency Night Milk Supply",
+      "description": "After-hours milk supply for events or shortages.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Manure Removal Dairy Yard",
+      "description": "Removal and trolley loading of dairy manure.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

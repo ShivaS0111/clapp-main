@@ -1,0 +1,1597 @@
+{
+  "businessTypeId": 14,
+  "businessTypeName": "Catering Service",
+  "businessTypeStatus": 1,
+  "description": "Provides food service for events and functions.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Veg Meals Tray",
+      "description": "Catering tray of vegetarian meals for 10 guests.",
+      "searchNames": [
+        "వెజ్ మీల్స్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Catering"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Non Veg Meals Tray",
+      "description": "Catering tray of chicken meals for 10 guests.",
+      "searchNames": [
+        "నాన్ వెజ్ మీల్స్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Catering"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Biryani Tray",
+      "description": "Hyderabadi chicken biryani tray for 10.",
+      "searchNames": [
+        "చికెన్ బిర్యానీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Catering"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mutton Biryani Tray",
+      "description": "Mutton biryani tray for 10.",
+      "searchNames": [
+        "మటన్ బిర్యానీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Catering"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Biryani Tray",
+      "description": "Vegetable biryani tray for 10.",
+      "searchNames": [
+        "వెజ్ బిర్యానీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Catering"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Biryani Tray",
+      "description": "Egg biryani tray for 10.",
+      "searchNames": [
+        "ఎగ్ బిర్యానీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Catering"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jeera Rice Tray",
+      "description": "Jeera rice tray for 10.",
+      "searchNames": [
+        "జీరా రైస్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Catering"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Steamed Rice Tray",
+      "description": "Steamed rice tray for 10.",
+      "searchNames": [
+        "అన్నం ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sambar Tray",
+      "description": "Sambar tray for 10.",
+      "searchNames": [
+        "సాంబారు ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rasam Tray",
+      "description": "Rasam tray for 10.",
+      "searchNames": [
+        "రసం ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dal Tadka Tray",
+      "description": "Dal tadka tray for 10.",
+      "searchNames": [
+        "దాల్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dal Makhani Tray",
+      "description": "Dal makhani tray for 10.",
+      "searchNames": [
+        "దాల్ మఖనీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Butter Masala Tray",
+      "description": "Paneer butter masala tray for 10.",
+      "searchNames": [
+        "పనీర్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mix Veg Curry Tray",
+      "description": "Mixed vegetable curry tray for 10.",
+      "searchNames": [
+        "మిక్స్ వెజ్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aloo Gobi Tray",
+      "description": "Aloo gobi tray for 10.",
+      "searchNames": [
+        "ఆలూ గోబీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chana Masala Tray",
+      "description": "Chole masala tray for 10.",
+      "searchNames": [
+        "ఛోలే ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Curry Tray",
+      "description": "Chicken curry tray for 10.",
+      "searchNames": [
+        "చికెన్ కర్రీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butter Chicken Tray",
+      "description": "Butter chicken tray for 10.",
+      "searchNames": [
+        "బటర్ చికెన్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mutton Curry Tray",
+      "description": "Mutton curry tray for 10.",
+      "searchNames": [
+        "మటన్ కర్రీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fish Curry Tray",
+      "description": "Fish curry tray for 10.",
+      "searchNames": [
+        "చేపల పులుసు ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Raita Tray",
+      "description": "Raita tray for 10.",
+      "searchNames": [
+        "రైతా ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Green Salad Tray",
+      "description": "Salad tray for 10.",
+      "searchNames": [
+        "సలాడ్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Papad Pack",
+      "description": "Catering pack of roasted papads.",
+      "searchNames": [
+        "అప్పడం ప్యాక్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butter Naan Pack",
+      "description": "Pack of 10 butter naans.",
+      "searchNames": [
+        "నాన్ ప్యాక్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tandoori Roti Pack",
+      "description": "Pack of 10 tandoori rotis.",
+      "searchNames": [
+        "రోటీ ప్యాక్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Poori Pack",
+      "description": "Pack of 20 pooris.",
+      "searchNames": [
+        "పూరీ ప్యాక్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Idli Pack 20",
+      "description": "Pack of 20 idlis with chutney.",
+      "searchNames": [
+        "ఇడ్లీ ప్యాక్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Medu Vada Pack 20",
+      "description": "Pack of 20 vadas.",
+      "searchNames": [
+        "గారెల ప్యాక్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mini Masala Dosa Pack",
+      "description": "Pack of 10 mini masala dosas.",
+      "searchNames": [
+        "దోశ ప్యాక్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pongal Tray",
+      "description": "Ven pongal tray for 10.",
+      "searchNames": [
+        "పొంగల్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Upma Tray",
+      "description": "Upma tray for 10.",
+      "searchNames": [
+        "ఉప్మా ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lemon Rice Tray",
+      "description": "Lemon rice tray for 10.",
+      "searchNames": [
+        "నిమ్మకాయ అన్నం ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curd Rice Tray",
+      "description": "Curd rice tray for 10.",
+      "searchNames": [
+        "పెరుగన్నం ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken 65 Tray",
+      "description": "Chicken 65 starter tray.",
+      "searchNames": [
+        "చికెన్ 65 ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gobi Manchurian Tray",
+      "description": "Gobi manchurian tray.",
+      "searchNames": [
+        "గోబీ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Tikka Tray",
+      "description": "Paneer tikka tray.",
+      "searchNames": [
+        "పనీర్ టిక్కా ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Tikka Tray",
+      "description": "Chicken tikka tray.",
+      "searchNames": [
+        "చికెన్ టిక్కా ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Spring Roll Tray",
+      "description": "Spring roll tray.",
+      "searchNames": [
+        "స్ప్రింగ్ రోల్ ట్రే"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Samosa Pack 20",
+      "description": "Pack of 20 samosas.",
+      "searchNames": [
+        "సమోసా ప్యాక్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Puff Pack 20",
+      "description": "Pack of 20 veg puffs.",
+      "searchNames": [
+        "పఫ్ ప్యాక్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cut Fruit Tray",
+      "description": "Assorted cut fruit tray.",
+      "searchNames": [
+        "ఫ్రూట్ ట్రే"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0813",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sweet Pack Assorted",
+      "description": "Assorted Indian sweets pack.",
+      "searchNames": [
+        "స్వీట్ ప్యాక్",
+        "मिठाई"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gulab Jamun Tray",
+      "description": "Gulab jamun tray for 20.",
+      "searchNames": [
+        "గులాబ్ జామున్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Double Ka Meetha Tray",
+      "description": "Double ka meetha tray.",
+      "searchNames": [
+        "డబుల్ కా మీఠా ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Payasam Tray",
+      "description": "Semiya or rice payasam tray.",
+      "searchNames": [
+        "పాయసం",
+        "खीर"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ice Cream Tub Vanilla",
+      "description": "Vanilla ice cream tub for events.",
+      "searchNames": [
+        "ఐస్ క్రీమ్ టబ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Welcome Drink Pack",
+      "description": "Welcome drink for 20 guests.",
+      "searchNames": [
+        "వెల్కమ్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buttermilk Pack",
+      "description": "Spiced buttermilk for 20.",
+      "searchNames": [
+        "మజ్జిగ ప్యాక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sweet Lassi Pack",
+      "description": "Sweet lassi for 20.",
+      "searchNames": [
+        "లస్సీ ప్యాక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Filter Coffee Flask",
+      "description": "Filter coffee flask for events.",
+      "searchNames": [
+        "కాఫీ ఫ్లాస్క్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Chai Flask",
+      "description": "Masala chai flask for events.",
+      "searchNames": [
+        "చాయ్ ఫ్లాస్క్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water Case",
+      "description": "Case of packaged water bottles.",
+      "searchNames": [
+        "వాటర్ కేస్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Drink Case",
+      "description": "Case of soft drinks.",
+      "searchNames": [
+        "కూల్ డ్రింక్ కేస్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Fried Rice Tray",
+      "description": "Veg fried rice tray for 10.",
+      "searchNames": [
+        "ఫ్రైడ్ రైస్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Fried Rice Tray",
+      "description": "Chicken fried rice tray for 10.",
+      "searchNames": [
+        "చికెన్ ఫ్రైడ్ రైస్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hakka Noodles Tray",
+      "description": "Hakka noodles tray for 10.",
+      "searchNames": [
+        "నూడుల్స్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chilli Chicken Tray",
+      "description": "Chilli chicken tray.",
+      "searchNames": [
+        "చిల్లీ చికెన్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Apollo Fish Tray",
+      "description": "Apollo fish tray.",
+      "searchNames": [
+        "అపోలో ఫిష్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Prawns Fry Tray",
+      "description": "Prawns fry tray.",
+      "searchNames": [
+        "రొయ్యల ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tandoori Chicken Tray",
+      "description": "Tandoori chicken tray.",
+      "searchNames": [
+        "తందూరీ చికెన్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mutton Seekh Tray",
+      "description": "Mutton seekh kebab tray.",
+      "searchNames": [
+        "సీఖ్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Dosa Batter Pack",
+      "description": "Ready dosa batter for a live counter.",
+      "searchNames": [
+        "దోశ పిండి"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Chaat Kit",
+      "description": "Pani puri and chaat kit for a live counter.",
+      "searchNames": [
+        "చాట్ కిట్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Breakfast Combo Tray",
+      "description": "Idli, vada, pongal and chutney tray.",
+      "searchNames": [
+        "బ్రేక్‌ఫాస్ట్ ట్రే"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "High Tea Snack Box",
+      "description": "Individual high-tea snack box.",
+      "searchNames": [
+        "హై టీ బాక్స్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Lunch Box Veg",
+      "description": "Individual veg packed lunch.",
+      "searchNames": [
+        "వెజ్ లంచ్ బాక్స్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Lunch Box Non Veg",
+      "description": "Individual chicken packed lunch.",
+      "searchNames": [
+        "నాన్ వెజ్ లంచ్ బాక్స్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Meal Box",
+      "description": "Mild kids meal box.",
+      "searchNames": [
+        "కిడ్స్ మీల్ బాక్స్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jain Meal Tray",
+      "description": "Jain vegetarian meal tray for 10.",
+      "searchNames": [
+        "జైన్ మీల్స్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Millet Meal Tray",
+      "description": "Millet rice meal tray for 10.",
+      "searchNames": [
+        "మిల్లెట్ మీల్స్"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dessert Platter",
+      "description": "Assorted dessert platter.",
+      "searchNames": [
+        "డెజర్ట్ ప్లాటర్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dry Fruit Sweet Box",
+      "description": "Dry fruit sweet box for gifting.",
+      "searchNames": [
+        "డ్రై ఫ్రూట్ స్వీట్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Banana Leaf Meals",
+      "description": "Traditional banana leaf meals for 10.",
+      "searchNames": [
+        "అరిటాకు భోజనం",
+        "केले के पत्ते का खाना"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hyderabadi Haleem Tray",
+      "description": "Haleem tray for events.",
+      "searchNames": [
+        "హలీమ్",
+        "हलीम"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bagara Rice Tray",
+      "description": "Bagara rice tray for 10.",
+      "searchNames": [
+        "బగారా అన్నం"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mirchi Ka Salan Tray",
+      "description": "Mirchi ka salan tray.",
+      "searchNames": [
+        "మిర్చి కా సాలన్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Double Ka Meetha Pack",
+      "description": "Packed double ka meetha.",
+      "searchNames": [
+        "డబుల్ కా మీఠా ప్యాక్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Event Water and Soft Drink Combo",
+      "description": "Water and soft drink combo for 25 guests.",
+      "searchNames": [
+        "డ్రింక్ కాంబో"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Wedding Catering",
+      "description": "Full wedding meal service with staff and counters.",
+      "searchNames": [
+        "wedding catering",
+        "పెళ్లి క్యాటరింగ్"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Party Catering",
+      "description": "Cater a birthday or house party.",
+      "searchNames": [
+        "party catering"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Lunch Catering",
+      "description": "Deliver and serve office lunch.",
+      "searchNames": [
+        "corporate lunch"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Dosa Counter",
+      "description": "Live dosa counter with chef at the venue.",
+      "searchNames": [
+        "live dosa"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Chaat Counter",
+      "description": "Live chaat counter at the venue.",
+      "searchNames": [
+        "live chaat"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Biryani Counter",
+      "description": "Live biryani serving counter.",
+      "searchNames": [
+        "live biryani"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buffet Setup",
+      "description": "Set up buffet tables, chafing dishes and service.",
+      "searchNames": [
+        "buffet setup"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wait Staff Service",
+      "description": "Provide wait staff for an event.",
+      "searchNames": [
+        "waiters"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Menu Tasting",
+      "description": "Host a tasting of the proposed event menu.",
+      "searchNames": [
+        "menu tasting"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Delivery of Trays",
+      "description": "Deliver catering trays to the venue.",
+      "searchNames": [
+        "tray delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crockery and Cutlery Rental",
+      "description": "Rent plates, glasses and cutlery for an event.",
+      "searchNames": [
+        "crockery rental"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9973",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Event Cleanup",
+      "description": "Clear serving counters after the meal service.",
+      "searchNames": [
+        "cleanup"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

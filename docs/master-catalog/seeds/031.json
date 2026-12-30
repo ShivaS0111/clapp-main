@@ -1,0 +1,1053 @@
+{
+  "products": [
+    {
+      "name": "Paracetamol 500 mg Tablet Strip",
+      "description": "Generic paracetamol 500 mg tablets for fever and mild pain, sold from the clinic counter.",
+      "searchNames": [
+        "crocin generic",
+        "paracetamol"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Cetirizine 10 mg Tablet Strip",
+      "description": "Generic cetirizine 10 mg tablets for allergic rhinitis and itching.",
+      "searchNames": [
+        "cetirizine"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "ORS Oral Rehydration Salts Sachet",
+      "description": "WHO-formula ORS sachet for dehydration due to diarrhoea or heat.",
+      "searchNames": [
+        "ors",
+        "electral"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Antacid Gel Mint 170 ml",
+      "description": "Antacid gel for acidity and heartburn sold at the clinic pharmacy counter.",
+      "searchNames": [
+        "antacid"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Pantoprazole 40 mg Tablet Strip",
+      "description": "Generic pantoprazole 40 mg tablets commonly dispensed after physician advice.",
+      "searchNames": [
+        "pantoprazole"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Ibuprofen 400 mg Tablet Strip",
+      "description": "Generic ibuprofen 400 mg tablets for pain and inflammation.",
+      "searchNames": [
+        "ibuprofen"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Diclofenac Gel 30 g",
+      "description": "Topical diclofenac gel for local muscle and joint pain.",
+      "searchNames": [
+        "pain relief gel"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Clotrimazole Cream 15 g",
+      "description": "Antifungal clotrimazole cream for common skin fungal infections.",
+      "searchNames": [
+        "clotrimazole"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Povidone Iodine Ointment 20 g",
+      "description": "Antiseptic ointment for minor cuts and abrasions.",
+      "searchNames": [
+        "betadine"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Adhesive Bandage Strip Pack",
+      "description": "Assorted adhesive bandages for minor wounds.",
+      "searchNames": [
+        "band aid"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30051090"
+    },
+    {
+      "name": "Sterile Gauze Pad Pack",
+      "description": "Sterile gauze pads for dressing minor wounds at home.",
+      "searchNames": [
+        "gauze"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30059040"
+    },
+    {
+      "name": "Cotton Roll 100 g",
+      "description": "Absorbent cotton roll for first aid and clinic dressing.",
+      "searchNames": [
+        "cotton"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30059010"
+    },
+    {
+      "name": "Digital Thermometer",
+      "description": "Digital thermometer for home fever monitoring.",
+      "searchNames": [
+        "thermometer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90251990"
+    },
+    {
+      "name": "Digital Blood Pressure Monitor",
+      "description": "Upper-arm digital BP monitor for home use.",
+      "searchNames": [
+        "bp monitor"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Omron"
+      ],
+      "hsnCode": "90189099"
+    },
+    {
+      "name": "Pulse Oximeter Fingertip",
+      "description": "Fingertip pulse oximeter for SpO2 and pulse check.",
+      "searchNames": [
+        "oximeter"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90181990"
+    },
+    {
+      "name": "Glucometer with 25 Strips",
+      "description": "Blood glucose meter with 25 test strips.",
+      "searchNames": [
+        "glucometer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Accu-Chek"
+      ],
+      "hsnCode": "90278090"
+    },
+    {
+      "name": "N95 Respirator Mask Pack of 5",
+      "description": "N95 masks for respiratory protection.",
+      "searchNames": [
+        "n95 mask"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "63079090"
+    },
+    {
+      "name": "3 Ply Surgical Mask Pack of 50",
+      "description": "Disposable 3 ply masks for clinic and home use.",
+      "searchNames": [
+        "surgical mask"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "63079090"
+    },
+    {
+      "name": "Hand Sanitizer 500 ml",
+      "description": "Alcohol-based hand sanitizer bottle.",
+      "searchNames": [
+        "sanitizer"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "38089400"
+    },
+    {
+      "name": "Vitamin D3 60000 IU Sachet",
+      "description": "Vitamin D3 supplement sachet as commonly advised by physicians.",
+      "searchNames": [
+        "vitamin d"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Calcium and Vitamin D Tablet Strip",
+      "description": "Calcium with vitamin D tablets for bone health.",
+      "searchNames": [
+        "calcium tablets"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Iron and Folic Acid Tablet Strip",
+      "description": "Iron and folic acid tablets commonly used in anaemia care.",
+      "searchNames": [
+        "iron tablets"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Multivitamin Tablet Strip",
+      "description": "Daily multivitamin tablets sold at the clinic counter.",
+      "searchNames": [
+        "multivitamin"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Zinc Tablet Strip",
+      "description": "Zinc tablets used as supportive care in diarrhoea and immunity.",
+      "searchNames": [
+        "zinc tablets"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Nebulizer Compressor Machine",
+      "description": "Compressor nebulizer for prescribed respiratory medicines at home.",
+      "searchNames": [
+        "nebulizer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90192010"
+    },
+    {
+      "name": "Hot Water Bag",
+      "description": "Rubber hot water bag for pain relief.",
+      "searchNames": [
+        "hot water bag"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "40149090"
+    },
+    {
+      "name": "Crepe Bandage 10 cm",
+      "description": "Elastic crepe bandage for sprains.",
+      "searchNames": [
+        "crepe bandage"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30059040"
+    },
+    {
+      "name": "Disposable Syringe 5 ml Pack",
+      "description": "Sterile disposable syringes sold for prescribed injections.",
+      "searchNames": [
+        "syringe"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90183100"
+    }
+  ],
+  "services": [
+    {
+      "name": "General Physician Consultation",
+      "description": "Outpatient consultation with a general physician for fever, infection and common illness.",
+      "searchNames": [
+        "gp consultation",
+        "doctor visit"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Follow Up Physician Consultation",
+      "description": "Short follow-up visit to review reports and ongoing treatment.",
+      "searchNames": [
+        "follow up consult"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Paediatric Consultation",
+      "description": "Consultation with a paediatrician for infants and children.",
+      "searchNames": [
+        "child specialist"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Gynaecology Consultation",
+      "description": "Outpatient gynaecology consultation for women's health.",
+      "searchNames": [
+        "gynaecologist"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Orthopaedic Consultation",
+      "description": "Consultation for joint pain, sprain and bone injury.",
+      "searchNames": [
+        "ortho doctor"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "ENT Consultation",
+      "description": "Consultation for ear, nose and throat complaints.",
+      "searchNames": [
+        "ent doctor"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Dermatology Consultation",
+      "description": "Consultation for skin, hair and nail conditions.",
+      "searchNames": [
+        "skin doctor"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Diabetology Consultation",
+      "description": "Consultation for diabetes review, sugar logs and lifestyle advice.",
+      "searchNames": [
+        "diabetes doctor"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Cardiology Consultation",
+      "description": "Consultation for blood pressure, chest pain review and cardiac risk.",
+      "searchNames": [
+        "heart doctor"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Pulmonology Consultation",
+      "description": "Consultation for cough, asthma and breathing difficulty.",
+      "searchNames": [
+        "chest physician"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Teleconsultation with Physician",
+      "description": "Video or phone consultation for non-emergency complaints.",
+      "searchNames": [
+        "online doctor",
+        "teleconsult"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Home Visit by Physician",
+      "description": "Doctor home visit for elderly or bedridden patients.",
+      "searchNames": [
+        "doctor home visit"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Nursing Home Visit",
+      "description": "Nurse home visit for injection, dressing or vitals.",
+      "searchNames": [
+        "nurse home visit"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Blood Pressure Check",
+      "description": "Clinic blood pressure measurement and recording.",
+      "searchNames": [
+        "bp check"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Blood Sugar Random Check",
+      "description": "Random blood glucose check using glucometer.",
+      "searchNames": [
+        "sugar test"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999316"
+    },
+    {
+      "name": "ECG Recording",
+      "description": "12-lead ECG recording with physician review note.",
+      "searchNames": [
+        "ecg"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999317"
+    },
+    {
+      "name": "Nebulization Sitting",
+      "description": "Nebulization sitting for wheeze or congestion as advised.",
+      "searchNames": [
+        "nebulization"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Injection Administration",
+      "description": "Administration of a prescribed injection at the clinic.",
+      "searchNames": [
+        "injection"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Wound Dressing",
+      "description": "Cleaning and dressing of a minor wound.",
+      "searchNames": [
+        "dressing"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Suture Removal",
+      "description": "Removal of sutures after wound healing.",
+      "searchNames": [
+        "stitch removal"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Ear Syringing",
+      "description": "Ear wax removal by syringing when indicated.",
+      "searchNames": [
+        "ear wax removal"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Vaccination Adult Influenza",
+      "description": "Adult influenza vaccination after screening.",
+      "searchNames": [
+        "flu vaccine"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Vaccination Adult Tetanus",
+      "description": "Tetanus toxoid vaccination for adults after injury or booster.",
+      "searchNames": [
+        "tetanus vaccine"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Childhood Immunization Visit",
+      "description": "Scheduled childhood vaccine visit as per national immunization guidance.",
+      "searchNames": [
+        "child vaccination"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Antenatal Check Up",
+      "description": "Routine antenatal check including vitals and counselling.",
+      "searchNames": [
+        "anc checkup"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Postnatal Check Up",
+      "description": "Postnatal mother and baby review visit.",
+      "searchNames": [
+        "pnc checkup"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Family Planning Counselling",
+      "description": "Counselling on spacing methods and referral where needed.",
+      "searchNames": [
+        "family planning"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Health Check Basic Package",
+      "description": "Basic clinic health check with vitals, sugar, CBC coordination and physician review.",
+      "searchNames": [
+        "health checkup"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Diabetes Review Package",
+      "description": "Diabetes review with sugar, BP, foot check and counselling.",
+      "searchNames": [
+        "diabetes package"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Hypertension Review Package",
+      "description": "BP review, lifestyle counselling and medication review.",
+      "searchNames": [
+        "bp package"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Complete Blood Count Coordination",
+      "description": "Sample collection or coordination for CBC with report handover.",
+      "searchNames": [
+        "cbc test"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316"
+    },
+    {
+      "name": "Thyroid Profile Coordination",
+      "description": "Coordination of thyroid blood tests and report explanation.",
+      "searchNames": [
+        "thyroid test"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316"
+    },
+    {
+      "name": "Lipid Profile Coordination",
+      "description": "Coordination of cholesterol panel and counselling.",
+      "searchNames": [
+        "lipid test"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316"
+    },
+    {
+      "name": "Urine Routine Test Coordination",
+      "description": "Urine routine test coordination at clinic or partner lab.",
+      "searchNames": [
+        "urine test"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999316"
+    },
+    {
+      "name": "Dengue NS1 Test Coordination",
+      "description": "Coordination of dengue NS1 or antibody test during fever workup.",
+      "searchNames": [
+        "dengue test"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316"
+    },
+    {
+      "name": "Malaria Antigen Test",
+      "description": "Rapid malaria antigen test at the clinic.",
+      "searchNames": [
+        "malaria test"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316"
+    },
+    {
+      "name": "COVID Antigen Test",
+      "description": "Rapid COVID antigen test when clinically indicated.",
+      "searchNames": [
+        "covid test"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999316"
+    },
+    {
+      "name": "X Ray Coordination",
+      "description": "Referral and coordination for X-ray at a partner centre.",
+      "searchNames": [
+        "xray"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999317"
+    },
+    {
+      "name": "Ultrasound Coordination",
+      "description": "Referral and coordination for ultrasound scan.",
+      "searchNames": [
+        "sonography"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999317"
+    },
+    {
+      "name": "Physiotherapy Session",
+      "description": "Clinic physiotherapy session for pain or post-injury rehab.",
+      "searchNames": [
+        "physiotherapy"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999314"
+    },
+    {
+      "name": "Diet Counselling Session",
+      "description": "Diet counselling for diabetes, weight or antenatal nutrition.",
+      "searchNames": [
+        "dietician"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Medical Certificate Issue",
+      "description": "Issue of fitness or sick-leave certificate after examination.",
+      "searchNames": [
+        "medical certificate"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Pre Employment Health Check",
+      "description": "Basic pre-employment examination and certificate.",
+      "searchNames": [
+        "pre employment checkup"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "School Health Check Camp Visit",
+      "description": "Clinic team visit for school health screening.",
+      "searchNames": [
+        "school health camp"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Corporate Health Camp at Office",
+      "description": "Onsite corporate camp with vitals, sugar and physician consult.",
+      "searchNames": [
+        "corporate health camp"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Home Sample Collection",
+      "description": "Phlebotomist home visit for blood sample collection.",
+      "searchNames": [
+        "home blood collection"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "999316"
+    },
+    {
+      "name": "Ambulance Coordination for Referral",
+      "description": "Coordinate ambulance transfer to a higher centre when needed.",
+      "searchNames": [
+        "ambulance"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "999315"
+    },
+    {
+      "name": "Day Care IV Fluids Sitting",
+      "description": "Supervised IV fluid sitting at the clinic day-care bay.",
+      "searchNames": [
+        "iv fluids"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Asthma Action Plan Counselling",
+      "description": "Counselling on inhaler technique and asthma action plan.",
+      "searchNames": [
+        "inhaler training"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Smoking Cessation Counselling",
+      "description": "Brief counselling session for tobacco cessation.",
+      "searchNames": [
+        "quit smoking"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Travel Health Advice Consultation",
+      "description": "Pre-travel vaccines advice and medicine kit counselling.",
+      "searchNames": [
+        "travel clinic"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Geriatric Health Review",
+      "description": "Health review for senior patients covering falls, medicines and chronic disease.",
+      "searchNames": [
+        "senior citizen checkup"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Online Report Review Consultation",
+      "description": "Physician review of lab or imaging reports over video.",
+      "searchNames": [
+        "report review"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Second Opinion Consultation",
+      "description": "Second opinion consultation with records review.",
+      "searchNames": [
+        "second opinion"
+      ],
+      "categories": [
+        "Medical Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "999312"
+    }
+  ],
+  "packages": []
+}

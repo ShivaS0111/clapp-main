@@ -1,0 +1,1280 @@
+{
+  "businessTypeId": 39,
+  "businessTypeName": "Therapy Center",
+  "businessTypeStatus": 1,
+  "description": "Offers mental health and therapeutic services.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Mood Journal",
+      "description": "Dated journal with mood and sleep tracking pages.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CBT Thought Record Pad",
+      "description": "Pad of CBT thought-record worksheets.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anxiety Workbook",
+      "description": "Self-help workbook with grounding and exposure exercises.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mindfulness Colouring Book",
+      "description": "Adult colouring book used in calming sessions.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stress Ball",
+      "description": "Soft stress ball for grounding during sessions.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "95030099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fidget Kit",
+      "description": "Small kit of discreet fidget tools for focus.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "95030099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weighted Lap Pad 2 kg",
+      "description": "Weighted lap pad used in sensory calming.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aromatherapy Calm Roll-On",
+      "description": "Lavender roll-on used as a grounding scent.",
+      "searchNames": [],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "33030090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sleep Hygiene Guide Booklet",
+      "description": "Clinic booklet on sleep routine and stimulus control.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parenting Skills Booklet",
+      "description": "Booklet used in parent counseling sessions.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Art Therapy Sketchbook",
+      "description": "Unlined sketchbook for art-therapy homework.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Art Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Emotion Cards Deck",
+      "description": "Card deck naming feelings for child and adult sessions.",
+      "searchNames": [],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "95044000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Relaxation Audio Card",
+      "description": "Card with a code for guided relaxation tracks.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "85234990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Therapy Appointment Planner",
+      "description": "Weekly planner for session notes and homework.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Initial therapy consultation",
+      "description": "First assessment of concerns, history and goals.",
+      "searchNames": [
+        "counseling intake"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Individual counseling session",
+      "description": "One-to-one talk therapy session.",
+      "searchNames": [
+        "counseling"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online individual counseling",
+      "description": "Video counseling session.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home counseling visit",
+      "description": "Counseling session at the client's home when clinic travel is hard.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Couples therapy session",
+      "description": "Joint session for partners.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family therapy session",
+      "description": "Session with family members present.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Child counseling session",
+      "description": "Play-informed counseling for children.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Adolescent counseling session",
+      "description": "Counseling session for teenagers.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parent counseling session",
+      "description": "Guidance session for parents without the child present.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cognitive behavioural therapy session",
+      "description": "Structured CBT session with homework.",
+      "searchNames": [
+        "CBT"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online CBT session",
+      "description": "CBT session delivered by video.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anxiety management session",
+      "description": "Session focused on worry, panic and avoidance.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Depression support session",
+      "description": "Supportive therapy session for low mood.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grief counseling session",
+      "description": "Counseling after bereavement or loss.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trauma-informed therapy session",
+      "description": "Paced trauma therapy with grounding skills.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stress management session",
+      "description": "Skills session for work and life stress.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anger management session",
+      "description": "Skills session for irritability and conflict.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sleep counseling session",
+      "description": "CBT-I informed session for insomnia habits.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Addiction counseling session",
+      "description": "Counseling for alcohol or tobacco habit change, without dispensing medicines.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Career counseling session",
+      "description": "Counseling on work stress, burnout and role change.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Premarital counseling session",
+      "description": "Counseling for couples preparing for marriage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Group therapy session",
+      "description": "Facilitated group session with a set theme.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Support group sitting",
+      "description": "Peer support group with a clinician facilitator.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Psychological assessment",
+      "description": "Standardised questionnaires and clinical interview.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IQ and aptitude assessment",
+      "description": "Cognitive and aptitude testing with a report.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Learning disability screening",
+      "description": "Screening for reading, writing and attention concerns.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ADHD screening consult",
+      "description": "Clinical screening consult for attention concerns.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Autism screening consult",
+      "description": "Developmental screening consult with caregiver interview.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Speech therapy session",
+      "description": "Speech and language therapy session.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Occupational therapy session",
+      "description": "OT session for daily living and sensory skills.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Physiotherapy session",
+      "description": "Clinic physiotherapy for pain and mobility.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home physiotherapy visit",
+      "description": "Physiotherapy session at home.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "HOME",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Play therapy session",
+      "description": "Play-based therapy for younger children.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Art therapy session",
+      "description": "Art-making session with a therapist.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Music therapy session",
+      "description": "Music-based therapy session.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mindfulness skills session",
+      "description": "Teaching of grounding and mindfulness practices.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Relaxation training session",
+      "description": "Progressive muscle relaxation and breathing practice.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crisis support session",
+      "description": "Same-day supportive session for acute distress.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Follow-up therapy session",
+      "description": "Shorter review session after a treatment block.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Psychiatric referral consult",
+      "description": "Consult to decide whether a psychiatrist referral is needed.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School observation consult",
+      "description": "Clinician consult after a school observation report.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Workplace wellness talk",
+      "description": "Talk on stress and help-seeking for a company group.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Telephonic check-in",
+      "description": "Short phone check-in between full sessions.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Report writing for therapy",
+      "description": "Written clinical summary requested by the client.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "EMDR-informed session",
+      "description": "Trauma session using bilateral stimulation as trained.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "DBT skills session",
+      "description": "Dialectical skills session on emotion regulation.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exposure therapy session",
+      "description": "Graded exposure session for a specific fear.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Social skills group for teens",
+      "description": "Teen group practising conversation and friendship skills.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Caregiver training session",
+      "description": "Skills training for caregivers of a child in therapy.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Intake documentation review",
+      "description": "Review of prior reports before starting therapy.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online couples therapy",
+      "description": "Couples session held by video.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online family therapy",
+      "description": "Family session held by video.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Postpartum counseling session",
+      "description": "Counseling for mood changes after childbirth.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exam anxiety session",
+      "description": "Skills session for students facing exam stress.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LGBTQ-affirmative counseling",
+      "description": "Affirmative counseling session.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Elder counseling session",
+      "description": "Counseling adapted for older adults.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Therapy closure session",
+      "description": "Final session reviewing progress and relapse plan.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multidisciplinary case conference",
+      "description": "Internal case discussion that the client may attend.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

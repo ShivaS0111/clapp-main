@@ -1,0 +1,1094 @@
+{
+  "products": [
+    {
+      "name": "CrossFit Training Gloves",
+      "description": "Gloves for pull-ups and bar work.",
+      "searchNames": [
+        "wod gloves"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6116"
+    },
+    {
+      "name": "Gymnastics Grips Pair",
+      "description": "Grips for pull-ups and muscle-ups.",
+      "searchNames": [
+        "grips"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Pull Up Grips Pair",
+      "description": "Fingerless pull-up grips.",
+      "searchNames": [
+        "pullup grips"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Wrist Wraps CrossFit",
+      "description": "Wrist wraps for overhead lifts.",
+      "searchNames": [
+        "wrist wraps"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Knee Sleeves CrossFit",
+      "description": "7 mm knee sleeves.",
+      "searchNames": [
+        "knee sleeves"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Weightlifting Belt CrossFit",
+      "description": "Belt for heavy squats and cleans.",
+      "searchNames": [
+        "lifting belt"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "4203"
+    },
+    {
+      "name": "Speed Jump Rope",
+      "description": "Speed rope for double-unders.",
+      "searchNames": [
+        "double under rope"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Cable Jump Rope Spare",
+      "description": "Spare speed-rope cable.",
+      "searchNames": [
+        "rope cable"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Weightlifting Shoes",
+      "description": "Heeled weightlifting shoes.",
+      "searchNames": [
+        "lifters"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6404"
+    },
+    {
+      "name": "CrossFit Training Shoes",
+      "description": "Flat training shoes for WODs.",
+      "searchNames": [
+        "metcon style"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Nike"
+      ],
+      "hsnCode": "6404"
+    },
+    {
+      "name": "Gym Chalk Block",
+      "description": "Magnesium carbonate chalk block.",
+      "searchNames": [
+        "chalk"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "2836"
+    },
+    {
+      "name": "Liquid Chalk 200 ml",
+      "description": "Liquid chalk.",
+      "searchNames": [
+        "liquid chalk"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "2836"
+    },
+    {
+      "name": "Chalk Bag",
+      "description": "Chalk bag for the rig.",
+      "searchNames": [
+        "chalk bag"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Wristbands Pair",
+      "description": "Sweat wristbands.",
+      "searchNames": [
+        "wristbands"
+      ],
+      "categories": [
+        "Fitness Equipment",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6117"
+    },
+    {
+      "name": "CrossFit Headband",
+      "description": "Headband for WODs.",
+      "searchNames": [
+        "headband"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6117"
+    },
+    {
+      "name": "Resistance Band CrossFit",
+      "description": "Band for pull-up assistance and mobility.",
+      "searchNames": [
+        "band"
+      ],
+      "categories": [
+        "Resistance Bands"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Mobility Band Long",
+      "description": "Long mobility band.",
+      "searchNames": [
+        "mobility band"
+      ],
+      "categories": [
+        "Resistance Bands"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Foam Roller CrossFit",
+      "description": "Roller for recovery.",
+      "searchNames": [
+        "roller"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Lacrosse Ball Pair",
+      "description": "Balls for pec and glute release.",
+      "searchNames": [
+        "mobility ball"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Shin Guards Pair",
+      "description": "Shin guards for rope climbs and box jumps.",
+      "searchNames": [
+        "shin guards"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Knee Pads Pair",
+      "description": "Knee pads for floor work.",
+      "searchNames": [
+        "knee pads"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Whey Protein CrossFit 1 kg",
+      "description": "Protein for CrossFit recovery.",
+      "searchNames": [
+        "protein"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [
+        "MuscleBlaze"
+      ],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Creatine CrossFit 250 g",
+      "description": "Creatine for strength WODs.",
+      "searchNames": [
+        "creatine"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "BCAA CrossFit 250 g",
+      "description": "BCAA for high-volume training.",
+      "searchNames": [
+        "bcaa"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Electrolyte Mix CrossFit",
+      "description": "Electrolytes for long WODs.",
+      "searchNames": [
+        "electrolytes"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Shaker CrossFit 700 ml",
+      "description": "Shaker bottle.",
+      "searchNames": [
+        "shaker"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Water Bottle CrossFit 1 L",
+      "description": "Water bottle.",
+      "searchNames": [
+        "bottle"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "CrossFit Gym Bag",
+      "description": "Bag for shoes, grips and chalk.",
+      "searchNames": [
+        "bag"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "CrossFit Training Tee",
+      "description": "Training T-shirt.",
+      "searchNames": [
+        "tee"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "CrossFit Training Shorts",
+      "description": "Training shorts.",
+      "searchNames": [
+        "shorts"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6103"
+    },
+    {
+      "name": "CrossFit Sports Bra",
+      "description": "High-support sports bra.",
+      "searchNames": [
+        "bra"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6212"
+    },
+    {
+      "name": "Lifting Straps CrossFit",
+      "description": "Lifting straps.",
+      "searchNames": [
+        "straps"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Thumb Tape Roll",
+      "description": "Hook-grip thumb tape.",
+      "searchNames": [
+        "thumb tape"
+      ],
+      "categories": [
+        "First Aid",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Athletic Tape Roll",
+      "description": "Athletic tape.",
+      "searchNames": [
+        "tape"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Magnesium Recovery Soak",
+      "description": "Magnesium soak salts.",
+      "searchNames": [
+        "epsom"
+      ],
+      "categories": [
+        "Bath & Body",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "3307"
+    },
+    {
+      "name": "Recovery Drink Mix",
+      "description": "Post-WOD recovery drink.",
+      "searchNames": [
+        "recovery"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Energy Bar CrossFit",
+      "description": "Energy bar.",
+      "searchNames": [
+        "bar"
+      ],
+      "categories": [
+        "Supplements",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "Collagen CrossFit 200 g",
+      "description": "Collagen for joints.",
+      "searchNames": [
+        "collagen"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Omega 3 CrossFit",
+      "description": "Fish oil capsules.",
+      "searchNames": [
+        "fish oil"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "1504"
+    },
+    {
+      "name": "Multivitamin CrossFit",
+      "description": "Daily multivitamin.",
+      "searchNames": [
+        "vitamin"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Ankle Supports CrossFit",
+      "description": "Ankle supports for box jumps.",
+      "searchNames": [
+        "ankle"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Wrist Supports CrossFit",
+      "description": "Wrist supports.",
+      "searchNames": [
+        "wrist support"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Mouthguard",
+      "description": "Mouthguard for heavy lifting days.",
+      "searchNames": [
+        "gum shield"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9021"
+    },
+    {
+      "name": "Jump Rope Mat",
+      "description": "Small mat for rope work.",
+      "searchNames": [
+        "rope mat"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    }
+  ],
+  "services": [
+    {
+      "name": "CrossFit Class",
+      "description": "Coach-led CrossFit class of the day.",
+      "searchNames": [
+        "wod class"
+      ],
+      "categories": [
+        "Sports & Outdoors",
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "WOD Session Drop In",
+      "description": "Drop-in WOD session.",
+      "searchNames": [
+        "drop in"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Foundations Course",
+      "description": "Introductory CrossFit foundations course.",
+      "searchNames": [
+        "foundations",
+        "on ramp"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Open Gym Hour",
+      "description": "Uncoached open gym access.",
+      "searchNames": [
+        "open gym"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Olympic Lifting Class",
+      "description": "Snatch and clean class.",
+      "searchNames": [
+        "oly class"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Gymnastics Class",
+      "description": "Pull-up, handstand and muscle-up class.",
+      "searchNames": [
+        "gymnastics"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Endurance WOD Class",
+      "description": "Longer engine-building class.",
+      "searchNames": [
+        "endurance"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Team WOD Class",
+      "description": "Partner or team WOD.",
+      "searchNames": [
+        "team wod"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Competition Prep Class",
+      "description": "Prep class for local competitions.",
+      "searchNames": [
+        "comp prep"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Mobility Class CrossFit",
+      "description": "Mobility class for athletes.",
+      "searchNames": [
+        "mobility"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Kids CrossFit Class",
+      "description": "CrossFit kids class.",
+      "searchNames": [
+        "crossfit kids"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Teens CrossFit Class",
+      "description": "Teen CrossFit class.",
+      "searchNames": [
+        "teens"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Masters CrossFit Class",
+      "description": "Masters athlete class.",
+      "searchNames": [
+        "masters"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Trial CrossFit Class",
+      "description": "First trial class.",
+      "searchNames": [
+        "trial"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Monthly CrossFit Membership",
+      "description": "Unlimited classes for one month.",
+      "searchNames": [
+        "monthly"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 43200,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Quarterly CrossFit Membership",
+      "description": "Three-month membership.",
+      "searchNames": [
+        "quarterly"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 129600,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Half Year CrossFit Membership",
+      "description": "Six-month membership.",
+      "searchNames": [
+        "half year"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 259200,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Annual CrossFit Membership",
+      "description": "Twelve-month membership.",
+      "searchNames": [
+        "annual"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 525600,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "10 Class Pack",
+      "description": "Ten-class pack.",
+      "searchNames": [
+        "10 pack"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "20 Class Pack",
+      "description": "Twenty-class pack.",
+      "searchNames": [
+        "20 pack"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Personal Coaching CrossFit",
+      "description": "One-to-one CrossFit coaching.",
+      "searchNames": [
+        "pt crossfit"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Nutrition for CrossFit",
+      "description": "Nutrition consult for CrossFit athletes.",
+      "searchNames": [
+        "nutrition"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Recovery Session",
+      "description": "Guided recovery and mobility.",
+      "searchNames": [
+        "recovery"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Yoga for Athletes",
+      "description": "Yoga class for CrossFit athletes.",
+      "searchNames": [
+        "yoga"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Handstand Workshop",
+      "description": "Handstand skill workshop.",
+      "searchNames": [
+        "handstand"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Muscle Up Workshop",
+      "description": "Bar and ring muscle-up workshop.",
+      "searchNames": [
+        "muscle up"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Double Under Workshop",
+      "description": "Double-under skipping workshop.",
+      "searchNames": [
+        "double unders"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Snatch Clinic",
+      "description": "Snatch technique clinic.",
+      "searchNames": [
+        "snatch"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Clean and Jerk Clinic",
+      "description": "Clean and jerk clinic.",
+      "searchNames": [
+        "clean and jerk"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Rowing Technique Class",
+      "description": "Rowing technique class.",
+      "searchNames": [
+        "rowing"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Assault Bike Intervals",
+      "description": "Bike interval session.",
+      "searchNames": [
+        "assault bike"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Partner WOD Session",
+      "description": "Partner workout session.",
+      "searchNames": [
+        "partner wod"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Hero WOD Event",
+      "description": "Hero WOD community event.",
+      "searchNames": [
+        "hero wod"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Intramural Competition",
+      "description": "In-house competition entry.",
+      "searchNames": [
+        "throwdown"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "On Ramp Program",
+      "description": "Multi-session on-ramp program.",
+      "searchNames": [
+        "onramp"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Scaling Consult",
+      "description": "Consult on scaling a WOD.",
+      "searchNames": [
+        "scaling"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Injury Screen CrossFit",
+      "description": "Movement screen before starting.",
+      "searchNames": [
+        "screen"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Open Gym Weekend",
+      "description": "Weekend open gym.",
+      "searchNames": [
+        "weekend open gym"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Early Bird Class",
+      "description": "Early morning CrossFit class.",
+      "searchNames": [
+        "6am class"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Evening Class CrossFit",
+      "description": "Evening CrossFit class.",
+      "searchNames": [
+        "evening class"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Online WOD Programming Month",
+      "description": "Monthly online WOD programming.",
+      "searchNames": [
+        "online programming"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 43200,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Home WOD Coaching",
+      "description": "Coach-led home WOD over video.",
+      "searchNames": [
+        "home wod"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723"
+    }
+  ],
+  "packages": []
+}

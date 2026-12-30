@@ -1,0 +1,92 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Craftline master catalog for one business type",
+  "type": "object",
+  "required": [
+    "businessTypeId",
+    "businessTypeName",
+    "businessTypeStatus",
+    "reviewStatus",
+    "products",
+    "services",
+    "packages"
+  ],
+  "properties": {
+    "businessTypeId": { "type": "integer" },
+    "businessTypeName": { "type": "string" },
+    "businessTypeStatus": { "type": "integer" },
+    "description": { "type": "string" },
+    "reviewStatus": { "type": "string", "enum": ["draft"] },
+    "notes": { "type": "string" },
+    "products": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "description", "categories", "source"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "description": { "type": "string" },
+          "searchNames": { "type": "array", "items": { "type": "string" } },
+          "categories": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "brands": { "type": "array", "items": { "type": "string" } },
+          "hsnCode": { "type": ["string", "null"] },
+          "amount": { "type": ["number", "null"] },
+          "mrp": { "type": ["number", "null"] },
+          "source": { "type": "string", "enum": ["live", "gathered"] },
+          "sourceId": { "type": ["integer", "null"] },
+          "sourceBusinessId": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "services": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "description", "categories", "visitLocation", "source"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1 },
+          "description": { "type": "string" },
+          "searchNames": { "type": "array", "items": { "type": "string" } },
+          "categories": { "type": "array", "items": { "type": "string" }, "minItems": 1 },
+          "brands": { "type": "array", "items": { "type": "string" } },
+          "durationMinutes": { "type": ["integer", "null"] },
+          "visitLocation": { "type": "string", "enum": ["STORE", "HOME", "BOTH", "ONLINE"] },
+          "sacCode": { "type": ["string", "null"] },
+          "amount": { "type": ["number", "null"] },
+          "mrp": { "type": ["number", "null"] },
+          "minCost": { "type": ["number", "null"] },
+          "source": { "type": "string", "enum": ["live", "gathered"] },
+          "sourceId": { "type": ["integer", "null"] },
+          "sourceBusinessId": { "type": ["integer", "null"] }
+        }
+      }
+    },
+    "packages": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "items", "source"],
+        "properties": {
+          "name": { "type": "string" },
+          "description": { "type": "string" },
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["kind", "name", "quantity"],
+              "properties": {
+                "kind": { "type": "string", "enum": ["PRODUCT", "SERVICE"] },
+                "name": { "type": "string" },
+                "quantity": { "type": "integer", "minimum": 1 }
+              }
+            }
+          },
+          "amount": { "type": ["number", "null"] },
+          "mrp": { "type": ["number", "null"] },
+          "source": { "type": "string", "enum": ["live", "gathered"] },
+          "sourceId": { "type": ["integer", "null"] }
+        }
+      }
+    }
+  }
+}

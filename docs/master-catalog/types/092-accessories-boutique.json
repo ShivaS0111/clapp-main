@@ -1,0 +1,2824 @@
+{
+  "businessTypeId": 92,
+  "businessTypeName": "Accessories Boutique",
+  "businessTypeStatus": 1,
+  "description": "Sells fashion accessories and accessories.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Hair Rubber Bands",
+      "description": "Pack of stretch hair rubber bands for everyday tying.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Rubber Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 1,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Tic-Tac Hair Clips",
+      "description": "Coloured tic-tac hair clips for daily styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Tic-Tac Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 2,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Clutches",
+      "description": "Plastic hair clutches for holding longer hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Clutches"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 3,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Designer Hair Clips",
+      "description": "Decorative designer hair clips for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Designer Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 80.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 4,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Black Hair Pins",
+      "description": "Black hair pins for secure everyday styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Black Hair Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 5,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Bobby Pins",
+      "description": "Metal bobby pins for neat hair setting.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Bobby Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 6,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "U-Pins",
+      "description": "U-shaped hair pins for buns and traditional styles.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "U-Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 7,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Small",
+      "description": "Small elastic hair bands for light hold.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Small"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 8,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Black",
+      "description": "Black elastic hair bands for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Black"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 9,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Colourful Hair Bands",
+      "description": "Assorted colourful hair bands.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Colourful Hair Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 10,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Scrunchies",
+      "description": "Fabric scrunchies in assorted colours.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Scrunchies"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 11,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kids Hair Accessories",
+      "description": "Hair clips and bands suited for children.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Kids Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 50.0,
+      "mrp": 80.0,
+      "source": "live",
+      "sourceId": 12,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Jada Billalu",
+      "description": "Traditional jada billalu hair ornaments for braids.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Jada Billalu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 150.0,
+      "mrp": 220.0,
+      "source": "live",
+      "sourceId": 13,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Savaralu",
+      "description": "Traditional savaralu hair accessory for braided hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Savaralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 180.0,
+      "mrp": 260.0,
+      "source": "live",
+      "sourceId": 14,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Jewellery",
+      "description": "Decorative hair jewellery for festive styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 180.0,
+      "source": "live",
+      "sourceId": 15,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Surya Chandralu",
+      "description": "Surya chandralu hair ornaments for traditional looks.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Surya Chandralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 160.0,
+      "mrp": 240.0,
+      "source": "live",
+      "sourceId": 16,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Maang Tikka",
+      "description": "Maang tikka forehead jewellery for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Maang Tikka"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 17,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Combs",
+      "description": "Pocket-size combs for daily grooming.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 18,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Combs",
+      "description": "Full-size combs for everyday hair care.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 19,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Wide-Tooth Combs",
+      "description": "Wide-tooth combs for detangling.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Wide-Tooth Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 20,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Mirrors",
+      "description": "Compact pocket mirrors.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 21,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Mirrors",
+      "description": "Handheld large mirrors for dressing.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 90.0,
+      "mrp": 140.0,
+      "source": "live",
+      "sourceId": 22,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Regular Bindis",
+      "description": "Everyday round bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Regular Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 23,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Fancy Bindis",
+      "description": "Decorative fancy bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Fancy Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 24,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sindoor",
+      "description": "Sindoor for traditional daily use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Sindoor"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 25,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kumkum",
+      "description": "Kumkum for daily and festive use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Kumkum"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 26,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mehendi Cones",
+      "description": "Ready-to-use mehendi cones.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Mehendi Cones"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 27,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Safety Pins",
+      "description": "Assorted safety pins for clothing and draping.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Safety Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 30.0,
+      "source": "live",
+      "sourceId": 28,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Saree Pins",
+      "description": "Saree pins for securing pleats and pallu.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Saree Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 29,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Cutters",
+      "description": "Everyday nail cutters.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Cutters"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 65.0,
+      "source": "live",
+      "sourceId": 30,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish",
+      "description": "Nail polish in popular shades.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 60.0,
+      "mrp": 99.0,
+      "source": "live",
+      "sourceId": 31,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish Remover",
+      "description": "Nail polish remover for home use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish Remover"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 55.0,
+      "mrp": 85.0,
+      "source": "live",
+      "sourceId": 32,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Wallets",
+      "description": "Small daily-use wallets.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Wallets"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 33,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Wash",
+      "description": "Daily face wash for regular cleansing.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Wash"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 149.0,
+      "source": "live",
+      "sourceId": 34,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Cream",
+      "description": "Everyday face cream for routine care.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Cream"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 175.0,
+      "source": "live",
+      "sourceId": 35,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Moisturizer",
+      "description": "Daily moisturizer for face and skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Moisturizer"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 36,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sunscreen",
+      "description": "Sunscreen lotion for daytime protection.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Sunscreen"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 37,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Body Lotion",
+      "description": "Body lotion for daily moisturising.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Body Lotion"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 38,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Glow & Lovely",
+      "description": "Glow & Lovely face cream for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Glow & Lovely"
+      ],
+      "brands": [
+        "Glow & Lovely"
+      ],
+      "hsnCode": null,
+      "amount": 85.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 39,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lipstick",
+      "description": "Lipstick in everyday and festive shades.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lipstick"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 40,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Gloss",
+      "description": "Shiny lip gloss for daily makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Gloss"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 41,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Liner",
+      "description": "Lip liner pencil for defined lips.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Liner"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 129.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 42,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kajal",
+      "description": "Kajal for everyday eye definition.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Kajal"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 150.0,
+      "source": "live",
+      "sourceId": 43,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Eyeliner",
+      "description": "Liquid or pencil eyeliner.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Eyeliner"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 44,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mascara",
+      "description": "Mascara for everyday lashes.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Mascara"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 45,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Foundation",
+      "description": "Foundation for even skin tone.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Foundation"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 375.0,
+      "source": "live",
+      "sourceId": 46,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Compact Powder",
+      "description": "Compact powder for daily touch-up.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Compact Powder"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 250.0,
+      "source": "live",
+      "sourceId": 47,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Concealer",
+      "description": "Concealer for covering spots and dark circles.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Concealer"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 48,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Blush",
+      "description": "Blush for a natural cheek colour.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Blush"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 49,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Highlighter",
+      "description": "Highlighter for a soft glow.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Highlighter"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 225.0,
+      "mrp": 349.0,
+      "source": "live",
+      "sourceId": 50,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Brushes",
+      "description": "Brush set for applying makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Brushes"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 399.0,
+      "source": "live",
+      "sourceId": 51,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Sponges",
+      "description": "Makeup sponges for blending.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Sponges"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 79.0,
+      "mrp": 129.0,
+      "source": "live",
+      "sourceId": 52,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Earrings",
+      "description": "Everyday fashion earrings.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Earrings"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 149.0,
+      "source": "live",
+      "sourceId": 53,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Jhumkas",
+      "description": "Traditional jhumka earrings.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Jhumkas"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 54,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Earrings / Tops",
+      "description": "Small earring tops for daily wear.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Small Earrings / Tops"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 79.0,
+      "mrp": 129.0,
+      "source": "live",
+      "sourceId": 55,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Necklaces",
+      "description": "Fashion necklaces for daily and festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Necklaces"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 349.0,
+      "source": "live",
+      "sourceId": 56,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Chains",
+      "description": "Simple chains for daily wear.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Chains"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 57,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Black Bead Chains",
+      "description": "Black bead chains for traditional wear.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Black Bead Chains"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 129.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 58,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Bracelets",
+      "description": "Fashion bracelets.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Bracelets"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 179.0,
+      "source": "live",
+      "sourceId": 59,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nose Pins",
+      "description": "Nose pins for daily and festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Nose Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 49.0,
+      "mrp": 89.0,
+      "source": "live",
+      "sourceId": 60,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Septum Rings",
+      "description": "Septum rings in simple designs.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Septum Rings"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 79.0,
+      "mrp": 129.0,
+      "source": "live",
+      "sourceId": 61,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Bugadi Earrings",
+      "description": "Traditional bugadi earrings.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Bugadi Earrings"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 129.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 62,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Chaara Saralu",
+      "description": "Traditional chaara saralu neck jewellery.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Chaara Saralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 399.0,
+      "source": "live",
+      "sourceId": 63,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kadas",
+      "description": "Kada bracelets for traditional wear.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Kadas"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 179.0,
+      "mrp": 279.0,
+      "source": "live",
+      "sourceId": 64,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mangalsutra Chains",
+      "description": "Mangalsutra chains for traditional wear.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Mangalsutra Chains"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 299.0,
+      "mrp": 499.0,
+      "source": "live",
+      "sourceId": 65,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Regular Bangles",
+      "description": "Regular everyday bangle sets. Available in common sizes and colours.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Regular Bangles"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 80.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 66,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Fancy Bangles",
+      "description": "Fancy decorated bangle sets. Available in assorted sizes and colours.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Fancy Bangles"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 180.0,
+      "source": "live",
+      "sourceId": 67,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Glass Bangles",
+      "description": "Glass bangle sets in assorted colours and sizes.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Glass Bangles"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 70.0,
+      "mrp": 110.0,
+      "source": "live",
+      "sourceId": 68,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Metal Bangles",
+      "description": "Metal bangle sets in assorted sizes.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Metal Bangles"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 159.0,
+      "source": "live",
+      "sourceId": 69,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Stone-Studded Bangles",
+      "description": "Stone-studded bangle sets for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Stone-Studded Bangles"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 229.0,
+      "source": "live",
+      "sourceId": 70,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Traditional Bangles",
+      "description": "Traditional design bangle sets in assorted sizes and colours.",
+      "searchNames": [],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Traditional Bangles"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 130.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 71,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Decorative Hair Jewellery",
+      "description": "Decorative hair jewellery pieces for festive styling.",
+      "searchNames": [],
+      "categories": [
+        "Traditional Hair Jewellery",
+        "Decorative Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 140.0,
+      "mrp": 220.0,
+      "source": "live",
+      "sourceId": 72,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Pins",
+      "description": "Decorative and everyday hair pins.",
+      "searchNames": [],
+      "categories": [
+        "Traditional Hair Jewellery",
+        "Hair Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 73,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Handbags",
+      "description": "Ladies handbags for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Handbags"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 499.0,
+      "mrp": 799.0,
+      "source": "live",
+      "sourceId": 74,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Purses",
+      "description": "Small purses for everyday carry.",
+      "searchNames": [],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Small Purses"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 349.0,
+      "source": "live",
+      "sourceId": 75,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Fashion Wallets",
+      "description": "Fashion wallets for ladies.",
+      "searchNames": [],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Fashion Wallets"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 399.0,
+      "source": "live",
+      "sourceId": 76,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Ladies' Accessories",
+      "description": "Assorted ladies fashion accessories.",
+      "searchNames": [],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Ladies' Accessories"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 77,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Rubber Bands Pack",
+      "description": "Everyday hair rubber bands.",
+      "searchNames": [
+        "rubber bands"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Face Wash 100 ml",
+      "description": "Daily face wash sold at the accessories counter.",
+      "searchNames": [
+        "face wash"
+      ],
+      "categories": [
+        "Skincare and Personal Care"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "3401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jhumkas Pair",
+      "description": "Traditional jhumka earrings.",
+      "searchNames": [
+        "jhumka"
+      ],
+      "categories": [
+        "Jewellery",
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Regular Bangles Set",
+      "description": "Everyday regular bangles.",
+      "searchNames": [
+        "bangles"
+      ],
+      "categories": [
+        "Bangles"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Handbags Everyday",
+      "description": "Everyday women's handbag.",
+      "searchNames": [
+        "handbag"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sling Bag",
+      "description": "Crossbody sling bag.",
+      "searchNames": [
+        "sling"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tote Bag Canvas",
+      "description": "Canvas tote bag.",
+      "searchNames": [
+        "tote"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clutch Evening",
+      "description": "Evening clutch.",
+      "searchNames": [
+        "clutch"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Potli Bag",
+      "description": "Ethnic potli bag.",
+      "searchNames": [
+        "potli"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Backpack Mini Fashion",
+      "description": "Mini fashion backpack.",
+      "searchNames": [
+        "mini backpack"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [
+        "Skybags"
+      ],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Belt Bag",
+      "description": "Waist belt bag.",
+      "searchNames": [
+        "fanny pack"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laptop Sleeve 14 inch",
+      "description": "Padded laptop sleeve.",
+      "searchNames": [
+        "laptop sleeve"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wallet Women",
+      "description": "Women's wallet.",
+      "searchNames": [
+        "wallet"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Card Holder",
+      "description": "Slim card holder.",
+      "searchNames": [
+        "card case"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leather Belt Women",
+      "description": "Women's leather belt.",
+      "searchNames": [
+        "belt"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "4203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leather Belt Men",
+      "description": "Men's leather belt.",
+      "searchNames": [
+        "mens belt"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "4203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silk Scarf",
+      "description": "Silk scarf.",
+      "searchNames": [
+        "scarf"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6214",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Stole",
+      "description": "Cotton stole.",
+      "searchNames": [
+        "stole"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6214",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sunglasses Unisex",
+      "description": "Everyday sunglasses.",
+      "searchNames": [
+        "sunglasses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Ray-Ban"
+      ],
+      "hsnCode": "9004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Analog Watch Women",
+      "description": "Women's analog watch.",
+      "searchNames": [
+        "watch"
+      ],
+      "categories": [
+        "Accessories",
+        "Wearables"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "9102",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Analog Watch Men",
+      "description": "Men's analog watch.",
+      "searchNames": [
+        "mens watch"
+      ],
+      "categories": [
+        "Accessories",
+        "Wearables"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "9102",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fashion Watch Fastrack",
+      "description": "Casual fashion watch.",
+      "searchNames": [
+        "fastrack"
+      ],
+      "categories": [
+        "Accessories",
+        "Wearables"
+      ],
+      "brands": [
+        "Fastrack"
+      ],
+      "hsnCode": "9102",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Claw Clip Large",
+      "description": "Large claw clip.",
+      "searchNames": [
+        "claw clip"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Bow Clip",
+      "description": "Bow hair clip.",
+      "searchNames": [
+        "bow"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Vine Bridal",
+      "description": "Bridal hair vine.",
+      "searchNames": [
+        "hair vine"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Scrunchies Pack",
+      "description": "Fabric scrunchies.",
+      "searchNames": [
+        "scrunchie"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tic-Tac Hair Clips Pack",
+      "description": "Tic-tac clips.",
+      "searchNames": [
+        "tic tac"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bobby Pins Pack",
+      "description": "Bobby pins.",
+      "searchNames": [
+        "bobby pins"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jada Billalu Pair",
+      "description": "Jada billalu hair ornaments.",
+      "searchNames": [
+        "jada billalu"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Savaralu Pair",
+      "description": "Savaralu hair ornaments.",
+      "searchNames": [
+        "savaralu"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Matha Patti",
+      "description": "Matha patti.",
+      "searchNames": [
+        "matha patti"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Passa Side Tikka",
+      "description": "Side passa tikka.",
+      "searchNames": [
+        "passa"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jhoomar",
+      "description": "Bridal jhoomar.",
+      "searchNames": [
+        "jhoomar"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gajra Artificial",
+      "description": "Artificial gajra.",
+      "searchNames": [
+        "gajra"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6702",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veni Hair String",
+      "description": "Hair veni string.",
+      "searchNames": [
+        "veni"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6702",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Floral Hair Pins Pack",
+      "description": "Floral hair pins.",
+      "searchNames": [
+        "flower pins"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pearl Hair Pins Pack",
+      "description": "Pearl hair pins.",
+      "searchNames": [
+        "pearl pins"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crystal Hair Comb",
+      "description": "Crystal hair comb.",
+      "searchNames": [
+        "hair comb"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tiara",
+      "description": "Party tiara.",
+      "searchNames": [
+        "tiara"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flower Crown",
+      "description": "Flower crown.",
+      "searchNames": [
+        "flower crown"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6702",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fashion Necklace",
+      "description": "Fashion necklace.",
+      "searchNames": [
+        "necklace"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fashion Earrings Studs",
+      "description": "Fashion stud earrings.",
+      "searchNames": [
+        "tops"
+      ],
+      "categories": [
+        "Fashion Jewelry",
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chandbali Earrings Fashion",
+      "description": "Fashion chandbali.",
+      "searchNames": [
+        "chandbali"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Oxidised Necklace",
+      "description": "Oxidised necklace.",
+      "searchNames": [
+        "oxidised"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anklet Pair Fashion",
+      "description": "Fashion anklets.",
+      "searchNames": [
+        "payal"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toe Rings Pair Fashion",
+      "description": "Fashion toe rings.",
+      "searchNames": [
+        "bichiya"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Charm Bracelet Fashion",
+      "description": "Charm bracelet.",
+      "searchNames": [
+        "bracelet"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stackable Rings Set",
+      "description": "Stackable fashion rings.",
+      "searchNames": [
+        "rings"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ear Cuff",
+      "description": "Ear cuff.",
+      "searchNames": [
+        "ear cuff"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nose Pin Fashion",
+      "description": "Fashion nose pin.",
+      "searchNames": [
+        "nose pin"
+      ],
+      "categories": [
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kamarbandh Fashion Boutique",
+      "description": "Fashion waist chain.",
+      "searchNames": [
+        "kamarbandh"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Brooch Pin",
+      "description": "Decorative brooch.",
+      "searchNames": [
+        "brooch"
+      ],
+      "categories": [
+        "Jewellery",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cufflinks Pair Boutique",
+      "description": "Cufflinks.",
+      "searchNames": [
+        "cufflinks"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Necktie",
+      "description": "Men's necktie.",
+      "searchNames": [
+        "tie"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6215",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bow Tie",
+      "description": "Bow tie.",
+      "searchNames": [
+        "bow tie"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6215",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pocket Square",
+      "description": "Pocket square.",
+      "searchNames": [
+        "pocket square"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6213",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Baseball Cap",
+      "description": "Casual cap.",
+      "searchNames": [
+        "cap"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6505",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sun Hat",
+      "description": "Wide brim sun hat.",
+      "searchNames": [
+        "hat"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6504",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Beanie Winter",
+      "description": "Winter beanie.",
+      "searchNames": [
+        "beanie"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6505",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Winter Gloves Pair",
+      "description": "Winter gloves.",
+      "searchNames": [
+        "gloves"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6116",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fashion Socks Pack",
+      "description": "Fashion socks.",
+      "searchNames": [
+        "socks"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6115",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Keychain Charm",
+      "description": "Bag or key charm.",
+      "searchNames": [
+        "keychain"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Phone Charm",
+      "description": "Phone charm.",
+      "searchNames": [
+        "phone charm"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bag Charm",
+      "description": "Handbag charm.",
+      "searchNames": [
+        "bag charm"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Compact Mirror",
+      "description": "Pocket compact mirror.",
+      "searchNames": [
+        "mirror"
+      ],
+      "categories": [
+        "Beauty & Personal Care",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7009",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Makeup Pouch",
+      "description": "Makeup pouch.",
+      "searchNames": [
+        "makeup bag"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jewellery Organiser Box",
+      "description": "Travel jewellery organiser.",
+      "searchNames": [
+        "jewellery box"
+      ],
+      "categories": [
+        "Jewellery",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Travel Organiser Pouch",
+      "description": "Travel organiser pouch.",
+      "searchNames": [
+        "organiser"
+      ],
+      "categories": [
+        "Travel & Luggage",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Folding Umbrella",
+      "description": "Compact umbrella.",
+      "searchNames": [
+        "umbrella"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6601",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shawl Pin",
+      "description": "Shawl pin.",
+      "searchNames": [
+        "shawl pin"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Saree Brooch Boutique",
+      "description": "Saree brooch.",
+      "searchNames": [
+        "saree pin brooch"
+      ],
+      "categories": [
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dupatta Pins Pack",
+      "description": "Dupatta pins.",
+      "searchNames": [
+        "dupatta pins"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7319",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Regular Bindis Pack",
+      "description": "Regular bindi pack.",
+      "searchNames": [
+        "bindi"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fancy Bindis Pack",
+      "description": "Fancy bindi pack.",
+      "searchNames": [
+        "fancy bindi"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Extensions Clip-in",
+      "description": "Clip-in hair extensions.",
+      "searchNames": [
+        "extensions"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6704",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Hair Clips Pack",
+      "description": "Kids hair clips.",
+      "searchNames": [
+        "kids clips"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Belt",
+      "description": "School uniform belt.",
+      "searchNames": [
+        "school belt"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Tie",
+      "description": "School uniform tie.",
+      "searchNames": [
+        "school tie"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6215",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sunglasses Case",
+      "description": "Hard sunglasses case.",
+      "searchNames": [
+        "goggle case"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Accessory Styling Session",
+      "description": "Style accessories for an outfit or event.",
+      "searchNames": [
+        "styling"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998399",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Handbag Repair",
+      "description": "Repair strap, zip or lining of a handbag.",
+      "searchNames": [
+        "bag repair"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Watch Battery Replacement",
+      "description": "Replace a watch battery.",
+      "searchNames": [
+        "watch battery"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fashion Jewellery Cleaning",
+      "description": "Clean fashion jewellery.",
+      "searchNames": [
+        "jewellery clean"
+      ],
+      "categories": [
+        "Jewellery"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gift Wrapping Accessories",
+      "description": "Gift wrap of boutique purchases.",
+      "searchNames": [
+        "gift wrap"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998399",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Personal Shopping Assistance",
+      "description": "Assisted shopping for accessories.",
+      "searchNames": [
+        "personal shopper"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998399",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Watch Strap Fitting",
+      "description": "Fit a new watch strap.",
+      "searchNames": [
+        "strap change"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Accessory Trial",
+      "description": "Try bridal hair jewellery with a hairstyle.",
+      "searchNames": [
+        "hair jewellery trial"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998399",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

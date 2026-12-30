@@ -1,0 +1,869 @@
+{
+  "products": [
+    {
+      "name": "Weekend Variety Show Ticket",
+      "description": "Admission ticket for a weekend variety evening with music, comedy and dance acts.",
+      "searchNames": [
+        "variety show ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Weekday Variety Show Ticket",
+      "description": "Admission ticket for a weekday variety evening at the entertainment venue.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Stand-Up Comedy Night Ticket",
+      "description": "Admission ticket for a live stand-up comedy night.",
+      "searchNames": [
+        "comedy ticket",
+        "standup ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Live Music Evening Ticket",
+      "description": "Admission ticket for a live band or solo music evening.",
+      "searchNames": [
+        "live music ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Kids Magic Show Ticket",
+      "description": "Child admission ticket for a weekend magic and puppet show.",
+      "searchNames": [
+        "magic show ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Family Four Show Pass",
+      "description": "Admission pass covering two adults and two children for one family show.",
+      "searchNames": [
+        "family show pass"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "VIP Lounge Show Ticket",
+      "description": "Admission ticket with lounge seating and a welcome drink for the evening show.",
+      "searchNames": [
+        "vip show ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Season Entertainment Pass",
+      "description": "Season pass covering eight scheduled variety, music and comedy evenings.",
+      "searchNames": [
+        "season pass entertainment"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Popcorn and Soft Drink Combo",
+      "description": "Salted popcorn tub with a regular fountain soft drink for show intervals.",
+      "searchNames": [
+        "popcorn combo"
+      ],
+      "categories": [
+        "Snacks",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "210690"
+    },
+    {
+      "name": "Nachos and Cold Drink Combo",
+      "description": "Nachos with cheese dip and a regular cold drink.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "210690"
+    },
+    {
+      "name": "Salted Popcorn Tub",
+      "description": "Fresh salted popcorn served in a regular tub at the concession counter.",
+      "searchNames": [
+        "popcorn"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190410"
+    },
+    {
+      "name": "Caramel Popcorn Tub",
+      "description": "Caramel-coated popcorn served in a regular tub.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190410"
+    },
+    {
+      "name": "Fountain Soft Drink Regular",
+      "description": "Regular fountain cola, lemon or orange drink.",
+      "searchNames": [
+        "cold drink"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Coca-Cola",
+        "PepsiCo"
+      ],
+      "hsnCode": "220210"
+    },
+    {
+      "name": "Mineral Water Bottle",
+      "description": "Sealed 1-litre packaged drinking water bottle.",
+      "searchNames": [
+        "water bottle"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "220110"
+    },
+    {
+      "name": "Veg Puff",
+      "description": "Baked vegetable puff sold at the interval counter.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190590"
+    },
+    {
+      "name": "Show Merchandise T-Shirt",
+      "description": "Cotton event T-shirt printed with the current show artwork.",
+      "searchNames": [
+        "event tshirt"
+      ],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Show Poster Print",
+      "description": "A3 poster of the current headline act or production.",
+      "searchNames": [
+        "show poster"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Collectible Show Badge",
+      "description": "Metal pin badge sold as a souvenir of the running production.",
+      "searchNames": [
+        "show badge"
+      ],
+      "categories": [
+        "Merchandise",
+        "Collectibles"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Photo Booth Print Pack",
+      "description": "Pack of four photo-booth prints taken in the venue lobby.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Glow Wristband Pack",
+      "description": "Pack of glow wristbands sold for evening dance and DJ nights.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Interval Snack Platter",
+      "description": "Shared platter of popcorn, nachos and two soft drinks for a group of four.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "210690"
+    },
+    {
+      "name": "Masala Peanuts Cup",
+      "description": "Cup of roasted masala peanuts sold at the concession counter.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "200819"
+    }
+  ],
+  "services": [
+    {
+      "name": "Private Hall Booking",
+      "description": "Exclusive booking of the entertainment hall for a private screening, talk or celebration.",
+      "searchNames": [
+        "hall booking"
+      ],
+      "categories": [
+        "Entertainment Services",
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Birthday Party Entertainment Package",
+      "description": "Hosted birthday slot with reserved seating, cake table and a short activity segment.",
+      "searchNames": [
+        "birthday party venue"
+      ],
+      "categories": [
+        "Entertainment Services",
+        "Event Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Corporate Entertainment Evening",
+      "description": "Curated evening for a corporate group with reserved seating and a hosted welcome.",
+      "searchNames": [
+        "corporate show"
+      ],
+      "categories": [
+        "Entertainment Services",
+        "Event Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "School Group Show Booking",
+      "description": "Daytime group booking for school students with teacher seating and a safety briefing.",
+      "searchNames": [
+        "school show"
+      ],
+      "categories": [
+        "Entertainment Services",
+        "Event Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Artist Green Room Booking",
+      "description": "Green-room booking with basic hospitality for a visiting performer.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Stage Lighting for Guest Act",
+      "description": "House lighting plot and operator support for a guest performer.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "House Sound Check",
+      "description": "Sound check session with the house PA for a visiting band or speaker.",
+      "searchNames": [
+        "sound check"
+      ],
+      "categories": [
+        "Entertainment Services",
+        "Audio Devices"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Live Streaming of Venue Show",
+      "description": "Single-camera live stream of a venue show to a private online audience.",
+      "searchNames": [
+        "live stream show"
+      ],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Event Photography Coverage",
+      "description": "On-site photography coverage of a booked entertainment evening.",
+      "searchNames": [
+        "event photographer"
+      ],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Event Videography Coverage",
+      "description": "On-site video coverage and a short highlight edit of a booked evening.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Anchor and Host Service",
+      "description": "On-stage anchor for introductions, games and prize announcements.",
+      "searchNames": [
+        "emcee",
+        "anchor"
+      ],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999629"
+    },
+    {
+      "name": "DJ Night Setup",
+      "description": "DJ console, playlist and operator for a private dance night at the venue.",
+      "searchNames": [
+        "dj night"
+      ],
+      "categories": [
+        "Entertainment Services",
+        "DJ Equipment"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Kids Activity Hosting",
+      "description": "Hosted games, magic and craft activity for a children's party slot.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Wheelchair Guest Assistance",
+      "description": "Reserved accessible seating and usher support for a wheelchair guest.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Lost and Found Handling",
+      "description": "Logged search and return of items left in the auditorium or lobby.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Group Seat Blocking",
+      "description": "Advance blocking of adjacent seats for a group of ten or more guests.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Show Merchandise Stall Setup",
+      "description": "Setup of a merchandise stall in the lobby for a visiting production.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Backstage Tour",
+      "description": "Guided backstage tour covering stage, lighting and green rooms after a show.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Meet and Greet with Artist",
+      "description": "Timed meet-and-greet slot with the headline artist after the show.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Venue Decoration for Private Event",
+      "description": "Basic stage and lobby decoration for a private celebration booking.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services",
+        "Decor"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Catering Coordination for Show",
+      "description": "Coordination of interval snacks or a private buffet with the venue kitchen partner.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Security Briefing for Private Event",
+      "description": "Pre-event briefing and extra usher deployment for a private booking.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Rehearsal Slot Booking",
+      "description": "Paid rehearsal slot on the main stage before a public performance.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Costume and Prop Storage",
+      "description": "Short-term storage of costumes and props for a visiting troupe.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Ticket Counter Group Sale",
+      "description": "Assisted bulk ticket sale and invoice for schools, offices or clubs.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Online Show Booking Support",
+      "description": "Assisted online seat selection and booking confirmation for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Annual Entertainment Membership",
+      "description": "Membership enrolment with priority booking and concession discounts for the year.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Open Mic Night Hosting",
+      "description": "Hosted open-mic slot with house sound and a timed performer list.",
+      "searchNames": [
+        "open mic"
+      ],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Karaoke Night Hosting",
+      "description": "Hosted karaoke evening with house tracks, microphones and scoring.",
+      "searchNames": [
+        "karaoke"
+      ],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Magic Workshop for Kids",
+      "description": "Weekend workshop teaching simple magic routines to children.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Dance Floor Slot",
+      "description": "Reserved dance-floor slot with house lighting after a live music set.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Celebrity Appearance Coordination",
+      "description": "Coordination of a short celebrity appearance, security path and photo slot.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Press Preview Hosting",
+      "description": "Hosted press preview with reserved media seating and a short Q and A.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "After-Party Hall Extension",
+      "description": "Extension of hall hire after the main show for a private after-party.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Subtitle and Caption Support",
+      "description": "On-screen caption support for a talk or comedy show aimed at mixed-language audiences.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Sign Language Interpreter Booking",
+      "description": "Booking of a sign-language interpreter for a scheduled public show.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Parking Slot Reservation",
+      "description": "Reserved parking slot for a VIP or differently-abled guest on show night.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Cloakroom Service",
+      "description": "Cloakroom deposit and retrieval of bags and jackets during a show.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "First Aid Desk Support",
+      "description": "On-site first-aid desk cover during a public entertainment evening.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services",
+        "First Aid"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Guest List Management",
+      "description": "Door management of a private guest list with wristbands and check-in.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Sponsor Branding Setup",
+      "description": "Setup of sponsor standees, LED loops and stage mentions for a branded show.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Post-Show Feedback Session",
+      "description": "Facilitated audience feedback session after a preview performance.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Talent Audition Slot",
+      "description": "Timed audition slot with house sound for singers, comics or dancers.",
+      "searchNames": [
+        "audition"
+      ],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Workshop on Stage Presence",
+      "description": "Short workshop on mic technique, stage movement and audience connect.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Family Lounge Reservation",
+      "description": "Reservation of the family lounge for interval seating away from the main foyer.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Late Night DJ Aftershow",
+      "description": "Late-night DJ set in the lounge after the main ticketed show.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Community Cultural Evening",
+      "description": "Hosted community evening for a resident association or cultural group.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Charity Show Production Support",
+      "description": "Production support for a charity fundraiser using the house stage and crew.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Influencer Content Slot",
+      "description": "Timed lobby and stage slot for creator photos and short videos before doors open.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Multilingual Hosting Add-On",
+      "description": "Additional host support in Hindi and English for a mixed audience show.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999629"
+    },
+    {
+      "name": "Show Cancellation Rebooking",
+      "description": "Rebooking of tickets to another date after a cancelled or postponed show.",
+      "searchNames": [],
+      "categories": [
+        "Entertainment Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999692"
+    }
+  ],
+  "packages": []
+}

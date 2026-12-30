@@ -1,0 +1,666 @@
+{
+  "products": [
+    {
+      "name": "Business Plan Template Pack",
+      "description": "Printed and digital business plan templates.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Strategy Workshop Workbook",
+      "description": "Workbook used in strategy workshops.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Process Mapping Toolkit",
+      "description": "Templates for mapping business processes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "KPI Dashboard Spreadsheet USB",
+      "description": "USB with KPI dashboard spreadsheets.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100"
+    },
+    {
+      "name": "SOP Template Binder",
+      "description": "Binder of standard operating procedure templates.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Market Research Questionnaire Pack",
+      "description": "Printed questionnaire pack for field research.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Consulting Proposal Folder",
+      "description": "Presentation folder for consulting proposals.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Change Management Playbook",
+      "description": "Printed playbook for organisational change.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Startup Pitch Deck Template",
+      "description": "Pitch deck template pack for founders.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Training Manual Operations",
+      "description": "Operations training manual for client teams.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Balanced Scorecard Template",
+      "description": "Balanced scorecard template sheets.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Client Discovery Checklist",
+      "description": "Discovery checklist used at engagement start.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    }
+  ],
+  "services": [
+    {
+      "name": "Business Diagnostic Consultation",
+      "description": "Diagnostic consultation on growth, cost and operations.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Online Consulting Session",
+      "description": "Video consulting session on a defined business question.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Business Plan Preparation",
+      "description": "Preparation of a business plan for lenders or investors.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Go To Market Strategy",
+      "description": "Go-to-market strategy for a product or city launch.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Market Entry Study",
+      "description": "Study of demand, competition and entry options.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Competitor Benchmarking",
+      "description": "Benchmarking of competitors on price, offer and reach.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Pricing Strategy Advisory",
+      "description": "Advisory on pricing, discounts and pack architecture.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Sales Process Design",
+      "description": "Design of lead, pipeline and closing process.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Operations Process Mapping",
+      "description": "Mapping of current operations and bottlenecks.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "SOP Writing Engagement",
+      "description": "Writing of standard operating procedures.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Cost Reduction Review",
+      "description": "Review of costs with savings recommendations.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Organisation Structure Design",
+      "description": "Design of roles, reporting and spans of control.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "KPI Framework Design",
+      "description": "Design of KPIs and a review cadence.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Change Management Workshop",
+      "description": "Workshop to plan adoption of a new process or system.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Leadership Offsite Facilitation",
+      "description": "Facilitation of a leadership offsite.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Startup Mentoring Session",
+      "description": "Mentoring session for early-stage founders.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Investor Pitch Coaching",
+      "description": "Coaching on investor pitch narrative and numbers.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Franchise Model Design",
+      "description": "Design of a franchise operating model.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Retail Store Format Study",
+      "description": "Study of store format, range and staffing.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Customer Journey Mapping",
+      "description": "Mapping of customer journey and service gaps.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Digital Transformation Roadmap",
+      "description": "Roadmap for systems, data and digital channels.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "ERP Selection Advisory",
+      "description": "Advisory on ERP shortlist and evaluation.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Supply Chain Review",
+      "description": "Review of sourcing, inventory and fulfilment.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Vendor Evaluation Support",
+      "description": "Support to evaluate vendors against a scorecard.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Mystery Shopping Coordination",
+      "description": "Coordination of mystery shopping visits.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Employee Engagement Survey",
+      "description": "Design and analysis of an engagement survey.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Training Needs Assessment",
+      "description": "Assessment of training needs for a team.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Management Training Workshop",
+      "description": "Workshop on planning, delegation and reviews.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Project Management Office Setup",
+      "description": "Setup of a light PMO and reporting pack.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Turnaround Advisory Month",
+      "description": "Monthly turnaround advisory for a stressed unit.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Family Business Governance Advisory",
+      "description": "Advisory on family business roles and councils.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Export Readiness Assessment",
+      "description": "Assessment of export readiness and documentation.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Feasibility Study",
+      "description": "Feasibility study for a new unit or product line.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Due Diligence Commercial",
+      "description": "Commercial due diligence for a transaction.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Post Merger Integration Planning",
+      "description": "Planning of post-merger integration workstreams.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Site Visit Operations Review",
+      "description": "On-site review of a plant, store or warehouse.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Monthly Consulting Retainer",
+      "description": "Monthly retainer for ongoing consulting access.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Board Presentation Preparation",
+      "description": "Preparation of a board or investor presentation.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Risk Register Workshop",
+      "description": "Workshop to build an enterprise risk register.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Customer Satisfaction Study",
+      "description": "Study of customer satisfaction and complaints.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Brand Positioning Workshop",
+      "description": "Workshop to define brand positioning.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "New Product Concept Test",
+      "description": "Concept test design and readout for a new product.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Call Centre Process Review",
+      "description": "Review of call centre scripts and SLAs.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Warehouse Layout Advisory",
+      "description": "Advisory on warehouse layout and slotting.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Sustainability Baseline Review",
+      "description": "Baseline review of energy, waste and reporting.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Grant Proposal Consulting",
+      "description": "Consulting support to prepare a grant proposal.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "ISO Readiness Consulting",
+      "description": "Readiness consulting for ISO management systems.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Mystery Audit of Franchisee",
+      "description": "On-site audit of a franchisee against standards.",
+      "searchNames": [],
+      "categories": [
+        "Consulting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998311"
+    }
+  ],
+  "packages": []
+}

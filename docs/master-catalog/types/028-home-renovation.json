@@ -1,0 +1,1653 @@
+{
+  "businessTypeId": 28,
+  "businessTypeName": "Home Renovation",
+  "businessTypeStatus": 1,
+  "description": "Renovates and remodels residential properties.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Vitrified Floor Tile 800x800 mm",
+      "description": "Large-format vitrified tile used in living and bedroom renovation.",
+      "searchNames": [
+        "vitrified tile"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Kajaria"
+      ],
+      "hsnCode": "69072100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anti Skid Bathroom Floor Tile",
+      "description": "Anti-skid tile for renovated bathroom floors.",
+      "searchNames": [
+        "bathroom tile"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Somany"
+      ],
+      "hsnCode": "69072200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Asian Paints Royale Interior Emulsion 10 L",
+      "description": "Premium interior emulsion for renovated rooms.",
+      "searchNames": [
+        "interior paint"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Asian Paints"
+      ],
+      "hsnCode": "32091090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Berger WeatherCoat Exterior Paint 10 L",
+      "description": "Exterior weatherproof paint for renovated facades and balconies.",
+      "searchNames": [
+        "exterior paint"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Berger"
+      ],
+      "hsnCode": "32091090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wall Putty 20 kg",
+      "description": "Wall putty for renovated interior surfaces before paint.",
+      "searchNames": [
+        "putty"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Birla White"
+      ],
+      "hsnCode": "32141000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tile Adhesive 20 kg",
+      "description": "Tile adhesive for renovation flooring and wall tiling.",
+      "searchNames": [
+        "tile adhesive"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Roff"
+      ],
+      "hsnCode": "32149090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Epoxy Tile Grout 1 kg",
+      "description": "Epoxy grout for kitchen and bathroom tile joints.",
+      "searchNames": [
+        "epoxy grout"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "32149090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dr Fixit Waterproofing Coat 20 L",
+      "description": "Waterproof coating for bathrooms, balconies and terraces during renovation.",
+      "searchNames": [
+        "waterproofing"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Dr. Fixit"
+      ],
+      "hsnCode": "38244090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CPVC Pipe 3/4 inch Length",
+      "description": "CPVC pipe for replacing old bathroom and kitchen water lines.",
+      "searchNames": [
+        "cpvc"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Astral"
+      ],
+      "hsnCode": "39172390",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PVC Waste Pipe 75 mm Length",
+      "description": "PVC waste pipe for renovated kitchen and bathroom drains.",
+      "searchNames": [
+        "waste pipe"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Supreme"
+      ],
+      "hsnCode": "39172390",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jaquar Basin Mixer",
+      "description": "Chrome basin mixer for a renovated bathroom.",
+      "searchNames": [
+        "basin mixer"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Jaquar"
+      ],
+      "hsnCode": "84818020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wall Hung EWC Toilet",
+      "description": "Wall-hung WC with concealed cistern for bathroom renovation.",
+      "searchNames": [
+        "wall hung toilet"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Hindware"
+      ],
+      "hsnCode": "69101000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wash Basin Counter Top",
+      "description": "Counter-top wash basin for a renovated vanity.",
+      "searchNames": [
+        "wash basin"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Cera"
+      ],
+      "hsnCode": "69101000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Sink Quartz Single Bowl",
+      "description": "Single-bowl quartz kitchen sink for kitchen renovation.",
+      "searchNames": [
+        "quartz sink"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "39221000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Kitchen Shutter Laminate",
+      "description": "Laminate shutter for replacing old kitchen cabinets.",
+      "searchNames": [
+        "kitchen shutter"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94034000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Close Hinge Pack",
+      "description": "Soft-close hinges for renovated kitchen and wardrobe shutters.",
+      "searchNames": [
+        "soft close hinge"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Hettich"
+      ],
+      "hsnCode": "83021010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Telescopic Channel 18 inch",
+      "description": "Telescopic drawer channels for modular renovation work.",
+      "searchNames": [
+        "drawer channel"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "83024200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flush Door 30 mm",
+      "description": "Flush door shutter for replacing damaged internal doors.",
+      "searchNames": [
+        "internal door"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "44182010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "UPVC Sliding Window",
+      "description": "UPVC sliding window for replacing old wooden or MS windows.",
+      "searchNames": [
+        "upvc window"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Fenesta"
+      ],
+      "hsnCode": "39252000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aluminium Mosquito Mesh Window",
+      "description": "Aluminium window with mosquito mesh for renovated openings.",
+      "searchNames": [
+        "mesh window"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "76101000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "False Ceiling Grid Tile 2x2",
+      "description": "Grid ceiling tile for renovating office-like rooms or kitchens.",
+      "searchNames": [
+        "grid ceiling"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "68099000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gypsum Board 12 mm",
+      "description": "Gypsum board for renovation false ceilings.",
+      "searchNames": [
+        "gypsum"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "68091100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Panel Light 15 W",
+      "description": "LED panel light for renovated rooms.",
+      "searchNames": [
+        "led panel"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "94054200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Switch Plate Set",
+      "description": "Modular switches and plates to replace old electrical accessories.",
+      "searchNames": [
+        "modular switches"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Anchor"
+      ],
+      "hsnCode": "85365090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "FR House Wire 1.5 sq mm Coil",
+      "description": "FR copper wire for lighting circuit replacement.",
+      "searchNames": [
+        "electrical wire"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Havells"
+      ],
+      "hsnCode": "85444999",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "MCB Distribution Box 8 Way",
+      "description": "8-way MCB distribution box for a renovated flat.",
+      "searchNames": [
+        "mcb box"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Havells"
+      ],
+      "hsnCode": "85371000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geyser 15 L Storage",
+      "description": "15 litre storage geyser for a renovated bathroom.",
+      "searchNames": [
+        "geyser"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "AO Smith"
+      ],
+      "hsnCode": "85161000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Chimney 90 cm",
+      "description": "90 cm chimney for kitchen renovation.",
+      "searchNames": [
+        "kitchen chimney"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Elica"
+      ],
+      "hsnCode": "84146000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RO Water Purifier",
+      "description": "RO purifier installed during kitchen renovation.",
+      "searchNames": [
+        "water purifier"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Kent"
+      ],
+      "hsnCode": "84212190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wooden Laminate Flooring Pack",
+      "description": "Laminate wooden flooring pack for bedroom renovation.",
+      "searchNames": [
+        "laminate flooring"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44111400",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SPC Flooring Plank Pack",
+      "description": "SPC waterproof flooring planks for renovation.",
+      "searchNames": [
+        "spc flooring"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39181090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wallpaper Roll for Renovation",
+      "description": "Wallpaper roll for a feature wall refresh.",
+      "searchNames": [
+        "wallpaper"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "48142000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curtain Rod and Bracket Set",
+      "description": "Curtain rod set installed after painting and flooring.",
+      "searchNames": [
+        "curtain rod"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "83024110",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bathroom Exhaust Fan 150 mm",
+      "description": "Exhaust fan for renovated bathrooms and kitchens.",
+      "searchNames": [
+        "exhaust fan"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Havells"
+      ],
+      "hsnCode": "84145190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Debris Collection Bag Pack",
+      "description": "Heavy bags for renovation debris before municipal pickup.",
+      "searchNames": [
+        "debris bags"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39232990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Full Home Renovation Turnkey",
+      "description": "Turnkey renovation of an occupied or vacant home covering civil, MEP and finishes.",
+      "searchNames": [
+        "home renovation",
+        "ghar renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "2 BHK Flat Renovation",
+      "description": "Renovation package for a typical 2 BHK including kitchen, bathrooms and painting.",
+      "searchNames": [
+        "2bhk renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3 BHK Flat Renovation",
+      "description": "Renovation package for a typical 3 BHK with flooring, kitchen and bathrooms.",
+      "searchNames": [
+        "3bhk renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bathroom Renovation Complete",
+      "description": "Demolish and rebuild a bathroom with waterproofing, plumbing, tiling and fittings.",
+      "searchNames": [
+        "bathroom renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Renovation Complete",
+      "description": "Renovate kitchen civil, plumbing, electrical, tiling and modular units.",
+      "searchNames": [
+        "kitchen renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Living Room Makeover",
+      "description": "Flooring, painting, lighting and TV wall refresh for a living room.",
+      "searchNames": [
+        "living room renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bedroom Renovation",
+      "description": "Bedroom flooring, wardrobe coordination, painting and lighting.",
+      "searchNames": [
+        "bedroom renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Balcony Renovation and Waterproofing",
+      "description": "Balcony waterproofing, flooring, railing paint and drainage correction.",
+      "searchNames": [
+        "balcony renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Terrace Waterproofing and Tiling",
+      "description": "Terrace repair, waterproofing and optional china mosaic or tile finish.",
+      "searchNames": [
+        "terrace renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Internal Painting of Flat",
+      "description": "Putty, primer and paint for walls and ceilings of a flat.",
+      "searchNames": [
+        "flat painting"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exterior Painting of Independent House",
+      "description": "External putty, primer and weatherproof paint for a house.",
+      "searchNames": [
+        "house painting"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flooring Replacement",
+      "description": "Remove old flooring and lay new tiles, marble or wooden flooring.",
+      "searchNames": [
+        "flooring replacement"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Marble or Granite Flooring Polish",
+      "description": "Diamond polish of existing marble or granite floors.",
+      "searchNames": [
+        "marble polish"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "False Ceiling Replacement",
+      "description": "Remove damaged ceiling and install new gypsum or grid ceiling.",
+      "searchNames": [
+        "ceiling renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electrical Rewiring of Old Flat",
+      "description": "Replace old wiring, switches and DB in an ageing flat.",
+      "searchNames": [
+        "rewiring"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plumbing Line Replacement",
+      "description": "Replace corroded GI or old PVC lines with CPVC and new drains.",
+      "searchNames": [
+        "plumbing replacement"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Door and Window Replacement",
+      "description": "Replace damaged doors and windows with flush, UPVC or aluminium units.",
+      "searchNames": [
+        "door window replacement"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seepage and Dampness Treatment",
+      "description": "Diagnose and treat wall seepage, terrace leakage and bathroom dampness.",
+      "searchNames": [
+        "seepage treatment"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crack Repair and Structural Patch",
+      "description": "Repair plaster cracks and minor RCC spalling after engineer advice.",
+      "searchNames": [
+        "crack repair"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "POP and Wall Texture Work",
+      "description": "POP punning, texture and simple moulding during renovation.",
+      "searchNames": [
+        "pop renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Kitchen Retrofit",
+      "description": "Replace shutters, hardware and counter without full civil demolition.",
+      "searchNames": [
+        "kitchen retrofit"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wardrobe Retrofit",
+      "description": "Repair or replace wardrobe shutters, internals and loft.",
+      "searchNames": [
+        "wardrobe repair"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chimney and Hob Installation",
+      "description": "Install chimney, hob and gas pipeline coordination in a renovated kitchen.",
+      "searchNames": [
+        "chimney installation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geyser and Bathroom Fitting Replacement",
+      "description": "Replace geyser, mixers, health faucet and accessories.",
+      "searchNames": [
+        "bathroom fittings replacement"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Society Flat Interior Civil Work",
+      "description": "Civil work inside a society flat following society renovation rules.",
+      "searchNames": [
+        "society flat renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Society Renovation Permission Assistance",
+      "description": "Help owners submit society renovation applications and deposits.",
+      "searchNames": [
+        "society renovation noc"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998323",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Renovation Site Measurement and Estimate",
+      "description": "Measure rooms and prepare a renovation estimate.",
+      "searchNames": [
+        "renovation estimate"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998323",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Renovation Design Consultation",
+      "description": "Consultation on layout changes, finishes and budget for a remodel.",
+      "searchNames": [
+        "renovation consultation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3D Views for Renovation Proposal",
+      "description": "3D views of proposed kitchen, bathroom or living makeover.",
+      "searchNames": [
+        "renovation 3d"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Debris Removal After Renovation",
+      "description": "Collect and dispose renovation debris as per local rules.",
+      "searchNames": [
+        "debris removal"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998533",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Post Renovation Deep Cleaning",
+      "description": "Deep clean after civil and painting work.",
+      "searchNames": [
+        "post renovation cleaning"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998533",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waterproofing of Wet Areas",
+      "description": "Waterproof bathrooms, utility and balcony wet areas before tiling.",
+      "searchNames": [
+        "wet area waterproofing"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tile Grouting and Silicone Finishing",
+      "description": "Grout tile joints and apply silicone at wet junctions.",
+      "searchNames": [
+        "grouting"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wooden Floor Sanding and Polish",
+      "description": "Sand and polish existing wooden floors.",
+      "searchNames": [
+        "wood floor polish"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Railing Repair and Paint",
+      "description": "Repair and paint balcony or staircase railings.",
+      "searchNames": [
+        "railing paint"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Main Door Polish and Hardware",
+      "description": "Polish main door and replace locks, handles and stoppers.",
+      "searchNames": [
+        "main door polish"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mosquito Mesh Installation",
+      "description": "Install mesh on windows, ventilators and balconies.",
+      "searchNames": [
+        "mosquito mesh"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inverter and Electrical Load Upgrade",
+      "description": "Upgrade DB and points to support inverter, AC and kitchen loads.",
+      "searchNames": [
+        "electrical upgrade"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "AC Copper Piping Concealment",
+      "description": "Conceal AC copper piping and drain during renovation.",
+      "searchNames": [
+        "ac piping"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Utility and Dry Balcony Renovation",
+      "description": "Renovate utility area with tiling, plumbing and storage.",
+      "searchNames": [
+        "utility renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pooja Room Renovation",
+      "description": "Renovate pooja room finishes, lighting and storage.",
+      "searchNames": [
+        "pooja room renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Staircase Renovation in Duplex",
+      "description": "Renovate duplex staircase treads, railing and lighting.",
+      "searchNames": [
+        "staircase renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Independent House External Repair",
+      "description": "External plaster repair, waterproofing and paint for an old house.",
+      "searchNames": [
+        "house external repair"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Compound Wall Repair and Paint",
+      "description": "Repair and paint compound wall and gate.",
+      "searchNames": [
+        "compound wall repair"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monsoon Leak Repair Visit",
+      "description": "Urgent visit to locate and temporarily arrest monsoon leaks.",
+      "searchNames": [
+        "leak repair"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Renovation Supervision Visit",
+      "description": "Supervisor visit to check quality and progress of ongoing renovation.",
+      "searchNames": [
+        "renovation supervision"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998323",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Snag Closure After Renovation",
+      "description": "Close punch-list items before final payment and handover.",
+      "searchNames": [
+        "renovation snags"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Renovation Consultation",
+      "description": "Video consultation using client photos and rough measurements.",
+      "searchNames": [
+        "online renovation consult"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998323",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Showroom Finish Selection Visit",
+      "description": "Accompany client to select tiles, sanitaryware and lights.",
+      "searchNames": [
+        "finish selection"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Partial Room Renovation While Occupied",
+      "description": "Phase renovation so the family can continue living in the home.",
+      "searchNames": [
+        "occupied home renovation"
+      ],
+      "categories": [
+        "Construction Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "995411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,871 @@
+{
+  "products": [
+    {
+      "name": "Savings Cheque Book",
+      "description": "Cheque book issued for a savings bank account.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Current Account Cheque Book",
+      "description": "Cheque book issued for a current account.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Bank Passbook",
+      "description": "Passbook printed for a savings account.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Gold Coin 1 gram Bank",
+      "description": "1 gram gold coin sold at the bank branch.",
+      "searchNames": [],
+      "categories": [
+        "Gold Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "71081300"
+    },
+    {
+      "name": "Gold Coin 5 gram Bank",
+      "description": "5 gram gold coin sold at the bank branch.",
+      "searchNames": [],
+      "categories": [
+        "Gold Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "71081300"
+    },
+    {
+      "name": "Gold Coin 10 gram Bank",
+      "description": "10 gram gold coin sold at the bank branch.",
+      "searchNames": [],
+      "categories": [
+        "Gold Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "71081300"
+    },
+    {
+      "name": "Demand Draft Instrument",
+      "description": "Demand draft issued against payment at the branch.",
+      "searchNames": [
+        "DD"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Pay Order Instrument",
+      "description": "Pay order issued for local payments.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Debit Card Kit",
+      "description": "Debit card and PIN mailer issued to the account holder.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "85235290"
+    }
+  ],
+  "services": [
+    {
+      "name": "Savings Account Opening",
+      "description": "Open a resident savings account with KYC.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Current Account Opening",
+      "description": "Open a current account for a firm or company.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Salary Account Opening",
+      "description": "Open a salary account against an employer letter.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Jan Dhan Account Opening",
+      "description": "Open a basic savings account under Jan Dhan.",
+      "searchNames": [
+        "Jan Dhan"
+      ],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Fixed Deposit Opening",
+      "description": "Open a fixed deposit and print the advice.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Recurring Deposit Opening Bank",
+      "description": "Open a recurring deposit at the branch.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Tax Saver FD Opening",
+      "description": "Open a 5-year tax saver fixed deposit.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Senior Citizen FD Opening",
+      "description": "Open a senior citizen fixed deposit.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Home Loan Sanction Process",
+      "description": "Process and sanction a home loan.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Personal Loan Sanction Process",
+      "description": "Process and sanction a personal loan.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Gold Loan Sanction Process",
+      "description": "Appraise gold ornaments and sanction a gold loan.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Vehicle Loan Sanction Process",
+      "description": "Process a new or used vehicle loan.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Education Loan Sanction Process",
+      "description": "Process an education loan.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "MSME Cash Credit Limit",
+      "description": "Sanction a cash credit limit for an MSME.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Overdraft Against FD",
+      "description": "Open an overdraft against a fixed deposit.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Credit Card Issue",
+      "description": "Issue a credit card after approval.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Debit Card Issue",
+      "description": "Issue a debit card for an account.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Debit Card PIN Reset",
+      "description": "Reset a debit card PIN at the branch or ATM helpdesk.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Cheque Book Issue",
+      "description": "Issue a new cheque book against a request.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Stop Payment of Cheque",
+      "description": "Register stop payment on a cheque.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Demand Draft Issue",
+      "description": "Issue a demand draft.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "NEFT Transfer at Branch",
+      "description": "Initiate an NEFT transfer at the branch.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "RTGS Transfer at Branch",
+      "description": "Initiate an RTGS transfer at the branch.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "IMPS Transfer Assistance",
+      "description": "Help complete an IMPS transfer.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Cash Deposit at Branch",
+      "description": "Accept a cash deposit into an account.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Cash Withdrawal at Branch",
+      "description": "Pay cash against a withdrawal form or cheque.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Locker Allotment",
+      "description": "Allot a safe deposit locker.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Locker Operation Visit",
+      "description": "Accompany the customer for a locker operation.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Account Statement Print",
+      "description": "Print a stamped account statement.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Interest Certificate Bank",
+      "description": "Issue an interest certificate.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Balance Certificate",
+      "description": "Issue a balance certificate.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "KYC Re-verification",
+      "description": "Complete periodic KYC re-verification.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Nomination Registration",
+      "description": "Register or change nomination.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Mobile Number Update",
+      "description": "Update the registered mobile number.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Address Update Bank",
+      "description": "Update the account address with proof.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Aadhaar Seeding Bank",
+      "description": "Seed Aadhaar for DBT and AePS.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Internet Banking Activation",
+      "description": "Activate internet banking and issue credentials.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Mobile Banking Activation",
+      "description": "Activate mobile banking on the registered number.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "UPI ID Linking",
+      "description": "Link a UPI ID to the bank account.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Positive Pay Registration",
+      "description": "Register cheque details under positive pay.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "NRE Account Opening",
+      "description": "Open an NRE account for an NRI.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "NRO Account Opening",
+      "description": "Open an NRO account for an NRI.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "FCNR Deposit Booking",
+      "description": "Book an FCNR deposit.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Inward Remittance Credit",
+      "description": "Credit an inward foreign remittance.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Outward Remittance Bank",
+      "description": "Process an outward remittance.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Forex Cash Sale",
+      "description": "Sell foreign currency notes for travel.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Forex Card Reload",
+      "description": "Reload a prepaid forex card.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "PPF Account Opening Bank",
+      "description": "Open a PPF account at the branch.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Sukanya Account Opening Bank",
+      "description": "Open a Sukanya Samriddhi account.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "SCSS Account Opening Bank",
+      "description": "Open a Senior Citizen Savings Scheme account.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "APY Enrolment",
+      "description": "Enrol a customer in Atal Pension Yojana.",
+      "searchNames": [
+        "APY"
+      ],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997154"
+    },
+    {
+      "name": "PMJJBY Enrolment",
+      "description": "Enrol a customer in PMJJBY life cover.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997151"
+    },
+    {
+      "name": "PMSBY Enrolment",
+      "description": "Enrol a customer in PMSBY accident cover.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Standing Instruction Setup",
+      "description": "Set a standing instruction for EMI or SIP.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "ECS Mandate Registration",
+      "description": "Register an ECS or NACH mandate.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan EMI Collection",
+      "description": "Collect a loan EMI at the branch.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Loan Foreclosure Statement",
+      "description": "Issue a foreclosure statement for a loan.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Account Closure",
+      "description": "Close a savings or current account.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Deceased Claim Settlement",
+      "description": "Process a deceased claim on deposits.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Doorstep Cash Delivery",
+      "description": "Deliver cash at the customer's doorstep where offered.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Video KYC Account Opening",
+      "description": "Open an account through video KYC.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Merchant QR Onboarding Bank",
+      "description": "Issue a merchant QR for a current account.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Bank Guarantee Issue",
+      "description": "Issue a bank guarantee against a limit.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "997120"
+    },
+    {
+      "name": "Letter of Credit Issue",
+      "description": "Issue a letter of credit for trade.",
+      "searchNames": [],
+      "categories": [
+        "Banking Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "997120"
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,845 @@
+{
+  "products": [
+    {
+      "name": "Power Tiller 8 HP",
+      "description": "Eight horsepower power tiller for small farms.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84321000"
+    },
+    {
+      "name": "Power Weeder",
+      "description": "Walk-behind power weeder for inter-row weeding.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84322990"
+    },
+    {
+      "name": "Mini Tractor 18 HP",
+      "description": "Compact 18 HP tractor for orchards and small holdings.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "87019100"
+    },
+    {
+      "name": "Tractor 35 HP",
+      "description": "Thirty-five horsepower farm tractor.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "87019200"
+    },
+    {
+      "name": "Tractor 45 HP",
+      "description": "Forty-five horsepower farm tractor.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "87019300"
+    },
+    {
+      "name": "Rotavator 5 ft",
+      "description": "Five-foot rotavator for tractor mounting.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84328020"
+    },
+    {
+      "name": "Cultivator 9 Tyne",
+      "description": "Nine-tyne tractor cultivator.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84322910"
+    },
+    {
+      "name": "Disc Harrow",
+      "description": "Tractor disc harrow for primary tillage.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84322100"
+    },
+    {
+      "name": "MB Plough 2 Bottom",
+      "description": "Two-bottom mouldboard plough.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84321010"
+    },
+    {
+      "name": "Disc Plough 2 Disc",
+      "description": "Two-disc plough for hard soils.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84321020"
+    },
+    {
+      "name": "Seed Drill 9 Row",
+      "description": "Nine-row tractor seed drill.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84323000"
+    },
+    {
+      "name": "Paddy Transplanter Walk Behind",
+      "description": "Walk-behind paddy transplanter.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84323000"
+    },
+    {
+      "name": "Reaper Binder",
+      "description": "Reaper binder for wheat and paddy harvest.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84335100"
+    },
+    {
+      "name": "Combine Harvester Mini",
+      "description": "Mini combine harvester for small farms.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84335100"
+    },
+    {
+      "name": "Thresher Multi Crop",
+      "description": "Multi-crop thresher.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84335200"
+    },
+    {
+      "name": "Chaff Cutter Electric",
+      "description": "Electric chaff cutter for dairy fodder.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84361000"
+    },
+    {
+      "name": "Chaff Cutter Manual",
+      "description": "Manual chaff cutter.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84361000"
+    },
+    {
+      "name": "Knapsack Sprayer 16 L",
+      "description": "Sixteen-litre manual knapsack sprayer.",
+      "searchNames": [
+        "spray pump"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84244100"
+    },
+    {
+      "name": "Battery Sprayer 16 L",
+      "description": "Battery-operated knapsack sprayer.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84244100"
+    },
+    {
+      "name": "Power Sprayer Portable",
+      "description": "Portable power sprayer with hose.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84244900"
+    },
+    {
+      "name": "Boom Sprayer Tractor",
+      "description": "Tractor-mounted boom sprayer.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84244900"
+    },
+    {
+      "name": "Fogging Machine Agricultural",
+      "description": "Agricultural fogging machine.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84244900"
+    },
+    {
+      "name": "Brush Cutter",
+      "description": "Petrol brush cutter for bunds and weeds.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84672900"
+    },
+    {
+      "name": "Earth Auger",
+      "description": "Earth auger for pit digging.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84306900"
+    },
+    {
+      "name": "Water Pump 1 HP",
+      "description": "One horsepower irrigation water pump.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84137010"
+    },
+    {
+      "name": "Water Pump 3 HP",
+      "description": "Three horsepower irrigation pump.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84137010"
+    },
+    {
+      "name": "Submersible Pump 1 HP",
+      "description": "One horsepower submersible pump.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84137010"
+    },
+    {
+      "name": "Diesel Pump Set 5 HP",
+      "description": "Five horsepower diesel pump set.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84137091"
+    },
+    {
+      "name": "Drip Irrigation Kit 1 Acre",
+      "description": "Drip kit sized for one acre.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84248100"
+    },
+    {
+      "name": "Sprinkler Irrigation Kit",
+      "description": "Sprinkler kit for field irrigation.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84248100"
+    },
+    {
+      "name": "HDPE Irrigation Pipe 63 mm",
+      "description": "Sixty-three millimetre HDPE irrigation pipe.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39172110"
+    },
+    {
+      "name": "PVC Delivery Pipe 3 inch",
+      "description": "Three-inch PVC delivery pipe.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39172390"
+    },
+    {
+      "name": "Garden Hose Agricultural 30 m",
+      "description": "Thirty-metre agricultural hose.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39173290"
+    },
+    {
+      "name": "Sickle Farm",
+      "description": "Hand sickle for harvest and fodder cutting.",
+      "searchNames": [
+        "daranti"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82011000"
+    },
+    {
+      "name": "Spade Farm",
+      "description": "Farm spade for digging.",
+      "searchNames": [
+        "phawda"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82011000"
+    },
+    {
+      "name": "Pickaxe Farm",
+      "description": "Pickaxe for hard soil and bund work.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82013000"
+    },
+    {
+      "name": "Garden Hoe",
+      "description": "Hoe for weeding and earthing up.",
+      "searchNames": [
+        "khurpi style hoe"
+      ],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82013000"
+    },
+    {
+      "name": "Crowbar Farm",
+      "description": "Crowbar for fencing and pit work.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "82055990"
+    },
+    {
+      "name": "Wheelbarrow Farm",
+      "description": "Farm wheelbarrow for manure and produce.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "87168020"
+    },
+    {
+      "name": "Tarpaulin Farm 18x24 ft",
+      "description": "Heavy farm tarpaulin for grain covering.",
+      "searchNames": [
+        "tirpal"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "63061200"
+    },
+    {
+      "name": "Grain Moisture Meter",
+      "description": "Handheld grain moisture meter.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "90258090"
+    },
+    {
+      "name": "Soil pH Meter Handheld",
+      "description": "Handheld soil pH meter.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "90278090"
+    },
+    {
+      "name": "Tractor Trailer 2 Wheel",
+      "description": "Two-wheel tractor trailer.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "87162000"
+    },
+    {
+      "name": "Tractor Trailer 4 Wheel",
+      "description": "Four-wheel tractor trailer.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "87162000"
+    },
+    {
+      "name": "Cage Wheel Set",
+      "description": "Cage wheel set for wet paddy fields.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "87087000"
+    },
+    {
+      "name": "Tractor Front Weight",
+      "description": "Front ballast weight for tractors.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84329090"
+    },
+    {
+      "name": "PTO Shaft",
+      "description": "Power take-off shaft for implements.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84831099"
+    },
+    {
+      "name": "Rotavator Blade Set",
+      "description": "Replacement rotavator blade set.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84329090"
+    },
+    {
+      "name": "Sprayer Nozzle Set",
+      "description": "Replacement nozzle set for farm sprayers.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84249000"
+    },
+    {
+      "name": "Engine Oil Farm 5 L",
+      "description": "Engine oil for tractors and pump sets.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids"
+      ],
+      "brands": [],
+      "hsnCode": "27101980"
+    },
+    {
+      "name": "Hydraulic Oil 5 L",
+      "description": "Hydraulic oil for tractor systems.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids"
+      ],
+      "brands": [],
+      "hsnCode": "27101980"
+    },
+    {
+      "name": "Grease Farm 1 kg",
+      "description": "Multipurpose grease for farm machinery.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids"
+      ],
+      "brands": [],
+      "hsnCode": "27101990"
+    },
+    {
+      "name": "Safety Gumboots Pair",
+      "description": "Farm gumboots for wet fields.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "64019210"
+    },
+    {
+      "name": "Farm Tool Kit",
+      "description": "Kit with sickle, khurpi, trowel and gloves.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82011000"
+    },
+    {
+      "name": "Solar Insect Trap",
+      "description": "Solar insect trap for orchards.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "85437099"
+    },
+    {
+      "name": "Shade Net Agro 50 Percent",
+      "description": "Fifty percent agro shade net roll.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "56081900"
+    },
+    {
+      "name": "Mulching Film Roll",
+      "description": "Agricultural mulching film roll.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39201019"
+    },
+    {
+      "name": "Vermicompost Bed HDPE",
+      "description": "HDPE vermicompost bed.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    }
+  ],
+  "services": [
+    {
+      "name": "Tractor Demonstration Field",
+      "description": "On-field demonstration of tractor and implements.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Farm Equipment Delivery",
+      "description": "Delivery of machinery and tools to the farm.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Tractor Repair Workshop",
+      "description": "Workshop repair of tractors.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Tractor Repair Farm Visit",
+      "description": "On-farm breakdown repair of tractors.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Power Tiller Service",
+      "description": "Servicing of power tillers.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Pump Set Installation",
+      "description": "Installation of irrigation pump sets.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Drip Irrigation Installation Farm",
+      "description": "Installation of drip systems on the farm.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Sprinkler System Installation",
+      "description": "Installation of sprinkler irrigation.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Implement Hitching and Trial",
+      "description": "Hitching and trial run of a new implement.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Annual Maintenance Contract Tractor",
+      "description": "Annual maintenance contract for a tractor.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Spare Parts Fitting Service",
+      "description": "Fitting of blades, nozzles and filters.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Operator Training Tractor",
+      "description": "Training for tractor and implement operation.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Custom Hiring Tractor with Driver",
+      "description": "Hourly tractor hire with driver.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998611"
+    },
+    {
+      "name": "Soil Testing Equipment Demo",
+      "description": "In-store demo of soil and moisture meters.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998612"
+    },
+    {
+      "name": "Online Equipment Selection Consult",
+      "description": "Video consult to choose implements for a farm.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998311"
+    },
+    {
+      "name": "Warranty Inspection Visit",
+      "description": "Warranty inspection visit for supplied machinery.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Harvest Machine Booking",
+      "description": "Booking of reaper or combine for harvest dates.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998611"
+    },
+    {
+      "name": "Chaff Cutter Installation",
+      "description": "Installation and trial of a chaff cutter.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    }
+  ],
+  "packages": []
+}

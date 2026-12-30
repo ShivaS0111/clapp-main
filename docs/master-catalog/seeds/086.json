@@ -1,0 +1,1073 @@
+{
+  "products": [
+    {
+      "name": "Cotton Saree Daily Wear",
+      "description": "Everyday cotton saree for work and home.",
+      "searchNames": [
+        "saree",
+        "cotton saree"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "FabIndia"
+      ],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Silk Saree Festive",
+      "description": "Festive silk saree with contrast border.",
+      "searchNames": [
+        "silk saree"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Banarasi Silk Saree",
+      "description": "Banarasi silk saree with zari work.",
+      "searchNames": [
+        "banarasi"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Chiffon Saree Party Wear",
+      "description": "Light chiffon saree for parties.",
+      "searchNames": [
+        "chiffon saree"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Georgette Saree Printed",
+      "description": "Printed georgette saree with blouse piece.",
+      "searchNames": [
+        "georgette saree"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Linen Saree Office Wear",
+      "description": "Breathable linen saree for office.",
+      "searchNames": [
+        "linen saree"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5309"
+    },
+    {
+      "name": "Designer Blouse Piece",
+      "description": "Unstitched designer blouse fabric piece.",
+      "searchNames": [
+        "blouse piece"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Readymade Cotton Blouse",
+      "description": "Stitched cotton blouse in standard sizes.",
+      "searchNames": [
+        "blouse"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6206"
+    },
+    {
+      "name": "Saree Petticoat Cotton",
+      "description": "Cotton inskirt for saree draping.",
+      "searchNames": [
+        "petticoat",
+        "inskirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6208"
+    },
+    {
+      "name": "Cotton Kurti Straight",
+      "description": "Straight cotton kurti for daily wear.",
+      "searchNames": [
+        "kurti"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "FabIndia"
+      ],
+      "hsnCode": "6206"
+    },
+    {
+      "name": "Anarkali Kurti",
+      "description": "Flared anarkali kurti with dupatta option.",
+      "searchNames": [
+        "anarkali"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6206"
+    },
+    {
+      "name": "Printed Kurti Set",
+      "description": "Kurti with matching palazzo or pants.",
+      "searchNames": [
+        "kurti set"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Salwar Suit Cotton",
+      "description": "Cotton salwar kameez with dupatta.",
+      "searchNames": [
+        "salwar suit"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Churidar Set",
+      "description": "Kurta with churidar and dupatta.",
+      "searchNames": [
+        "churidar"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Palazzo Pants Women",
+      "description": "Wide palazzo pants in cotton or rayon.",
+      "searchNames": [
+        "palazzo"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Leggings Cotton Pack",
+      "description": "Stretch cotton leggings for kurtis.",
+      "searchNames": [
+        "leggings"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6104"
+    },
+    {
+      "name": "Dupatta Chiffon",
+      "description": "Light chiffon dupatta.",
+      "searchNames": [
+        "dupatta"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6214"
+    },
+    {
+      "name": "Dupatta Banarasi",
+      "description": "Zari border Banarasi dupatta.",
+      "searchNames": [
+        "banarasi dupatta"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6214"
+    },
+    {
+      "name": "Lehenga Choli Set",
+      "description": "Festive lehenga with choli and dupatta.",
+      "searchNames": [
+        "lehenga"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Sharara Set",
+      "description": "Sharara suit for functions.",
+      "searchNames": [
+        "sharara"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Gharara Set",
+      "description": "Gharara set for festive wear.",
+      "searchNames": [
+        "gharara"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's Maxi Dress",
+      "description": "Full-length casual maxi dress.",
+      "searchNames": [
+        "maxi"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "H&M"
+      ],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's Midi Dress",
+      "description": "Knee to calf midi dress.",
+      "searchNames": [
+        "midi dress"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "Zara"
+      ],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's A-Line Dress",
+      "description": "A-line day dress.",
+      "searchNames": [
+        "dress"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's Jumpsuit",
+      "description": "One-piece jumpsuit for casual wear.",
+      "searchNames": [
+        "jumpsuit"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Co-ord Set Women",
+      "description": "Matching top and bottom co-ord set.",
+      "searchNames": [
+        "coord set"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Crop Top",
+      "description": "Casual crop top.",
+      "searchNames": [
+        "crop top"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "H&M"
+      ],
+      "hsnCode": "6106"
+    },
+    {
+      "name": "Women's Tunic Top",
+      "description": "Long tunic top for jeans or leggings.",
+      "searchNames": [
+        "tunic"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6206"
+    },
+    {
+      "name": "Kaftan Dress",
+      "description": "Loose kaftan for home and resort wear.",
+      "searchNames": [
+        "kaftan"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's Formal Shirt",
+      "description": "Office shirt for women.",
+      "searchNames": [
+        "formal shirt women"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6206"
+    },
+    {
+      "name": "Women's Jeans Slim",
+      "description": "Slim fit jeans for women.",
+      "searchNames": [
+        "jeans"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "Levis"
+      ],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's Trousers Formal",
+      "description": "Formal trousers for office.",
+      "searchNames": [
+        "trousers"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's Skirt A-Line",
+      "description": "A-line skirt.",
+      "searchNames": [
+        "skirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's Jacket Denim",
+      "description": "Denim jacket for women.",
+      "searchNames": [
+        "denim jacket"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "Levis"
+      ],
+      "hsnCode": "6202"
+    },
+    {
+      "name": "Women's Blazer",
+      "description": "Office blazer for women.",
+      "searchNames": [
+        "blazer women"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Women's Hoodie",
+      "description": "Casual hoodie.",
+      "searchNames": [
+        "hoodie"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "H&M"
+      ],
+      "hsnCode": "6110"
+    },
+    {
+      "name": "Women's Sweater",
+      "description": "Winter sweater.",
+      "searchNames": [
+        "sweater"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6110"
+    },
+    {
+      "name": "Women's Cardigan",
+      "description": "Open cardigan.",
+      "searchNames": [
+        "cardigan"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6110"
+    },
+    {
+      "name": "Shawl Wool Blend",
+      "description": "Warm shawl for winter.",
+      "searchNames": [
+        "shawl"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6214"
+    },
+    {
+      "name": "Stole Cotton",
+      "description": "Light cotton stole.",
+      "searchNames": [
+        "stole"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6214"
+    },
+    {
+      "name": "Men's Formal Shirt",
+      "description": "Full-sleeve formal shirt.",
+      "searchNames": [
+        "shirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "Tommy Hilfiger"
+      ],
+      "hsnCode": "6205"
+    },
+    {
+      "name": "Men's Casual Shirt",
+      "description": "Casual cotton shirt.",
+      "searchNames": [
+        "casual shirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6205"
+    },
+    {
+      "name": "Men's Linen Shirt",
+      "description": "Breathable linen shirt.",
+      "searchNames": [
+        "linen shirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6205"
+    },
+    {
+      "name": "Men's T-shirt Round Neck",
+      "description": "Cotton round-neck T-shirt.",
+      "searchNames": [
+        "tshirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "H&M"
+      ],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Men's Polo T-shirt",
+      "description": "Collar polo T-shirt.",
+      "searchNames": [
+        "polo"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6105"
+    },
+    {
+      "name": "Men's Jeans Regular",
+      "description": "Regular fit men's jeans.",
+      "searchNames": [
+        "mens jeans"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "Levis"
+      ],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Chinos",
+      "description": "Cotton chino trousers.",
+      "searchNames": [
+        "chinos"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Formal Trousers",
+      "description": "Office trousers.",
+      "searchNames": [
+        "formal pant"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Kurta Cotton",
+      "description": "Cotton kurta for daily and festive wear.",
+      "searchNames": [
+        "kurta"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "FabIndia"
+      ],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Kurta Pyjama Set",
+      "description": "Kurta with pyjama.",
+      "searchNames": [
+        "kurta pyjama"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Sherwani",
+      "description": "Wedding sherwani.",
+      "searchNames": [
+        "sherwani"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Nehru Jacket",
+      "description": "Nehru jacket for ethnic wear.",
+      "searchNames": [
+        "nehru jacket"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Blazer",
+      "description": "Formal blazer.",
+      "searchNames": [
+        "blazer"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Waistcoat",
+      "description": "Formal waistcoat.",
+      "searchNames": [
+        "waistcoat"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Dhoti Cotton",
+      "description": "Cotton dhoti.",
+      "searchNames": [
+        "dhoti"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Lungi Cotton",
+      "description": "Checked cotton lungi.",
+      "searchNames": [
+        "lungi"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Track Pants",
+      "description": "Sports track pants.",
+      "searchNames": [
+        "track pant"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Nike"
+      ],
+      "hsnCode": "6103"
+    },
+    {
+      "name": "Men's Joggers",
+      "description": "Casual joggers.",
+      "searchNames": [
+        "joggers"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6103"
+    },
+    {
+      "name": "Men's Shorts Casual",
+      "description": "Casual cotton shorts.",
+      "searchNames": [
+        "shorts"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Bermuda Shorts",
+      "description": "Knee-length bermuda shorts.",
+      "searchNames": [
+        "bermuda"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Kids Frock Cotton",
+      "description": "Cotton frock for girls.",
+      "searchNames": [
+        "frock"
+      ],
+      "categories": [
+        "Fashion",
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "6209"
+    },
+    {
+      "name": "Kids Shirt and Shorts Set",
+      "description": "Boys shirt and shorts set.",
+      "searchNames": [
+        "kids set"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6209"
+    },
+    {
+      "name": "School Uniform Shirt",
+      "description": "White school uniform shirt.",
+      "searchNames": [
+        "uniform shirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6205"
+    },
+    {
+      "name": "School Uniform Skirt",
+      "description": "School uniform skirt.",
+      "searchNames": [
+        "uniform skirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6209"
+    },
+    {
+      "name": "Night Suit Women",
+      "description": "Cotton night suit for women.",
+      "searchNames": [
+        "nighty",
+        "night suit"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6208"
+    },
+    {
+      "name": "Night Suit Men",
+      "description": "Cotton night suit for men.",
+      "searchNames": [
+        "mens night suit"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6207"
+    },
+    {
+      "name": "Women's Innerwear Set",
+      "description": "Everyday innerwear set.",
+      "searchNames": [
+        "innerwear"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6212"
+    },
+    {
+      "name": "Men's Vest Pack of 3",
+      "description": "Cotton vests.",
+      "searchNames": [
+        "baniyan"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Socks Pack of 3",
+      "description": "Cotton ankle socks.",
+      "searchNames": [
+        "socks"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6115"
+    },
+    {
+      "name": "Yoga Pants Women",
+      "description": "Stretch yoga pants.",
+      "searchNames": [
+        "yoga pants"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6104"
+    },
+    {
+      "name": "Sports Bra",
+      "description": "Medium support sports bra.",
+      "searchNames": [
+        "sports bra"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6212"
+    },
+    {
+      "name": "Maternity Kurti",
+      "description": "Comfort-fit maternity kurti.",
+      "searchNames": [
+        "maternity wear"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6206"
+    },
+    {
+      "name": "Plus Size Kurti",
+      "description": "Kurti in plus sizes.",
+      "searchNames": [
+        "plus size"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6206"
+    },
+    {
+      "name": "Raincoat Unisex",
+      "description": "Waterproof raincoat.",
+      "searchNames": [
+        "raincoat"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6201"
+    },
+    {
+      "name": "Hair Rubber Bands Pack",
+      "description": "Everyday hair rubber bands sold at the clothing counter.",
+      "searchNames": [
+        "hair bands"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Face Wash 100 ml",
+      "description": "Daily face wash kept with apparel accessories.",
+      "searchNames": [
+        "facewash"
+      ],
+      "categories": [
+        "Skincare and Personal Care"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Handbags Everyday",
+      "description": "Everyday handbag sold with women's clothing.",
+      "searchNames": [
+        "handbag"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Jhumkas Fashion Pair",
+      "description": "Fashion jhumka earrings for ethnic outfits.",
+      "searchNames": [
+        "jhumka"
+      ],
+      "categories": [
+        "Fashion Jewelry",
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Regular Bangles Set",
+      "description": "Everyday bangle set for saree and kurti wear.",
+      "searchNames": [
+        "bangles"
+      ],
+      "categories": [
+        "Bangles"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    }
+  ],
+  "services": [
+    {
+      "name": "In-store Alteration Hem",
+      "description": "Hem trousers, jeans or skirts while you wait or next day.",
+      "searchNames": [
+        "hemming"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Blouse Fall and Pico at Store",
+      "description": "Saree fall and pico finishing at the clothing store.",
+      "searchNames": [
+        "saree finish"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Garment Steam Press",
+      "description": "Steam press of a newly purchased garment.",
+      "searchNames": [
+        "press"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999712"
+    },
+    {
+      "name": "Personal Styling Session",
+      "description": "In-store styling for occasion wear.",
+      "searchNames": [
+        "styling"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    },
+    {
+      "name": "Gift Wrapping Apparel",
+      "description": "Gift wrap of clothing purchases.",
+      "searchNames": [
+        "gift wrap"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    },
+    {
+      "name": "Size Exchange Assistance",
+      "description": "Assisted size exchange of unworn garments.",
+      "searchNames": [
+        "exchange"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    }
+  ],
+  "packages": []
+}

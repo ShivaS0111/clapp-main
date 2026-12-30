@@ -1,0 +1,1465 @@
+{
+  "businessTypeId": 79,
+  "businessTypeName": "Plumbing Services",
+  "businessTypeStatus": 1,
+  "description": "Handles water supply and drainage systems.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "CPVC Pipe 20 mm 3m",
+      "description": "Three-metre CPVC pipe of 20 mm diameter for hot and cold water.",
+      "searchNames": [
+        "cpvc pipe"
+      ],
+      "categories": [
+        "Plumbing Supplies",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CPVC Pipe 25 mm 3m",
+      "description": "Three-metre CPVC pipe of 25 mm diameter.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "UPVC Pipe 32 mm 3m",
+      "description": "Three-metre UPVC pipe of 32 mm diameter for drainage.",
+      "searchNames": [
+        "pvc pipe"
+      ],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "UPVC Pipe 110 mm 3m",
+      "description": "Three-metre UPVC soil pipe of 110 mm diameter.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CPVC Elbow 20 mm",
+      "description": "20 mm CPVC elbow fitting.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CPVC Tee 20 mm",
+      "description": "20 mm CPVC tee fitting.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CPVC Coupler 20 mm",
+      "description": "20 mm CPVC coupler.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ball Valve 20 mm",
+      "description": "20 mm brass or CPVC ball valve.",
+      "searchNames": [
+        "ball valve"
+      ],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Angle Valve",
+      "description": "Angle valve for washbasin or geyser inlet.",
+      "searchNames": [
+        "angle cock"
+      ],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bib Cock",
+      "description": "Wall-mounted bib cock tap.",
+      "searchNames": [
+        "tap",
+        "nal"
+      ],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pillar Cock",
+      "description": "Washbasin pillar cock.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sink Mixer Tap",
+      "description": "Kitchen sink mixer tap.",
+      "searchNames": [
+        "sink tap"
+      ],
+      "categories": [
+        "Plumbing Supplies",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Health Faucet Set",
+      "description": "Health faucet with hose and holder.",
+      "searchNames": [
+        "jet spray"
+      ],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shower Head Round",
+      "description": "Round overhead shower head.",
+      "searchNames": [
+        "shower"
+      ],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shower Arm",
+      "description": "Wall shower arm for overhead shower.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flexible Connection Pipe 18 Inch",
+      "description": "18-inch flexible connection pipe for geyser or basin.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waste Coupling Basin",
+      "description": "Washbasin waste coupling.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bottle Trap",
+      "description": "Bottle trap for washbasin waste.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3922",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Floor Drain Jali",
+      "description": "Stainless floor drain jali.",
+      "searchNames": [
+        "floor trap"
+      ],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7326",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flush Tank Internal Kit",
+      "description": "Internal siphon and fill-valve kit for a flush tank.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Western Commode Seat Cover",
+      "description": "Toilet seat cover for a western commode.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3922",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Teflon Tape Roll",
+      "description": "PTFE thread-seal tape roll.",
+      "searchNames": [
+        "teflon tape"
+      ],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3919",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Solvent Cement 100 ml",
+      "description": "UPVC or CPVC solvent cement tin.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rubber Washer Pack",
+      "description": "Assorted tap washers.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4016",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spindle for Tap",
+      "description": "Replacement tap spindle.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Overhead Tank Float Valve",
+      "description": "Float valve for an overhead water tank.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Water Tank 500 Litre",
+      "description": "500-litre plastic overhead water tank.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3925",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geyser Inlet Outlet Pipe Pair",
+      "description": "Pair of geyser connection pipes.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3917",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RO Inlet Valve",
+      "description": "Inlet valve and tubing kit for a domestic RO unit.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "8481",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drain Cleaner Liquid 1 Litre",
+      "description": "Drain-cleaner liquid for kitchen and bathroom clogs.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pipe Clamp Pack",
+      "description": "Pack of pipe clamps for wall-mounted plumbing.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "7326",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nahani Trap",
+      "description": "Nahani trap for bathroom floor drainage.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3922",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Tap Leak Repair",
+      "description": "Repair of a dripping tap by washer, spindle or cartridge replacement.",
+      "searchNames": [
+        "tap leak",
+        "nal leak"
+      ],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tap Installation",
+      "description": "Installation of a new bib cock, pillar cock or sink tap.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mixer Tap Installation",
+      "description": "Installation of a wall or sink mixer tap.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shower Installation",
+      "description": "Installation of overhead shower, arm and mixer.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Health Faucet Installation",
+      "description": "Installation of a health faucet near a western commode.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Angle Valve Replacement",
+      "description": "Replacement of a leaking angle valve.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flush Tank Repair",
+      "description": "Repair of a leaking or continuously running flush tank.",
+      "searchNames": [
+        "flush repair"
+      ],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flush Tank Replacement",
+      "description": "Replacement of a wall-hung or cistern flush tank.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Western Commode Installation",
+      "description": "Installation of a western commode with waste and inlet connections.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Indian Toilet Installation",
+      "description": "Installation of an Indian toilet pan and trap.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Washbasin Installation",
+      "description": "Installation of a washbasin, waste coupling and bottle trap.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Sink Installation",
+      "description": "Installation of a kitchen sink, waste and mixer connections.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sink Blockage Clearing",
+      "description": "Clearing of a blocked kitchen sink drain.",
+      "searchNames": [
+        "sink choke"
+      ],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bathroom Drain Blockage Clearing",
+      "description": "Clearing of a blocked bathroom floor drain or nahani trap.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toilet Blockage Clearing",
+      "description": "Clearing of a blocked toilet using auger or jetting.",
+      "searchNames": [
+        "toilet choke"
+      ],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Main Drain Line Jetting",
+      "description": "Jetting of a choked main drain line.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pipe Leak Repair Exposed",
+      "description": "Repair of a leaking exposed water pipe.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Concealed Pipe Leak Detection",
+      "description": "Detection of a concealed wall or floor pipe leak.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CPVC Pipe Replacement",
+      "description": "Replacement of a damaged CPVC water line section.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drainage Pipe Replacement",
+      "description": "Replacement of a damaged UPVC drainage pipe section.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Overhead Tank Installation",
+      "description": "Installation of an overhead water tank with inlet and outlet.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Overhead Tank Cleaning",
+      "description": "Cleaning and disinfection of an overhead water tank.",
+      "searchNames": [
+        "tank cleaning"
+      ],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Float Valve Replacement",
+      "description": "Replacement of an overhead-tank float valve.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Water Motor Connection",
+      "description": "Plumbing connection of a domestic water motor to tank lines.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geyser Plumbing Connection",
+      "description": "Inlet and outlet plumbing connection for a storage geyser.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geyser Leak Repair",
+      "description": "Repair of a leaking geyser inlet, outlet or safety valve.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RO Water Purifier Installation",
+      "description": "Installation of a domestic RO purifier with inlet and drain.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RO Filter Change Visit",
+      "description": "On-site replacement of RO sediment and carbon filters.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Washing Machine Inlet Connection",
+      "description": "Inlet tap and hose connection for a washing machine.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Washing Machine Drain Connection",
+      "description": "Drain hose and trap connection for a washing machine.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dishwasher Plumbing Connection",
+      "description": "Inlet and drain connection for a dishwasher.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bathroom Fitting Set Installation",
+      "description": "Installation of a bathroom fitting set including tap, shower and health faucet.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Low Water Pressure Diagnosis",
+      "description": "Diagnosis of low pressure from tank, valve or blocked aerator.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Air Lock Removal",
+      "description": "Removal of air lock in overhead tank supply lines.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Water Meter Connection Assist",
+      "description": "Assistance with internal plumbing after a new water-meter connection.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sump Pump Plumbing",
+      "description": "Plumbing of a sump pump discharge line.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sewage Line Inspection",
+      "description": "Inspection of sewage line slope, joints and blockage points.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Manhole Cover Reset",
+      "description": "Reset and sealing of a shifted manhole cover.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rainwater Pipe Repair",
+      "description": "Repair of a leaking rainwater downpipe.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Balcony Drain Clearing",
+      "description": "Clearing of a blocked balcony drain.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grouting Around Fittings",
+      "description": "Grouting and sealing around taps, commode and basin.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silicone Sealing of Sink",
+      "description": "Silicone sealing of kitchen sink or washbasin edges.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bathroom Renovation Plumbing",
+      "description": "Plumbing rough-in and finishing for a bathroom renovation.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "New Flat Plumbing Survey",
+      "description": "Survey and estimate for plumbing in a new flat.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Emergency Night Plumbing Visit",
+      "description": "Emergency visit for burst pipe or major overflow.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Society Pipeline Repair",
+      "description": "Repair of common society water or drain pipelines.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shop Plumbing Repair",
+      "description": "Repair of shop washbasin, pantry sink or floor drain.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Water Heater Safety Valve Check",
+      "description": "Check and replacement of geyser safety valve.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tap Aerator Cleaning",
+      "description": "Cleaning of tap aerators to restore flow.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Annual Plumbing Maintenance Visit",
+      "description": "Scheduled visit covering taps, flush, drains and tank valves.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hot Water Line Insulation",
+      "description": "Insulation of exposed hot-water pipes.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pressure Pump Installation",
+      "description": "Installation of a domestic water pressure pump.",
+      "searchNames": [],
+      "categories": [
+        "Plumbing Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "995462",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

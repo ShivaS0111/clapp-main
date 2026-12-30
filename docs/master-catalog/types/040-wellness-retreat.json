@@ -1,0 +1,2296 @@
+{
+  "businessTypeId": 40,
+  "businessTypeName": "Wellness Retreat",
+  "businessTypeStatus": 1,
+  "description": "Provides holistic health and wellness programs.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Retreat Yoga Mat",
+      "description": "Studio mat issued or sold for retreat practice.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Herbal Massage Oil Retreat 200 ml",
+      "description": "Herbal massage oil used in retreat bodywork.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ubtan Body Pack 100 g",
+      "description": "Traditional ubtan powder for a retreat body ritual.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rose Water Facial Mist 100 ml",
+      "description": "Steam-distilled rose water for skin refresh.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33030090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neem Face Pack Powder",
+      "description": "Neem face-pack powder for oily skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sandalwood Paste 50 g",
+      "description": "Sandalwood paste for cooling skin rituals.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Herbal Hair Pack 100 g",
+      "description": "Herbal hair-pack powder for a retreat hair ritual.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copper Water Bottle",
+      "description": "Copper bottle sold as part of the retreat kit.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "74181021",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Meditation Shawl",
+      "description": "Cotton shawl for outdoor sitting.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62141000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ayurvedic Herbal Tea Retreat",
+      "description": "Caffeine-free herbal tea served or sold at the retreat.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Organic India"
+      ],
+      "hsnCode": "09024090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cold-Pressed Sesame Oil 200 ml",
+      "description": "Sesame oil for abhyanga self-massage.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "15155091",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Triphala Powder 100 g",
+      "description": "Triphala powder sold as a dietary herbal product.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [
+        "Patanjali"
+      ],
+      "hsnCode": "12119099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chyawanprash 500 g",
+      "description": "Herbal chyawanprash jar.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [
+        "Patanjali"
+      ],
+      "hsnCode": "21069099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retreat Journal",
+      "description": "Lined journal for reflections during the stay.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Incense and Diya Kit",
+      "description": "Small kit for evening sitting.",
+      "searchNames": [],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "33074100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Herbal Bath Salt 250 g",
+      "description": "Mineral bath salt for a soak after practice.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33073090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aloe Vera Gel 150 g",
+      "description": "Pure aloe gel for sun-exposed skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silk Eye Pillow Retreat",
+      "description": "Silk eye pillow for yoga nidra.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copper Tongue Scraper Retreat",
+      "description": "Tongue scraper included in the morning routine kit.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "82149090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Honey 250 g",
+      "description": "Organic honey jar from the retreat kitchen shop.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "04090000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Herbal Foot Soak Salts",
+      "description": "Foot-soak salts used after walking meditation.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33073090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Kurta Retreat Wear",
+      "description": "Loose cotton kurta for practice and meals.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62052000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Haircut",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": 200.0,
+      "mrp": 300.0,
+      "minCost": 150.0,
+      "source": "live",
+      "sourceId": 101,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair styling",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 102,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair wash",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 103,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair blow-dry",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 104,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair spa",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 105,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair smoothening",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 106,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair straightening",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 107,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair keratin treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 108,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair botox treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 109,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair rebonding",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 110,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair coloring",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 111,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Global hair color",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 112,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Root touch-up",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 113,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Highlights",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 114,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Balayage",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 115,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair repair treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 116,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Anti-dandruff treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 117,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Basic facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 118,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Advanced facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 119,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Cleanup",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 120,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Deep cleansing",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 121,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hydrating facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 122,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Anti-aging facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 123,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Acne treatment facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": 400.0,
+      "minCost": 200.0,
+      "source": "live",
+      "sourceId": 124,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Skin polishing",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 125,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Face de-tan",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 126,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Face bleach",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 127,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Face masks and skin treatments",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 128,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Beard trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 129,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Beard styling",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 130,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Shaving",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 131,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Mustache trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 132,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Head massage",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 133,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hairline grooming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 134,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Eyebrow trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 135,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Full arms waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 136,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Half arms waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 137,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Full legs waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 138,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Half legs waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 139,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Underarm waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 140,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Full body waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 141,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Face waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 142,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Eyebrow threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 143,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Upper lip threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 144,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Forehead threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 145,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Full face threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 146,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Basic manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 147,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Premium manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 148,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Spa manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 149,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Basic pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 150,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Premium pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 151,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Spa pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 152,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Nail shaping",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 153,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Nail care",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 154,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Retreat check-in consultation",
+      "description": "Arrival consult covering diet, practice level and health notes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ayurvedic pulse consultation",
+      "description": "Traditional nadi pariksha consult with lifestyle advice.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Abhyanga full body massage",
+      "description": "Warm oil abhyanga massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shirodhara session",
+      "description": "Continuous oil stream on the forehead.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swedana herbal steam",
+      "description": "Herbal steam session after oil massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Udwarthanam powder massage",
+      "description": "Dry herbal powder massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Padabhyanga foot massage",
+      "description": "Ayurvedic foot massage with warm oil.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nasya therapy session",
+      "description": "Nasal oil therapy as advised after consult.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retreat morning yoga",
+      "description": "Sunrise asana class for retreat guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retreat evening yoga",
+      "description": "Gentle evening asana and savasana.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retreat pranayama sitting",
+      "description": "Guided breath practice for guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retreat meditation sitting",
+      "description": "Silent or guided meditation sitting.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Walking meditation",
+      "description": "Guided slow walking meditation on retreat grounds.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga nidra at retreat",
+      "description": "Evening yoga nidra for guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sattvic cooking class",
+      "description": "Kitchen class on simple sattvic meals.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Digital detox day",
+      "description": "Facilitated day without phones, with practice and rest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silent half-day",
+      "description": "Half-day of silence with sitting and walking practice.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nature walk with naturalist",
+      "description": "Guided walk on retreat trails.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Farm-to-table nutrition talk",
+      "description": "Talk on seasonal eating during the stay.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Detox meal plan day",
+      "description": "One day of planned light meals with kitchen notes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Panchakarma information consult",
+      "description": "Consult explaining panchakarma suitability and schedule.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Three-day rejuvenation stay programme",
+      "description": "Three-day programme of yoga, meals and daily bodywork.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seven-day wellness stay programme",
+      "description": "Seven-day residential wellness programme.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weekend wellness escape",
+      "description": "Two-night weekend programme.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Couples wellness stay day",
+      "description": "Shared day programme for two guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate wellness offsite day",
+      "description": "Day programme for a company group.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sound healing session retreat",
+      "description": "Bowl and gong session in the meditation hall.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Journaling circle",
+      "description": "Facilitated reflection circle.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Art and nature workshop",
+      "description": "Outdoor sketching and clay workshop.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Herbal garden tour",
+      "description": "Guided tour of the retreat herb garden.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Self-abhyanga workshop",
+      "description": "Workshop teaching daily oil self-massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dinacharya lifestyle talk",
+      "description": "Talk on daily routine, sleep and meals.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Marma point workshop",
+      "description": "Introductory workshop on marma points.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kizhi herbal bolus massage",
+      "description": "Warm herbal bolus massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pizhichil oil bath",
+      "description": "Warm oil bath treatment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Netra tarpana eye ritual",
+      "description": "Ghee eye ritual after screening.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Facial marma massage",
+      "description": "Gentle facial massage on marma points.",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Herbal hair wash ritual",
+      "description": "Herbal hair wash and scalp massage.",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Steam and rest session",
+      "description": "Short steam followed by rest in the relaxation room.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Private yoga at retreat",
+      "description": "One-to-one asana session for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online follow-up after retreat",
+      "description": "Video check-in two weeks after checkout.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home practice plan after retreat",
+      "description": "Written home yoga and meal plan at checkout.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport pickup coordination",
+      "description": "Coordinated pickup from the nearest airport or station.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laundry during stay",
+      "description": "Laundry service for retreat clothing.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Doctor on-call consult",
+      "description": "On-call physician consult for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sleep restoration evening",
+      "description": "Evening routine session for guests with poor sleep.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weight-balance retreat day",
+      "description": "Day programme combining walks, yoga and meals.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stress reset day programme",
+      "description": "Day programme of massage, yoga nidra and counselling.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family wellness day",
+      "description": "Day programme adapted for a family group.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Senior wellness day",
+      "description": "Gentle day programme for older guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Checkout wellness review",
+      "description": "Closing consult with notes for home routine.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retreat photography walk",
+      "description": "Optional photo walk of grounds at golden hour.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bonfire reflection evening",
+      "description": "Facilitated evening gathering with tea.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Early checkout practice",
+      "description": "Short morning practice for guests leaving early.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

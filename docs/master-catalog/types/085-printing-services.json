@@ -1,0 +1,1597 @@
+{
+  "businessTypeId": 85,
+  "businessTypeName": "Printing Services",
+  "businessTypeStatus": 1,
+  "description": "Prints documents, brochures, and banners.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "A4 Copier Paper Ream",
+      "description": "500-sheet ream of 75 GSM A4 paper.",
+      "searchNames": [
+        "a4 paper"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Classmate"
+      ],
+      "hsnCode": "4802",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "A3 Copier Paper Ream",
+      "description": "500-sheet ream of A3 paper for posters and drawings.",
+      "searchNames": [
+        "a3 paper"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4802",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Glossy Photo Paper A4 Pack",
+      "description": "Glossy inkjet photo paper, 20 sheets.",
+      "searchNames": [
+        "photo paper"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4810",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Matte Photo Paper A4 Pack",
+      "description": "Matte photo paper for certificates and portraits.",
+      "searchNames": [
+        "matte paper"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4810",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Visiting Card Sheet Pack",
+      "description": "Ivory card stock sheets for visiting cards.",
+      "searchNames": [
+        "card sheet"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4802",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "White Envelope Pack of 50",
+      "description": "Business envelopes for letters and invoices.",
+      "searchNames": [
+        "lifafa"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4817",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Window Envelope Pack of 50",
+      "description": "Envelopes with address window.",
+      "searchNames": [
+        "window envelope"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4817",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lamination Pouch A4 Pack",
+      "description": "125 micron A4 lamination pouches.",
+      "searchNames": [
+        "lamination sheet"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3920",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lamination Pouch ID Pack",
+      "description": "Small pouches for ID cards and photos.",
+      "searchNames": [
+        "id lamination"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3920",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spiral Binding Coil Pack",
+      "description": "Plastic spiral coils in mixed sizes.",
+      "searchNames": [
+        "spiral"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spiral Binding Cover Set",
+      "description": "Clear front and card back covers for spiral binding.",
+      "searchNames": [
+        "binding cover"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office File Folder Pack",
+      "description": "Cardboard file folders for documents.",
+      "searchNames": [
+        "file"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sticky Notes Pad",
+      "description": "Yellow sticky notes for desk use.",
+      "searchNames": [
+        "sticky notes"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [
+        "Camlin"
+      ],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ball Pen Pack of 10",
+      "description": "Blue ball pens for counter and office.",
+      "searchNames": [
+        "pen"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Reynolds"
+      ],
+      "hsnCode": "9608",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Permanent Marker Black",
+      "description": "Permanent marker for cartons and labels.",
+      "searchNames": [
+        "marker"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Camlin"
+      ],
+      "hsnCode": "9608",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Whiteboard Marker Set",
+      "description": "Assorted whiteboard markers.",
+      "searchNames": [
+        "whiteboard pen"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [
+        "Camlin"
+      ],
+      "hsnCode": "9608",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Correction Pen",
+      "description": "Whitener pen for printed documents.",
+      "searchNames": [
+        "whitener"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "3824",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stamp Pad Blue",
+      "description": "Ink pad for rubber stamps.",
+      "searchNames": [
+        "stamp pad"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3215",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ink Cartridge Black",
+      "description": "Black inkjet cartridge for desk printers.",
+      "searchNames": [
+        "cartridge"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [
+        "HP"
+      ],
+      "hsnCode": "8443",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ink Cartridge Colour",
+      "description": "Tri-colour inkjet cartridge.",
+      "searchNames": [
+        "colour cartridge"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [
+        "HP"
+      ],
+      "hsnCode": "8443",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laser Toner Cartridge",
+      "description": "Black toner for office laser printers.",
+      "searchNames": [
+        "toner"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [
+        "HP"
+      ],
+      "hsnCode": "8443",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Photo Frame 8x10",
+      "description": "Ready frame for printed photographs.",
+      "searchNames": [
+        "photo frame"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "4414",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Certificate Frame A4",
+      "description": "Wall frame for certificates and awards.",
+      "searchNames": [
+        "certificate frame"
+      ],
+      "categories": [
+        "Decor",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4414",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blank Ceramic Mug",
+      "description": "White mug for photo and logo printing.",
+      "searchNames": [
+        "mug blank"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6912",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blank Round Neck T-shirt",
+      "description": "White cotton T-shirt for custom printing.",
+      "searchNames": [
+        "plain tshirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Canvas Print Blank 12x18",
+      "description": "Stretched canvas for photo printing.",
+      "searchNames": [
+        "canvas"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "5901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Acrylic Photo Block",
+      "description": "Clear acrylic block for desk photo prints.",
+      "searchNames": [
+        "acrylic photo"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ID Card Holder Rigid",
+      "description": "Hard plastic holder for printed ID cards.",
+      "searchNames": [
+        "id holder"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plain Lanyard with Hook",
+      "description": "Blank lanyard for printed ID cards.",
+      "searchNames": [
+        "lanyard"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "6307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sticker Paper A4 Pack",
+      "description": "Self-adhesive sticker sheets for labels.",
+      "searchNames": [
+        "sticker sheet"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4811",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Carbon Paper Pack",
+      "description": "Carbon sheets for duplicate bill books.",
+      "searchNames": [
+        "carbon"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4816",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blank Bill Book",
+      "description": "Unprinted duplicate bill book.",
+      "searchNames": [
+        "bill book"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Register Book",
+      "description": "Hardbound register for inward and stock.",
+      "searchNames": [
+        "register"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Classmate"
+      ],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Student Notebook 172 Pages",
+      "description": "Single-line notebook for school and office.",
+      "searchNames": [
+        "notebook"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Classmate"
+      ],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Diary Dated",
+      "description": "Dated diary for the current year.",
+      "searchNames": [
+        "diary"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blank Wall Calendar",
+      "description": "Unprinted wall calendar for custom print.",
+      "searchNames": [
+        "calendar"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packaging Tape Roll",
+      "description": "Brown tape for packing printed orders.",
+      "searchNames": [
+        "tape"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3919",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bubble Wrap Roll",
+      "description": "Cushion wrap for framed prints and mugs.",
+      "searchNames": [
+        "bubble wrap"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3921",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Courier Envelope A4",
+      "description": "Tamper-evident courier bag for documents.",
+      "searchNames": [
+        "courier cover"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4817",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "USB Pendrive 16 GB",
+      "description": "Pendrive for customer print files.",
+      "searchNames": [
+        "pendrive"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8523",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Visiting Card Print 100 pcs",
+      "description": "Single or double side visiting cards on 300 GSM stock.",
+      "searchNames": [
+        "business card"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Letterhead Print 100 sheets",
+      "description": "A4 letterheads in colour or black.",
+      "searchNames": [
+        "letterhead"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Envelope Print 100 pcs",
+      "description": "Company name and address printed on envelopes.",
+      "searchNames": [
+        "envelope print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Brochure Print A4 Folded",
+      "description": "Tri-fold or bi-fold brochures on art paper.",
+      "searchNames": [
+        "brochure"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flyer Print A5 500 pcs",
+      "description": "Colour flyers for shops and events.",
+      "searchNames": [
+        "pamphlet"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Poster Print A3",
+      "description": "Colour poster on glossy or matte paper.",
+      "searchNames": [
+        "poster"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flex Banner Print per sq ft",
+      "description": "Outdoor flex banner with eyelets.",
+      "searchNames": [
+        "flex",
+        "banner"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vinyl Sticker Print per sq ft",
+      "description": "Cut vinyl stickers for shops and vehicles.",
+      "searchNames": [
+        "sticker print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wedding Card Print 100 pcs",
+      "description": "Wedding invitation cards with envelope.",
+      "searchNames": [
+        "shaadi card"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Invitation Card Print 50 pcs",
+      "description": "Birthday and function invitation cards.",
+      "searchNames": [
+        "invite card"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Certificate Print A4",
+      "description": "Colour certificate on art paper.",
+      "searchNames": [
+        "certificate"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ID Card Print with Holder",
+      "description": "PVC or paper ID card with holder and lanyard.",
+      "searchNames": [
+        "id card"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lanyard Print",
+      "description": "Printed neck lanyard with logo.",
+      "searchNames": [
+        "printed lanyard"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "T-shirt Print Single",
+      "description": "Logo or photo print on one T-shirt.",
+      "searchNames": [
+        "tshirt print"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mug Print Single",
+      "description": "Photo or logo print on a ceramic mug.",
+      "searchNames": [
+        "mug print"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Photo Print 4x6",
+      "description": "Glossy photo print 4 by 6 inches.",
+      "searchNames": [
+        "photo print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Passport Photo Set",
+      "description": "Set of passport-size photographs.",
+      "searchNames": [
+        "passport photo"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Black and White Photocopy",
+      "description": "A4 black and white photocopy per page.",
+      "searchNames": [
+        "xerox"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Colour Photocopy A4",
+      "description": "A4 colour photocopy per page.",
+      "searchNames": [
+        "colour xerox"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spiral Binding",
+      "description": "Spiral bind a document up to 200 pages.",
+      "searchNames": [
+        "spiral binding"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hard Binding Thesis",
+      "description": "Hard cover binding for thesis and reports.",
+      "searchNames": [
+        "thesis binding"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lamination A4",
+      "description": "A4 pouch lamination.",
+      "searchNames": [
+        "lamination"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Document Scanning per page",
+      "description": "Scan a page to PDF or JPEG.",
+      "searchNames": [
+        "scan"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Large Format Print A1",
+      "description": "A1 colour print for drawings and posters.",
+      "searchNames": [
+        "a1 print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blueprint Print A2",
+      "description": "A2 line drawing or blueprint print.",
+      "searchNames": [
+        "blueprint"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Menu Card Print",
+      "description": "Laminated or art-paper menu cards.",
+      "searchNames": [
+        "menu print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wall Calendar Print",
+      "description": "Custom photo or business wall calendar.",
+      "searchNames": [
+        "calendar print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Diary Print with Logo",
+      "description": "Logo print on a dated office diary.",
+      "searchNames": [
+        "diary print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Notebook Print with Logo",
+      "description": "Cover print on notebooks for schools and firms.",
+      "searchNames": [
+        "notebook print"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packaging Box Print",
+      "description": "Printed carton or product box in small lots.",
+      "searchNames": [
+        "box print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Product Label Print",
+      "description": "Roll or sheet labels for bottles and packs.",
+      "searchNames": [
+        "label print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rubber Stamp Making",
+      "description": "Self-inking or wooden rubber stamp.",
+      "searchNames": [
+        "mohar",
+        "stamp"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Screen Printing 50 pcs",
+      "description": "Screen print of one colour on garments or bags.",
+      "searchNames": [
+        "screen print"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Digital Print Short Run",
+      "description": "Short-run digital print of flyers or cards.",
+      "searchNames": [
+        "digital print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Offset Print 1000 Flyers",
+      "description": "Offset print run of 1000 flyers.",
+      "searchNames": [
+        "offset"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "UV Print on Acrylic",
+      "description": "UV print of a logo or photo on acrylic.",
+      "searchNames": [
+        "uv print"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Foil Stamping Cards",
+      "description": "Gold or silver foil on visiting or wedding cards.",
+      "searchNames": [
+        "foil print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Embossing on Cards",
+      "description": "Raised emboss on premium cards.",
+      "searchNames": [
+        "emboss"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Book Printing Short Run",
+      "description": "Short-run book print and bind.",
+      "searchNames": [
+        "book print"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Resume Print and Bind",
+      "description": "Print, laminate or bind a resume set.",
+      "searchNames": [
+        "cv print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bill Book Print",
+      "description": "Numbered duplicate bill books with firm name.",
+      "searchNames": [
+        "bill book print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Receipt Book Print",
+      "description": "Numbered receipt books for shops.",
+      "searchNames": [
+        "receipt book"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Canvas Photo Print",
+      "description": "Photo printed and stretched on canvas.",
+      "searchNames": [
+        "canvas print"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online File Print Pickup",
+      "description": "Upload files online and collect prints at the store.",
+      "searchNames": [
+        "online print"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998912",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

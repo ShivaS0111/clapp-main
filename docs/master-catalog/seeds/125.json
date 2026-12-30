@@ -1,0 +1,710 @@
+{
+  "products": [
+    {
+      "name": "Audit Working Paper File",
+      "description": "Working paper file for audit documentation.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Internal Audit Checklist Book",
+      "description": "Printed internal audit checklist.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Statutory Audit Query Sheet Pad",
+      "description": "Query sheet pad for audit fieldwork.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Fixed Asset Register Book",
+      "description": "Fixed asset register for audit clients.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "Stock Statement Format Pad",
+      "description": "Stock statement format pad.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Bank Confirmation Letter Pad",
+      "description": "Bank confirmation letter pad.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Management Representation Letter Template",
+      "description": "Template management representation letter.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Audit Engagement Letter Template",
+      "description": "Template audit engagement letter.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Compliance Calendar Poster Audit",
+      "description": "Compliance calendar poster for clients.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49111010"
+    },
+    {
+      "name": "Voucher Filing Box",
+      "description": "Filing box for audited vouchers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Audit Sampling Template USB",
+      "description": "USB with audit sampling spreadsheets.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100"
+    },
+    {
+      "name": "CARO Checklist Booklet",
+      "description": "CARO reporting checklist booklet.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    }
+  ],
+  "services": [
+    {
+      "name": "Statutory Audit of Company",
+      "description": "Statutory audit of a company under the Companies Act.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Statutory Audit of LLP",
+      "description": "Statutory audit of an LLP.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Tax Audit 44AB",
+      "description": "Tax audit under section 44AB.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Internal Audit Quarterly",
+      "description": "Quarterly internal audit of a business unit.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Internal Audit Monthly",
+      "description": "Monthly internal audit visit.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Stock Audit Bank",
+      "description": "Stock audit for a bank borrower.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Revenue Audit Retail",
+      "description": "Revenue audit of a retail store.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Concurrent Audit Bank Branch",
+      "description": "Concurrent audit of a bank branch.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "GST Audit Support",
+      "description": "Support for GST audit or departmental verification.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Forensic Accounting Review",
+      "description": "Forensic review of suspected irregularities.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Due Diligence Financial",
+      "description": "Financial due diligence for a transaction.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Agreed Upon Procedures",
+      "description": "Agreed-upon procedures engagement.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Certification of Net Worth",
+      "description": "Net worth certificate for individuals or firms.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Certification of Turnover",
+      "description": "Turnover certificate for tenders or banks.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Utilisation Certificate",
+      "description": "Utilisation certificate for grants.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Form 15CB Certificate",
+      "description": "Form 15CB certificate for foreign remittance.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Trust Audit",
+      "description": "Audit of a charitable trust.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Society Audit",
+      "description": "Audit of a registered society.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "School Audit",
+      "description": "Audit of a school or educational institution.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Hospital Internal Audit",
+      "description": "Internal audit of a hospital or clinic.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "NGO FCRA Audit Support",
+      "description": "Support for FCRA audit and reporting.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Cooperative Society Audit",
+      "description": "Audit of a cooperative society.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Partnership Firm Audit",
+      "description": "Audit of a partnership firm.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Proprietorship Accounts Audit",
+      "description": "Audit or review of proprietorship accounts.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Inventory Verification Visit",
+      "description": "Physical inventory verification visit.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Fixed Asset Verification Visit",
+      "description": "Physical verification of fixed assets.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Cash Verification Visit",
+      "description": "Surprise cash verification visit.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Payroll Audit",
+      "description": "Audit of payroll, PF and ESI records.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Procurement Audit",
+      "description": "Audit of purchase orders, vendors and payments.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "IT General Controls Review",
+      "description": "Review of IT general controls.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Internal Financial Controls Review",
+      "description": "Review of internal financial controls.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Risk Based Internal Audit Plan",
+      "description": "Preparation of a risk-based internal audit plan.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Management Letter Drafting",
+      "description": "Drafting of the audit management letter.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Audit Committee Presentation",
+      "description": "Presentation of audit findings to the audit committee.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Limited Review Quarterly",
+      "description": "Quarterly limited review of financial results.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Restated Financials for IPO",
+      "description": "Preparation support for restated financials.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Comfort Letter Support",
+      "description": "Support for comfort letters in offerings.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Transfer Pricing Audit Support",
+      "description": "Support for transfer pricing audit.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Cost Audit Support",
+      "description": "Support for cost audit records and filings.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Secretarial Audit Support",
+      "description": "Support for secretarial audit coordination.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Branch Audit Outstation",
+      "description": "Outstation branch audit visit.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Online Audit Planning Meeting",
+      "description": "Video meeting to plan audit scope and timelines.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Opening Balance Audit First Year",
+      "description": "First-year audit with opening balance verification.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Consolidation Audit Support",
+      "description": "Support for consolidation of group accounts.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Related Party Transaction Review",
+      "description": "Review of related party transactions.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Going Concern Assessment",
+      "description": "Going concern assessment for audit reporting.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Subsequent Events Review",
+      "description": "Review of subsequent events before signing.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Peer Review Documentation Support",
+      "description": "Support to organise files for peer review.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Monthly Audit Retainer",
+      "description": "Monthly retainer for internal audit access.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Compliance Audit Shops Act",
+      "description": "Compliance audit of shops and establishment records.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Environmental Compliance Audit Support",
+      "description": "Support audit of environmental registers.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Franchisee Audit Visit",
+      "description": "Audit visit of a franchisee location.",
+      "searchNames": [],
+      "categories": [
+        "Audit Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    }
+  ],
+  "packages": []
+}

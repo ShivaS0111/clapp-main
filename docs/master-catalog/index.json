@@ -1,0 +1,1294 @@
+{
+  "types": [
+    {
+      "businessTypeId": 1,
+      "businessTypeName": "Retail Store",
+      "file": "001-retail-store.json",
+      "products": 132,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 52,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 2,
+      "businessTypeName": "E-Commerce Platform",
+      "file": "002-e-commerce-platform.json",
+      "products": 80,
+      "services": 8,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 3,
+      "businessTypeName": "Supermarket",
+      "file": "003-supermarket.json",
+      "products": 137,
+      "services": 5,
+      "packages": 0,
+      "liveProducts": 52,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 4,
+      "businessTypeName": "Shopping Mall",
+      "file": "004-shopping-mall.json",
+      "products": 52,
+      "services": 12,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 5,
+      "businessTypeName": "Department Store",
+      "file": "005-department-store.json",
+      "products": 131,
+      "services": 8,
+      "packages": 0,
+      "liveProducts": 52,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 6,
+      "businessTypeName": "Restaurant",
+      "file": "006-restaurant.json",
+      "products": 78,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 7,
+      "businessTypeName": "Cafe & Coffee Shop",
+      "file": "007-cafe-coffee-shop.json",
+      "products": 78,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 8,
+      "businessTypeName": "Fast Food Chain",
+      "file": "008-fast-food-chain.json",
+      "products": 78,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 9,
+      "businessTypeName": "Bakery",
+      "file": "009-bakery.json",
+      "products": 78,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 10,
+      "businessTypeName": "Pizzeria",
+      "file": "010-pizzeria.json",
+      "products": 78,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 11,
+      "businessTypeName": "Ice Cream Parlor",
+      "file": "011-ice-cream-parlor.json",
+      "products": 78,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 12,
+      "businessTypeName": "Bar & Pub",
+      "file": "012-bar-pub.json",
+      "products": 78,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 13,
+      "businessTypeName": "Food Truck",
+      "file": "013-food-truck.json",
+      "products": 78,
+      "services": 7,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 14,
+      "businessTypeName": "Catering Service",
+      "file": "014-catering-service.json",
+      "products": 78,
+      "services": 12,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 15,
+      "businessTypeName": "Bakery & Confectionery",
+      "file": "015-bakery-confectionery.json",
+      "products": 78,
+      "services": 8,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 16,
+      "businessTypeName": "IT Services",
+      "file": "016-it-services.json",
+      "products": 14,
+      "services": 74,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 17,
+      "businessTypeName": "Software Development",
+      "file": "017-software-development.json",
+      "products": 18,
+      "services": 56,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 18,
+      "businessTypeName": "Web Design Agency",
+      "file": "018-web-design-agency.json",
+      "products": 16,
+      "services": 56,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 19,
+      "businessTypeName": "Digital Marketing Agency",
+      "file": "019-digital-marketing-agency.json",
+      "products": 14,
+      "services": 58,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 20,
+      "businessTypeName": "Data Analytics Firm",
+      "file": "020-data-analytics-firm.json",
+      "products": 14,
+      "services": 58,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 21,
+      "businessTypeName": "Cybersecurity Services",
+      "file": "021-cybersecurity-services.json",
+      "products": 18,
+      "services": 58,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 22,
+      "businessTypeName": "Cloud Services Provider",
+      "file": "022-cloud-services-provider.json",
+      "products": 16,
+      "services": 58,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 23,
+      "businessTypeName": "Construction",
+      "file": "023-construction.json",
+      "products": 34,
+      "services": 41,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 24,
+      "businessTypeName": "Real Estate",
+      "file": "024-real-estate.json",
+      "products": 10,
+      "services": 64,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 25,
+      "businessTypeName": "Property Management",
+      "file": "025-property-management.json",
+      "products": 14,
+      "services": 64,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 26,
+      "businessTypeName": "Interior Design",
+      "file": "026-interior-design.json",
+      "products": 30,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 27,
+      "businessTypeName": "Architecture Firm",
+      "file": "027-architecture-firm.json",
+      "products": 12,
+      "services": 62,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 28,
+      "businessTypeName": "Home Renovation",
+      "file": "028-home-renovation.json",
+      "products": 35,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 29,
+      "businessTypeName": "Commercial Real Estate",
+      "file": "029-commercial-real-estate.json",
+      "products": 8,
+      "services": 68,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 30,
+      "businessTypeName": "Real Estate Brokerage",
+      "file": "030-real-estate-brokerage.json",
+      "products": 10,
+      "services": 70,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 31,
+      "businessTypeName": "Healthcare Clinic",
+      "file": "031-healthcare-clinic.json",
+      "products": 28,
+      "services": 54,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 32,
+      "businessTypeName": "Hospital",
+      "file": "032-hospital.json",
+      "products": 32,
+      "services": 51,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 33,
+      "businessTypeName": "Dental Clinic",
+      "file": "033-dental-clinic.json",
+      "products": 24,
+      "services": 55,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 34,
+      "businessTypeName": "Opticals Store",
+      "file": "034-opticals-store.json",
+      "products": 114,
+      "services": 15,
+      "packages": 0,
+      "liveProducts": 52,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 35,
+      "businessTypeName": "Pharmacy",
+      "file": "035-pharmacy.json",
+      "products": 140,
+      "services": 10,
+      "packages": 0,
+      "liveProducts": 52,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 36,
+      "businessTypeName": "Fitness Center",
+      "file": "036-fitness-center.json",
+      "products": 30,
+      "services": 47,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 37,
+      "businessTypeName": "Yoga Studio",
+      "file": "037-yoga-studio.json",
+      "products": 22,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "file": "038-spa-salon.json",
+      "products": 82,
+      "services": 72,
+      "packages": 0,
+      "liveProducts": 52,
+      "liveServices": 54
+    },
+    {
+      "businessTypeId": 39,
+      "businessTypeName": "Therapy Center",
+      "file": "039-therapy-center.json",
+      "products": 14,
+      "services": 58,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 40,
+      "businessTypeName": "Wellness Retreat",
+      "file": "040-wellness-retreat.json",
+      "products": 22,
+      "services": 108,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 54
+    },
+    {
+      "businessTypeId": 41,
+      "businessTypeName": "Education & Training",
+      "file": "041-education-training.json",
+      "products": 22,
+      "services": 53,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 42,
+      "businessTypeName": "School",
+      "file": "042-school.json",
+      "products": 30,
+      "services": 45,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 43,
+      "businessTypeName": "College/University",
+      "file": "043-college-university.json",
+      "products": 22,
+      "services": 56,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 44,
+      "businessTypeName": "Coaching Center",
+      "file": "044-coaching-center.json",
+      "products": 20,
+      "services": 56,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 45,
+      "businessTypeName": "Online Course Platform",
+      "file": "045-online-course-platform.json",
+      "products": 12,
+      "services": 67,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 46,
+      "businessTypeName": "Skill Development Center",
+      "file": "046-skill-development-center.json",
+      "products": 20,
+      "services": 55,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 47,
+      "businessTypeName": "Language Institute",
+      "file": "047-language-institute.json",
+      "products": 22,
+      "services": 55,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 48,
+      "businessTypeName": "Music Academy",
+      "file": "048-music-academy.json",
+      "products": 32,
+      "services": 54,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 49,
+      "businessTypeName": "Logistics & Transportation",
+      "file": "049-logistics-transportation.json",
+      "products": 10,
+      "services": 58,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 50,
+      "businessTypeName": "Taxi Service",
+      "file": "050-taxi-service.json",
+      "products": 0,
+      "services": 64,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 51,
+      "businessTypeName": "Courier Service",
+      "file": "051-courier-service.json",
+      "products": 14,
+      "services": 53,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 52,
+      "businessTypeName": "Shipping Company",
+      "file": "052-shipping-company.json",
+      "products": 8,
+      "services": 62,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 53,
+      "businessTypeName": "Warehouse Management",
+      "file": "053-warehouse-management.json",
+      "products": 14,
+      "services": 56,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 54,
+      "businessTypeName": "Car Rental",
+      "file": "054-car-rental.json",
+      "products": 12,
+      "services": 58,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 55,
+      "businessTypeName": "Moving & Relocation",
+      "file": "055-moving-relocation.json",
+      "products": 18,
+      "services": 60,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 56,
+      "businessTypeName": "Public Transportation",
+      "file": "056-public-transportation.json",
+      "products": 5,
+      "services": 64,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 57,
+      "businessTypeName": "Financial Services",
+      "file": "057-financial-services.json",
+      "products": 5,
+      "services": 64,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 58,
+      "businessTypeName": "Bank",
+      "file": "058-bank.json",
+      "products": 9,
+      "services": 64,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 59,
+      "businessTypeName": "Insurance Company",
+      "file": "059-insurance-company.json",
+      "products": 0,
+      "services": 68,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 60,
+      "businessTypeName": "Investment Firm",
+      "file": "060-investment-firm.json",
+      "products": 0,
+      "services": 66,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 61,
+      "businessTypeName": "Financial Advisory",
+      "file": "061-financial-advisory.json",
+      "products": 0,
+      "services": 66,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 62,
+      "businessTypeName": "Stock Brokerage",
+      "file": "062-stock-brokerage.json",
+      "products": 0,
+      "services": 68,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 63,
+      "businessTypeName": "Microfinance",
+      "file": "063-microfinance.json",
+      "products": 3,
+      "services": 68,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 64,
+      "businessTypeName": "Accounting Firm",
+      "file": "064-accounting-firm.json",
+      "products": 8,
+      "services": 68,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 65,
+      "businessTypeName": "Loan Agency",
+      "file": "065-loan-agency.json",
+      "products": 22,
+      "services": 53,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 66,
+      "businessTypeName": "Entertainment",
+      "file": "066-entertainment.json",
+      "products": 22,
+      "services": 51,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 67,
+      "businessTypeName": "Movie Theater",
+      "file": "067-movie-theater.json",
+      "products": 32,
+      "services": 36,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 68,
+      "businessTypeName": "Music Production",
+      "file": "068-music-production.json",
+      "products": 22,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 69,
+      "businessTypeName": "Event Management",
+      "file": "069-event-management.json",
+      "products": 22,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 70,
+      "businessTypeName": "Gaming Studio",
+      "file": "070-gaming-studio.json",
+      "products": 22,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 71,
+      "businessTypeName": "Broadcasting Company",
+      "file": "071-broadcasting-company.json",
+      "products": 22,
+      "services": 52,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 72,
+      "businessTypeName": "Amusement Park",
+      "file": "072-amusement-park.json",
+      "products": 26,
+      "services": 46,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 73,
+      "businessTypeName": "Concert Venue",
+      "file": "073-concert-venue.json",
+      "products": 24,
+      "services": 48,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 74,
+      "businessTypeName": "Theater",
+      "file": "074-theater.json",
+      "products": 25,
+      "services": 51,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 75,
+      "businessTypeName": "Streaming Service",
+      "file": "075-streaming-service.json",
+      "products": 26,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 76,
+      "businessTypeName": "Bike Mechanic Services",
+      "file": "076-bike-mechanic-services.json",
+      "products": 34,
+      "services": 46,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 77,
+      "businessTypeName": "Car Service Center",
+      "file": "077-car-service-center.json",
+      "products": 32,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 78,
+      "businessTypeName": "Electrical Services",
+      "file": "078-electrical-services.json",
+      "products": 32,
+      "services": 52,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 79,
+      "businessTypeName": "Plumbing Services",
+      "file": "079-plumbing-services.json",
+      "products": 32,
+      "services": 52,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 80,
+      "businessTypeName": "Cleaning Services",
+      "file": "080-cleaning-services.json",
+      "products": 32,
+      "services": 52,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 81,
+      "businessTypeName": "Laundry Service",
+      "file": "081-laundry-service.json",
+      "products": 40,
+      "services": 38,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 82,
+      "businessTypeName": "Pest Control",
+      "file": "082-pest-control.json",
+      "products": 38,
+      "services": 40,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 83,
+      "businessTypeName": "Security Services",
+      "file": "083-security-services.json",
+      "products": 40,
+      "services": 40,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 84,
+      "businessTypeName": "Landscaping",
+      "file": "084-landscaping.json",
+      "products": 42,
+      "services": 40,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 85,
+      "businessTypeName": "Printing Services",
+      "file": "085-printing-services.json",
+      "products": 40,
+      "services": 44,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 86,
+      "businessTypeName": "Clothing Store",
+      "file": "086-clothing-store.json",
+      "products": 156,
+      "services": 6,
+      "packages": 0,
+      "liveProducts": 77,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 87,
+      "businessTypeName": "Shoe Store",
+      "file": "087-shoe-store.json",
+      "products": 70,
+      "services": 10,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 88,
+      "businessTypeName": "Jewelry Store",
+      "file": "088-jewelry-store.json",
+      "products": 101,
+      "services": 12,
+      "packages": 0,
+      "liveProducts": 28,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 89,
+      "businessTypeName": "Tailor Shop",
+      "file": "089-tailor-shop.json",
+      "products": 40,
+      "services": 50,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 6
+    },
+    {
+      "businessTypeId": 90,
+      "businessTypeName": "Fashion Design Studio",
+      "file": "090-fashion-design-studio.json",
+      "products": 36,
+      "services": 46,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 6
+    },
+    {
+      "businessTypeId": 91,
+      "businessTypeName": "Fabric Store",
+      "file": "091-fabric-store.json",
+      "products": 74,
+      "services": 8,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 92,
+      "businessTypeName": "Accessories Boutique",
+      "file": "092-accessories-boutique.json",
+      "products": 156,
+      "services": 8,
+      "packages": 0,
+      "liveProducts": 77,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 93,
+      "businessTypeName": "Fitness Training",
+      "file": "093-fitness-training.json",
+      "products": 38,
+      "services": 40,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 94,
+      "businessTypeName": "Personal Training Studio",
+      "file": "094-personal-training-studio.json",
+      "products": 36,
+      "services": 52,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 95,
+      "businessTypeName": "CrossFit Box",
+      "file": "095-crossfit-box.json",
+      "products": 44,
+      "services": 42,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 96,
+      "businessTypeName": "Swimming Pool",
+      "file": "096-swimming-pool.json",
+      "products": 45,
+      "services": 45,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 97,
+      "businessTypeName": "Boxing Gym",
+      "file": "097-boxing-gym.json",
+      "products": 46,
+      "services": 28,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 98,
+      "businessTypeName": "Hotel",
+      "file": "098-hotel.json",
+      "products": 38,
+      "services": 36,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 99,
+      "businessTypeName": "Hostel",
+      "file": "099-hostel.json",
+      "products": 34,
+      "services": 30,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 100,
+      "businessTypeName": "Resort",
+      "file": "100-resort.json",
+      "products": 36,
+      "services": 38,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 101,
+      "businessTypeName": "Bed & Breakfast",
+      "file": "101-bed-breakfast.json",
+      "products": 32,
+      "services": 30,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 102,
+      "businessTypeName": "Apartment Rental",
+      "file": "102-apartment-rental.json",
+      "products": 32,
+      "services": 32,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 103,
+      "businessTypeName": "Camping Ground",
+      "file": "103-camping-ground.json",
+      "products": 36,
+      "services": 30,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 104,
+      "businessTypeName": "Manufacturing",
+      "file": "104-manufacturing.json",
+      "products": 46,
+      "services": 28,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 105,
+      "businessTypeName": "Textile Mill",
+      "file": "105-textile-mill.json",
+      "products": 45,
+      "services": 22,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 106,
+      "businessTypeName": "Food Processing",
+      "file": "106-food-processing.json",
+      "products": 50,
+      "services": 18,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 107,
+      "businessTypeName": "Pharmaceutical",
+      "file": "107-pharmaceutical.json",
+      "products": 52,
+      "services": 20,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 108,
+      "businessTypeName": "Electronics Manufacturing",
+      "file": "108-electronics-manufacturing.json",
+      "products": 50,
+      "services": 22,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 109,
+      "businessTypeName": "Furniture Manufacturing",
+      "file": "109-furniture-manufacturing.json",
+      "products": 48,
+      "services": 22,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 110,
+      "businessTypeName": "Plastic Manufacturing",
+      "file": "110-plastic-manufacturing.json",
+      "products": 50,
+      "services": 22,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 111,
+      "businessTypeName": "Opticals",
+      "file": "111-opticals.json",
+      "products": 102,
+      "services": 22,
+      "packages": 0,
+      "liveProducts": 52,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 112,
+      "businessTypeName": "Optometry Clinic",
+      "file": "112-optometry-clinic.json",
+      "products": 36,
+      "services": 32,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 113,
+      "businessTypeName": "Contact Lens Provider",
+      "file": "113-contact-lens-provider.json",
+      "products": 52,
+      "services": 20,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 114,
+      "businessTypeName": "Agriculture",
+      "file": "114-agriculture.json",
+      "products": 50,
+      "services": 22,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 115,
+      "businessTypeName": "Organic Farm",
+      "file": "115-organic-farm.json",
+      "products": 52,
+      "services": 16,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 116,
+      "businessTypeName": "Nursery",
+      "file": "116-nursery.json",
+      "products": 54,
+      "services": 16,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 117,
+      "businessTypeName": "Animal Feed Supplier",
+      "file": "117-animal-feed-supplier.json",
+      "products": 52,
+      "services": 15,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 118,
+      "businessTypeName": "Dairy Farm",
+      "file": "118-dairy-farm.json",
+      "products": 52,
+      "services": 16,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 119,
+      "businessTypeName": "Poultry Farm",
+      "file": "119-poultry-farm.json",
+      "products": 52,
+      "services": 16,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 120,
+      "businessTypeName": "Agricultural Equipment Supplier",
+      "file": "120-agricultural-equipment-supplier.json",
+      "products": 58,
+      "services": 18,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 121,
+      "businessTypeName": "Law Firm",
+      "file": "121-law-firm.json",
+      "products": 14,
+      "services": 49,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 122,
+      "businessTypeName": "Consulting Firm",
+      "file": "122-consulting-firm.json",
+      "products": 12,
+      "services": 48,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 123,
+      "businessTypeName": "Tax Consultant",
+      "file": "123-tax-consultant.json",
+      "products": 14,
+      "services": 52,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 124,
+      "businessTypeName": "Human Resources",
+      "file": "124-human-resources.json",
+      "products": 14,
+      "services": 49,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 125,
+      "businessTypeName": "Audit Firm",
+      "file": "125-audit-firm.json",
+      "products": 12,
+      "services": 52,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 126,
+      "businessTypeName": "Immigration Services",
+      "file": "126-immigration-services.json",
+      "products": 16,
+      "services": 49,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 127,
+      "businessTypeName": "Patent Agency",
+      "file": "127-patent-agency.json",
+      "products": 14,
+      "services": 51,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 128,
+      "businessTypeName": "Corporate Advisory",
+      "file": "128-corporate-advisory.json",
+      "products": 14,
+      "services": 52,
+      "packages": 0,
+      "liveProducts": 0,
+      "liveServices": 0
+    },
+    {
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "file": "129-ladies-corner-boutique.json",
+      "products": 107,
+      "services": 14,
+      "packages": 1,
+      "liveProducts": 77,
+      "liveServices": 6
+    }
+  ]
+}

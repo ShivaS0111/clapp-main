@@ -1,0 +1,1263 @@
+{
+  "businessTypeId": 37,
+  "businessTypeName": "Yoga Studio",
+  "businessTypeStatus": 1,
+  "description": "Offers yoga classes and wellness programs.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Studio Yoga Mat 5 mm",
+      "description": "Sticky 5 mm mat for studio asana practice.",
+      "searchNames": [
+        "yoga mat"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Travel Yoga Mat 2 mm",
+      "description": "Foldable travel mat for retreats and home practice.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cork Yoga Mat",
+      "description": "Natural cork-surface mat with a rubber base.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga Mat Bag",
+      "description": "Cotton bag with a shoulder strap for a rolled mat.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "42029200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga Block Pair",
+      "description": "Pair of EVA foam blocks for supported poses.",
+      "searchNames": [
+        "yoga bricks"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga Strap 8 ft",
+      "description": "Cotton strap for hamstring and shoulder stretches.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga Bolster",
+      "description": "Cylindrical bolster for restorative poses.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Meditation Cushion",
+      "description": "Buckwheat zafu for seated pranayama and meditation.",
+      "searchNames": [
+        "zafu"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Meditation Bench",
+      "description": "Folding wooden bench for kneeling meditation.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Yoga Blanket",
+      "description": "Firm cotton blanket for savasana and support.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "63014000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Eye Pillow",
+      "description": "Lavender eye pillow for savasana.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neti Pot Ceramic",
+      "description": "Ceramic neti pot for saline nasal rinse.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "69120090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neti Salt Sachets",
+      "description": "Pre-measured saline sachets for neti practice.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "25010090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Copper Tongue Cleaner Yoga",
+      "description": "Copper tongue cleaner sold with the studio hygiene kit.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "82149090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pranayama Book",
+      "description": "Illustrated guide to beginner pranayama and bandhas.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Asana Practice Journal",
+      "description": "Dated journal for logging daily asana practice.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Incense Sticks Pack",
+      "description": "Mild sandal incense for the meditation corner.",
+      "searchNames": [],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "33074100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Studio Water Bottle 750 ml",
+      "description": "BPA-free bottle for class.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "39241090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga Towel Mat Cover",
+      "description": "Absorbent towel that covers a mat in hot yoga.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "63026090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Resistance Band Light Yoga",
+      "description": "Light loop band for hip and shoulder opening.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Singing Bowl Small",
+      "description": "Small brass singing bowl for class opening.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92060000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Herbal Yoga Tea Tin",
+      "description": "Caffeine-free herbal tea blend sold at the studio desk.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "09024090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Hatha yoga class",
+      "description": "Foundational hatha class covering standing poses, seated poses and savasana.",
+      "searchNames": [
+        "hatha"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vinyasa flow class",
+      "description": "Breath-linked vinyasa class for intermediate students.",
+      "searchNames": [
+        "vinyasa"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ashtanga primary series class",
+      "description": "Mysore-style or led primary series class.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yin yoga class",
+      "description": "Long-held floor poses for connective tissue and calm.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Restorative yoga class",
+      "description": "Fully supported restorative session with props.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Prenatal yoga class",
+      "description": "Gentle yoga adapted for pregnancy, with medical clearance.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Postnatal yoga class",
+      "description": "Graded yoga for recovery after childbirth.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids yoga class",
+      "description": "Playful asana and breathing class for ages 6 to 12.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Senior yoga class",
+      "description": "Chair-supported yoga for older adults.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Power yoga class",
+      "description": "Athletic yoga class with longer holds and strength work.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hot yoga class",
+      "description": "Heated-room yoga class with hydration breaks.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pranayama workshop",
+      "description": "Workshop on kapalabhati, anulom vilom and bhramari.",
+      "searchNames": [
+        "breathwork"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Meditation sitting",
+      "description": "Guided seated meditation with a short talk.",
+      "searchNames": [
+        "dhyana"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga nidra session",
+      "description": "Guided yoga nidra relaxation in savasana.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Beginner yoga foundation course",
+      "description": "Four-week foundation covering alignment and breath.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Private yoga session",
+      "description": "One-to-one asana session tailored to the student.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home yoga session",
+      "description": "Teacher-led private class at the student's home.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online live yoga class",
+      "description": "Live video class with camera feedback.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online recorded yoga library month",
+      "description": "One-month access to recorded studio classes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate yoga session",
+      "description": "Office or studio session for a company group.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga therapy consultation",
+      "description": "Assessment and therapeutic asana plan for a specific complaint.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Back-care yoga class",
+      "description": "Class focused on spinal mobility and core support.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hip-opening workshop",
+      "description": "Workshop on hip mobility for seated and standing poses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Inversion workshop",
+      "description": "Supported shoulder stand and headstand preparation.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Arm-balance workshop",
+      "description": "Crow, side crow and forearm balance progressions.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Surya namaskar clinic",
+      "description": "Technique clinic for the sun-salutation sequence.",
+      "searchNames": [
+        "sun salutation"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monthly unlimited yoga pass",
+      "description": "Unlimited studio classes for 30 days.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ten-class yoga card",
+      "description": "Prepaid card valid for ten studio classes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drop-in yoga class",
+      "description": "Single drop-in class for visitors.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Teacher training information session",
+      "description": "Briefing on the 200-hour teacher training pathway.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "200-hour yoga teacher training module",
+      "description": "One module of a 200-hour teacher training programme.",
+      "searchNames": [
+        "YTT"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mantra chanting session",
+      "description": "Group chanting of simple Sanskrit mantras.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga for athletes class",
+      "description": "Mobility and recovery yoga for runners and gym-goers.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Partner yoga class",
+      "description": "Paired poses for two students.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aerial yoga taster",
+      "description": "Introductory hammock yoga class.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sound bath session",
+      "description": "Restorative session with singing bowls.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weekend yoga intensive",
+      "description": "Half-day intensive covering asana, pranayama and meditation.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "New student orientation",
+      "description": "Studio tour, prop briefing and first-class guidance.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Alignment assist clinic",
+      "description": "Small-group clinic with hands-on alignment cues.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office chair yoga session",
+      "description": "Seated yoga for desk workers, on site or in studio.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Teen yoga class",
+      "description": "Yoga class designed for ages 13 to 17.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's yoga batch",
+      "description": "Studio batch scheduled for men.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ladies yoga batch",
+      "description": "Studio batch scheduled for women.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family yoga class",
+      "description": "Parent-and-child yoga session.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retreat day at studio",
+      "description": "Full-day studio retreat with meals and three practices.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sanskrit for yogis workshop",
+      "description": "Pronunciation workshop for common asana names.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anatomy for yoga workshop",
+      "description": "Bones, joints and safe range for common poses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Progress review with teacher",
+      "description": "Private review of practice goals and home sequence.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trial yoga class",
+      "description": "First-visit trial class for new students.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hybrid yoga class",
+      "description": "Studio class that also streams live for remote students.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

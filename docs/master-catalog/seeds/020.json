@@ -1,0 +1,941 @@
+{
+  "products": [
+    {
+      "name": "Microsoft Power BI Pro Annual License",
+      "description": "Power BI Pro seat for publishing dashboards and sharing reports inside an organisation.",
+      "searchNames": [
+        "power bi"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Microsoft Power BI Premium Per User License",
+      "description": "Power BI Premium Per User license for larger models and paginated reports.",
+      "searchNames": [
+        "power bi premium"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Tableau Creator Annual License",
+      "description": "Tableau Creator license for analysts who build and publish interactive dashboards.",
+      "searchNames": [
+        "tableau"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Tableau"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Looker Studio Pro Connector Pack",
+      "description": "Paid connectors and a starter Looker Studio dashboard for ads, CRM and website data.",
+      "searchNames": [
+        "looker studio"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Google"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Excel Power Query Analytics Template",
+      "description": "Ready Excel workbook with Power Query, pivot models and monthly MIS sheets.",
+      "searchNames": [
+        "excel mis template"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "SQL Analytics Starter Script Pack",
+      "description": "Documented SQL scripts for sales, inventory and customer cohort analysis.",
+      "searchNames": [
+        "sql scripts"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Python Data Analysis Notebook Pack",
+      "description": "Jupyter notebooks for cleaning, EDA and forecasting on CSV or database extracts.",
+      "searchNames": [
+        "jupyter notebooks"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Retail Sales Dashboard Template",
+      "description": "Power BI or Tableau template for daily sales, category mix and store comparison.",
+      "searchNames": [
+        "sales dashboard"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Finance MIS Dashboard Template",
+      "description": "Dashboard template for P&L, cash, receivables and GST summary for Indian SMEs.",
+      "searchNames": [
+        "finance dashboard"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "HR Attrition Dashboard Template",
+      "description": "Dashboard template for headcount, attrition, hiring funnel and attendance trends.",
+      "searchNames": [
+        "hr dashboard"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Cleaned Sample Retail Dataset",
+      "description": "Anonymised sample retail dataset used for training and dashboard demos.",
+      "searchNames": [
+        "sample dataset"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Data Dictionary and KPI Handbook",
+      "description": "Printed and PDF handbook listing KPI definitions, owners and source systems.",
+      "searchNames": [
+        "kpi handbook"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Alteryx Designer Annual License",
+      "description": "Alteryx Designer seat for visual data preparation and repeatable analytics workflows.",
+      "searchNames": [
+        "alteryx"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Alteryx"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "dbt Cloud Developer Seat",
+      "description": "dbt Cloud developer seat for transforming warehouse tables into trusted analytics models.",
+      "searchNames": [
+        "dbt"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "dbt Labs"
+      ],
+      "hsnCode": "85238020"
+    }
+  ],
+  "services": [
+    {
+      "name": "Business Intelligence Discovery Workshop",
+      "description": "Workshop to list decisions, KPIs, source systems and reporting cadence.",
+      "searchNames": [
+        "bi workshop"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Power BI Dashboard Development",
+      "description": "Build interactive Power BI dashboards from Excel, SQL or cloud sources.",
+      "searchNames": [
+        "power bi dashboard"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Tableau Dashboard Development",
+      "description": "Design Tableau dashboards with filters, drill-downs and scheduled extracts.",
+      "searchNames": [
+        "tableau dashboard"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Looker Studio Report Build",
+      "description": "Connect marketing and sales sources to a Looker Studio report for weekly reviews.",
+      "searchNames": [
+        "looker report"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Excel MIS Automation",
+      "description": "Automate monthly MIS from Tally, ERP or CSV dumps into a refreshable Excel model.",
+      "searchNames": [
+        "excel mis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Tally Data Analytics Setup",
+      "description": "Extract TallyPrime data into dashboards for sales, stock and outstanding.",
+      "searchNames": [
+        "tally analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Data Warehouse Design",
+      "description": "Design a warehouse or lakehouse schema for reporting across sales, finance and operations.",
+      "searchNames": [
+        "data warehouse"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "ETL Pipeline Development",
+      "description": "Build scheduled extract-transform-load jobs from operational systems to analytics stores.",
+      "searchNames": [
+        "etl"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "dbt Transformation Modelling",
+      "description": "Model cleaned warehouse tables with tests, documentation and lineage.",
+      "searchNames": [
+        "data modelling"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "SQL Reporting Pack Development",
+      "description": "Write a library of SQL reports for operations, finance and management reviews.",
+      "searchNames": [
+        "sql reports"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Customer Cohort and Retention Analysis",
+      "description": "Analyse repeat purchase, churn and cohort retention for a D2C or retail brand.",
+      "searchNames": [
+        "cohort analysis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Sales Forecasting Model",
+      "description": "Build a demand or revenue forecast using historical sales and seasonality.",
+      "searchNames": [
+        "sales forecast"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Inventory Demand Planning Analysis",
+      "description": "Recommend reorder points and safety stock using sales velocity and lead times.",
+      "searchNames": [
+        "demand planning"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Pricing and Discount Effectiveness Study",
+      "description": "Measure how discounts, combos and festive offers changed margin and volume.",
+      "searchNames": [
+        "pricing analysis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Marketing Mix and Attribution Analysis",
+      "description": "Attribute leads and sales across Google, Meta, marketplace and offline channels.",
+      "searchNames": [
+        "attribution analysis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Website Funnel Analytics",
+      "description": "Analyse drop-off from landing to enquiry or checkout and recommend fixes.",
+      "searchNames": [
+        "funnel analysis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Call Centre Performance Analytics",
+      "description": "Dashboard and analysis of handle time, conversion and agent productivity.",
+      "searchNames": [
+        "call centre analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Supply Chain Visibility Dashboard",
+      "description": "Track purchase orders, in-transit stock and warehouse ageing for a distributor.",
+      "searchNames": [
+        "supply chain dashboard"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Manufacturing OEE Analytics",
+      "description": "Measure availability, performance and quality for shop-floor machines.",
+      "searchNames": [
+        "oee"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Healthcare Operations Dashboard",
+      "description": "OPD volume, bed occupancy, lab TAT and revenue dashboards for a clinic or hospital.",
+      "searchNames": [
+        "hospital dashboard"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Real Estate Sales Pipeline Analytics",
+      "description": "Track enquiries, site visits, bookings and channel partner performance.",
+      "searchNames": [
+        "real estate analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "HR People Analytics Dashboard",
+      "description": "Headcount, hiring, attrition and payroll cost dashboards for an HR team.",
+      "searchNames": [
+        "people analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Credit Risk Scorecard Development",
+      "description": "Build a simple application or behavioural scorecard for an NBFC or lender.",
+      "searchNames": [
+        "credit scorecard"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Fraud Pattern Analysis",
+      "description": "Identify unusual transactions, duplicate claims or refund abuse in historical data.",
+      "searchNames": [
+        "fraud analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Geospatial Sales Analysis",
+      "description": "Map customers, stores and pin-code demand for expansion planning.",
+      "searchNames": [
+        "gis analysis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Survey Design and Analysis",
+      "description": "Design a customer or employee survey and analyse results with charts and actions.",
+      "searchNames": [
+        "survey analysis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "A B Test Design and Readout",
+      "description": "Design an experiment, calculate sample size and interpret results.",
+      "searchNames": [
+        "experiment design"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Data Quality Assessment",
+      "description": "Profile source data for missing values, duplicates and inconsistent codes.",
+      "searchNames": [
+        "data quality"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Master Data Cleanup",
+      "description": "Clean customer, product or vendor masters and propose a governance process.",
+      "searchNames": [
+        "master data"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Data Governance Framework Setup",
+      "description": "Define data owners, access roles, retention and a simple change process.",
+      "searchNames": [
+        "data governance"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "KPI Definition and Scorecard Design",
+      "description": "Agree KPI formulas, targets and a one-page management scorecard.",
+      "searchNames": [
+        "kpi scorecard"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Executive Dashboard for Leadership",
+      "description": "One-screen leadership dashboard covering revenue, cash, operations and risks.",
+      "searchNames": [
+        "cxo dashboard"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Self-Service Analytics Enablement",
+      "description": "Set up governed datasets so business users can build their own reports.",
+      "searchNames": [
+        "self service bi"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Power BI Training for Analysts",
+      "description": "Hands-on Power BI training covering modelling, DAX and publishing.",
+      "searchNames": [
+        "power bi training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "SQL Training for Business Teams",
+      "description": "Practical SQL training using the client's own tables and reports.",
+      "searchNames": [
+        "sql training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Python Analytics Training",
+      "description": "Python training for cleaning, visualisation and simple forecasting.",
+      "searchNames": [
+        "python training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Advanced Excel Training",
+      "description": "Pivot tables, Power Query and dashboarding for MIS executives.",
+      "searchNames": [
+        "excel training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Data Analyst Dedicated Retainer",
+      "description": "Named analyst allocated to a client backlog for one month.",
+      "searchNames": [
+        "dedicated analyst"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Monthly Analytics Retainer",
+      "description": "Monthly dashboard refresh, ad-hoc analysis and insight notes.",
+      "searchNames": [
+        "analytics retainer"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Ad Hoc Data Analysis Request",
+      "description": "One-off analysis answering a specific business question with charts and a short note.",
+      "searchNames": [
+        "ad hoc analysis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Predictive Churn Model",
+      "description": "Model customers likely to churn and recommend a retention list.",
+      "searchNames": [
+        "churn model"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Recommendation Engine Prototype",
+      "description": "Prototype product or content recommendations from purchase or browse history.",
+      "searchNames": [
+        "recommendation engine"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Natural Language Query Assistant Setup",
+      "description": "Configure a governed natural-language query layer over approved datasets.",
+      "searchNames": [
+        "nlq"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Cloud Data Platform Setup",
+      "description": "Set up BigQuery, Azure Synapse, Redshift or Snowflake for analytics workloads.",
+      "searchNames": [
+        "cloud data platform"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315"
+    },
+    {
+      "name": "On-Premise Reporting Server Setup",
+      "description": "Install and secure an on-premise Power BI Report Server or similar.",
+      "searchNames": [
+        "report server"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998315"
+    },
+    {
+      "name": "Row Level Security Implementation",
+      "description": "Restrict dashboard rows by region, store or manager role.",
+      "searchNames": [
+        "rls"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Dashboard Performance Tuning",
+      "description": "Speed up slow Power BI or Tableau reports through model and query changes.",
+      "searchNames": [
+        "dashboard tuning"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Data Migration for Analytics",
+      "description": "Move historical reports and datasets from legacy tools to a new BI stack.",
+      "searchNames": [
+        "bi migration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315"
+    },
+    {
+      "name": "API Data Integration for Dashboards",
+      "description": "Pull CRM, ads or payment APIs into a reporting database on a schedule.",
+      "searchNames": [
+        "api data integration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "GST and Finance Analytics Pack",
+      "description": "Dashboards for GST liability, input credit and filing readiness from accounting data.",
+      "searchNames": [
+        "gst analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Store Footfall and Conversion Analysis",
+      "description": "Combine footfall, billing and staffing data to explain store conversion.",
+      "searchNames": [
+        "footfall analysis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Mystery Shopping Data Analysis",
+      "description": "Analyse audit scores, photos and comments from store or service audits.",
+      "searchNames": [
+        "audit analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Text Analytics on Customer Feedback",
+      "description": "Classify reviews, NPS comments and support tickets into themes.",
+      "searchNames": [
+        "feedback analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Time Series Anomaly Detection",
+      "description": "Flag unusual spikes or drops in sales, traffic or machine metrics.",
+      "searchNames": [
+        "anomaly detection"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Analytics Proof of Concept",
+      "description": "Two-week proof of concept answering one high-value question with a working dashboard.",
+      "searchNames": [
+        "analytics poc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Onsite Data Discovery at Client Office",
+      "description": "Onsite session to inspect source systems, reports and decision meetings.",
+      "searchNames": [
+        "onsite data discovery"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Quarterly Insight Review",
+      "description": "Quarterly readout of trends, forecast vs actual and recommended actions.",
+      "searchNames": [
+        "insight review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Data Privacy Impact Review for Analytics",
+      "description": "Review personal data used in analytics and recommend minimisation and access controls.",
+      "searchNames": [
+        "analytics privacy review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    }
+  ],
+  "packages": []
+}

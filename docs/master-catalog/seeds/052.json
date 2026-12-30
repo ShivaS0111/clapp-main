@@ -1,0 +1,877 @@
+{
+  "products": [
+    {
+      "name": "Export Carton 5 Ply",
+      "description": "Five-ply export carton marked for sea or air cargo.",
+      "searchNames": [
+        "export box"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Wooden Export Crate",
+      "description": "Heat-treated wooden crate for machinery export packing.",
+      "searchNames": [
+        "export crate"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44151000"
+    },
+    {
+      "name": "ISPM 15 Wooden Pallet",
+      "description": "Fumigated pallet stamped for international shipping.",
+      "searchNames": [
+        "ISPM pallet"
+      ],
+      "categories": [
+        "Warehouse Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44152000"
+    },
+    {
+      "name": "Silica Gel Desiccant Pack",
+      "description": "Desiccant packs placed in export cartons against moisture.",
+      "searchNames": [
+        "silica gel"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "38249900"
+    },
+    {
+      "name": "Container Desiccant Strip",
+      "description": "Hanging desiccant strip for a stuffed sea container.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "38249900"
+    },
+    {
+      "name": "Shipping Mark Stencil Kit",
+      "description": "Stencil and ink kit for export shipping marks.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "32159090"
+    },
+    {
+      "name": "Packing List Pouch",
+      "description": "Adhesive document pouch for packing list and invoice.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39232990"
+    },
+    {
+      "name": "Vacuum Barrier Bag",
+      "description": "Aluminium barrier bag for moisture-sensitive export goods.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39232990"
+    }
+  ],
+  "services": [
+    {
+      "name": "FCL 20 ft Export Booking",
+      "description": "Book a 20 ft full container for export cargo.",
+      "searchNames": [
+        "FCL 20"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "FCL 40 ft Export Booking",
+      "description": "Book a 40 ft full container for export cargo.",
+      "searchNames": [
+        "FCL 40"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "FCL 40 ft High Cube Export",
+      "description": "Book a 40 ft high-cube container for light bulky cargo.",
+      "searchNames": [
+        "40 HQ"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "LCL Export Consolidation",
+      "description": "Share container space for smaller export lots.",
+      "searchNames": [
+        "LCL"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "FCL 20 ft Import Booking",
+      "description": "Handle a 20 ft import container from origin to Indian port.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "FCL 40 ft Import Booking",
+      "description": "Handle a 40 ft import container into an Indian port.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "LCL Import Deconsolidation",
+      "description": "Deconsolidate LCL import cargo at CFS and release.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "996711"
+    },
+    {
+      "name": "Reefer Container Export",
+      "description": "Temperature-controlled reefer container for perishable export.",
+      "searchNames": [
+        "reefer container"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Open Top Container Booking",
+      "description": "Open-top container for over-height cargo.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Flat Rack Container Booking",
+      "description": "Flat rack for out-of-gauge machinery.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Air Freight General Cargo",
+      "description": "Airport-to-airport air freight for general cargo.",
+      "searchNames": [
+        "air freight"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996531"
+    },
+    {
+      "name": "Air Freight Perishable",
+      "description": "Priority air freight for perishable export or import.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996531"
+    },
+    {
+      "name": "Air Freight Dangerous Goods",
+      "description": "DG-accepted air freight with shipper declaration.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996531"
+    },
+    {
+      "name": "Import Customs Clearance",
+      "description": "File bill of entry and clear import cargo through customs.",
+      "searchNames": [
+        "customs clearance"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Export Customs Clearance",
+      "description": "File shipping bill and clear export cargo.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Bill of Lading Issuance",
+      "description": "Issue or arrange the ocean bill of lading.",
+      "searchNames": [
+        "BL"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Air Waybill Issuance",
+      "description": "Issue the air waybill for an air cargo booking.",
+      "searchNames": [
+        "AWB"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996531"
+    },
+    {
+      "name": "Container Stuffing at Factory",
+      "description": "Supervise stuffing of export cargo into a container.",
+      "searchNames": [
+        "stuffing"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996711"
+    },
+    {
+      "name": "Container Destuffing at CFS",
+      "description": "Destuff an import container at the CFS.",
+      "searchNames": [
+        "destuffing"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "996711"
+    },
+    {
+      "name": "CFS Handling Import",
+      "description": "CFS handling, lift-on and examination support for imports.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "996711"
+    },
+    {
+      "name": "ICD Handling Inland",
+      "description": "Inland container depot handling for import or export.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "996711"
+    },
+    {
+      "name": "Freight Forwarding Door to Port",
+      "description": "Forward cargo from shipper door to the load port.",
+      "searchNames": [
+        "freight forwarding"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996742"
+    },
+    {
+      "name": "NVOCC LCL Service",
+      "description": "NVOCC consolidation service for LCL shippers.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "CHA Coordination",
+      "description": "Coordinate with the customs house agent on clearance.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Certificate of Origin Support",
+      "description": "Prepare papers for chamber certificate of origin.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Phytosanitary Certificate Support",
+      "description": "Coordinate agri export inspection and phyto certificate.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Marine Cargo Insurance",
+      "description": "Arrange marine cargo cover for a shipment.",
+      "searchNames": [
+        "marine insurance"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Cargo Survey at Port",
+      "description": "Appoint a surveyor for quantity or damage at port.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Export Fumigation",
+      "description": "Fumigate wooden packing or agri cargo before export.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Export Palletisation",
+      "description": "Palletise and wrap export cartons before stuffing.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Export Packing Service",
+      "description": "Pack goods to export standard with marks and list.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Coastal Shipping Booking",
+      "description": "Book coastal vessel space between Indian ports.",
+      "searchNames": [
+        "coastal shipping"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Break Bulk Cargo Handling",
+      "description": "Handle non-containerised break-bulk cargo.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "996711"
+    },
+    {
+      "name": "Project Cargo Sea Freight",
+      "description": "Plan sea freight for project machinery and ODC.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Tanker Parcel Sea Freight",
+      "description": "Book liquid parcel space on a tanker.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Container Tracking Update",
+      "description": "Share vessel and container tracking for a booking.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Detention Monitoring",
+      "description": "Track free days and alert before container detention.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "996749"
+    },
+    {
+      "name": "Demurrage Handling Support",
+      "description": "Coordinate port demurrage payment and release.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996749"
+    },
+    {
+      "name": "Door to Door Import",
+      "description": "Import shipment from overseas door to Indian consignee door.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996742"
+    },
+    {
+      "name": "Door to Door Export",
+      "description": "Export shipment from Indian door to overseas consignee.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996742"
+    },
+    {
+      "name": "FOB Export Handling",
+      "description": "Handle export formalities when the buyer books main freight.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996713"
+    },
+    {
+      "name": "CIF Freight Arrangement",
+      "description": "Arrange ocean freight and insurance on CIF terms.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996742"
+    },
+    {
+      "name": "DAP Delivery Overseas",
+      "description": "Arrange delivery at the overseas named place.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996742"
+    },
+    {
+      "name": "Multimodal Sea Air",
+      "description": "Combine sea and air legs for a faster multimodal move.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996742"
+    },
+    {
+      "name": "Letter of Credit Document Set",
+      "description": "Prepare the shipping document set for LC negotiation.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Shipping Bill Amendment",
+      "description": "Amend a filed shipping bill with customs.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Bill of Entry Amendment",
+      "description": "Amend a filed bill of entry with customs.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Transshipment Coordination",
+      "description": "Coordinate transshipment at a hub port.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996521"
+    },
+    {
+      "name": "RoRo Vehicle Shipping",
+      "description": "Book roll-on roll-off space for vehicles.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Empty Container Pickup",
+      "description": "Pick an empty container from the yard for stuffing.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Laden Container Gate In",
+      "description": "Gate-in a laden export container at the port or ICD.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996711"
+    },
+    {
+      "name": "VGM Weighing Certificate",
+      "description": "Obtain verified gross mass certificate for a container.",
+      "searchNames": [
+        "VGM"
+      ],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996749"
+    },
+    {
+      "name": "Seal and RFID Record",
+      "description": "Record bottle seal and RFID at stuffing.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996749"
+    },
+    {
+      "name": "Hazardous Cargo Sea Booking",
+      "description": "Book IMDG-class cargo on a suitable vessel.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Personal Effects Sea Shipment",
+      "description": "Ship household personal effects as unaccompanied baggage.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996521"
+    },
+    {
+      "name": "Import Duty Payment Support",
+      "description": "Compute and help pay customs duty for clearance.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Export Incentive Document Support",
+      "description": "Prepare papers used for export incentive claims.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Warehouse to Port Carting",
+      "description": "Cart export cargo from warehouse to port or CFS.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Port to Warehouse Carting",
+      "description": "Cart cleared import cargo from port to warehouse.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Air Import Customs Clearance",
+      "description": "Clear air-import cargo at the airport cargo terminal.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996713"
+    },
+    {
+      "name": "Courier of Original BL",
+      "description": "Send original bills of lading to the overseas party.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "996813"
+    },
+    {
+      "name": "Container Condition Survey",
+      "description": "Photograph and record container condition at handover.",
+      "searchNames": [],
+      "categories": [
+        "Shipping Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "996719"
+    }
+  ],
+  "packages": []
+}

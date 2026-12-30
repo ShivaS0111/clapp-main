@@ -1,0 +1,1509 @@
+{
+  "businessTypeId": 29,
+  "businessTypeName": "Commercial Real Estate",
+  "businessTypeStatus": 1,
+  "description": "Focuses on commercial property transactions.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Commercial Property Brochure Pack",
+      "description": "Printed brochure for an office, shop or warehouse listing.",
+      "searchNames": [
+        "commercial brochure"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Floor Plate Print Set",
+      "description": "Printed floor plates with carpet area and workstation layouts.",
+      "searchNames": [
+        "floor plate"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "For Lease Board Commercial",
+      "description": "Weatherproof for-lease board for a commercial unit.",
+      "searchNames": [
+        "for lease board"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stacking Plan Print",
+      "description": "Printed stacking plan of a commercial building with occupancy.",
+      "searchNames": [
+        "stacking plan"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lease Term Sheet Template Kit",
+      "description": "Printed term-sheet and document checklist for a commercial lease.",
+      "searchNames": [
+        "lease term sheet"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commercial Listing Photo and Video Pack",
+      "description": "Edited photos and a short walkthrough video of a commercial listing.",
+      "searchNames": [
+        "commercial listing media"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Catchment Area Map Print",
+      "description": "Printed catchment map showing access, parking and nearby offices.",
+      "searchNames": [
+        "catchment map"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fit Out Guideline Booklet",
+      "description": "Printed fit-out guidelines for tenants in a managed commercial building.",
+      "searchNames": [
+        "fit out guidelines"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Office Space Search for Tenant",
+      "description": "Shortlist office spaces by carpet area, location, parking and budget.",
+      "searchNames": [
+        "office space search"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retail Shop Search for Tenant",
+      "description": "Shortlist high-street or mall shops for a retail brand.",
+      "searchNames": [
+        "shop search"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Warehouse and Godown Search",
+      "description": "Shortlist warehouses by location, height, dock and power.",
+      "searchNames": [
+        "warehouse search"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commercial Site Visit",
+      "description": "Accompanied visit to an office, shop or warehouse.",
+      "searchNames": [
+        "commercial site visit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Lease Brokerage",
+      "description": "Broker an office lease through LOI, negotiation and documentation.",
+      "searchNames": [
+        "office lease"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retail Lease Brokerage",
+      "description": "Broker a shop or showroom lease.",
+      "searchNames": [
+        "shop lease"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Warehouse Lease Brokerage",
+      "description": "Broker a warehouse or industrial shed lease.",
+      "searchNames": [
+        "warehouse lease"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commercial Property Sale Brokerage",
+      "description": "Broker sale of an office, shop or commercial floor.",
+      "searchNames": [
+        "commercial sale"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commercial Property Listing for Landlord",
+      "description": "List a vacant commercial unit with photos, area and asking rent.",
+      "searchNames": [
+        "commercial listing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pre Leased Property Advisory",
+      "description": "Advise investors on pre-leased commercial assets and tenant covenants.",
+      "searchNames": [
+        "pre leased property"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commercial Rent Valuation",
+      "description": "Indicative rent valuation using comparables in the micro-market.",
+      "searchNames": [
+        "rent valuation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commercial Capital Valuation",
+      "description": "Indicative capital value for a commercial asset.",
+      "searchNames": [
+        "commercial valuation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lease Term Negotiation",
+      "description": "Negotiate lock-in, escalation, deposit and fit-out terms.",
+      "searchNames": [
+        "lease negotiation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Letter of Intent Coordination",
+      "description": "Coordinate LOI drafting and commercial terms between parties.",
+      "searchNames": [
+        "loi"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leave and License for Commercial Unit",
+      "description": "Coordinate commercial leave and license documentation.",
+      "searchNames": [
+        "commercial leave and license"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commercial Lease Registration Assistance",
+      "description": "Assist with stamp duty estimate and lease registration.",
+      "searchNames": [
+        "lease registration"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Due Diligence Coordination for Commercial Asset",
+      "description": "Coordinate title, occupancy and dues checks for a commercial purchase or lease.",
+      "searchNames": [
+        "commercial due diligence"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Occupancy Certificate Check for Building",
+      "description": "Verify OC, fire NOC and completion status of a commercial building.",
+      "searchNames": [
+        "oc check"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Carpet Area Measurement Coordination",
+      "description": "Coordinate carpet area measurement against offered area.",
+      "searchNames": [
+        "carpet area measurement"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fit Out Advisory for Office Tenant",
+      "description": "Advise on fit-out timeline, landlord approvals and typical costs.",
+      "searchNames": [
+        "fit out advisory"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Warm Shell vs Bare Shell Advisory",
+      "description": "Explain warm shell, bare shell and furnished options to a tenant.",
+      "searchNames": [
+        "warm shell"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coworking vs Conventional Office Advisory",
+      "description": "Compare coworking seats with a conventional leased office.",
+      "searchNames": [
+        "coworking advisory"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grade A Office Advisory",
+      "description": "Advise on Grade A buildings, CAM charges and building services.",
+      "searchNames": [
+        "grade a office"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IT Park Space Advisory",
+      "description": "Advise on IT park units, SEZ considerations and plug-and-play options.",
+      "searchNames": [
+        "it park office"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SEZ Unit Lease Advisory",
+      "description": "Advise on SEZ unit leasing process and typical compliance points.",
+      "searchNames": [
+        "sez lease"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "High Street Retail Advisory",
+      "description": "Advise retailers on high-street frontage, catchment and rentals.",
+      "searchNames": [
+        "high street retail"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mall Shop Leasing Advisory",
+      "description": "Advise on mall shop leasing, revenue share and CAM.",
+      "searchNames": [
+        "mall shop"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "F and B Outlet Location Advisory",
+      "description": "Advise restaurants on location, exhaust, grease trap and frontage.",
+      "searchNames": [
+        "restaurant location"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clinic Commercial Space Advisory",
+      "description": "Advise clinics on zoning, parking and patient access for commercial space.",
+      "searchNames": [
+        "clinic space"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bank Branch Location Advisory",
+      "description": "Advise on branch or ATM site selection parameters.",
+      "searchNames": [
+        "bank branch location"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Industrial Plot Advisory",
+      "description": "Advise on industrial plot purchase or lease in MIDC or similar estates.",
+      "searchNames": [
+        "industrial plot"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Land for Commercial Development Advisory",
+      "description": "Advise developers on commercial land parcels and FSI.",
+      "searchNames": [
+        "commercial land"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Joint Venture Advisory for Commercial Land",
+      "description": "Advise landowners on JV or development management for commercial projects.",
+      "searchNames": [
+        "commercial jv"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Strata Sale of Office Units",
+      "description": "Market and broker strata office units to investors or occupiers.",
+      "searchNames": [
+        "strata office"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Investment Sale of Leased Asset",
+      "description": "Market a leased commercial asset to investors.",
+      "searchNames": [
+        "investment sale"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sale and Leaseback Advisory",
+      "description": "Advise occupiers on sale and leaseback of owned premises.",
+      "searchNames": [
+        "sale and leaseback"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Portfolio Review of Commercial Holdings",
+      "description": "Review an owner's commercial portfolio for vacancy, rent and exit.",
+      "searchNames": [
+        "commercial portfolio"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tenant Representation Mandate",
+      "description": "Exclusive tenant representation for a corporate occupier.",
+      "searchNames": [
+        "tenant representation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Landlord Representation Mandate",
+      "description": "Exclusive landlord representation to lease or sell a commercial asset.",
+      "searchNames": [
+        "landlord representation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Virtual Tour of Commercial Unit",
+      "description": "Live video tour of an office or warehouse for outstation clients.",
+      "searchNames": [
+        "commercial virtual tour"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Micro Market Report",
+      "description": "Short report on rents, vacancy and upcoming supply in a micro-market.",
+      "searchNames": [
+        "micro market report"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Comparative Lease Analysis",
+      "description": "Compare two or three shortlisted commercial options on cost and terms.",
+      "searchNames": [
+        "lease comparison"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CAM and Operating Cost Review",
+      "description": "Review common area maintenance and utility cost structures.",
+      "searchNames": [
+        "cam charges"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parking and Access Review",
+      "description": "Review car parks, service entry and last-mile access for a unit.",
+      "searchNames": [
+        "commercial parking"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Power Load and DG Backup Review",
+      "description": "Review sanctioned load, DG backup and HVAC provisions.",
+      "searchNames": [
+        "power backup review"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fire and Safety Compliance Check",
+      "description": "Check fire NOC, exits and safety systems of a commercial building.",
+      "searchNames": [
+        "fire noc check"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Handover of Commercial Premises",
+      "description": "Coordinate keys, meter readings and snag list at commercial handover.",
+      "searchNames": [
+        "commercial handover"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exit and Restoration Advisory",
+      "description": "Advise tenants on exit clauses and restoration obligations.",
+      "searchNames": [
+        "lease exit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sublease Advisory",
+      "description": "Advise on sublease permissions and documentation.",
+      "searchNames": [
+        "sublease"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rent Free Period Negotiation",
+      "description": "Negotiate rent-free fit-out period with the landlord.",
+      "searchNames": [
+        "rent free period"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Security Deposit Advisory",
+      "description": "Advise on typical deposits, bank guarantees and refunds.",
+      "searchNames": [
+        "security deposit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lock In Period Advisory",
+      "description": "Explain lock-in, notice and penalty clauses to a tenant.",
+      "searchNames": [
+        "lock in"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Relocation Office Search",
+      "description": "Search and shortlist offices for a company relocating a team.",
+      "searchNames": [
+        "office relocation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flex Space Expansion Advisory",
+      "description": "Advise a growing team on expansion options in the same building or park.",
+      "searchNames": [
+        "office expansion"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retail Expansion Site Pipeline",
+      "description": "Build a pipeline of shop sites for a brand expanding in a city.",
+      "searchNames": [
+        "retail expansion"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dark Store Location Advisory",
+      "description": "Advise quick-commerce or grocery brands on dark store locations.",
+      "searchNames": [
+        "dark store"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Kitchen Location Advisory",
+      "description": "Advise cloud kitchens on industrial or commercial kitchen locations.",
+      "searchNames": [
+        "cloud kitchen location"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Data Centre Site Advisory",
+      "description": "High-level advisory on power, fibre and zoning for a data centre site.",
+      "searchNames": [
+        "data centre site"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospitality Asset Advisory",
+      "description": "Advise on hotel or service-apartment commercial assets.",
+      "searchNames": [
+        "hotel asset"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commercial Auction Advisory",
+      "description": "Advise on commercial bank auction properties and possession risk.",
+      "searchNames": [
+        "commercial auction"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NRI Commercial Investment Advisory",
+      "description": "Advise NRI investors on commercial property purchase and leasing.",
+      "searchNames": [
+        "nri commercial"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Commercial Property Consultation",
+      "description": "Video consultation on commercial requirement and market options.",
+      "searchNames": [
+        "online commercial consult"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Walk-in Commercial Counselling",
+      "description": "Walk-in counselling at the brokerage office with inventory.",
+      "searchNames": [
+        "commercial counselling"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Building Tour with Facility Manager",
+      "description": "Tour building services with the facility manager before lease.",
+      "searchNames": [
+        "building tour"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stacking Plan Occupancy Study",
+      "description": "Study tenant mix and vacancy in a commercial tower.",
+      "searchNames": [
+        "occupancy study"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lease Abstract Preparation",
+      "description": "Summarise key lease clauses for finance or legal teams.",
+      "searchNames": [
+        "lease abstract"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rent Roll Review for Investor",
+      "description": "Review rent roll, arrears and lease expiry profile.",
+      "searchNames": [
+        "rent roll"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ESG Building Feature Briefing",
+      "description": "Brief occupiers on green ratings, energy and wellness features of a building.",
+      "searchNames": [
+        "green building briefing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

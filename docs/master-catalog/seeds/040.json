@@ -1,0 +1,830 @@
+{
+  "products": [
+    {
+      "name": "Retreat Yoga Mat",
+      "description": "Studio mat issued or sold for retreat practice.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Herbal Massage Oil Retreat 200 ml",
+      "description": "Herbal massage oil used in retreat bodywork.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Ubtan Body Pack 100 g",
+      "description": "Traditional ubtan powder for a retreat body ritual.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Rose Water Facial Mist 100 ml",
+      "description": "Steam-distilled rose water for skin refresh.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33030090"
+    },
+    {
+      "name": "Neem Face Pack Powder",
+      "description": "Neem face-pack powder for oily skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Sandalwood Paste 50 g",
+      "description": "Sandalwood paste for cooling skin rituals.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Herbal Hair Pack 100 g",
+      "description": "Herbal hair-pack powder for a retreat hair ritual.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Copper Water Bottle",
+      "description": "Copper bottle sold as part of the retreat kit.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "74181021"
+    },
+    {
+      "name": "Meditation Shawl",
+      "description": "Cotton shawl for outdoor sitting.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62141000"
+    },
+    {
+      "name": "Ayurvedic Herbal Tea Retreat",
+      "description": "Caffeine-free herbal tea served or sold at the retreat.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Organic India"
+      ],
+      "hsnCode": "09024090"
+    },
+    {
+      "name": "Cold-Pressed Sesame Oil 200 ml",
+      "description": "Sesame oil for abhyanga self-massage.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "15155091"
+    },
+    {
+      "name": "Triphala Powder 100 g",
+      "description": "Triphala powder sold as a dietary herbal product.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [
+        "Patanjali"
+      ],
+      "hsnCode": "12119099"
+    },
+    {
+      "name": "Chyawanprash 500 g",
+      "description": "Herbal chyawanprash jar.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [
+        "Patanjali"
+      ],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Retreat Journal",
+      "description": "Lined journal for reflections during the stay.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Incense and Diya Kit",
+      "description": "Small kit for evening sitting.",
+      "searchNames": [],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "33074100"
+    },
+    {
+      "name": "Herbal Bath Salt 250 g",
+      "description": "Mineral bath salt for a soak after practice.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33073090"
+    },
+    {
+      "name": "Aloe Vera Gel 150 g",
+      "description": "Pure aloe gel for sun-exposed skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Silk Eye Pillow Retreat",
+      "description": "Silk eye pillow for yoga nidra.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63079090"
+    },
+    {
+      "name": "Copper Tongue Scraper Retreat",
+      "description": "Tongue scraper included in the morning routine kit.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "82149090"
+    },
+    {
+      "name": "Organic Honey 250 g",
+      "description": "Organic honey jar from the retreat kitchen shop.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "04090000"
+    },
+    {
+      "name": "Herbal Foot Soak Salts",
+      "description": "Foot-soak salts used after walking meditation.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33073090"
+    },
+    {
+      "name": "Cotton Kurta Retreat Wear",
+      "description": "Loose cotton kurta for practice and meals.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62052000"
+    }
+  ],
+  "services": [
+    {
+      "name": "Retreat check-in consultation",
+      "description": "Arrival consult covering diet, practice level and health notes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Ayurvedic pulse consultation",
+      "description": "Traditional nadi pariksha consult with lifestyle advice.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Abhyanga full body massage",
+      "description": "Warm oil abhyanga massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Shirodhara session",
+      "description": "Continuous oil stream on the forehead.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Swedana herbal steam",
+      "description": "Herbal steam session after oil massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Udwarthanam powder massage",
+      "description": "Dry herbal powder massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Padabhyanga foot massage",
+      "description": "Ayurvedic foot massage with warm oil.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Nasya therapy session",
+      "description": "Nasal oil therapy as advised after consult.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Retreat morning yoga",
+      "description": "Sunrise asana class for retreat guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Retreat evening yoga",
+      "description": "Gentle evening asana and savasana.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Retreat pranayama sitting",
+      "description": "Guided breath practice for guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Retreat meditation sitting",
+      "description": "Silent or guided meditation sitting.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Walking meditation",
+      "description": "Guided slow walking meditation on retreat grounds.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Yoga nidra at retreat",
+      "description": "Evening yoga nidra for guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Sattvic cooking class",
+      "description": "Kitchen class on simple sattvic meals.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Digital detox day",
+      "description": "Facilitated day without phones, with practice and rest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Silent half-day",
+      "description": "Half-day of silence with sitting and walking practice.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Nature walk with naturalist",
+      "description": "Guided walk on retreat trails.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Farm-to-table nutrition talk",
+      "description": "Talk on seasonal eating during the stay.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Detox meal plan day",
+      "description": "One day of planned light meals with kitchen notes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Panchakarma information consult",
+      "description": "Consult explaining panchakarma suitability and schedule.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Three-day rejuvenation stay programme",
+      "description": "Three-day programme of yoga, meals and daily bodywork.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Seven-day wellness stay programme",
+      "description": "Seven-day residential wellness programme.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Weekend wellness escape",
+      "description": "Two-night weekend programme.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Couples wellness stay day",
+      "description": "Shared day programme for two guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Corporate wellness offsite day",
+      "description": "Day programme for a company group.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Sound healing session retreat",
+      "description": "Bowl and gong session in the meditation hall.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Journaling circle",
+      "description": "Facilitated reflection circle.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Art and nature workshop",
+      "description": "Outdoor sketching and clay workshop.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Herbal garden tour",
+      "description": "Guided tour of the retreat herb garden.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Self-abhyanga workshop",
+      "description": "Workshop teaching daily oil self-massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Dinacharya lifestyle talk",
+      "description": "Talk on daily routine, sleep and meals.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Marma point workshop",
+      "description": "Introductory workshop on marma points.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Kizhi herbal bolus massage",
+      "description": "Warm herbal bolus massage.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Pizhichil oil bath",
+      "description": "Warm oil bath treatment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Netra tarpana eye ritual",
+      "description": "Ghee eye ritual after screening.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Facial marma massage",
+      "description": "Gentle facial massage on marma points.",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Herbal hair wash ritual",
+      "description": "Herbal hair wash and scalp massage.",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Steam and rest session",
+      "description": "Short steam followed by rest in the relaxation room.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Private yoga at retreat",
+      "description": "One-to-one asana session for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Online follow-up after retreat",
+      "description": "Video check-in two weeks after checkout.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Home practice plan after retreat",
+      "description": "Written home yoga and meal plan at checkout.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Airport pickup coordination",
+      "description": "Coordinated pickup from the nearest airport or station.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Laundry during stay",
+      "description": "Laundry service for retreat clothing.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Doctor on-call consult",
+      "description": "On-call physician consult for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Sleep restoration evening",
+      "description": "Evening routine session for guests with poor sleep.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Weight-balance retreat day",
+      "description": "Day programme combining walks, yoga and meals.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Stress reset day programme",
+      "description": "Day programme of massage, yoga nidra and counselling.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Family wellness day",
+      "description": "Day programme adapted for a family group.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Senior wellness day",
+      "description": "Gentle day programme for older guests.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Checkout wellness review",
+      "description": "Closing consult with notes for home routine.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Retreat photography walk",
+      "description": "Optional photo walk of grounds at golden hour.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Bonfire reflection evening",
+      "description": "Facilitated evening gathering with tea.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Early checkout practice",
+      "description": "Short morning practice for guests leaving early.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    }
+  ],
+  "packages": []
+}

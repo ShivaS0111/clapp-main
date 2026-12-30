@@ -1,0 +1,1040 @@
+{
+  "products": [
+    {
+      "name": "Vanilla Scoop",
+      "description": "Single scoop vanilla ice cream.",
+      "searchNames": [
+        "వెనిల్లా",
+        "वनीला"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Chocolate Scoop",
+      "description": "Single scoop chocolate ice cream.",
+      "searchNames": [
+        "చాక్లెట్ స్కూప్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Strawberry Scoop",
+      "description": "Single scoop strawberry ice cream.",
+      "searchNames": [
+        "స్ట్రాబెర్రీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Butterscotch Scoop",
+      "description": "Single scoop butterscotch ice cream.",
+      "searchNames": [
+        "బటర్‌స్కాచ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Mango Scoop",
+      "description": "Single scoop mango ice cream.",
+      "searchNames": [
+        "మామిడి ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Pista Scoop",
+      "description": "Single scoop pista ice cream.",
+      "searchNames": [
+        "పిస్తా"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Kesar Pista Scoop",
+      "description": "Kesar pista scoop.",
+      "searchNames": [
+        "కేసర్ పిస్తా"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Black Currant Scoop",
+      "description": "Black currant scoop.",
+      "searchNames": [
+        "బ్లాక్ కరెంట్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Coffee Scoop",
+      "description": "Coffee ice cream scoop.",
+      "searchNames": [
+        "కాఫీ స్కూప్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Cookies and Cream Scoop",
+      "description": "Cookies and cream scoop.",
+      "searchNames": [
+        "కుకీస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Belgian Chocolate Scoop",
+      "description": "Belgian chocolate scoop.",
+      "searchNames": [
+        "బెల్జియన్ చాక్లెట్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Tender Coconut Scoop",
+      "description": "Tender coconut ice cream.",
+      "searchNames": [
+        "టెండర్ కొబ్బరి"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Sitaphal Scoop",
+      "description": "Custard apple ice cream.",
+      "searchNames": [
+        "సీతాఫల్",
+        "सीताफल"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Anjeer Scoop",
+      "description": "Fig ice cream scoop.",
+      "searchNames": [
+        "అంజీర్",
+        "अंजीर"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Kaju Draksh Scoop",
+      "description": "Cashew raisin ice cream.",
+      "searchNames": [
+        "కాజు ద్రాక్ష"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Malai Scoop",
+      "description": "Malai ice cream scoop.",
+      "searchNames": [
+        "మలై"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Rajbhog Scoop",
+      "description": "Rajbhog ice cream scoop.",
+      "searchNames": [
+        "రాజభోగ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Gulkand Scoop",
+      "description": "Gulkand ice cream scoop.",
+      "searchNames": [
+        "గుల్కంద్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Paani Puri Ice Cream",
+      "description": "Novelty paani puri ice cream.",
+      "searchNames": [
+        "పానీ పూరీ ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Vanilla Family Pack 1 L",
+      "description": "Vanilla ice cream family tub.",
+      "searchNames": [
+        "వెనిల్లా ఫ్యామిలీ ప్యాక్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Chocolate Family Pack 1 L",
+      "description": "Chocolate ice cream family tub.",
+      "searchNames": [
+        "చాక్లెట్ ఫ్యామిలీ ప్యాక్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Butterscotch Family Pack 1 L",
+      "description": "Butterscotch family tub.",
+      "searchNames": [
+        "బటర్‌స్కాచ్ టబ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Mango Family Pack 1 L",
+      "description": "Mango family tub.",
+      "searchNames": [
+        "మామిడి టబ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Cassata Slice",
+      "description": "Cassata ice cream slice.",
+      "searchNames": [
+        "కసాటా"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Ice Cream Cake 500 g",
+      "description": "Ice cream cake.",
+      "searchNames": [
+        "ఐస్ క్రీమ్ కేక్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Ice Cream Cake 1 kg",
+      "description": "One kg ice cream cake.",
+      "searchNames": [
+        "ఐస్ క్రీమ్ కేక్ 1 కేజీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Vanilla Cone",
+      "description": "Vanilla ice cream cone.",
+      "searchNames": [
+        "వెనిల్లా కోన్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Chocolate Cone",
+      "description": "Chocolate ice cream cone.",
+      "searchNames": [
+        "చాక్లెట్ కోన్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Butterscotch Cone",
+      "description": "Butterscotch cone.",
+      "searchNames": [
+        "బటర్‌స్కాచ్ కోన్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Chocolate Dip Cone",
+      "description": "Cone with chocolate dip.",
+      "searchNames": [
+        "చాక్లెట్ డిప్ కోన్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Softy Vanilla",
+      "description": "Vanilla softy.",
+      "searchNames": [
+        "సాఫ్టీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Softy Chocolate",
+      "description": "Chocolate softy.",
+      "searchNames": [
+        "చాక్లెట్ సాఫ్టీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Softy Twist",
+      "description": "Vanilla chocolate twist softy.",
+      "searchNames": [
+        "ట్విస్ట్ సాఫ్టీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Chocolate Sundae",
+      "description": "Chocolate sundae.",
+      "searchNames": [
+        "చాక్లెట్ సండే"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Butterscotch Sundae",
+      "description": "Butterscotch sundae.",
+      "searchNames": [
+        "బటర్‌స్కాచ్ సండే"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Hot Chocolate Fudge",
+      "description": "Vanilla with hot chocolate fudge.",
+      "searchNames": [
+        "హాట్ చాక్లెట్ ఫడ్జ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Banana Split",
+      "description": "Banana split sundae.",
+      "searchNames": [
+        "బనానా స్ప్లిట్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Fruit Salad with Ice Cream",
+      "description": "Fruit salad with ice cream scoop.",
+      "searchNames": [
+        "ఫ్రూట్ సలాడ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Falooda",
+      "description": "Rose falooda with ice cream.",
+      "searchNames": [
+        "ఫాలూదా",
+        "फालूदा"
+      ],
+      "categories": [
+        "Ice Cream & Desserts",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Royal Falooda",
+      "description": "Falooda with extra dry fruits and ice cream.",
+      "searchNames": [
+        "రాయల్ ఫాలూదా"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Mango Falooda",
+      "description": "Mango falooda.",
+      "searchNames": [
+        "మామిడి ఫాలూదా"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Kulfi Stick Malai",
+      "description": "Malai kulfi stick.",
+      "searchNames": [
+        "మలై కుల్ఫీ",
+        "कुल्फी"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Kulfi Stick Pista",
+      "description": "Pista kulfi stick.",
+      "searchNames": [
+        "పిస్తా కుల్ఫీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Kulfi Stick Mango",
+      "description": "Mango kulfi stick.",
+      "searchNames": [
+        "మామిడి కుల్ఫీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Matka Kulfi",
+      "description": "Matka kulfi.",
+      "searchNames": [
+        "మట్కా కుల్ఫీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Kulfi Falooda",
+      "description": "Kulfi with falooda.",
+      "searchNames": [
+        "కుల్ఫీ ఫాలూదా"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Choco Bar",
+      "description": "Chocolate ice cream bar.",
+      "searchNames": [
+        "చోకో బార్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Mango Duet",
+      "description": "Mango ice cream bar.",
+      "searchNames": [
+        "మాంగో డ్యూయెట్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Cassata Cup",
+      "description": "Cassata cup.",
+      "searchNames": [
+        "కసాటా కప్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Vanilla Cup",
+      "description": "Vanilla ice cream cup.",
+      "searchNames": [
+        "వెనిల్లా కప్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Chocolate Cup",
+      "description": "Chocolate ice cream cup.",
+      "searchNames": [
+        "చాక్లెట్ కప్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Butterscotch Cup",
+      "description": "Butterscotch cup.",
+      "searchNames": [
+        "బటర్‌స్కాచ్ కప్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Brownie with Ice Cream",
+      "description": "Brownie with vanilla scoop.",
+      "searchNames": [
+        "బ్రౌనీ విత్ ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Death by Chocolate",
+      "description": "Chocolate dessert with ice cream.",
+      "searchNames": [
+        "డెత్ బై చాక్లెట్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Gadbad Ice Cream",
+      "description": "Mangalore gadbad ice cream.",
+      "searchNames": [
+        "గడ్బడ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Titanic Ice Cream",
+      "description": "Loaded titanicsundae.",
+      "searchNames": [
+        "టైటానిక్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Chocolate Milkshake",
+      "description": "Chocolate milkshake.",
+      "searchNames": [
+        "చాక్లెట్ షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Vanilla Milkshake",
+      "description": "Vanilla milkshake.",
+      "searchNames": [
+        "వెనిల్లా షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Strawberry Milkshake",
+      "description": "Strawberry milkshake.",
+      "searchNames": [
+        "స్ట్రాబెర్రీ షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Oreo Shake",
+      "description": "Oreo milkshake.",
+      "searchNames": [
+        "ఓరియో షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "KitKat Shake",
+      "description": "KitKat milkshake.",
+      "searchNames": [
+        "కిట్‌కాట్ షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Mango Shake",
+      "description": "Mango milkshake.",
+      "searchNames": [
+        "మామిడి షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Cold Coffee with Ice Cream",
+      "description": "Cold coffee with ice cream.",
+      "searchNames": [
+        "కోల్డ్ కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "description": "Lime soda.",
+      "searchNames": [
+        "లైమ్ సోడా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Mineral Water",
+      "description": "Packaged water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Waffle with Ice Cream",
+      "description": "Waffle with ice cream scoop.",
+      "searchNames": [
+        "వాఫుల్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Chocolate Fondue with Fruits",
+      "description": "Fruit fondue with chocolate.",
+      "searchNames": [
+        "ఫొండ్యూ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Ice Cream Sandwich",
+      "description": "Ice cream sandwich.",
+      "searchNames": [
+        "ఐస్ క్రీమ్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Candy Ice Cream",
+      "description": "Candy stick ice cream.",
+      "searchNames": [
+        "క్యాండీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Orange Bar",
+      "description": "Orange ice candy bar.",
+      "searchNames": [
+        "ఆరెంజ్ బార్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Raspberry Dolly",
+      "description": "Raspberry dolly.",
+      "searchNames": [
+        "రాస్ప్‌బెర్రీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Choco Vanilla Cup",
+      "description": "Choco vanilla cup.",
+      "searchNames": [
+        "చోకో వెనిల్లా"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Dry Fruit Ice Cream",
+      "description": "Dry fruit ice cream scoop.",
+      "searchNames": [
+        "డ్రై ఫ్రూట్ ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Sugar Free Vanilla",
+      "description": "Sugar-free vanilla scoop.",
+      "searchNames": [
+        "షుగర్ ఫ్రీ వెనిల్లా"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Vegan Coconut Ice Cream",
+      "description": "Dairy-free coconut ice cream.",
+      "searchNames": [
+        "వీగన్ ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Kids Sundae",
+      "description": "Small kids sundae.",
+      "searchNames": [
+        "కిడ్స్ సండే"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Family Sundae Platter",
+      "description": "Sundae platter for four.",
+      "searchNames": [
+        "ఫ్యామిలీ సండే"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Ice Cream Party Pack",
+      "description": "Assorted party pack of cups and bars.",
+      "searchNames": [
+        "పార్టీ ప్యాక్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    }
+  ],
+  "services": [
+    {
+      "name": "Home Delivery",
+      "description": "Deliver ice cream orders nearby with insulated packing.",
+      "searchNames": [
+        "ice cream delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 35,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Party Ice Cream Counter",
+      "description": "Set up an ice cream counter at a party.",
+      "searchNames": [
+        "ice cream counter"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Ice Cream Cake Preorder",
+      "description": "Take a preorder for an ice cream cake.",
+      "searchNames": [
+        "cake preorder"
+      ],
+      "categories": [
+        "Ice Cream Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Custom Ice Cream Cake",
+      "description": "Customise an ice cream cake with name and flavour.",
+      "searchNames": [
+        "custom cake"
+      ],
+      "categories": [
+        "Ice Cream Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Birthday Table Setup",
+      "description": "Set up a birthday table at the parlor.",
+      "searchNames": [
+        "birthday setup"
+      ],
+      "categories": [
+        "Ice Cream Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Bulk Party Packing",
+      "description": "Pack a bulk party order of cups and bars.",
+      "searchNames": [
+        "party packing"
+      ],
+      "categories": [
+        "Ice Cream Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9963"
+    },
+    {
+      "name": "Office Dessert Delivery",
+      "description": "Deliver dessert cups to a nearby office.",
+      "searchNames": [
+        "office dessert"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    }
+  ],
+  "packages": []
+}

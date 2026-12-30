@@ -1,0 +1,1278 @@
+{
+  "businessTypeId": 113,
+  "businessTypeName": "Contact Lens Provider",
+  "businessTypeStatus": 1,
+  "description": "Specializes in contact lens sales and services.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Daily Disposable Soft Contact Lenses 30 Pack",
+      "description": "Thirty daily disposable soft lenses for comfortable single-day wear.",
+      "searchNames": [
+        "daily lenses",
+        "one day contact lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Acuvue"
+      ],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Daily Disposable Soft Contact Lenses 90 Pack",
+      "description": "Ninety daily disposable lenses for a three-month supply.",
+      "searchNames": [
+        "daily lens pack"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Acuvue"
+      ],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bi-Weekly Soft Contact Lenses 6 Pack",
+      "description": "Two-week replacement soft lenses supplied as a six-lens pack.",
+      "searchNames": [
+        "fortnightly lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Bausch + Lomb"
+      ],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monthly Soft Contact Lenses 6 Pack",
+      "description": "Monthly replacement soft lenses in a six-lens retail pack.",
+      "searchNames": [
+        "monthly lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Alcon"
+      ],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silicone Hydrogel Monthly Lenses",
+      "description": "High-oxygen silicone hydrogel lenses for monthly replacement.",
+      "searchNames": [
+        "silicone hydrogel"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [
+        "CooperVision"
+      ],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toric Contact Lenses for Astigmatism",
+      "description": "Stabilised toric lenses prescribed for astigmatism correction.",
+      "searchNames": [
+        "toric lens",
+        "astigmatism lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Acuvue"
+      ],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multifocal Contact Lenses",
+      "description": "Multifocal lenses for near and distance vision in one pair.",
+      "searchNames": [
+        "progressive contact lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Alcon"
+      ],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Extended Wear Soft Contact Lenses",
+      "description": "Soft lenses approved for overnight extended wear as prescribed.",
+      "searchNames": [
+        "continuous wear lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coloured Contact Lenses Natural Shade",
+      "description": "Prescription or plano coloured lenses in natural iris shades.",
+      "searchNames": [
+        "colour lenses",
+        "cosmetic lenses"
+      ],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coloured Contact Lenses Fashion Shade",
+      "description": "Fashion coloured lenses in blue, green, grey and hazel tones.",
+      "searchNames": [
+        "fashion lenses"
+      ],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Circle Cosmetic Contact Lenses",
+      "description": "Enlarging circle lenses for a defined iris look.",
+      "searchNames": [
+        "circle lens"
+      ],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plano Fashion Contact Lenses",
+      "description": "Zero-power fashion lenses for cosmetic colour change.",
+      "searchNames": [
+        "plano lenses"
+      ],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rigid Gas Permeable Contact Lenses",
+      "description": "Custom RGP lenses for sharp vision and selected corneal conditions.",
+      "searchNames": [
+        "RGP lens",
+        "hard contact lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Scleral Contact Lenses",
+      "description": "Large-diameter scleral lenses for irregular corneas and dry eye.",
+      "searchNames": [
+        "scleral lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Orthokeratology Overnight Lenses",
+      "description": "Overnight reshaping lenses used for temporary myopia control.",
+      "searchNames": [
+        "ortho-k",
+        "night lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paediatric Soft Contact Lenses",
+      "description": "Soft lenses sized and prescribed for children and teenagers.",
+      "searchNames": [
+        "kids contact lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sports Soft Contact Lenses",
+      "description": "Stable-fit soft lenses suited to outdoor sport and active wear.",
+      "searchNames": [
+        "sports lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dry Eye Comfort Contact Lenses",
+      "description": "High-water or hydrogel lenses designed for dry-eye comfort.",
+      "searchNames": [
+        "dry eye lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "UV Blocking Contact Lenses",
+      "description": "Soft lenses with UV-blocking material for daytime outdoor wear.",
+      "searchNames": [
+        "UV contact lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blue Light Filtering Contact Lenses",
+      "description": "Soft lenses with a blue-light filtering tint for screen users.",
+      "searchNames": [
+        "computer lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "High Oxygen Soft Contact Lenses",
+      "description": "High Dk soft lenses for longer daily wearing hours.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Prosthetic Cosmetic Contact Lens",
+      "description": "Hand-painted prosthetic lens for iris defects, supplied to prescription.",
+      "searchNames": [
+        "painted lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trial Contact Lens Pair",
+      "description": "Diagnostic trial pair issued for in-clinic fitting assessment.",
+      "searchNames": [
+        "trial lens"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spare Prescription Contact Lens Pair",
+      "description": "Replacement pair matched to the current contact lens prescription.",
+      "searchNames": [
+        "replacement lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Multipurpose Solution 360 ml",
+      "description": "Multipurpose solution for cleaning, rinsing and storing soft lenses.",
+      "searchNames": [
+        "lens solution",
+        "MPS"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [
+        "Bausch + Lomb"
+      ],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Multipurpose Solution 120 ml",
+      "description": "Travel-size multipurpose solution for daily lens care.",
+      "searchNames": [
+        "small lens solution"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hydrogen Peroxide Lens Care System",
+      "description": "Peroxide disinfection kit with neutralising case for soft lenses.",
+      "searchNames": [
+        "peroxide solution"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [
+        "Alcon"
+      ],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Saline Rinse Solution 500 ml",
+      "description": "Sterile saline used to rinse lenses after cleaning.",
+      "searchNames": [
+        "saline solution"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sterile Saline Pods Pack",
+      "description": "Single-use saline pods for rinsing lenses away from home.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RGP Daily Cleaner Solution",
+      "description": "Surfactant cleaner formulated for rigid gas permeable lenses.",
+      "searchNames": [
+        "RGP cleaner"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RGP Wetting and Soaking Solution",
+      "description": "Conditioning solution that wets and stores rigid lenses overnight.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Protein Remover Tablets",
+      "description": "Weekly enzyme tablets that remove protein deposits from lenses.",
+      "searchNames": [
+        "enzyme tablets"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rewetting Eye Drops for Contact Lenses",
+      "description": "Lubricating drops that can be used while wearing contact lenses.",
+      "searchNames": [
+        "rewetting drops"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lubricating Eye Drops",
+      "description": "Preserved lubricating drops for dry, tired eyes.",
+      "searchNames": [
+        "eye drops"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Preservative-Free Artificial Tears",
+      "description": "Single-dose preservative-free tears for sensitive eyes.",
+      "searchNames": [
+        "artificial tears"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lubricating Eye Gel",
+      "description": "Thicker eye gel for overnight dryness relief.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Storage Case",
+      "description": "Twin-well ventilated case for daily lens storage.",
+      "searchNames": [
+        "lens case",
+        "lens box"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flat Pack Contact Lens Case",
+      "description": "Slim twin case that fits a pocket or travel pouch.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Travel Care Kit",
+      "description": "Travel kit with case, mini solution and mirror.",
+      "searchNames": [
+        "travel lens kit"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Care Starter Kit",
+      "description": "Starter kit with solution, case, drops and insertion guide.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Contact Lens Applicator",
+      "description": "Suction applicator for inserting and removing soft lenses.",
+      "searchNames": [
+        "lens applicator"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90185090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Insertion Tweezers",
+      "description": "Rounded tweezers for hygienic lens handling.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90185090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Compact Mirror",
+      "description": "Pocket mirror used while inserting or checking lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "70099200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rigid Lens Storage Vial",
+      "description": "Screw-cap vial for storing a pair of RGP lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Cleaning Cloth",
+      "description": "Lint-free cloth for drying hands before lens handling.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63071090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sterile Eye Wash Cup",
+      "description": "Cup for rinsing the eye with sterile saline if needed.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Parameter Card Holder",
+      "description": "Wallet card that records lens power, brand and replacement date.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monthly Contact Lens Refill Pack",
+      "description": "Standing refill of the customer's current monthly lens brand and power.",
+      "searchNames": [
+        "lens refill"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coloured Lens Trial Pair",
+      "description": "Non-prescription trial pair used to preview a fashion shade.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Scleral Lens Filling Saline",
+      "description": "Preservative-free saline used to fill scleral lenses before insertion.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Comfort Drops",
+      "description": "In-eye comfort drops labelled safe for use with soft lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Night and Day Soft Contact Lenses",
+      "description": "Silicone hydrogel lenses supplied for approved continuous wear.",
+      "searchNames": [
+        "night and day lenses"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "brands": [
+        "Alcon"
+      ],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Contact Lens Fitting Consultation",
+      "description": "In-store consultation to assess suitability and recommend a lens type.",
+      "searchNames": [
+        "lens fitting"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Trial Fitting",
+      "description": "Trial lens insertion and comfort check before a full supply is issued.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Follow-up Check",
+      "description": "Follow-up visit to review fit, comfort and eye health after wear.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Insertion Training",
+      "description": "Hands-on training to insert soft or rigid lenses safely.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Removal Training",
+      "description": "Hands-on training to remove and store lenses hygienically.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paediatric Contact Lens Fitting",
+      "description": "Fitting session for children, including parent handling guidance.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toric Lens Fitting",
+      "description": "Fitting and rotation check for astigmatism toric lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multifocal Lens Fitting",
+      "description": "Fitting and visual check for multifocal contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RGP Lens Fitting",
+      "description": "Fitting, fluorescein check and adaptation advice for rigid lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Scleral Lens Fitting",
+      "description": "Specialist fitting of scleral lenses with vault assessment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dry Eye Lens Assessment",
+      "description": "Assessment of dry-eye symptoms and suitable lens materials.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Prescription Renewal",
+      "description": "Renewal of an existing contact lens prescription after review.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Delivery of Contact Lenses",
+      "description": "Doorstep delivery of prescribed lenses and care products.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996812",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Contact Lens Consultation",
+      "description": "Video consultation for existing wearers needing advice or reorder help.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Emergency Lens Replacement Visit",
+      "description": "Same-day replacement of a lost or torn lens when stock allows.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Aftercare Review",
+      "description": "Scheduled aftercare covering hygiene, deposits and wearing schedule.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coloured Lens Trial Session",
+      "description": "In-store trial of fashion coloured lenses with shade matching.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Orthokeratology Overnight Assessment",
+      "description": "Assessment and first-night review for overnight reshaping lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Care Workshop",
+      "description": "Short workshop on cleaning, storage and replacement schedules.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Contact Lens Camp Visit",
+      "description": "On-site screening and lens advice visit at an office or campus.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,1698 @@
+{
+  "businessTypeId": 96,
+  "businessTypeName": "Swimming Pool",
+  "businessTypeStatus": 1,
+  "description": "Operates swimming and water fitness facility.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Silicone Swim Cap Adult",
+      "description": "Adult silicone swim cap.",
+      "searchNames": [
+        "swim cap"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silicone Swim Cap Kids",
+      "description": "Kids silicone swim cap.",
+      "searchNames": [
+        "kids cap"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Latex Swim Cap",
+      "description": "Latex swim cap.",
+      "searchNames": [
+        "latex cap"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Goggles Adult",
+      "description": "Adult training goggles.",
+      "searchNames": [
+        "goggles"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Goggles Kids",
+      "description": "Kids swim goggles.",
+      "searchNames": [
+        "kids goggles"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Prescription Swim Goggles",
+      "description": "Goggles with prescription lenses.",
+      "searchNames": [
+        "power goggles"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anti Fog Spray for Goggles",
+      "description": "Anti-fog spray.",
+      "searchNames": [
+        "antifog"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "3405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Goggle Case",
+      "description": "Hard goggle case.",
+      "searchNames": [
+        "goggle box"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women Swim Suit One Piece",
+      "description": "One-piece swimsuit.",
+      "searchNames": [
+        "swimsuit"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women Swim Suit Two Piece",
+      "description": "Two-piece swimsuit.",
+      "searchNames": [
+        "bikini"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men Swim Trunks",
+      "description": "Men's swim trunks.",
+      "searchNames": [
+        "trunks"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men Swim Jammer",
+      "description": "Men's jammer shorts.",
+      "searchNames": [
+        "jammer"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Swimsuit Girls",
+      "description": "Girls swimsuit.",
+      "searchNames": [
+        "girls swimwear"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Swimsuit Boys",
+      "description": "Boys swim shorts.",
+      "searchNames": [
+        "boys swimwear"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rash Guard Adult",
+      "description": "UV rash guard.",
+      "searchNames": [
+        "rashguard"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rash Guard Kids",
+      "description": "Kids rash guard.",
+      "searchNames": [
+        "kids rashguard"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kickboard",
+      "description": "Foam kickboard.",
+      "searchNames": [
+        "kick board"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Decathlon"
+      ],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pull Buoy",
+      "description": "Pull buoy for swim drills.",
+      "searchNames": [
+        "pullbuoy"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Fins Short",
+      "description": "Short training fins.",
+      "searchNames": [
+        "fins"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Fins Long",
+      "description": "Long fins for technique.",
+      "searchNames": [
+        "long fins"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hand Paddles Pair",
+      "description": "Swim hand paddles.",
+      "searchNames": [
+        "paddles"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Finger Paddles Pair",
+      "description": "Finger paddles.",
+      "searchNames": [
+        "finger paddles"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Snorkel Centre",
+      "description": "Centre-mount training snorkel.",
+      "searchNames": [
+        "snorkel"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nose Clip",
+      "description": "Swim nose clip.",
+      "searchNames": [
+        "nose clip"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ear Plugs Swim Pair",
+      "description": "Silicone ear plugs.",
+      "searchNames": [
+        "ear plugs"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Bag Mesh",
+      "description": "Mesh swim bag.",
+      "searchNames": [
+        "swim bag"
+      ],
+      "categories": [
+        "Sports & Outdoors",
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool Towel Large",
+      "description": "Large pool towel.",
+      "searchNames": [
+        "towel"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool Flip Flops",
+      "description": "Poolside flip flops.",
+      "searchNames": [
+        "chappal"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Socks",
+      "description": "Pool socks.",
+      "searchNames": [
+        "aqua socks"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6115",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Diaper",
+      "description": "Reusable swim diaper.",
+      "searchNames": [
+        "swim nappy"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "9619",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Arm Floats Pair",
+      "description": "Inflatable arm floats.",
+      "searchNames": [
+        "arm bands"
+      ],
+      "categories": [
+        "Sports & Outdoors",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Ring Kids",
+      "description": "Kids swim ring.",
+      "searchNames": [
+        "tube"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool Noodle",
+      "description": "Foam pool noodle.",
+      "searchNames": [
+        "noodle"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Training Belt",
+      "description": "Flotation training belt.",
+      "searchNames": [
+        "swim belt"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drag Suit",
+      "description": "Drag suit for resistance swimming.",
+      "searchNames": [
+        "drag shorts"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6112",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tempo Trainer",
+      "description": "Tempo trainer for stroke rate.",
+      "searchNames": [
+        "tempo"
+      ],
+      "categories": [
+        "Sports & Outdoors",
+        "Wearables"
+      ],
+      "brands": [],
+      "hsnCode": "9102",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waterproof Sports Watch",
+      "description": "Waterproof watch for lap timing.",
+      "searchNames": [
+        "swim watch"
+      ],
+      "categories": [
+        "Wearables"
+      ],
+      "brands": [],
+      "hsnCode": "9102",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Changing Robe",
+      "description": "Changing robe for poolside.",
+      "searchNames": [
+        "robe"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Parka",
+      "description": "Warm swim parka.",
+      "searchNames": [
+        "parka"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chlorine Shampoo 200 ml",
+      "description": "Shampoo for chlorine hair.",
+      "searchNames": [
+        "swim shampoo"
+      ],
+      "categories": [
+        "Haircare",
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "3305",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "After Swim Body Lotion",
+      "description": "Lotion after pool sessions.",
+      "searchNames": [
+        "lotion"
+      ],
+      "categories": [
+        "Bath & Body",
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sports Sunscreen SPF 50",
+      "description": "Water-resistant sunscreen.",
+      "searchNames": [
+        "sunscreen"
+      ],
+      "categories": [
+        "Skincare",
+        "Skincare and Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Water Bottle",
+      "description": "Poolside water bottle.",
+      "searchNames": [
+        "bottle"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "3924",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Locker Padlock",
+      "description": "Padlock for pool lockers.",
+      "searchNames": [
+        "lock"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "8301",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ankle Band Swim",
+      "description": "Ankle band for kick drills.",
+      "searchNames": [
+        "ankle band"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Learn to Swim Kids",
+      "description": "Beginner swimming course for children.",
+      "searchNames": [
+        "kids swimming"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Learn to Swim Adults",
+      "description": "Beginner swimming course for adults.",
+      "searchNames": [
+        "adult swimming"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Beginner Swim Batch",
+      "description": "Beginner batch for water confidence.",
+      "searchNames": [
+        "beginner"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Intermediate Swim Batch",
+      "description": "Intermediate stroke batch.",
+      "searchNames": [
+        "intermediate"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Advanced Swim Batch",
+      "description": "Advanced training batch.",
+      "searchNames": [
+        "advanced"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Freestyle Stroke Correction",
+      "description": "Private freestyle correction.",
+      "searchNames": [
+        "freestyle"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Backstroke Lesson",
+      "description": "Backstroke technique lesson.",
+      "searchNames": [
+        "backstroke"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Breaststroke Lesson",
+      "description": "Breaststroke technique lesson.",
+      "searchNames": [
+        "breaststroke"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butterfly Lesson",
+      "description": "Butterfly technique lesson.",
+      "searchNames": [
+        "butterfly"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Competitive Swim Training",
+      "description": "Training for competitive swimmers.",
+      "searchNames": [
+        "competitive"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aqua Aerobics Class",
+      "description": "Water aerobics class.",
+      "searchNames": [
+        "aqua aerobics"
+      ],
+      "categories": [
+        "Health & Wellness",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aqua Zumba Class",
+      "description": "Aqua Zumba class.",
+      "searchNames": [
+        "aqua zumba"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aqua Yoga Class",
+      "description": "Shallow-water yoga.",
+      "searchNames": [
+        "aqua yoga"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool Membership Monthly",
+      "description": "Monthly pool membership.",
+      "searchNames": [
+        "monthly pool"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 43200,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool Membership Quarterly",
+      "description": "Three-month pool membership.",
+      "searchNames": [
+        "quarterly pool"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 129600,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool Membership Annual",
+      "description": "Annual pool membership.",
+      "searchNames": [
+        "annual pool"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 525600,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Pool Membership Month",
+      "description": "Monthly family membership.",
+      "searchNames": [
+        "family membership"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 43200,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Pool Membership Month",
+      "description": "Monthly kids membership.",
+      "searchNames": [
+        "kids membership"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 43200,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lane Booking Hour",
+      "description": "Book a swimming lane for one hour.",
+      "searchNames": [
+        "lane booking"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Private Swim Lesson",
+      "description": "One-to-one swim lesson.",
+      "searchNames": [
+        "private swim"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Semi Private Swim Lesson",
+      "description": "Lesson for two swimmers.",
+      "searchNames": [
+        "semi private"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ladies Swim Batch",
+      "description": "Ladies-only swim batch.",
+      "searchNames": [
+        "ladies batch"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Senior Swim Session",
+      "description": "Gentle swim session for seniors.",
+      "searchNames": [
+        "senior swim"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Infant Water Familiarisation",
+      "description": "Parent-and-infant water session.",
+      "searchNames": [
+        "baby swim"
+      ],
+      "categories": [
+        "Baby Products",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toddler Swim Class",
+      "description": "Toddler swim class.",
+      "searchNames": [
+        "toddler swim"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lifeguard Course",
+      "description": "Lifeguard training course.",
+      "searchNames": [
+        "lifeguard"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Camp Week",
+      "description": "Week-long swim camp.",
+      "searchNames": [
+        "swim camp"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 10080,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Holiday Swim Camp",
+      "description": "Holiday swim camp.",
+      "searchNames": [
+        "holiday camp"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 10080,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Open Swim Hour",
+      "description": "Recreational open swim.",
+      "searchNames": [
+        "open swim"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Night Swim Session",
+      "description": "Evening recreational swim.",
+      "searchNames": [
+        "night swim"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pool Party Booking",
+      "description": "Private pool booking for a party.",
+      "searchNames": [
+        "pool party"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999651",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hydrotherapy Session",
+      "description": "Guided hydrotherapy in the pool.",
+      "searchNames": [
+        "hydrotherapy"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rehab Swim Session",
+      "description": "Low-impact rehab swimming.",
+      "searchNames": [
+        "rehab swim"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Triathlon Swim Session",
+      "description": "Open-water style triathlon swim training.",
+      "searchNames": [
+        "triathlon"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Diving Intro Session",
+      "description": "Introductory diving skills in the pool.",
+      "searchNames": [
+        "diving"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Water Polo Intro",
+      "description": "Introductory water polo session.",
+      "searchNames": [
+        "water polo"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flip Turn Clinic",
+      "description": "Flip-turn clinic.",
+      "searchNames": [
+        "flip turn"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Starts and Turns Clinic",
+      "description": "Racing start and turn clinic.",
+      "searchNames": [
+        "starts"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Endurance Swim Session",
+      "description": "Long-distance swim session.",
+      "searchNames": [
+        "endurance swim"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sprint Swim Session",
+      "description": "Sprint swim session.",
+      "searchNames": [
+        "sprint"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trial Swim Session",
+      "description": "Trial swim assessment.",
+      "searchNames": [
+        "trial swim"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swim Assessment",
+      "description": "Stroke and water-safety assessment.",
+      "searchNames": [
+        "assessment"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dryland Training for Swimmers",
+      "description": "Land training for swimmers.",
+      "searchNames": [
+        "dryland"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stretch Session for Swimmers",
+      "description": "Poolside stretch session.",
+      "searchNames": [
+        "swim stretch"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Dryland Session",
+      "description": "Online dryland workout for swimmers.",
+      "searchNames": [
+        "online dryland"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

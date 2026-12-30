@@ -1,0 +1,1042 @@
+{
+  "businessTypeId": 101,
+  "businessTypeName": "Bed & Breakfast",
+  "businessTypeStatus": 1,
+  "description": "Provides lodging with breakfast service.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Standard Guest Room Stay",
+      "description": "Catalog name for a standard bed-and-breakfast guest room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Deluxe Guest Room Stay",
+      "description": "Catalog name for a deluxe guest room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Guest Room Stay",
+      "description": "Catalog name for a family guest room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garden Cottage Stay",
+      "description": "Catalog name for a garden cottage stay at the B&B.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Attic Room Stay",
+      "description": "Catalog name for an attic guest room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Continental Breakfast Coupon",
+      "description": "Coupon for the house continental breakfast.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Indian Breakfast Coupon",
+      "description": "Coupon for a cooked Indian breakfast plate.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Breakfast Box",
+      "description": "Takeaway breakfast for early trains.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Homemade Jam Jar",
+      "description": "House jam jar sold at the breakfast table.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "2007",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Homemade Pickle Jar",
+      "description": "House pickle jar sold to departing guests.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2001",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Filter Coffee Flask",
+      "description": "Flask of filter coffee for the room.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2101",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Chai Pot",
+      "description": "Pot of masala chai for two.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2101",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Juice Glass",
+      "description": "Seasonal fresh juice at breakfast.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2009",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water 1 L",
+      "description": "Sealed water bottle from the pantry.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Banana Bread Slice",
+      "description": "House banana bread slice sold at tea time.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cookie Plate",
+      "description": "Plate of homemade cookies.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fruit Bowl",
+      "description": "Seasonal fruit bowl for the guest room.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "0810",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Evening Soup Bowl",
+      "description": "Light evening soup served to staying guests.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Lunch Box",
+      "description": "Packed lunch for a day out.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guest Soap Bar",
+      "description": "Handmade guest soap sold as a spare amenity.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "3401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bath Towel Spare",
+      "description": "Spare bath towel sold or replaced.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bedroom Slippers",
+      "description": "Guest slippers sold at reception.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Honey Jar",
+      "description": "Local honey jar sold in the pantry.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "0409",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Herbal Tea Tin",
+      "description": "Tin of local herbal tea.",
+      "searchNames": [],
+      "categories": [
+        "Beverages",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "0902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "City Guide Booklet",
+      "description": "Printed neighbourhood guide.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Postcard Pack",
+      "description": "Local postcard pack.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4909",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Travel Adapter",
+      "description": "Plug adapter sold for overseas guests.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8536",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Umbrella",
+      "description": "Guest umbrella sold on rainy days.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "6601",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toiletry Kit",
+      "description": "Toothbrush, paste and soap kit.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "9603",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Homemade Granola Pack",
+      "description": "House granola pack for breakfast or travel.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "1904",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flower Posy",
+      "description": "Small flower posy for a guest room.",
+      "searchNames": [],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "0603",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "B&B Recipe Card Set",
+      "description": "Printed recipe cards from the house kitchen.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Airport Pickup Sedan",
+      "description": "Sedan pickup from the airport to the B&B.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Drop Sedan",
+      "description": "Sedan drop from the B&B to the airport.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Railway Station Pickup",
+      "description": "Pickup from the railway station.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laundry Wash and Iron",
+      "description": "Wash and iron of guest clothes.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Express Laundry",
+      "description": "Same-day laundry for staying guests.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Breakfast Service",
+      "description": "Sit-down breakfast in the dining room.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Lunch Prep",
+      "description": "Packed lunch prepared for a day trip.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Evening Tea Service",
+      "description": "Evening tea and snacks in the lounge.",
+      "searchNames": [],
+      "categories": [
+        "Beverages",
+        "Snacks"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Dinner",
+      "description": "Simple packed dinner for late arrivals.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Early Check-in",
+      "description": "Early access to the guest room.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Late Check-out",
+      "description": "Late hold of the guest room.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Extra Bed Setup",
+      "description": "Extra bed placed in a family room.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Luggage Storage Day",
+      "description": "Day storage of bags.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neighbourhood Walking Tour",
+      "description": "Host-led walk of nearby streets and markets.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998555",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bicycle Hire Day",
+      "description": "Day hire of a bicycle.",
+      "searchNames": [],
+      "categories": [
+        "Cycling"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Picnic Basket",
+      "description": "Picnic basket prepared for a park outing.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Breakfast Delivery",
+      "description": "Breakfast tray delivered to the guest room.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ironing Service",
+      "description": "Ironing of shirts and dresses.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Doctor on Call",
+      "description": "On-call doctor visit arranged for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parking Day Charge",
+      "description": "Day parking for a guest car.",
+      "searchNames": [],
+      "categories": [
+        "Automotive"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996743",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Night Pickup",
+      "description": "Late-night airport pickup.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Celebration Cake Order",
+      "description": "Cake ordered for a guest celebration.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flower Room Setup",
+      "description": "Flower setup in a guest room.",
+      "searchNames": [],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998399",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed High Tea",
+      "description": "High tea tray for the lounge or garden.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Beverages"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wake-up Call",
+      "description": "Morning wake-up for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Temple Drop",
+      "description": "Short drop to a nearby temple or shrine.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Tiffin for Train",
+      "description": "Travel tiffin packed for a train journey.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garden High Tea",
+      "description": "High tea served in the garden.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Beverages"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pet Stay Clean",
+      "description": "Extra clean after a pet-friendly stay.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Welcome Drink",
+      "description": "Arrival welcome drink.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

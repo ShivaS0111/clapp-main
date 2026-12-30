@@ -1,0 +1,1081 @@
+{
+  "products": [
+    {
+      "name": "Paracetamol 500 mg Tablets Strip",
+      "description": "Strip of paracetamol 500 mg tablets for fever and mild pain.",
+      "searchNames": [
+        "dolo alternative",
+        "fever tablet"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [
+        "Cipla"
+      ],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Paracetamol 650 mg Tablets Strip",
+      "description": "Strip of paracetamol 650 mg tablets for fever and body ache.",
+      "searchNames": [
+        "fever tablet"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Paracetamol Paediatric Syrup 60 ml",
+      "description": "Paracetamol syrup for children's fever, with a measuring cup.",
+      "searchNames": [
+        "kids fever syrup"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Ibuprofen 400 mg Tablets Strip",
+      "description": "Ibuprofen 400 mg tablets for pain and inflammation.",
+      "searchNames": [
+        "painkiller"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Diclofenac Pain Relief Gel 30 g",
+      "description": "Topical diclofenac gel for muscle and joint pain.",
+      "searchNames": [
+        "pain gel"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Aspirin 75 mg Tablets Strip",
+      "description": "Low-dose aspirin 75 mg tablets as labelled for antiplatelet use.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Cetirizine 10 mg Tablets Strip",
+      "description": "Cetirizine 10 mg tablets for allergic rhinitis and itching.",
+      "searchNames": [
+        "allergy tablet"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Levocetirizine 5 mg Tablets Strip",
+      "description": "Levocetirizine tablets for seasonal allergy symptoms.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Chlorpheniramine 4 mg Tablets Strip",
+      "description": "Chlorpheniramine tablets for cold and allergy symptoms.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Phenylephrine Cold Tablets Strip",
+      "description": "Combination cold tablets for blocked nose and fever.",
+      "searchNames": [
+        "cold tablet"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Adult Cough Syrup 100 ml",
+      "description": "Cough syrup for wet cough with a measuring cup.",
+      "searchNames": [
+        "khansi syrup"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Dry Cough Syrup 100 ml",
+      "description": "Syrup labelled for dry, irritating cough.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Menthol Throat Lozenges Pack",
+      "description": "Menthol lozenges for sore throat comfort.",
+      "searchNames": [
+        "cough drops"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Antacid Chewable Tablets Strip",
+      "description": "Chewable antacid tablets for acidity and heartburn.",
+      "searchNames": [
+        "gas tablet"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Antacid Liquid 170 ml",
+      "description": "Liquid antacid for acidity and indigestion.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Omeprazole 20 mg Capsules Strip",
+      "description": "Omeprazole 20 mg capsules for acidity as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Pantoprazole 40 mg Tablets Strip",
+      "description": "Pantoprazole 40 mg tablets for acid-related symptoms as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Famotidine 20 mg Tablets Strip",
+      "description": "Famotidine tablets for heartburn relief.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "ORS Sachet Pack of 5",
+      "description": "Oral rehydration salts for dehydration during diarrhoea.",
+      "searchNames": [
+        "ORS",
+        "electral"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Zinc Sulphate Tablets Strip",
+      "description": "Zinc tablets used with ORS during acute diarrhoea.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Loperamide 2 mg Capsules Strip",
+      "description": "Loperamide capsules for short-term diarrhoea control as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Digestive Enzyme Capsules Strip",
+      "description": "Digestive enzyme capsules for occasional indigestion.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Lactulose Syrup 100 ml",
+      "description": "Lactulose syrup for constipation as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Isabgol Husk 100 g",
+      "description": "Psyllium husk for dietary fibre and bowel regularity.",
+      "searchNames": [
+        "psyllium",
+        "isabgol"
+      ],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "12119099"
+    },
+    {
+      "name": "Bisacodyl 5 mg Tablets Strip",
+      "description": "Bisacodyl tablets for occasional constipation.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Glycerin Suppositories Adult Pack",
+      "description": "Adult glycerin suppositories for constipation.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Calcium Carbonate 500 mg Tablets",
+      "description": "Calcium carbonate tablets for dietary calcium support.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Vitamin D3 60000 IU Capsules",
+      "description": "Weekly vitamin D3 capsules as labelled.",
+      "searchNames": [
+        "vitamin D"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Vitamin B Complex Tablets",
+      "description": "B-complex tablets for dietary supplementation.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Vitamin C 500 mg Chewable Tablets",
+      "description": "Chewable vitamin C tablets.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Daily Multivitamin Tablets",
+      "description": "Once-daily multivitamin and mineral tablets.",
+      "searchNames": [
+        "multivitamin"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Iron and Folic Acid Tablets",
+      "description": "Iron and folic acid tablets for dietary supplementation.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Calcium and Vitamin D Tablets",
+      "description": "Combined calcium and vitamin D tablets.",
+      "searchNames": [],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Omega-3 Fish Oil Capsules",
+      "description": "Fish oil capsules providing EPA and DHA.",
+      "searchNames": [
+        "fish oil"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Whey Protein Powder 500 g",
+      "description": "Whey protein powder for dietary protein supplementation.",
+      "searchNames": [
+        "protein powder"
+      ],
+      "categories": [
+        "Supplements"
+      ],
+      "brands": [
+        "MuscleBlaze"
+      ],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Glucose Powder 500 g",
+      "description": "Oral glucose powder for quick energy.",
+      "searchNames": [
+        "glucose"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "17023010"
+    },
+    {
+      "name": "Antiseptic Liquid 100 ml",
+      "description": "Antiseptic liquid for cleaning minor cuts as labelled.",
+      "searchNames": [
+        "antiseptic liquid"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "38089400"
+    },
+    {
+      "name": "Povidone Iodine Ointment 20 g",
+      "description": "Povidone iodine ointment for minor wounds.",
+      "searchNames": [
+        "betadine ointment"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Hydrogen Peroxide Solution 100 ml",
+      "description": "Hydrogen peroxide solution for cleaning minor wounds.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "28470000"
+    },
+    {
+      "name": "Absorbent Cotton Roll 100 g",
+      "description": "Absorbent cotton for dressing and first aid.",
+      "searchNames": [
+        "cotton"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30059040"
+    },
+    {
+      "name": "Sterile Gauze Pads Pack",
+      "description": "Sterile gauze pads for wound covering.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30059040"
+    },
+    {
+      "name": "Adhesive Bandage Strips Pack",
+      "description": "Assorted adhesive bandages for minor cuts.",
+      "searchNames": [
+        "band-aid"
+      ],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30051090"
+    },
+    {
+      "name": "Crepe Bandage 8 cm",
+      "description": "Elastic crepe bandage for sprains and support.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30059040"
+    },
+    {
+      "name": "Surgical Paper Tape",
+      "description": "Hypoallergenic paper tape for securing dressings.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30051090"
+    },
+    {
+      "name": "Burn Relief Cream 20 g",
+      "description": "First-aid cream for minor burns.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Clotrimazole 1% Cream 15 g",
+      "description": "Antifungal cream for ringworm and athlete's foot.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Hydrocortisone 1% Cream 15 g",
+      "description": "Mild hydrocortisone cream for itchy skin as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Calamine Lotion 100 ml",
+      "description": "Calamine lotion for itchy rashes and insect bites.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "White Petroleum Jelly 50 g",
+      "description": "Petroleum jelly for dry skin and minor chafing.",
+      "searchNames": [
+        "vaseline"
+      ],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "27121090"
+    },
+    {
+      "name": "Medicated Lip Balm",
+      "description": "Lip balm for dry and cracked lips.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "33041000"
+    },
+    {
+      "name": "Lubricating Eye Drops 10 ml",
+      "description": "Carboxymethylcellulose eye drops for dry eyes.",
+      "searchNames": [
+        "tear drops"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Antiallergy Eye Drops 5 ml",
+      "description": "Antiallergy eye drops for itchy, watery eyes as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Ear Wax Softening Drops 10 ml",
+      "description": "Ear drops that soften wax before cleaning.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Saline Nasal Spray 20 ml",
+      "description": "Isotonic saline spray for a blocked or dry nose.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Nasal Decongestant Drops 10 ml",
+      "description": "Short-course nasal decongestant drops as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Digital Thermometer",
+      "description": "Digital thermometer for oral or underarm temperature.",
+      "searchNames": [
+        "thermometer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90251990"
+    },
+    {
+      "name": "Digital Blood Pressure Monitor",
+      "description": "Upper-arm digital BP monitor with a cuff.",
+      "searchNames": [
+        "BP machine"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90189099"
+    },
+    {
+      "name": "Blood Glucose Meter",
+      "description": "Glucometer kit with a lancing device.",
+      "searchNames": [
+        "sugar machine",
+        "glucometer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90278090"
+    },
+    {
+      "name": "Glucose Test Strips Pack of 50",
+      "description": "Compatible test strips for home glucose meters.",
+      "searchNames": [
+        "sugar strips"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "38220090"
+    },
+    {
+      "name": "Pulse Oximeter",
+      "description": "Fingertip pulse oximeter showing SpO2 and pulse.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90181990"
+    },
+    {
+      "name": "Compressor Nebulizer",
+      "description": "Home compressor nebulizer with adult and child masks.",
+      "searchNames": [
+        "nebulizer"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90192090"
+    },
+    {
+      "name": "Steam Inhaler",
+      "description": "Electric steam inhaler for nasal congestion.",
+      "searchNames": [
+        "facial steamer inhaler"
+      ],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90192090"
+    },
+    {
+      "name": "Hot Water Bag",
+      "description": "Rubber hot water bag for local warmth.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "40149090"
+    },
+    {
+      "name": "Reusable Ice Pack",
+      "description": "Gel ice pack for sprains and fever sponging.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Electric Heating Pad",
+      "description": "Electric heating pad with adjustable warmth.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "85167990"
+    },
+    {
+      "name": "Knee Support Brace",
+      "description": "Elastic knee support for mild strain.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90211000"
+    },
+    {
+      "name": "Ankle Support Brace",
+      "description": "Elastic ankle support for sprains.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90211000"
+    },
+    {
+      "name": "Cervical Collar Soft",
+      "description": "Soft cervical collar for short-term neck support.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90211000"
+    },
+    {
+      "name": "Adjustable Walking Stick",
+      "description": "Height-adjustable walking stick with a rubber ferrule.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "66020000"
+    },
+    {
+      "name": "Adult Diapers Medium Pack",
+      "description": "Adult pull-up diapers, medium size.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "96190010"
+    },
+    {
+      "name": "Sanitary Pads Regular Pack",
+      "description": "Regular absorbency sanitary pads.",
+      "searchNames": [
+        "pads"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "96190010"
+    },
+    {
+      "name": "Pregnancy Test Kit",
+      "description": "Urine pregnancy test cassette with instructions.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "38220090"
+    },
+    {
+      "name": "Condoms Pack of 10",
+      "description": "Lubricated latex condoms.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "40141010"
+    },
+    {
+      "name": "Alcohol Hand Sanitizer 100 ml",
+      "description": "Alcohol-based hand sanitizer.",
+      "searchNames": [
+        "sanitizer"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "38089400"
+    },
+    {
+      "name": "Disposable Face Masks Pack of 50",
+      "description": "Three-ply disposable face masks.",
+      "searchNames": [
+        "masks"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "63079090"
+    },
+    {
+      "name": "Disposable Surgical Gloves Pair Pack",
+      "description": "Powder-free examination gloves.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "40151900"
+    },
+    {
+      "name": "Sensitive Teeth Pharmacy Toothpaste",
+      "description": "Pharmacy toothpaste for sensitive teeth.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "33061020"
+    },
+    {
+      "name": "Antiseptic Mouthwash Pharmacy 200 ml",
+      "description": "Antiseptic mouthwash sold at the pharmacy counter.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "33069000"
+    },
+    {
+      "name": "Baby Massage Oil 100 ml",
+      "description": "Mild baby massage oil.",
+      "searchNames": [],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Diaper Rash Cream 50 g",
+      "description": "Zinc-based cream for diaper rash.",
+      "searchNames": [],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Nicotine Gum 2 mg Pack",
+      "description": "Nicotine replacement gum for smoking cessation as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "24041200"
+    },
+    {
+      "name": "ORS Ready-to-Drink 200 ml",
+      "description": "Ready-to-drink oral rehydration solution.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "22029990"
+    },
+    {
+      "name": "Activated Charcoal Tablets",
+      "description": "Activated charcoal tablets for occasional indigestion as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Milk of Magnesia 170 ml",
+      "description": "Milk of magnesia liquid for acidity and constipation.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Cough Drops Honey Lemon Pack",
+      "description": "Honey-lemon cough drops.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Topical Pain Relief Spray 40 g",
+      "description": "Topical pain-relief spray for muscle ache.",
+      "searchNames": [
+        "pain spray"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Bandage Scissors",
+      "description": "Blunt-tip scissors for cutting dressings.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "82130000"
+    },
+    {
+      "name": "Digital Weighing Scale",
+      "description": "Bathroom digital scale for home weight checks.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "84231000"
+    }
+  ],
+  "services": [
+    {
+      "name": "Blood pressure check",
+      "description": "Seated blood pressure reading with a digital monitor and a written value.",
+      "searchNames": [
+        "BP check"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Random blood sugar test",
+      "description": "Finger-prick random glucose reading with a glucometer.",
+      "searchNames": [
+        "sugar test"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Fasting blood sugar test",
+      "description": "Finger-prick fasting glucose reading by appointment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Medicine counseling",
+      "description": "Pharmacist counselling on dose timing, food advice and common side effects.",
+      "searchNames": [
+        "pharmacist advice"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "BMI and weight check",
+      "description": "Height, weight and BMI calculation with a printed slip.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Nebulization session",
+      "description": "Supervised nebulization with a prescribed or OTC solution as labelled.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Minor wound dressing",
+      "description": "Cleaning and dressing of a minor cut or abrasion.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Home delivery of medicines",
+      "description": "Local delivery of billed pharmacy items to the customer's address.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Inhaler technique counseling",
+      "description": "Demonstration of correct inhaler or rotahaler technique.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Temperature check",
+      "description": "Digital temperature reading at the pharmacy counter.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,829 @@
+{
+  "products": [
+    {
+      "name": "Radio Spot 10 Second",
+      "description": "Prepaid 10-second radio advertising spot on the station's regular rotation.",
+      "searchNames": [
+        "radio ad 10 sec"
+      ],
+      "categories": [
+        "Broadcast Advertising",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Radio Spot 30 Second",
+      "description": "Prepaid 30-second radio advertising spot on the station's regular rotation.",
+      "searchNames": [
+        "radio ad"
+      ],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Radio Spot 60 Second",
+      "description": "Prepaid 60-second radio advertising spot for longer brand messages.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "TV Spot 10 Second",
+      "description": "Prepaid 10-second television advertising spot in a chosen daypart.",
+      "searchNames": [
+        "tv ad"
+      ],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "TV Spot 30 Second",
+      "description": "Prepaid 30-second television advertising spot in a chosen daypart.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Prime Time TV Spot",
+      "description": "Prepaid 30-second television spot in the prime-time band.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "News Bulletin Sponsorship Tag",
+      "description": "Opening or closing sponsorship tag on a scheduled news bulletin.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Weather Report Sponsorship",
+      "description": "Sponsorship credit on the daily weather report.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Cricket Commentary Spot",
+      "description": "Advertising spot placed inside live cricket commentary breaks.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "RJ Mention Package",
+      "description": "Prepaid pack of live radio-jockey brand mentions.",
+      "searchNames": [
+        "rj mention"
+      ],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Programme Title Sponsorship",
+      "description": "Title sponsorship credit for a weekly radio or TV programme.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Station ID Jingle Licence",
+      "description": "Licence to use a produced station-style jingle in a client campaign.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Broadcast Archive Clip Licence",
+      "description": "Licence to reuse a short archive clip from the station library.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Programme Recording USB",
+      "description": "USB copy of a requested programme recording for the client archive.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Studio Audience Ticket",
+      "description": "Audience ticket for a live studio recording of a talk or music show.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment",
+        "Event Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Channel Merchandise T-Shirt",
+      "description": "T-shirt printed with the channel or station logo.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Channel Cap",
+      "description": "Cap printed with the channel or station logo.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6505"
+    },
+    {
+      "name": "Programme Poster Print",
+      "description": "Poster print of a current channel programme.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Radio Transistor Radio Set",
+      "description": "Portable FM radio sold at the station store.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Audio Devices"
+      ],
+      "brands": [
+        "Sony",
+        "Panasonic"
+      ],
+      "hsnCode": "8527"
+    },
+    {
+      "name": "Podcast Episode Download Card",
+      "description": "Prepaid card unlocking a premium podcast episode from the station.",
+      "searchNames": [],
+      "categories": [
+        "Software",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Festival Greeting Spot",
+      "description": "Prepaid festive greeting spot aired during Diwali, Eid or Christmas.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Classified Radio Announcement",
+      "description": "Prepaid classified announcement for jobs, lost items or local notices.",
+      "searchNames": [
+        "radio classified"
+      ],
+      "categories": [
+        "Broadcast Advertising"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    }
+  ],
+  "services": [
+    {
+      "name": "Radio Commercial Production",
+      "description": "Script, voice, music bed and mix of a radio commercial.",
+      "searchNames": [
+        "radio ad production"
+      ],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "TV Commercial Production",
+      "description": "Shoot, edit and delivery of a television commercial.",
+      "searchNames": [
+        "tvc production"
+      ],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "News Package Production",
+      "description": "Production of a branded or sponsored news-style package.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Live Outside Broadcast",
+      "description": "Outside-broadcast crew for a live event, rally or sports feed.",
+      "searchNames": [
+        "ob van"
+      ],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Studio Talk Show Recording",
+      "description": "Multi-camera studio recording of a talk show episode.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Radio Interview Recording",
+      "description": "In-studio radio interview recording with a guest.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Voice Over for Broadcast",
+      "description": "Broadcast-ready voice-over recording in Hindi or English.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999613"
+    },
+    {
+      "name": "Jingle Production for Station",
+      "description": "Composition and production of a radio or TV jingle.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999613"
+    },
+    {
+      "name": "Programme Format Development",
+      "description": "Development of a new radio or TV programme format and pilot notes.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Pilot Episode Production",
+      "description": "Production of a pilot episode for a proposed series.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Live Radio Show Hosting",
+      "description": "Hosted live radio hour with calls, music and sponsor reads.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Podcast Series Production",
+      "description": "Recording, edit and publish of a branded podcast series.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "News Bulletin Anchoring",
+      "description": "Anchoring of a scheduled news bulletin.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Sports Commentary Coverage",
+      "description": "Live commentary coverage of a local sports fixture.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Election Results Desk Coverage",
+      "description": "Studio coverage desk for election counting day.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Traffic and City Update Slot",
+      "description": "Live traffic and city update reads during drive time.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Weather Bulletin Production",
+      "description": "Production and presentation of a weather bulletin.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Documentary Production",
+      "description": "Research, shoot and edit of a short documentary.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Reality Show Production Support",
+      "description": "Production support covering cameras, logging and contestant flow.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Subtitle and Captioning",
+      "description": "Captioning of a finished programme for broadcast or catch-up.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Dubbing for Regional Feed",
+      "description": "Dubbing of a programme into a regional language feed.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999613"
+    },
+    {
+      "name": "Teleprompter Operation",
+      "description": "Teleprompter operation during a live or recorded bulletin.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Graphics and Lower Thirds",
+      "description": "On-air graphics, lower thirds and ticker design for a show.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Master Control Playout",
+      "description": "Playout of a scheduled programme block from master control.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Satellite Uplink Booking",
+      "description": "Booking and operation of a satellite uplink window.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Live Stream of TV Channel",
+      "description": "Live internet stream of the channel feed for a client event.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Archive Digitisation",
+      "description": "Digitisation of tape archive material to broadcast files.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Media Training for Spokesperson",
+      "description": "On-camera media training for a company spokesperson.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Press Conference Coverage",
+      "description": "Camera and audio coverage of a press conference.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Studio Audience Coordination",
+      "description": "Coordination of studio audience seating, briefing and release forms.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Make-up for On Air Talent",
+      "description": "On-camera make-up for anchors and guests before recording.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services",
+        "Beauty & Personal Care"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Wardrobe for On Air Talent",
+      "description": "Wardrobe selection and steaming for on-air talent.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Script Writing for Programme",
+      "description": "Script writing for a radio or TV programme episode.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Translation of News Copy",
+      "description": "Translation of news copy between Hindi and English.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Social Cutdowns from Broadcast",
+      "description": "Edit of social-media cutdowns from a broadcast episode.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Advertiser Campaign Planning",
+      "description": "Planning of spot counts, dayparts and estimated reach for an advertiser.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Proof of Broadcast Report",
+      "description": "Delivery of a proof-of-broadcast log for aired spots.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Contest and Giveaway Hosting",
+      "description": "On-air contest hosting with winner verification.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Community Radio Feature",
+      "description": "Production of a community feature on local issues or culture.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Religious Programme Slot",
+      "description": "Production and airing support for a scheduled religious programme.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Kids Programme Production",
+      "description": "Production of a children's radio or TV segment.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Farm and Weather Advisory",
+      "description": "Production of a farm advisory bulletin for rural listeners.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Health Talk Show Recording",
+      "description": "Recording of a health talk show with a doctor guest.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Music Countdown Show",
+      "description": "Production and hosting of a weekly music countdown.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Breaking News Insert",
+      "description": "Production and insertion of a breaking-news update.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Closed Caption Live",
+      "description": "Live captioning of a news or talk broadcast.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Sign Language News Window",
+      "description": "Sign-language interpretation window on a news bulletin.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Audience Research Debrief",
+      "description": "Debrief of ratings or listener research for a programme team.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "OB Van Equipment Check",
+      "description": "Pre-event technical check of outside-broadcast cameras and links.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Compliance Review of Ad Copy",
+      "description": "Review of advertisement copy against broadcast content rules.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Syndication of Programme",
+      "description": "Syndication of a finished programme to partner stations.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998433"
+    },
+    {
+      "name": "Listener Helpline Hosting",
+      "description": "Hosted helpline hour connecting listeners with an expert guest.",
+      "searchNames": [],
+      "categories": [
+        "Broadcast Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998433"
+    }
+  ],
+  "packages": []
+}

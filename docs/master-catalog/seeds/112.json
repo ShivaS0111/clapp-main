@@ -1,0 +1,724 @@
+{
+  "products": [
+    {
+      "name": "Metal Full Rim Frame",
+      "description": "Metal full-rim frame dispensed by the clinic.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Acetate Full Rim Frame",
+      "description": "Acetate full-rim frame dispensed by the clinic.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Rimless Clinic Frame",
+      "description": "Rimless frame dispensed after refraction.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90031900"
+    },
+    {
+      "name": "Kids Clinic Frame",
+      "description": "Paediatric spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Single Vision Lens Pair",
+      "description": "Pair of single-vision lenses cut to prescription.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Bifocal Lens Pair",
+      "description": "Pair of bifocal lenses cut to prescription.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Progressive Lens Pair",
+      "description": "Pair of progressive lenses cut to prescription.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Anti-Glare Lens Pair",
+      "description": "Pair of anti-glare prescription lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Blue Cut Lens Pair",
+      "description": "Pair of blue-cut prescription lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Photochromic Lens Pair",
+      "description": "Pair of photochromic prescription lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Polycarbonate Lens Pair",
+      "description": "Pair of impact-resistant polycarbonate lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "High Index Lens Pair",
+      "description": "Pair of high-index lenses for stronger powers.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Reading Glasses Clinic Plus 1.50",
+      "description": "Ready readers plus 1.50 sold at the clinic.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Reading Glasses Clinic Plus 2.00",
+      "description": "Ready readers plus 2.00 sold at the clinic.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Daily Contact Lenses Pack",
+      "description": "Daily disposable contact lens pack.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Monthly Contact Lenses Pair",
+      "description": "Monthly contact lens pair.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Toric Contact Lenses Pair",
+      "description": "Toric contact lenses for astigmatism.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Multifocal Contact Lenses Pair",
+      "description": "Multifocal contact lens pair.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Rigid Gas Permeable Lenses Pair",
+      "description": "Pair of rigid gas permeable contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Contact Lens Solution 360 ml",
+      "description": "Multi-purpose contact lens solution, 360 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090"
+    },
+    {
+      "name": "Contact Lens Case Clinic",
+      "description": "Contact lens case sold at the clinic.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Lubricating Eye Drops 10 ml",
+      "description": "Lubricating eye drops, 10 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Carboxymethylcellulose Drops",
+      "description": "Carboxymethylcellulose lubricating drops.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Spectacle Case Hard",
+      "description": "Hard case for clinic-dispensed spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "42023290"
+    },
+    {
+      "name": "Microfibre Lens Cloth",
+      "description": "Microfibre cloth for lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63071090"
+    },
+    {
+      "name": "Lens Cleaning Spray",
+      "description": "Spectacle lens cleaning spray.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "34029099"
+    },
+    {
+      "name": "Kids Spectacle Strap",
+      "description": "Strap for paediatric spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63079090"
+    },
+    {
+      "name": "Nose Pad Pair Clinic",
+      "description": "Replacement nose pads.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90039000"
+    },
+    {
+      "name": "Polarised Sunglasses Clinic",
+      "description": "Polarised sunglasses sold after counselling.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Computer Glasses Clinic",
+      "description": "Computer glasses dispensed by the clinic.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Occluder Eye Patch",
+      "description": "Occluder patch used and sold for therapy.",
+      "searchNames": [],
+      "categories": [
+        "Medical Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90185090"
+    },
+    {
+      "name": "Amsler Grid Card",
+      "description": "Printed Amsler grid card for home monitoring.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "Near Vision Card",
+      "description": "Printed near-vision card.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "Spectacle Cord Clinic",
+      "description": "Neck cord for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "56090090"
+    },
+    {
+      "name": "Anti-Fog Wipe Pack",
+      "description": "Pack of anti-fog lens wipes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "34029099"
+    },
+    {
+      "name": "Safety Glasses Clinic",
+      "description": "Protective glasses advised for workshop use.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049020"
+    }
+  ],
+  "services": [
+    {
+      "name": "Comprehensive Eye Examination",
+      "description": "Full eye exam including history, acuity and refraction.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Refraction Test",
+      "description": "Subjective refraction and prescription.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Cycloplegic Refraction",
+      "description": "Refraction after cycloplegic drops when indicated.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Paediatric Eye Examination",
+      "description": "Eye examination tailored for children.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Presbyopia Assessment",
+      "description": "Near-vision assessment for reading add.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Contact Lens Evaluation",
+      "description": "Evaluation for contact lens suitability.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Contact Lens Fitting",
+      "description": "Fitting and insertion training for contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Contact Lens Follow-up",
+      "description": "Follow-up visit after contact lens fitting.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Slit Lamp Examination",
+      "description": "Anterior segment exam on the slit lamp.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Intraocular Pressure Check",
+      "description": "Tonometry check of intraocular pressure.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Medical Equipment"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Fundus Examination",
+      "description": "Dilated or undilated fundus examination.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Colour Vision Test",
+      "description": "Ishihara or equivalent colour vision test.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Binocular Vision Assessment",
+      "description": "Assessment of eye teaming and binocular function.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Dry Eye Assessment",
+      "description": "Tear-film and dry-eye symptom assessment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Glaucoma Screening",
+      "description": "Screening visit for glaucoma risk.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Diabetic Eye Screening",
+      "description": "Retinal screening for patients with diabetes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Spectacle Prescription Dispensing",
+      "description": "Dispensing of spectacles against a clinic prescription.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Frame Fitting Clinic",
+      "description": "Fitting of a chosen frame to the patient's face.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Progressive Lens Counselling",
+      "description": "Counselling on progressive lens use and adaptation.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Low Vision Assessment",
+      "description": "Assessment and advice for low-vision aids.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Vision Therapy Session",
+      "description": "Supervised vision therapy exercise session.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Orthoptic Exercise Review",
+      "description": "Review of home orthoptic exercises.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Spectacle Adjustment Clinic",
+      "description": "Adjustment of clinic-dispensed spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Home Eye Examination",
+      "description": "Eye examination conducted at the patient's home.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "School Eye Screening Slot",
+      "description": "On-site screening slot at a school camp.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Corporate Eye Screening Slot",
+      "description": "On-site screening slot at a workplace camp.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Tele Optometry Consult",
+      "description": "Video consult for follow-up advice.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Post-operative Vision Check",
+      "description": "Vision check after eye surgery when referred.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Driving Vision Certificate",
+      "description": "Vision check and certificate for driving fitness.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Employment Vision Certificate",
+      "description": "Vision check and certificate for employment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Emergency Red Eye Consult",
+      "description": "Same-day consult for a red or painful eye.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Foreign Body Removal Consult",
+      "description": "Clinic consult for a superficial ocular foreign body.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    }
+  ],
+  "packages": []
+}

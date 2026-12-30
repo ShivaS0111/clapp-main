@@ -1,0 +1,1472 @@
+{
+  "businessTypeId": 48,
+  "businessTypeName": "Music Academy",
+  "businessTypeStatus": 1,
+  "description": "Provides music lessons and training.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Acoustic Guitar Beginner",
+      "description": "Steel-string acoustic guitar for beginners.",
+      "searchNames": [
+        "guitar"
+      ],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92029000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Classical Guitar",
+      "description": "Nylon-string classical guitar.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92029000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electric Guitar",
+      "description": "Solid-body electric guitar.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92029000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar Strings Set Acoustic",
+      "description": "Replacement acoustic guitar string set.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92093000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar Capo",
+      "description": "Capo for acoustic or electric guitar.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92099200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar Picks Pack",
+      "description": "Assorted guitar picks.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92099200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar Tuner Clip-On",
+      "description": "Clip-on chromatic tuner.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92099200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar Gig Bag",
+      "description": "Padded gig bag for acoustic guitar.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "42029200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Keyboard 61 Keys",
+      "description": "61-key portable keyboard with adapter.",
+      "searchNames": [
+        "casio keyboard"
+      ],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92071000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Digital Piano 88 Keys",
+      "description": "88-key digital piano with stand.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92071000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Keyboard Stand",
+      "description": "X-style stand for portable keyboards.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92099400",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Keyboard Bag",
+      "description": "Padded bag for a 61-key keyboard.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "42029200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Violin 4/4 Outfit",
+      "description": "Full-size violin with bow and case.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92021000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Violin Bow 4/4",
+      "description": "Replacement 4/4 violin bow.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92099200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Violin Rosin",
+      "description": "Rosin cake for violin bow.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92099200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Violin Strings Set",
+      "description": "Replacement violin string set.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92093000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ukulele Soprano",
+      "description": "Soprano ukulele for beginners.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92029000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cajon",
+      "description": "Wooden cajon for acoustic percussion.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92060000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tabla Set",
+      "description": "Tabla and dagga set with covers.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92060000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Harmonium",
+      "description": "Portable harmonium for vocal practice.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92059090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flute Bansuri C Scale",
+      "description": "Bamboo bansuri in C scale.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92059090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Western Flute Student",
+      "description": "Student western concert flute.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92059090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drumsticks Pair",
+      "description": "Pair of 5A drumsticks.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92060000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Practice Pad Drum",
+      "description": "Rubber practice pad for drum rudiments.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92060000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Music Stand Folding",
+      "description": "Folding music stand.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92099400",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Staff Notebook",
+      "description": "Manuscript notebook with music staves.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trinity Piano Book Grade 1",
+      "description": "Grade 1 piano exam book.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hindustani Vocal Primer",
+      "description": "Primer of swaras and simple bandishes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Metronome Digital",
+      "description": "Digital metronome for practice.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92099900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Headphones Studio Practice",
+      "description": "Closed-back headphones for silent keyboard practice.",
+      "searchNames": [],
+      "categories": [
+        "Audio Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85183000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microphone Dynamic Vocal",
+      "description": "Dynamic vocal microphone for academy recitals.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "85181000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tanpura Electronic",
+      "description": "Electronic tanpura for vocal and instrumental practice.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "hsnCode": "92079000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Hindustani vocal beginner class",
+      "description": "Beginner Hindustani vocal class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hindustani vocal intermediate class",
+      "description": "Intermediate Hindustani vocal class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Carnatic vocal beginner class",
+      "description": "Beginner Carnatic vocal class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Western vocal beginner class",
+      "description": "Beginner western vocal class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Choir group class",
+      "description": "Group choir class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Keyboard beginner class",
+      "description": "Beginner keyboard class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Piano beginner class",
+      "description": "Beginner piano class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Piano intermediate class",
+      "description": "Intermediate piano class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar beginner class",
+      "description": "Beginner acoustic guitar class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guitar intermediate class",
+      "description": "Intermediate guitar class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electric guitar class",
+      "description": "Electric guitar technique class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Violin beginner class",
+      "description": "Beginner violin class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Violin intermediate class",
+      "description": "Intermediate violin class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tabla beginner class",
+      "description": "Beginner tabla class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tabla intermediate class",
+      "description": "Intermediate tabla class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mridangam beginner class",
+      "description": "Beginner mridangam class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flute beginner class",
+      "description": "Beginner bansuri or western flute class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Harmonium beginner class",
+      "description": "Beginner harmonium class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ukulele beginner class",
+      "description": "Beginner ukulele class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drums beginner class",
+      "description": "Beginner drum-kit class.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cajon workshop",
+      "description": "Introductory cajon workshop.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Music theory class",
+      "description": "Class on notation, scales and rhythm.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trinity piano preparation",
+      "description": "Preparation class for Trinity piano grades.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rockschool guitar preparation",
+      "description": "Preparation class for Rockschool guitar grades.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gandharva Mahavidyalaya exam prep",
+      "description": "Preparation for Hindustani music board exams.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Private music lesson",
+      "description": "One-to-one lesson on the student's instrument.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home music lesson",
+      "description": "Teacher visit for a home music lesson.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online music lesson",
+      "description": "Live online music lesson.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids music initiation",
+      "description": "Playful music initiation for ages 4 to 7.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Group keyboard batch kids",
+      "description": "Kids group keyboard batch.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Group guitar batch teens",
+      "description": "Teen group guitar batch.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Adult beginner music batch",
+      "description": "Evening batch for adult beginners.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Song recording session",
+      "description": "Studio recording of a student song.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Instrument rental monthly guitar",
+      "description": "Monthly rental of an academy guitar.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Instrument rental monthly keyboard",
+      "description": "Monthly rental of an academy keyboard.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Instrument repair assessment",
+      "description": "Assessment of a student instrument for repair.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Recital performance slot",
+      "description": "Student performance slot in the academy recital.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Annual day music participation",
+      "description": "Participation in the academy annual day.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Music production intro class",
+      "description": "Introductory class on DAW recording.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ear training class",
+      "description": "Class on interval and melody recognition.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sight reading clinic",
+      "description": "Clinic on reading staff notation.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Raga workshop",
+      "description": "Workshop on a listed raga.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bhajan and light music class",
+      "description": "Class on bhajans and light songs.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Film music keyboard class",
+      "description": "Keyboard class focused on film songs.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ensemble rehearsal",
+      "description": "Rehearsal for a mixed ensemble.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Music exam registration help",
+      "description": "Help with board exam registration.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trial music class",
+      "description": "Trial class on a chosen instrument.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parent progress meeting music",
+      "description": "Progress meeting with parents of a young learner.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weekend music workshop",
+      "description": "Weekend workshop on a listed style.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Summer music camp",
+      "description": "Summer camp covering instrument and theory.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hybrid music class",
+      "description": "Music class attended in academy or online.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Accompaniment for exam",
+      "description": "Accompaniment provided for a graded exam.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Composition basics class",
+      "description": "Introductory class on melody writing.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sound check for recital",
+      "description": "Sound check slot before a recital.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

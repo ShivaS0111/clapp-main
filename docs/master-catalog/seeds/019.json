@@ -1,0 +1,941 @@
+{
+  "products": [
+    {
+      "name": "Social Media Creative Template Pack",
+      "description": "Editable Canva or Photoshop templates for Instagram, Facebook and LinkedIn posts used by Indian brands.",
+      "searchNames": [
+        "social media templates"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Festival Campaign Creative Kit",
+      "description": "Diwali, Holi, Eid and Independence Day creative kit with captions and size variants.",
+      "searchNames": [
+        "festival creatives"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Google Ads Account Setup Credit Pack",
+      "description": "Starter Google Ads account setup with conversion tracking and a documented campaign structure.",
+      "searchNames": [
+        "google ads"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [
+        "Google"
+      ],
+      "hsnCode": "998361"
+    },
+    {
+      "name": "Meta Ads Manager Pixel Kit",
+      "description": "Meta pixel, catalogue feed and event setup pack for Facebook and Instagram ads.",
+      "searchNames": [
+        "facebook pixel"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [
+        "Meta"
+      ],
+      "hsnCode": "998361"
+    },
+    {
+      "name": "Canva Pro Annual Seat",
+      "description": "Canva Pro seat for an in-house marketing coordinator after agency training.",
+      "searchNames": [
+        "canva pro"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Canva"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Stock Video Commercial License Pack",
+      "description": "Licensed stock video clips for reels, YouTube ads and website banners.",
+      "searchNames": [
+        "stock video"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Email Newsletter Template Pack",
+      "description": "Responsive email templates for offers, newsletters and abandoned-cart reminders.",
+      "searchNames": [
+        "email templates"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Printed Marketing Collateral Starter Set",
+      "description": "Printed visiting cards, flyers and a one-page service brochure for local campaigns.",
+      "searchNames": [
+        "visiting cards",
+        "flyers"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111010"
+    },
+    {
+      "name": "Brand Style Guide PDF and Print",
+      "description": "Brand colours, fonts, logo usage and tone of voice delivered as PDF and a printed booklet.",
+      "searchNames": [
+        "brand guidelines"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "WhatsApp Catalogue Product Sheet Pack",
+      "description": "Ready product sheets sized for WhatsApp Business catalogue and status posts.",
+      "searchNames": [
+        "whatsapp catalogue"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "YouTube Channel Art and Thumbnail Pack",
+      "description": "Channel banner, watermark and thumbnail templates for a brand YouTube channel.",
+      "searchNames": [
+        "youtube thumbnails"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Influencer Brief and Rate Card Template",
+      "description": "Template pack for influencer briefs, deliverables and usage rights used by Indian D2C brands.",
+      "searchNames": [
+        "influencer brief"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "QR Code Standee for Store Campaigns",
+      "description": "Printed table standee with QR code linking to Google reviews, menu or offer page.",
+      "searchNames": [
+        "qr standee"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111090"
+    },
+    {
+      "name": "Marketing Analytics Dashboard License",
+      "description": "Looker Studio or similar dashboard template license connected to ads and website data.",
+      "searchNames": [
+        "marketing dashboard"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    }
+  ],
+  "services": [
+    {
+      "name": "Digital Marketing Strategy Workshop",
+      "description": "Half-day workshop to set audience, channels, budget and monthly KPIs for an Indian brand.",
+      "searchNames": [
+        "marketing strategy"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Search Engine Optimisation Monthly Retainer",
+      "description": "Monthly SEO covering technical fixes, content and local rankings for target keywords.",
+      "searchNames": [
+        "seo"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Local SEO for Google Maps",
+      "description": "Optimise Google Business Profile, citations and reviews for nearby searches.",
+      "searchNames": [
+        "local seo",
+        "google maps seo"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Technical SEO Audit",
+      "description": "Crawl, indexation, speed and schema audit with a prioritised fix list.",
+      "searchNames": [
+        "seo audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Keyword Research for Indian Market",
+      "description": "Keyword map covering English, Hindi and city-level search demand.",
+      "searchNames": [
+        "keyword research"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Content Writing for Website SEO",
+      "description": "SEO articles and service pages written for Indian search intent.",
+      "searchNames": [
+        "seo content"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Hindi SEO Content Writing",
+      "description": "Hindi blog and landing content for brands targeting Hindi-speaking audiences.",
+      "searchNames": [
+        "hindi seo"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Google Search Ads Campaign Management",
+      "description": "Setup and monthly management of Google Search campaigns with conversion tracking.",
+      "searchNames": [
+        "google search ads"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Google Display and YouTube Ads",
+      "description": "Display and YouTube video campaigns for awareness and remarketing.",
+      "searchNames": [
+        "youtube ads"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Performance Max Campaign Setup",
+      "description": "Google Performance Max campaign with asset groups, feeds and conversion goals.",
+      "searchNames": [
+        "pmax"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Meta Facebook Instagram Ads Management",
+      "description": "Monthly management of Facebook and Instagram ads for leads or online sales.",
+      "searchNames": [
+        "facebook ads",
+        "instagram ads"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "LinkedIn Ads for B2B Leads",
+      "description": "LinkedIn campaign setup and management for Indian B2B lead generation.",
+      "searchNames": [
+        "linkedin ads"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Amazon and Flipkart Sponsored Ads",
+      "description": "Sponsored product and brand ads on Amazon.in or Flipkart for marketplace sellers.",
+      "searchNames": [
+        "amazon ads"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Social Media Management Monthly",
+      "description": "Content calendar, posting, community replies and monthly insights for two to three platforms.",
+      "searchNames": [
+        "social media management"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Instagram Reels Production",
+      "description": "Script, shoot direction and edit of short Reels for a product or local business.",
+      "searchNames": [
+        "instagram reels"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    },
+    {
+      "name": "YouTube Video Production",
+      "description": "Brand, explainer or testimonial video produced for YouTube and ads.",
+      "searchNames": [
+        "youtube video"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Product Photography for Ecommerce",
+      "description": "Studio or tabletop product photos for Amazon, Flipkart, website and ads.",
+      "searchNames": [
+        "product photography"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Influencer Marketing Campaign",
+      "description": "Identify, brief and coordinate micro-influencers for a city or category campaign.",
+      "searchNames": [
+        "influencer marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Email Marketing Campaign",
+      "description": "Newsletter or promotional email with list hygiene, design and send report.",
+      "searchNames": [
+        "email marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "WhatsApp Marketing Broadcast Setup",
+      "description": "WhatsApp Business catalogue, labels and opted-in broadcast templates.",
+      "searchNames": [
+        "whatsapp marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "SMS Promotional Campaign",
+      "description": "DLT-registered promotional SMS campaign with offer copy and delivery report.",
+      "searchNames": [
+        "sms marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Marketing Automation Workflow Setup",
+      "description": "Lead nurture emails, WhatsApp follow-ups and CRM tags for inbound enquiries.",
+      "searchNames": [
+        "marketing automation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Lead Generation Funnel Build",
+      "description": "Landing page, ads, form and CRM handoff designed to collect qualified leads.",
+      "searchNames": [
+        "lead generation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Conversion Rate Optimisation",
+      "description": "Improve landing page copy, forms and CTAs using analytics and simple tests.",
+      "searchNames": [
+        "cro"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Google Analytics 4 Implementation",
+      "description": "GA4 setup with events, conversions and a client-facing traffic report.",
+      "searchNames": [
+        "ga4"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Google Tag Manager Setup",
+      "description": "GTM container with pixels, conversion tags and event naming conventions.",
+      "searchNames": [
+        "gtm"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Meta Pixel and Conversions API Setup",
+      "description": "Browser pixel plus server-side Conversions API for more reliable Meta attribution.",
+      "searchNames": [
+        "conversions api"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Online Reputation Management",
+      "description": "Monitor reviews, draft responses and run a review-generation process for a local brand.",
+      "searchNames": [
+        "orm",
+        "review management"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Google Review Generation Campaign",
+      "description": "In-store QR and WhatsApp flow that asks happy customers for Google reviews.",
+      "searchNames": [
+        "google reviews"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Brand Positioning Workshop",
+      "description": "Clarify target customer, promise and proof points before creative production.",
+      "searchNames": [
+        "brand positioning"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Logo and Visual Identity Design",
+      "description": "Logo, colour palette and basic stationery for a new or refreshed brand.",
+      "searchNames": [
+        "logo design"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Social Media Creative Design Pack",
+      "description": "Monthly set of static posts, stories and ad creatives in brand style.",
+      "searchNames": [
+        "social creatives"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Ad Copywriting for Paid Campaigns",
+      "description": "Headlines, primary text and CTAs for Google, Meta and marketplace ads.",
+      "searchNames": [
+        "ad copy"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Blog Content Calendar and Writing",
+      "description": "Monthly editorial calendar and articles for organic traffic.",
+      "searchNames": [
+        "blog writing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Press Release Writing and Distribution",
+      "description": "Write a press release and distribute it to Indian digital news and trade portals.",
+      "searchNames": [
+        "press release"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Marketplace Listing Optimisation",
+      "description": "Rewrite Amazon or Flipkart titles, bullets, A+ content and backend keywords.",
+      "searchNames": [
+        "amazon listing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "App Store Optimisation",
+      "description": "Improve Play Store or App Store title, description, screenshots and keywords.",
+      "searchNames": [
+        "aso"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Competitor Digital Audit",
+      "description": "Review competitor SEO, ads, social and offers in the same Indian city or category.",
+      "searchNames": [
+        "competitor audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Marketing Dashboard and Monthly Report",
+      "description": "Build a dashboard and deliver a monthly performance report with next actions.",
+      "searchNames": [
+        "marketing report"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Festive Season Campaign Management",
+      "description": "Plan and run Diwali, wedding or back-to-school campaigns across ads and social.",
+      "searchNames": [
+        "festive campaign"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Political or Issue Awareness Digital Drive",
+      "description": "Awareness creatives, landing page and ads for a civic or CSR campaign, excluding prohibited political advertising where restricted.",
+      "searchNames": [
+        "awareness campaign"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Real Estate Lead Campaign",
+      "description": "Project-specific Meta and Google campaigns with site-visit lead forms.",
+      "searchNames": [
+        "real estate leads"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Education Admissions Campaign",
+      "description": "Admissions lead campaign for schools, coaching centres or colleges.",
+      "searchNames": [
+        "admissions marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Healthcare Clinic Patient Acquisition",
+      "description": "Local search, Google ads and review programme for a clinic, following medical advertising norms.",
+      "searchNames": [
+        "clinic marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Restaurant Footfall Campaign",
+      "description": "Local Instagram, Google and offer creatives to increase weekday and weekend covers.",
+      "searchNames": [
+        "restaurant marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    },
+    {
+      "name": "B2B LinkedIn Organic Programme",
+      "description": "Founder and company page posting plan with weekly thought-leadership drafts.",
+      "searchNames": [
+        "linkedin marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Webinar Funnel Setup",
+      "description": "Registration page, reminder emails and replay sequence for a B2B webinar.",
+      "searchNames": [
+        "webinar funnel"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Podcast or Audio Ad Production",
+      "description": "Script and produce a short audio ad or branded podcast episode.",
+      "searchNames": [
+        "audio ad"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Onsite Brand Shoot Day",
+      "description": "Full-day photo and video shoot at the client's store, factory or office.",
+      "searchNames": [
+        "brand shoot"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Marketing Team Training Session",
+      "description": "Train client staff on posting, ads basics and reading campaign reports.",
+      "searchNames": [
+        "marketing training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Crisis Communication Social Response",
+      "description": "Draft holding statements and social replies during a service outage or public complaint.",
+      "searchNames": [
+        "crisis communication"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Affiliate or Referral Programme Setup",
+      "description": "Simple referral codes, tracking links and payout rules for existing customers.",
+      "searchNames": [
+        "referral programme"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Programmatic Display Buying",
+      "description": "Plan and buy programmatic display inventory against a defined Indian audience.",
+      "searchNames": [
+        "programmatic ads"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "OTT and Connected TV Ad Planning",
+      "description": "Plan YouTube, JioCinema or similar OTT video placements for a brand campaign.",
+      "searchNames": [
+        "ott ads"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Marketing Budget Planning Session",
+      "description": "Allocate monthly spend across SEO, ads, content and production with expected lead volume.",
+      "searchNames": [
+        "media planning"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Landing Page Design for Ads",
+      "description": "Conversion landing page matched to a paid campaign offer and city targeting.",
+      "searchNames": [
+        "ads landing page"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Chatbot Lead Qualification Setup",
+      "description": "Website or WhatsApp chatbot that qualifies leads before handing them to sales.",
+      "searchNames": [
+        "lead chatbot"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Quarterly Marketing Review Meeting",
+      "description": "Quarterly review of spend, leads, creative fatigue and next-quarter plan.",
+      "searchNames": [
+        "qbr marketing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998361"
+    }
+  ],
+  "packages": []
+}

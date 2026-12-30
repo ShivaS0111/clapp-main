@@ -1,0 +1,1201 @@
+{
+  "businessTypeId": 67,
+  "businessTypeName": "Movie Theater",
+  "businessTypeStatus": 1,
+  "description": "Shows films to audiences.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Regular Screen Weekday Ticket",
+      "description": "Single admission to a weekday show on a regular auditorium screen.",
+      "searchNames": [
+        "movie ticket",
+        "cinema ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Regular Screen Weekend Ticket",
+      "description": "Single admission to a weekend or holiday show on a regular screen.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Premium Screen Ticket",
+      "description": "Single admission to a premium auditorium with wider seats.",
+      "searchNames": [
+        "premium movie ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Recliner Seat Ticket",
+      "description": "Single admission to a recliner seat in a premium auditorium.",
+      "searchNames": [
+        "recliner ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Morning Show Ticket",
+      "description": "Single admission to a morning show before noon.",
+      "searchNames": [
+        "morning movie"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Matinee Show Ticket",
+      "description": "Single admission to an afternoon matinee show.",
+      "searchNames": [
+        "matinee ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "First Day First Show Ticket",
+      "description": "Single admission to the opening-day first show of a new release.",
+      "searchNames": [
+        "fdfs ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Cinema Ticket",
+      "description": "Child admission ticket for an age-rated family or animated film.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Senior Citizen Cinema Ticket",
+      "description": "Discounted admission ticket for a senior citizen on weekday shows.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3D Movie Ticket",
+      "description": "Single admission including 3D glasses for a 3D screening.",
+      "searchNames": [
+        "3d ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Couple Seat Ticket",
+      "description": "Paired sofa-seat admission for two guests.",
+      "searchNames": [
+        "couple ticket"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Four Ticket Pack",
+      "description": "Admission pack for four guests on the same regular-screen show.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment",
+        "Cinema Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3D Glasses Pair",
+      "description": "Reusable 3D glasses sold or replaced at the cinema counter.",
+      "searchNames": [
+        "3d glasses"
+      ],
+      "categories": [
+        "Movies & Entertainment",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Salted Popcorn Regular",
+      "description": "Regular tub of salted cinema popcorn.",
+      "searchNames": [
+        "popcorn"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190410",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Salted Popcorn Large",
+      "description": "Large tub of salted cinema popcorn.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190410",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Popcorn Regular",
+      "description": "Regular tub of cheese-flavoured popcorn.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190410",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Caramel Popcorn Regular",
+      "description": "Regular tub of caramel popcorn.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190410",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nachos with Cheese Dip",
+      "description": "Nachos served with a cheese dip cup.",
+      "searchNames": [
+        "nachos"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190590",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "French Fries Regular",
+      "description": "Regular portion of salted French fries.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "200410",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Burger",
+      "description": "Counter-fresh vegetarian burger sold at the cinema cafe.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "210690",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Burger",
+      "description": "Counter-fresh chicken burger sold at the cinema cafe.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "210690",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Puff",
+      "description": "Baked vegetable puff from the cinema counter.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190590",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Samosa Pair",
+      "description": "Two vegetable samosas served with chutney.",
+      "searchNames": [
+        "samosa"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190590",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fountain Soft Drink Regular",
+      "description": "Regular fountain cola, lemon or orange drink.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Coca-Cola",
+        "PepsiCo"
+      ],
+      "hsnCode": "220210",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fountain Soft Drink Large",
+      "description": "Large fountain cola, lemon or orange drink.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Coca-Cola",
+        "PepsiCo"
+      ],
+      "hsnCode": "220210",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cold Coffee",
+      "description": "Chilled cold coffee served at the cinema cafe.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "220299",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water Bottle",
+      "description": "Sealed 1-litre packaged drinking water.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "220110",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Popcorn and Coke Combo",
+      "description": "Regular salted popcorn with a regular fountain soft drink.",
+      "searchNames": [
+        "movie combo"
+      ],
+      "categories": [
+        "Snacks",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "210690",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Couple Movie Combo",
+      "description": "Large popcorn, two regular drinks and nachos for two guests.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "210690",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Movie Combo",
+      "description": "Two large popcorns, four regular drinks and a nachos portion.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "210690",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Movie Poster Print",
+      "description": "Official poster print of a currently running film.",
+      "searchNames": [],
+      "categories": [
+        "Movies & Entertainment",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "4911",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cinema Gift Card",
+      "description": "Prepaid gift card redeemable for tickets and concessions.",
+      "searchNames": [
+        "movie gift card"
+      ],
+      "categories": [
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4907",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Private Auditorium Screening",
+      "description": "Exclusive hire of one auditorium for a private film screening.",
+      "searchNames": [
+        "private screening"
+      ],
+      "categories": [
+        "Cinema Services",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Birthday Party Cinema Booking",
+      "description": "Reserved seats, cake table and a short celebration slot around a family film.",
+      "searchNames": [
+        "cinema birthday"
+      ],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Bulk Ticket Booking",
+      "description": "Bulk ticket booking and GST invoice for a company outing.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Cinema Outing",
+      "description": "Daytime group booking for a school with teacher seats and a safety briefing.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wheelchair Cinema Assistance",
+      "description": "Accessible seating and usher support for a wheelchair guest.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seat Upgrade at Counter",
+      "description": "Paid upgrade from a regular seat to premium or recliner, subject to availability.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Advance Booking Assistance",
+      "description": "Counter help with seat selection and advance booking for a future show.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cinema Membership Enrolment",
+      "description": "Enrolment into the cinema membership plan with points and weekday offers.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "On-Screen Advertising Slot",
+      "description": "Booking of a pre-show advertising slot on the auditorium screen.",
+      "searchNames": [
+        "cinema ad"
+      ],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lobby Brand Activation",
+      "description": "Lobby space booking for a film or brand activation during a release week.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lost Item Search in Auditorium",
+      "description": "Post-show search and logged return of items left in the auditorium.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Group Seat Blocking Cinema",
+      "description": "Blocking of adjacent seats for a group booking before public sale.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Special Request Subtitle Show",
+      "description": "Scheduling support for a subtitled or audio-described screening request.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Film Club Screening Hosting",
+      "description": "Hosting of a film-club screening with a short introduction and discussion.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Premiere Night Hosting",
+      "description": "Hosted premiere with red-carpet lobby, ushers and reserved media seats.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Interval Catering for Private Show",
+      "description": "Interval snack service arranged for a private auditorium booking.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3D Glasses Sanitising Service",
+      "description": "Issue and collection of sanitised 3D glasses for a 3D show.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parking Validation for Guests",
+      "description": "Parking validation stamp for cinema guests using the mall or multiplex park.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Refund and Rebooking Desk",
+      "description": "Counter handling of eligible refunds and date changes for booked tickets.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Audio Description Headset Issue",
+      "description": "Issue of an audio-description headset for a supported screening.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Baby Care Room Access",
+      "description": "Access support for the cinema baby-care room during a show visit.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Auditorium Technical Rehearsal",
+      "description": "Technical rehearsal slot for a private screening or corporate AV playback.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Celebrity Appearance at Premiere",
+      "description": "Coordination of a short celebrity appearance and photo line at a premiere.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fan Screening Hosting",
+      "description": "Hosted fan screening with themed lobby decor and a photo booth.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Late Night Show Supervision",
+      "description": "Additional floor supervision for a late-night public show.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Concession Pre-Order Pickup",
+      "description": "Pre-order of popcorn and drinks for pickup at a reserved counter slot.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gift Card Balance Check",
+      "description": "Balance check and reload support for a cinema gift card.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 5,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Accessible Caption Device Issue",
+      "description": "Issue of a caption device for a guest who needs on-screen dialogue support.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate AV Playback Support",
+      "description": "Playback of a corporate film or presentation on the cinema projector.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Festival Film Slot Booking",
+      "description": "Booking of an auditorium slot for a film-festival title.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Post Credit Discussion Hosting",
+      "description": "Short hosted discussion in the lobby after a special screening.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cinema Hall Decoration",
+      "description": "Themed lobby and cake-table decoration for a private cinema celebration.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services",
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Usher Escort for Senior Guests",
+      "description": "Usher escort from lobby to seat for senior or differently-abled guests.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bulk Concession Preorder",
+      "description": "Pre-order of combo meals for a group before the show starts.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Movie Trailer Launch Event",
+      "description": "Hosting of a trailer launch with media seating and a short Q and A.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cinema Photography Permission",
+      "description": "Permission and escort for approved still photography in the lobby.",
+      "searchNames": [],
+      "categories": [
+        "Cinema Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

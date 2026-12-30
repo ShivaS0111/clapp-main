@@ -1,0 +1,1118 @@
+{
+  "businessTypeId": 124,
+  "businessTypeName": "Human Resources",
+  "businessTypeStatus": 1,
+  "description": "Provides HR consulting and recruitment.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Employee Handbook Template",
+      "description": "Template employee handbook for SMEs.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Offer Letter Template Pack",
+      "description": "Offer letter and appointment letter templates.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leave Policy Template",
+      "description": "Leave policy template document.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Attendance Register Book",
+      "description": "Attendance register for offices and shops.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Salary Register Book",
+      "description": "Salary register for payroll records.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Joining Kit Folder",
+      "description": "Joining kit folder for new employees.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ID Card Blank Pack",
+      "description": "Blank ID cards and pouches.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Visitor Pass Book",
+      "description": "Visitor pass book for reception.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Performance Appraisal Form Pad",
+      "description": "Appraisal form pad.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exit Interview Form Pad",
+      "description": "Exit interview form pad.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "HR Policy Manual Binder",
+      "description": "Binder of core HR policy templates.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Recruitment Tracker USB",
+      "description": "USB with recruitment tracker spreadsheets.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Training Attendance Sheet Pad",
+      "description": "Training attendance sheet pad.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "POSH Awareness Poster",
+      "description": "Workplace POSH awareness poster.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49111010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "HR Consultation",
+      "description": "Consultation on hiring, policy or employee issues.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online HR Consultation",
+      "description": "Video HR consultation.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Recruitment for One Role",
+      "description": "Sourcing and screening for one open role.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998512",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bulk Hiring Drive",
+      "description": "Bulk hiring drive for shop floor or field roles.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998512",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Campus Recruitment Coordination",
+      "description": "Coordination of a campus recruitment drive.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998512",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Executive Search Assignment",
+      "description": "Search assignment for a leadership role.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998512",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Resume Screening Batch",
+      "description": "Screening of a batch of resumes.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998512",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Interview Panel Support",
+      "description": "Support to run structured interviews.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998512",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Background Verification Coordination",
+      "description": "Coordination of employment background checks.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998512",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Offer and Joining Formalities",
+      "description": "Support for offer, joining kit and induction papers.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Employee Induction Session",
+      "description": "Induction session for new joiners.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Payroll Processing Monthly",
+      "description": "Monthly payroll processing for a client.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998223",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Payslip Generation",
+      "description": "Generation and distribution of monthly payslips.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PF Registration Support",
+      "description": "EPF registration support for an employer.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ESI Registration Support",
+      "description": "ESI registration support for an employer.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PF Monthly Return Filing",
+      "description": "Monthly PF return filing support.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ESI Monthly Return Filing",
+      "description": "Monthly ESI return filing support.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Professional Tax Payroll Support",
+      "description": "Professional tax deduction and filing support.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Full and Final Settlement",
+      "description": "Computation of full and final settlement.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998223",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "HR Policy Drafting",
+      "description": "Drafting of leave, attendance and conduct policies.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Employee Handbook Preparation",
+      "description": "Preparation of an employee handbook.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "POSH Policy and IC Setup",
+      "description": "POSH policy drafting and internal committee setup.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "POSH Awareness Training",
+      "description": "POSH awareness training for employees.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Performance Management Design",
+      "description": "Design of appraisal cycle and forms.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "KPI Setting Workshop",
+      "description": "Workshop to set team KPIs.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Job Description Writing",
+      "description": "Writing of job descriptions for open roles.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organisation Chart Design",
+      "description": "Design of organisation chart and grades.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Compensation Benchmarking",
+      "description": "Benchmarking of salaries against market.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Salary Structure Design",
+      "description": "Design of CTC structure and components.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Employee Engagement Survey HR",
+      "description": "HR engagement survey design and readout.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exit Interview Facilitation",
+      "description": "Facilitation of exit interviews.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Disciplinary Enquiry Support",
+      "description": "Support for a domestic enquiry process.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Labour Law Compliance Review",
+      "description": "Review of shops act, PF, ESI and registers.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "HOME",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contract Labour Compliance Review",
+      "description": "Review of contract labour compliance.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "HR Audit Annual",
+      "description": "Annual HR process and statutory audit.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Training Calendar Design",
+      "description": "Design of an annual training calendar.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Skills Training Workshop",
+      "description": "Soft skills workshop for staff.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Supervisor Skills Workshop",
+      "description": "Workshop for first-line supervisors.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onsite HR Helpdesk Day",
+      "description": "On-site HR helpdesk day at the client office.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Temporary Staffing Supply",
+      "description": "Supply of temporary staff for a defined period.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998513",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Payroll Outsourcing Retainer",
+      "description": "Monthly payroll outsourcing retainer.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998223",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "HR Outsourcing Retainer SME",
+      "description": "Monthly HR outsourcing retainer for an SME.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grievance Redressal Setup",
+      "description": "Setup of a grievance redressal process.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Employee File Digitisation",
+      "description": "Digitisation of employee personnel files.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998399",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Internship Programme Design",
+      "description": "Design of an internship programme.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Diversity Hiring Advisory",
+      "description": "Advisory on inclusive hiring practices.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Remote Work Policy Drafting",
+      "description": "Drafting of a remote or hybrid work policy.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "HRMS Selection Advisory",
+      "description": "Advisory on HRMS shortlist and rollout.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Manpower Planning Workshop",
+      "description": "Workshop on annual manpower planning.",
+      "searchNames": [],
+      "categories": [
+        "Human Resources Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998519",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

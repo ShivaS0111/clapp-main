@@ -1,0 +1,1105 @@
+{
+  "businessTypeId": 103,
+  "businessTypeName": "Camping Ground",
+  "businessTypeStatus": 1,
+  "description": "Provides camping and outdoor accommodation.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Tent Pitch Stay",
+      "description": "Catalog name for a tent pitch stay on the camping ground.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage",
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Camper Van Pitch Stay",
+      "description": "Catalog name for a camper-van pitch stay with hook-up.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage",
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cabin Stay",
+      "description": "Catalog name for a camping-ground cabin stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safari Tent Stay",
+      "description": "Catalog name for a safari tent stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage",
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Treehouse Stay",
+      "description": "Catalog name for a treehouse stay on the grounds.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Group Pitch Stay",
+      "description": "Catalog name for a group pitch stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage",
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dome Tent Hire",
+      "description": "Hire of a dome tent for a pitch stay.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking",
+        "Outdoor Gear"
+      ],
+      "brands": [],
+      "hsnCode": "6306",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Tent Hire",
+      "description": "Hire of a family tent for a pitch stay.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking",
+        "Outdoor Gear"
+      ],
+      "brands": [],
+      "hsnCode": "6306",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sleeping Bag Hire",
+      "description": "Hire of a sleeping bag for the night.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "9404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sleeping Mat Hire",
+      "description": "Hire of a foam sleeping mat.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "4016",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Camping Pillow",
+      "description": "Camp pillow sold or hired at the office.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "9404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Groundsheet",
+      "description": "Waterproof groundsheet for a tent pitch.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Camping Chair",
+      "description": "Folding camp chair sold at the shop.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking",
+        "Outdoor Gear"
+      ],
+      "brands": [],
+      "hsnCode": "9401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Camping Table",
+      "description": "Folding camp table sold at the shop.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "9403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Camp Lantern",
+      "description": "Battery camp lantern sold at the shop.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking",
+        "Outdoor Gear"
+      ],
+      "brands": [],
+      "hsnCode": "8513",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Head Torch",
+      "description": "LED head torch for night walks.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "8513",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Firewood Bundle",
+      "description": "Bundle of seasoned firewood for a campfire.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "4401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Charcoal Bag 2 kg",
+      "description": "Charcoal bag for a barbecue.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "4402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Barbecue Grill Hire",
+      "description": "Portable grill hired for a pitch.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7321",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gas Stove Hire",
+      "description": "Portable gas stove hired for cooking.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking",
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "7321",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gas Canister",
+      "description": "Camping gas canister sold at the shop.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "2711",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cookware Mess Kit",
+      "description": "Pot, pan and mug kit for camp cooking.",
+      "searchNames": [],
+      "categories": [
+        "Kitchenware",
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "7615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water 1 L",
+      "description": "Sealed water bottle from the camp shop.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Instant Noodles Pack",
+      "description": "Noodle pack sold at the camp shop.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trail Mix Pack",
+      "description": "Nut and raisin trail mix.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2008",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Breakfast Plate Coupon",
+      "description": "Coupon for the camp breakfast plate.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Lunch Box",
+      "description": "Packed lunch for a trail day.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mosquito Coil Pack",
+      "description": "Mosquito coils for evening pitches.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3808",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Insect Repellent Spray",
+      "description": "Repellent spray sold at the camp shop.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "3808",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sunscreen SPF 50",
+      "description": "Sunscreen tube for daytime activities.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "First Aid Pouch",
+      "description": "Compact first-aid pouch for campers.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "3005",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rain Poncho",
+      "description": "Disposable rain poncho.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking",
+        "Outdoor Gear"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ice Bag 2 kg",
+      "description": "Bag of ice for cool boxes.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cool Box Hire",
+      "description": "Insulated cool box hired for a stay.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "hsnCode": "3924",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Camp Towel",
+      "description": "Quick-dry towel sold at the shop.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Biodegradable Soap Bar",
+      "description": "Camp soap bar for shared wash blocks.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "3401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Airport Pickup Van",
+      "description": "Van pickup from the airport to the camping ground.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Railway Station Pickup",
+      "description": "Pickup from the nearest railway station.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tent Pitch Setup",
+      "description": "Staff setup of a guest tent on a booked pitch.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tent Pack-down",
+      "description": "Staff pack-down of a hired tent.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Campfire Hosting",
+      "description": "Hosted campfire with seating and safety watch.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Barbecue Setup",
+      "description": "Staff setup of a barbecue at the pitch.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Breakfast Service",
+      "description": "Camp breakfast served at the mess tent.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dinner Service",
+      "description": "Camp dinner served at the mess tent.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Breakfast",
+      "description": "Takeaway breakfast for early trail starts.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laundry Service",
+      "description": "Wash and dry of camper clothing.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hot Shower Token Service",
+      "description": "Access to a hot shower at the wash block.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guided Nature Walk",
+      "description": "Guided walk on trails around the camp.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998555",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Night Sky Session",
+      "description": "Guided night-sky viewing on the grounds.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kayak Hire Hour",
+      "description": "Hourly kayak hire if the camp has water access.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bicycle Hire Day",
+      "description": "Day hire of a trail bicycle.",
+      "searchNames": [],
+      "categories": [
+        "Cycling"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "997212",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fishing Day Permit Assist",
+      "description": "Help arranging a local fishing day.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998555",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Camp Activity Hour",
+      "description": "Supervised kids outdoor games for one hour.",
+      "searchNames": [],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "First Aid Assist",
+      "description": "On-site first-aid help for minor camp injuries.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Doctor on Call",
+      "description": "On-call doctor arranged for a camper.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Luggage and Gear Storage",
+      "description": "Day storage of bags and camp gear.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Early Pitch Access",
+      "description": "Early access to a booked pitch.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Late Pitch Hold",
+      "description": "Late hold of a pitch past standard leave time.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parking Day Charge",
+      "description": "Day parking for a camper vehicle.",
+      "searchNames": [],
+      "categories": [
+        "Automotive"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996743",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electric Hook-up Day",
+      "description": "Day electric hook-up for a van or cabin.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Firewood Delivery to Pitch",
+      "description": "Delivery of a firewood bundle to the pitch.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waste Collection Pitch",
+      "description": "Collection of pitch waste bags.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Group Camp Briefing",
+      "description": "Safety and facility briefing for a school or club group.",
+      "searchNames": [],
+      "categories": [
+        "Camping & Hiking"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packed Trail Lunch",
+      "description": "Trail lunch packed for a day hike.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996331",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Drop Van",
+      "description": "Van drop from the camp to the airport.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Camp Shop Night Restock",
+      "description": "After-hours shop restock of water and snacks for a pitch.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

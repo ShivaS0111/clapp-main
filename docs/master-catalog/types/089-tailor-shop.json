@@ -1,0 +1,1693 @@
+{
+  "businessTypeId": 89,
+  "businessTypeName": "Tailor Shop",
+  "businessTypeStatus": 1,
+  "description": "Provides custom clothing alteration and tailoring.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Sewing Thread Spool White",
+      "description": "White polyester thread spool.",
+      "searchNames": [
+        "dhaga"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sewing Thread Spool Black",
+      "description": "Black polyester thread spool.",
+      "searchNames": [
+        "black thread"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sewing Thread Assorted Pack",
+      "description": "Assorted colour thread spools.",
+      "searchNames": [
+        "thread pack"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shirt Buttons Pack of 12",
+      "description": "Spare shirt buttons.",
+      "searchNames": [
+        "buttons"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9606",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kurta Buttons Pack",
+      "description": "Ethnic kurta buttons.",
+      "searchNames": [
+        "kurta buttons"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9606",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Metal Zipper 8 inch",
+      "description": "Metal zipper for trousers and jeans.",
+      "searchNames": [
+        "zip",
+        "chain"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9607",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nylon Zipper 20 inch",
+      "description": "Nylon zipper for dresses and kurtis.",
+      "searchNames": [
+        "dress zip"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9607",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Invisible Zipper",
+      "description": "Invisible zipper for blouses and dresses.",
+      "searchNames": [
+        "concealed zip"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9607",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hook and Eye Pack",
+      "description": "Blouse hooks and eyes.",
+      "searchNames": [
+        "hooks"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "8308",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blouse Hook Strip",
+      "description": "Hook strip for saree blouses.",
+      "searchNames": [
+        "blouse hooks"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "8308",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Elastic Tape 1 inch",
+      "description": "Waist elastic tape.",
+      "searchNames": [
+        "elastic"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5806",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Elastic Tape Half inch",
+      "description": "Narrow elastic for sleeves and kids wear.",
+      "searchNames": [
+        "narrow elastic"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5806",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Lining Cloth per metre",
+      "description": "Cotton lining for blouses and jackets.",
+      "searchNames": [
+        "lining"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Satin Lining Cloth per metre",
+      "description": "Satin lining for coats and lehengas.",
+      "searchNames": [
+        "satin lining"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fusing Interlining per metre",
+      "description": "Iron-on fusing for collars and cuffs.",
+      "searchNames": [
+        "fusing",
+        "bukram"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5903",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buckram Canvas per metre",
+      "description": "Stiff buckram for collars and belts.",
+      "searchNames": [
+        "canvas"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoulder Pads Pair",
+      "description": "Shoulder pads for blouses and jackets.",
+      "searchNames": [
+        "shoulder pad"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blouse Pads Pair",
+      "description": "Foam blouse pads.",
+      "searchNames": [
+        "blouse pad"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Saree Fall Cloth per metre",
+      "description": "Cotton fall cloth for sarees.",
+      "searchNames": [
+        "fall cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pico Thread Cone",
+      "description": "Fine thread for saree pico.",
+      "searchNames": [
+        "pico thread"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lace Border per metre",
+      "description": "Lace border for dupattas and suits.",
+      "searchNames": [
+        "lace"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5804",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Zari Border per metre",
+      "description": "Zari border for blouses and sarees.",
+      "searchNames": [
+        "zari"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5809",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Piping Cord per metre",
+      "description": "Piping cord for necklines.",
+      "searchNames": [
+        "piping"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5609",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bias Binding Tape",
+      "description": "Bias tape for finishing edges.",
+      "searchNames": [
+        "bias tape"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5806",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sequin Pack",
+      "description": "Loose sequins for embroidery.",
+      "searchNames": [
+        "sitara"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Glass Beads Pack",
+      "description": "Beads for blouse and lehenga work.",
+      "searchNames": [
+        "moti"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "7018",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Latkan Pair",
+      "description": "Decorative latkans for blouses and lehengas.",
+      "searchNames": [
+        "latkan"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "5808",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tassel Pack",
+      "description": "Tassels for dupattas.",
+      "searchNames": [
+        "tassel"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5808",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dressmaker Pins Box",
+      "description": "Steel pins for stitching.",
+      "searchNames": [
+        "pins"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "7319",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Pins Pack",
+      "description": "Safety pins for fittings.",
+      "searchNames": [
+        "safety pins"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "7319",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hand Sewing Needles Pack",
+      "description": "Assorted hand needles.",
+      "searchNames": [
+        "sui"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "7319",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sewing Machine Needles Pack",
+      "description": "Machine needles sizes 14 and 16.",
+      "searchNames": [
+        "machine needle"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "8452",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bobbin Pack of 5",
+      "description": "Plastic bobbins for sewing machines.",
+      "searchNames": [
+        "bobbin"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "8452",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sewing Machine Oil 100 ml",
+      "description": "Oil for domestic sewing machines.",
+      "searchNames": [
+        "machine oil"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "2710",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tailor Measuring Tape",
+      "description": "150 cm tailor tape.",
+      "searchNames": [
+        "inch tape"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9017",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tailor Chalk Pack",
+      "description": "Marking chalk for fabric.",
+      "searchNames": [
+        "chalk"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9609",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seam Ripper",
+      "description": "Seam ripper for alterations.",
+      "searchNames": [
+        "ripper"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "8213",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tailor Scissors 10 inch",
+      "description": "Fabric cutting scissors.",
+      "searchNames": [
+        "kainchi",
+        "scissors"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "8213",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pattern Paper Roll",
+      "description": "Paper for drafting patterns.",
+      "searchNames": [
+        "pattern paper"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4802",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tracing Wheel",
+      "description": "Tracing wheel for transferring patterns.",
+      "searchNames": [
+        "tracing wheel"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9017",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Designer Blouse Stitching",
+      "description": "Designer blouse stitching with fitting.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services",
+        "Designer Blouse Stitching"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": 799.0,
+      "mrp": 999.0,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 1,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Dress Stitching",
+      "description": "Dress stitching as per measurement.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services",
+        "Dress Stitching"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": 699.0,
+      "mrp": 899.0,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 2,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Saree Pico",
+      "description": "Saree pico finishing.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services",
+        "Saree Pico"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": 80.0,
+      "mrp": 120.0,
+      "minCost": 30.0,
+      "source": "live",
+      "sourceId": 3,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Saree Fall",
+      "description": "Saree fall stitching.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services",
+        "Saree Fall"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": 120.0,
+      "mrp": 180.0,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 4,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Custom Stitching",
+      "description": "Custom stitching for boutique orders.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services",
+        "Custom Stitching"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": 899.0,
+      "mrp": 1299.0,
+      "minCost": 600.0,
+      "source": "live",
+      "sourceId": 5,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Alterations",
+      "description": "Clothing alterations and fitting adjustments.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services",
+        "Alterations"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": null,
+      "amount": 150.0,
+      "mrp": 250.0,
+      "minCost": 80.0,
+      "source": "live",
+      "sourceId": 6,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Plain Blouse Stitching",
+      "description": "Simple daily-wear blouse stitching.",
+      "searchNames": [
+        "simple blouse"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Princess Cut Blouse Stitching",
+      "description": "Princess-cut blouse with cups or lining.",
+      "searchNames": [
+        "princess blouse"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Padded Blouse Stitching",
+      "description": "Padded blouse stitching.",
+      "searchNames": [
+        "padded blouse"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Katori Blouse Stitching",
+      "description": "Katori cup blouse stitching.",
+      "searchNames": [
+        "katori blouse"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Boat Neck Blouse Stitching",
+      "description": "Boat-neck blouse stitching.",
+      "searchNames": [
+        "boat neck"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "High Neck Blouse Stitching",
+      "description": "High-neck blouse stitching.",
+      "searchNames": [
+        "high neck blouse"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bridal Blouse Stitching",
+      "description": "Heavy bridal blouse with lining and hooks.",
+      "searchNames": [
+        "bridal blouse"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Maggam Work Blouse",
+      "description": "Maggam embroidery on a stitched blouse.",
+      "searchNames": [
+        "maggam"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shirt Stitching",
+      "description": "Custom men's shirt stitching.",
+      "searchNames": [
+        "shirt silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pant Stitching",
+      "description": "Custom trouser stitching.",
+      "searchNames": [
+        "pant silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kurta Stitching",
+      "description": "Custom kurta stitching.",
+      "searchNames": [
+        "kurta silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Salwar Stitching",
+      "description": "Salwar or churidar stitching.",
+      "searchNames": [
+        "salwar silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kurti Stitching",
+      "description": "Kurti stitching from fabric.",
+      "searchNames": [
+        "kurti silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lehenga Stitching",
+      "description": "Lehenga skirt and can-can stitching.",
+      "searchNames": [
+        "lehenga silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sherwani Stitching",
+      "description": "Sherwani stitching with lining.",
+      "searchNames": [
+        "sherwani silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Suit Stitching Two Piece",
+      "description": "Two-piece suit stitching.",
+      "searchNames": [
+        "suit silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coat Stitching",
+      "description": "Overcoat or long coat stitching.",
+      "searchNames": [
+        "coat silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waistcoat Stitching",
+      "description": "Waistcoat stitching.",
+      "searchNames": [
+        "waistcoat silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Wear Stitching",
+      "description": "Stitch kids frock, shirt or ethnic set.",
+      "searchNames": [
+        "kids silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Uniform Stitching",
+      "description": "Stitch school shirt, pant or skirt.",
+      "searchNames": [
+        "uniform silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Petticoat Stitching",
+      "description": "Saree petticoat stitching.",
+      "searchNames": [
+        "petticoat silai"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hemming Trousers",
+      "description": "Shorten or lengthen trouser hems.",
+      "searchNames": [
+        "hemming"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waist Alteration",
+      "description": "Take in or let out waist.",
+      "searchNames": [
+        "waist alter"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sleeve Alteration",
+      "description": "Shorten or lengthen sleeves.",
+      "searchNames": [
+        "sleeve alter"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Length Alteration Dress",
+      "description": "Shorten or lengthen a dress or kurti.",
+      "searchNames": [
+        "length alter"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Zip Replacement",
+      "description": "Replace a broken zipper.",
+      "searchNames": [
+        "zip change"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Button Stitching",
+      "description": "Replace missing buttons.",
+      "searchNames": [
+        "button"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hook Replacement",
+      "description": "Replace blouse hooks.",
+      "searchNames": [
+        "hook change"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Elastic Replacement",
+      "description": "Replace waist elastic.",
+      "searchNames": [
+        "elastic change"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Darning Repair",
+      "description": "Darn a hole or thin patch.",
+      "searchNames": [
+        "rafu"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patch Work Repair",
+      "description": "Patch a tear in workwear or jeans.",
+      "searchNames": [
+        "patch"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Collar Change Shirt",
+      "description": "Replace a worn shirt collar.",
+      "searchNames": [
+        "collar change"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cuff Change Shirt",
+      "description": "Replace shirt cuffs.",
+      "searchNames": [
+        "cuff change"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pocket Repair",
+      "description": "Repair or replace a pocket.",
+      "searchNames": [
+        "pocket"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pleating Saree",
+      "description": "Pre-pleat a saree for draping.",
+      "searchNames": [
+        "saree pleat"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Saree Draping Service",
+      "description": "Drape a saree for an event.",
+      "searchNames": [
+        "saree draping"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Measurement Session",
+      "description": "Take full body measurements for stitching.",
+      "searchNames": [
+        "naap"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trial Fitting",
+      "description": "Trial fitting of a stitched garment.",
+      "searchNames": [
+        "trial"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Express Alteration Same Day",
+      "description": "Same-day minor alteration.",
+      "searchNames": [
+        "urgent alteration"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curtain Stitching per panel",
+      "description": "Stitch curtains from fabric.",
+      "searchNames": [
+        "curtain silai"
+      ],
+      "categories": [
+        "Boutique Services",
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cushion Cover Stitching",
+      "description": "Stitch cushion covers.",
+      "searchNames": [
+        "cushion cover"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dupatta Hemming",
+      "description": "Hem and finish a dupatta.",
+      "searchNames": [
+        "dupatta hem"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fall and Pico Combo",
+      "description": "Saree fall and pico together.",
+      "searchNames": [
+        "fall pico"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mirror Work on Garment",
+      "description": "Mirror work on blouse or kurti.",
+      "searchNames": [
+        "mirror work"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

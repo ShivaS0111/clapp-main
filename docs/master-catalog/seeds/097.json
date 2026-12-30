@@ -1,0 +1,827 @@
+{
+  "products": [
+    {
+      "name": "Training Boxing Gloves 12 oz",
+      "description": "Leather-look 12 oz gloves for bag work and pad rounds.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [
+        "Everlast"
+      ],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Training Boxing Gloves 14 oz",
+      "description": "Heavier 14 oz gloves for sparring and partner drills.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [
+        "Everlast"
+      ],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Competition Boxing Gloves 10 oz",
+      "description": "Compact 10 oz gloves for amateur bouts and timed rounds.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [
+        "Adidas"
+      ],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Kids Boxing Gloves 6 oz",
+      "description": "Light padded gloves sized for junior boxing classes.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Cotton Hand Wraps 180 inch",
+      "description": "180-inch cotton wraps that support the wrist and knuckles.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Gel Inner Gloves",
+      "description": "Slip-on gel knuckle guards worn under boxing gloves.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Focus Mitts Pair",
+      "description": "Curved leather focus mitts for coach-held pad work.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Thai Pads Pair",
+      "description": "Long kick pads for boxing and kickboxing combinations.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Heavy Punching Bag 4 ft",
+      "description": "Filled 4-foot heavy bag for power and combination work.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Heavy Punching Bag 5 ft",
+      "description": "Filled 5-foot heavy bag for taller boxers and gym floors.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Speed Bag with Swivel",
+      "description": "Inflatable speed bag and swivel for timing drills.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Double End Bag",
+      "description": "Floor-to-ceiling double-end bag for accuracy and reflexes.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Maize Bag",
+      "description": "Short maize bag for uppercut and hook practice.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Punching Bag Stand",
+      "description": "Freestanding steel stand for bags in home or studio gyms.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Ceiling Bag Hanger",
+      "description": "Steel ceiling mount with swivel for hanging heavy bags.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Boxing Headguard",
+      "description": "Open-face headguard with cheek and ear padding.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Cheek Guard Headgear",
+      "description": "Full-cheek headgear for sparring and club bouts.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Boil-and-Bite Mouthguard",
+      "description": "Mouldable mouthguard with a vented case.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Groin Guard",
+      "description": "Protective cup and support for sparring sessions.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Boxing Skipping Rope",
+      "description": "Weighted-handle skipping rope for warm-up rounds.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Leather Skipping Rope",
+      "description": "Fast leather rope used in boxing conditioning.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Boxing Ankle Weights Pair",
+      "description": "Soft ankle weights for footwork and shadow boxing.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Shadow Boxing Dumbbells 1 kg",
+      "description": "Light dumbbell pair for shadow boxing resistance.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Reflex Ball with Headband",
+      "description": "Headband reflex ball for punch timing drills.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Boxing Gym Timer",
+      "description": "Interval timer with round and rest bells.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9106"
+    },
+    {
+      "name": "Corner Stool",
+      "description": "Folding corner stool for between-round rest.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9401"
+    },
+    {
+      "name": "Spit Bucket",
+      "description": "Plastic corner bucket for sparring and bout corners.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Boxing Ring Rope Cover Set",
+      "description": "Padded rope covers for a four-rope training ring.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Gym Floor Mat 1 m",
+      "description": "Shock-absorbing mat tile for bag and stretch areas.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "4016"
+    },
+    {
+      "name": "Boxing Shorts",
+      "description": "Satin-feel boxing shorts with an elastic waist.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6103"
+    },
+    {
+      "name": "Boxing Vest",
+      "description": "Sleeveless training vest for bag and pad sessions.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Boxing Shoes",
+      "description": "High-top shoes with pivot soles for ring footwork.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6404"
+    },
+    {
+      "name": "Gym Training T-Shirt",
+      "description": "Breathable cotton tee printed for club training.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Hooded Gym Sweatshirt",
+      "description": "Warm-up hoodie for roadwork and cool-down.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6110"
+    },
+    {
+      "name": "Gym Duffel Bag",
+      "description": "Ventilated duffel for gloves, wraps and shoes.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Glove Deodoriser Sachets",
+      "description": "Charcoal sachets that dry and freshen used gloves.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3307"
+    },
+    {
+      "name": "Sports Water Bottle 750 ml",
+      "description": "Squeeze bottle for rounds and conditioning.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Electrolyte Drink Sachet",
+      "description": "Single-serve electrolyte mix for training days.",
+      "searchNames": [],
+      "categories": [
+        "Beverages",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Whey Protein 1 kg",
+      "description": "Vanilla whey protein tub for recovery shakes.",
+      "searchNames": [],
+      "categories": [
+        "Supplements",
+        "Health & Wellness"
+      ],
+      "brands": [
+        "MuscleBlaze"
+      ],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Creatine Monohydrate 250 g",
+      "description": "Unflavoured creatine for strength blocks.",
+      "searchNames": [],
+      "categories": [
+        "Supplements",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Energy Bar Pack of 6",
+      "description": "Oat and nut bars for pre-session fuel.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "Instant Ice Pack",
+      "description": "Single-use cold pack for bumps after sparring.",
+      "searchNames": [],
+      "categories": [
+        "First Aid",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Athletic Tape Roll",
+      "description": "Zinc-oxide tape for wrists and minor support.",
+      "searchNames": [],
+      "categories": [
+        "First Aid",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "3005"
+    },
+    {
+      "name": "Antiseptic Wound Spray",
+      "description": "Spray for cleaning grazes after pad or bag work.",
+      "searchNames": [],
+      "categories": [
+        "First Aid",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "3004"
+    },
+    {
+      "name": "Skipping Mat",
+      "description": "Thin mat that protects floors during rope rounds.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "4016"
+    },
+    {
+      "name": "Punch Tracker Sensor",
+      "description": "Wearable punch counter for bag and pad sessions.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Wearables"
+      ],
+      "brands": [],
+      "hsnCode": "9031"
+    }
+  ],
+  "services": [
+    {
+      "name": "Beginner Boxing Class",
+      "description": "Group class covering stance, jab, cross and basic footwork.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Intermediate Boxing Class",
+      "description": "Group session with combinations, defence and bag rounds.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Advanced Sparring Class",
+      "description": "Supervised sparring for experienced members with full kit.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Women's Boxing Class",
+      "description": "Ladies-only boxing fitness and technique session.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Kids Boxing Class",
+      "description": "Junior class with games, pads and light bag work.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Personal Boxing Training",
+      "description": "One-to-one coaching on pads, bags and movement.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Pad Work Session",
+      "description": "Coach-held mitt rounds focused on accuracy and speed.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Heavy Bag Session",
+      "description": "Timed heavy-bag rounds with coach cues.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Shadow Boxing Clinic",
+      "description": "Technique clinic for form, balance and punch return.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Footwork and Defence Clinic",
+      "description": "Drills for slips, rolls, pivots and ring movement.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Strength and Conditioning Class",
+      "description": "Circuit of skipping, core and bodyweight work for boxers.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Open Gym Bag Access",
+      "description": "Unsupervised bag and floor time during open hours.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Sparring Partner Session",
+      "description": "Matched sparring rounds with a club partner and coach watch.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Amateur Bout Preparation",
+      "description": "Camp-style sessions ahead of a registered amateur bout.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Fitness Assessment",
+      "description": "Baseline check of stamina, punch output and mobility.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Monthly Boxing Membership",
+      "description": "Unlimited group classes and open gym for one month.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Quarterly Boxing Membership",
+      "description": "Three-month club membership with class access.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Drop-in Class Pass",
+      "description": "Single visit for one scheduled group class.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Glove and Wrap Hire",
+      "description": "Hire of clean gloves and wraps for a single session.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997212"
+    },
+    {
+      "name": "Locker Hire Day",
+      "description": "Day locker for kit during training.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997212"
+    },
+    {
+      "name": "Competition Corner Support",
+      "description": "Coach cornering for a local amateur card.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Corporate Boxing Workshop",
+      "description": "Team-building boxing basics for office groups.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Home Personal Training",
+      "description": "Coach visit for pad work and conditioning at home.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Online Technique Review",
+      "description": "Video call reviewing stance, guard and punch form.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Weight Cut Guidance Session",
+      "description": "Coach consult on training load and hydration before a bout.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Recovery Stretch Session",
+      "description": "Guided stretch and mobility after hard sparring weeks.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Referee and Rules Briefing",
+      "description": "Short briefing on amateur scoring, fouls and ring craft.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Birthday Boxing Party",
+      "description": "Supervised kids boxing games and bag time for a party group.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293"
+    }
+  ],
+  "packages": []
+}

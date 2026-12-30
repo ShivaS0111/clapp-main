@@ -1,0 +1,1314 @@
+{
+  "businessTypeId": 62,
+  "businessTypeName": "Stock Brokerage",
+  "businessTypeStatus": 1,
+  "description": "Facilitates buying and selling of stocks.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [],
+  "services": [
+    {
+      "name": "Demat Account Opening",
+      "description": "Open a demat account with KYC.",
+      "searchNames": [
+        "demat account"
+      ],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trading Account Opening",
+      "description": "Open an equity trading account.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3 in 1 Account Opening",
+      "description": "Open linked savings, demat and trading accounts.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commodity Account Opening",
+      "description": "Open a commodity trading account.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997163",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Currency Derivatives Account",
+      "description": "Activate currency derivatives trading.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Equity Delivery Trade Support",
+      "description": "Assist an equity delivery buy or sell order.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Equity Intraday Trade Support",
+      "description": "Assist an equity intraday order.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Futures and Options Trade Support",
+      "description": "Assist an F&O order.",
+      "searchNames": [
+        "F&O"
+      ],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IPO Application ASBA",
+      "description": "Apply for an IPO through ASBA or UPI.",
+      "searchNames": [
+        "IPO"
+      ],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buyback Tender Support",
+      "description": "Tender shares in a buyback offer.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "OFS Application Support",
+      "description": "Apply in an offer for sale.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rights Issue Application",
+      "description": "Apply for a rights issue.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dividend Credit Follow-up",
+      "description": "Follow up unpaid dividend credits.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Action Update",
+      "description": "Inform clients of bonus, split or merger.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Share Pledge Request",
+      "description": "Pledge shares for margin.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Share Unpledge Request",
+      "description": "Unpledge shares after margin release.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Margin Trading Facility",
+      "description": "Activate margin trading facility.",
+      "searchNames": [
+        "MTF"
+      ],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GTT Order Setup",
+      "description": "Set a good-till-triggered order.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stock SIP Setup",
+      "description": "Start a stock SIP in chosen shares.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Basket Order Placement",
+      "description": "Place a basket of orders together.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Equity Research Report",
+      "description": "Share a company research report.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Technical Market Call",
+      "description": "Share a technical market note.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fundamental Company Note",
+      "description": "Share a fundamental company note.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Portfolio Tracker Access",
+      "description": "Provide holdings and P&L tracker access.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tax P&L Statement",
+      "description": "Issue a tax profit and loss statement.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contract Note Copy",
+      "description": "Issue a copy of a contract note.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ledger Statement Broker",
+      "description": "Issue a funds ledger statement.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Holdings Statement Broker",
+      "description": "Issue a demat holdings statement.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nomination Update Demat",
+      "description": "Update nomination on a demat account.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "DDPI Activation",
+      "description": "Activate DDPI for electronic debit of shares.",
+      "searchNames": [
+        "DDPI"
+      ],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TPIN Generation Help",
+      "description": "Help generate CDSL TPIN for eDIS.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mutual Fund on Broker Platform",
+      "description": "Buy mutual funds on the brokerage platform.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ETF Trade Support",
+      "description": "Assist an ETF buy or sell.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SGB Trade Support",
+      "description": "Assist a sovereign gold bond trade.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bond Trade Support",
+      "description": "Assist a listed bond or NCD trade.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "G-Sec Trade Support",
+      "description": "Assist a government security trade.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Physical Share Dematerialisation",
+      "description": "Dematerialise physical share certificates.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Transmission of Demat",
+      "description": "Transmit demat holdings to a nominee or heir.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Demat Account Closure",
+      "description": "Close a demat account after transfer of holdings.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Account Freeze Request",
+      "description": "Freeze a demat or trading account.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Account Unfreeze Request",
+      "description": "Unfreeze a demat or trading account.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bank Account Update Broker",
+      "description": "Update the linked bank account.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mobile Update Broker",
+      "description": "Update the registered mobile number.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Email Update Broker",
+      "description": "Update the registered email.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Address Update Broker",
+      "description": "Update the registered address.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "F&O Segment Activation",
+      "description": "Activate the F&O segment with income proof.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Commodity Segment Activation",
+      "description": "Activate the commodity segment.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997163",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Income Proof Submission",
+      "description": "Submit income proof for derivatives.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "In Person Verification",
+      "description": "Complete IPV for account opening.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Video KYC Broker",
+      "description": "Complete video KYC for a trading account.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Offline KYC Broker",
+      "description": "Complete offline KYC at the branch.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NRI Trading Account",
+      "description": "Open an NRI trading and demat account.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NRE PIS Account Support",
+      "description": "Help open NRE PIS for equity investment.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NRO PIS Account Support",
+      "description": "Help open NRO PIS for equity investment.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Call and Trade Support",
+      "description": "Place an order over a dealer call.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dealer Assistance Desk",
+      "description": "Branch dealer help for orders and queries.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Margin Shortfall Handling",
+      "description": "Notify and handle a margin shortfall.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Square Off Assistance",
+      "description": "Assist a square-off of open positions.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Auction Penalty Handling",
+      "description": "Explain and settle a short-delivery auction.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Delisting Tender Support",
+      "description": "Tender shares in a delisting offer.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Scheme of Arrangement Support",
+      "description": "Help with merger or demerger share credits.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SLB Lending Support",
+      "description": "Lend shares under securities lending and borrowing.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "BTST Trade Support",
+      "description": "Assist a buy-today-sell-tomorrow trade.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "API Trading Access",
+      "description": "Enable API access for approved algo clients.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Branch Account Opening Desk",
+      "description": "Walk-in account opening at the brokerage branch.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Support Ticket Broker",
+      "description": "Resolve a trading or demat support ticket.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nominee Claim Demat",
+      "description": "Help a nominee claim demat holdings.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Annual Maintenance Charge Query",
+      "description": "Explain AMC and other demat charges.",
+      "searchNames": [],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997162",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

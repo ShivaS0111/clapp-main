@@ -1,0 +1,868 @@
+{
+  "products": [
+    {
+      "name": "Metal Full-Rim Spectacle Frame",
+      "description": "Lightweight metal full-rim frame for everyday prescription lenses.",
+      "searchNames": [
+        "metal frame",
+        "chashma frame"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Acetate Full-Rim Spectacle Frame",
+      "description": "Acetate full-rim frame with a classic rectangular shape.",
+      "searchNames": [
+        "plastic frame"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Rimless Spectacle Frame",
+      "description": "Rimless frame with drilled lenses and a slim metal bridge.",
+      "searchNames": [
+        "rimless chashma"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90031900"
+    },
+    {
+      "name": "Half-Rim Spectacle Frame",
+      "description": "Half-rim nylon-suppra frame for a lighter look.",
+      "searchNames": [
+        "supra frame"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90031900"
+    },
+    {
+      "name": "Kids Spectacle Frame",
+      "description": "Flexible kids frame with spring hinges.",
+      "searchNames": [
+        "children frame"
+      ],
+      "categories": [
+        "Accessories",
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Sports Spectacle Frame",
+      "description": "Wrap-style sports frame with a secure grip.",
+      "searchNames": [],
+      "categories": [
+        "Accessories",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Computer Glasses Frame",
+      "description": "Frame sold with blue-cut computer lenses.",
+      "searchNames": [
+        "blue light glasses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Ready-Made Reading Glasses +1.00",
+      "description": "Ready readers with +1.00 power for near work.",
+      "searchNames": [
+        "reading glasses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Ready-Made Reading Glasses +1.50",
+      "description": "Ready readers with +1.50 power.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Ready-Made Reading Glasses +2.00",
+      "description": "Ready readers with +2.00 power.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Ready-Made Reading Glasses +2.50",
+      "description": "Ready readers with +2.50 power.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Single Vision CR-39 Lens Pair",
+      "description": "Standard plastic single-vision lenses for distance or near.",
+      "searchNames": [
+        "single vision lenses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Single Vision Polycarbonate Lens Pair",
+      "description": "Impact-resistant polycarbonate single-vision lenses.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "High-Index 1.67 Lens Pair",
+      "description": "Thin high-index lenses for stronger prescriptions.",
+      "searchNames": [
+        "thin lenses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Bifocal Lens Pair",
+      "description": "Bifocal lenses with a visible near segment.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Progressive Lens Pair",
+      "description": "No-line progressive lenses for distance, intermediate and near.",
+      "searchNames": [
+        "progressive glasses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Blue-Cut Lens Pair",
+      "description": "Single-vision lenses with a blue-light filter coating.",
+      "searchNames": [
+        "blue cut lenses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Photochromic Lens Pair",
+      "description": "Lenses that darken outdoors and clear indoors.",
+      "searchNames": [
+        "transition lenses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Anti-Glare Coated Lens Pair",
+      "description": "Single-vision lenses with anti-reflective coating.",
+      "searchNames": [
+        "ARC lenses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Polarized Sunglass Lens Pair",
+      "description": "Polarized prescription sunglass lenses.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Aviator Sunglasses",
+      "description": "Metal aviator sunglasses with UV400 lenses.",
+      "searchNames": [
+        "aviator"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [
+        "Ray-Ban"
+      ],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Wayfarer Sunglasses",
+      "description": "Acetate wayfarer sunglasses with UV400 lenses.",
+      "searchNames": [
+        "wayfarer"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [
+        "Ray-Ban"
+      ],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Round Metal Sunglasses",
+      "description": "Round metal sunglasses for casual wear.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Sports Wrap Sunglasses",
+      "description": "Wrap sunglasses for cycling and outdoor sport.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Kids Sunglasses",
+      "description": "Flexible kids sunglasses with UV protection.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Clip-On Sunglasses",
+      "description": "Polarized clip-on that fits over prescription frames.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Polarized Driving Sunglasses",
+      "description": "Driving sunglasses that reduce road glare.",
+      "searchNames": [],
+      "categories": [
+        "Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Daily Disposable Contact Lenses",
+      "description": "Box of daily disposable spherical contact lenses.",
+      "searchNames": [
+        "daily contacts"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Monthly Soft Contact Lenses",
+      "description": "Pair of monthly replacement soft contact lenses.",
+      "searchNames": [
+        "monthly contacts"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Toric Contact Lenses",
+      "description": "Monthly toric lenses for astigmatism.",
+      "searchNames": [
+        "toric lenses"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Multifocal Contact Lenses",
+      "description": "Monthly multifocal lenses for presbyopia.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Coloured Contact Lenses",
+      "description": "Plano coloured lenses for occasional cosmetic wear.",
+      "searchNames": [
+        "cosmetic lenses"
+      ],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Contact Lens Multi-Purpose Solution 360 ml",
+      "description": "Cleaning, rinsing and storage solution for soft lenses.",
+      "searchNames": [
+        "lens solution"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "33079090"
+    },
+    {
+      "name": "Contact Lens Saline 100 ml",
+      "description": "Sterile saline for rinsing rigid or soft lenses.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "33079090"
+    },
+    {
+      "name": "Contact Lens Case",
+      "description": "Twin-well case for storing a pair of contact lenses.",
+      "searchNames": [
+        "lens case"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Spectacle Hard Case",
+      "description": "Hard shell case that protects frames in a bag.",
+      "searchNames": [
+        "chashma case"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "42023290"
+    },
+    {
+      "name": "Spectacle Soft Pouch",
+      "description": "Microfibre pouch for daily frame storage.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "42023290"
+    },
+    {
+      "name": "Microfibre Lens Cleaning Cloth",
+      "description": "Washable cloth for wiping spectacle and sunglass lenses.",
+      "searchNames": [
+        "lens cloth"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "63071090"
+    },
+    {
+      "name": "Lens Cleaning Spray 50 ml",
+      "description": "Alcohol-free spray for cleaning coated lenses.",
+      "searchNames": [
+        "spectacle spray"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "34029099"
+    },
+    {
+      "name": "Silicone Nose Pads Pair",
+      "description": "Replacement silicone nose pads for metal frames.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90039000"
+    },
+    {
+      "name": "Spectacle Cord",
+      "description": "Adjustable cord that keeps glasses around the neck.",
+      "searchNames": [
+        "specs chain"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90039000"
+    },
+    {
+      "name": "Sports Goggles",
+      "description": "Protective sports goggles with a wide field of view.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Swimming Goggles",
+      "description": "Anti-fog swimming goggles with a silicone seal.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Safety Glasses Clear",
+      "description": "Clear impact-rated safety glasses for workshop use.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Reading Glasses with Case +1.75",
+      "description": "Ready readers +1.75 supplied with a slim case.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Kids Blue-Cut Glasses",
+      "description": "Kids frame fitted with blue-cut lenses for screen use.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Magnetic Clip-On Frame Set",
+      "description": "Optical frame with a magnetic sunglass clip.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Titanium Spectacle Frame",
+      "description": "Corrosion-resistant titanium frame for daily wear.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Cat-Eye Spectacle Frame",
+      "description": "Acetate cat-eye frame for a fashion look.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Round Spectacle Frame",
+      "description": "Round metal frame for prescription lenses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Oversized Sunglasses",
+      "description": "Oversized fashion sunglasses with UV400 lenses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Mirrored Sports Sunglasses",
+      "description": "Mirrored sports sunglasses with a rubber nose grip.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Contact Lens Rewetting Drops",
+      "description": "Lubricating drops for contact lens wearers.",
+      "searchNames": [
+        "rewetting drops"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Spectacle Repair Screw Kit",
+      "description": "Assorted screws and a mini screwdriver for frames.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90039000"
+    },
+    {
+      "name": "Anti-Fog Lens Wipes",
+      "description": "Single-use wipes that reduce lens fogging.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "34011990"
+    },
+    {
+      "name": "Night Driving Glasses",
+      "description": "Yellow-tint glasses intended to reduce night glare.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Prescription Swimming Goggles",
+      "description": "Optical swimming goggles made to a prescription.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Kids Flexible Sports Frame",
+      "description": "Strap-back kids frame for school sport.",
+      "searchNames": [],
+      "categories": [
+        "Baby Products",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Gradient Tint Sunglass Lens Pair",
+      "description": "Gradient tint lenses for fashion sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Photochromic Progressive Lens Pair",
+      "description": "Progressive lenses that darken outdoors.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Ultra-Thin 1.74 Lens Pair",
+      "description": "Highest-index plastic lenses for strong prescriptions.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Spectacle Temple Tips Pair",
+      "description": "Replacement temple tips for acetate or metal frames.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90039000"
+    }
+  ],
+  "services": [
+    {
+      "name": "Comprehensive eye test",
+      "description": "Refraction, visual acuity and basic eye-health screening.",
+      "searchNames": [
+        "eye checkup",
+        "nayan pariksha"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Computerised eye testing",
+      "description": "Auto-refractor measurement followed by subjective refraction.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Pediatric eye test",
+      "description": "Child refraction and squint screening with age-appropriate charts.",
+      "searchNames": [
+        "kids eye test"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Contact lens fitting",
+      "description": "Trial fitting, insertion training and wear schedule for new lens users.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Contact lens follow-up",
+      "description": "Review of fit, comfort and lens hygiene after the first weeks of wear.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Frame fitting and adjustment",
+      "description": "Nose-pad, temple and alignment adjustment for a new or existing frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Prescription lens replacement",
+      "description": "Fitting new prescription lenses into an existing frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Spectacle repair",
+      "description": "Soldering, screw replacement or hinge repair on a frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Blue-cut lens consultation",
+      "description": "Advice on blue-cut and anti-glare options for screen users.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Progressive lens consultation",
+      "description": "Measurements and counselling before ordering progressive lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Glaucoma screening",
+      "description": "Non-contact tonometry and optic-disc screening referral check.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Dry eye screening",
+      "description": "Tear-film assessment and advice on lubricating drops.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Home eye test visit",
+      "description": "Portable refraction visit at the customer's home.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Sunglass fitting",
+      "description": "Fit check and UV lens advice for non-prescription sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Low vision consultation",
+      "description": "Assessment and magnifier advice for reduced vision.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    }
+  ],
+  "packages": []
+}

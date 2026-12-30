@@ -1,0 +1,2443 @@
+{
+  "businessTypeId": 5,
+  "businessTypeName": "Department Store",
+  "businessTypeStatus": 1,
+  "description": "Large store divided into multiple departments.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Hair Rubber Bands",
+      "description": "Pack of stretch hair rubber bands for everyday tying.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Rubber Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 1,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Tic-Tac Hair Clips",
+      "description": "Coloured tic-tac hair clips for daily styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Tic-Tac Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 2,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Clutches",
+      "description": "Plastic hair clutches for holding longer hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Clutches"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 3,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Designer Hair Clips",
+      "description": "Decorative designer hair clips for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Designer Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 80.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 4,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Black Hair Pins",
+      "description": "Black hair pins for secure everyday styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Black Hair Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 5,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Bobby Pins",
+      "description": "Metal bobby pins for neat hair setting.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Bobby Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 6,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "U-Pins",
+      "description": "U-shaped hair pins for buns and traditional styles.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "U-Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 7,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Small",
+      "description": "Small elastic hair bands for light hold.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Small"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 8,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Black",
+      "description": "Black elastic hair bands for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Black"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 9,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Colourful Hair Bands",
+      "description": "Assorted colourful hair bands.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Colourful Hair Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 10,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Scrunchies",
+      "description": "Fabric scrunchies in assorted colours.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Scrunchies"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 11,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kids Hair Accessories",
+      "description": "Hair clips and bands suited for children.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Kids Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 50.0,
+      "mrp": 80.0,
+      "source": "live",
+      "sourceId": 12,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Jada Billalu",
+      "description": "Traditional jada billalu hair ornaments for braids.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Jada Billalu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 150.0,
+      "mrp": 220.0,
+      "source": "live",
+      "sourceId": 13,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Savaralu",
+      "description": "Traditional savaralu hair accessory for braided hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Savaralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 180.0,
+      "mrp": 260.0,
+      "source": "live",
+      "sourceId": 14,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Jewellery",
+      "description": "Decorative hair jewellery for festive styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 180.0,
+      "source": "live",
+      "sourceId": 15,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Surya Chandralu",
+      "description": "Surya chandralu hair ornaments for traditional looks.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Surya Chandralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 160.0,
+      "mrp": 240.0,
+      "source": "live",
+      "sourceId": 16,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Maang Tikka",
+      "description": "Maang tikka forehead jewellery for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Maang Tikka"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 17,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Combs",
+      "description": "Pocket-size combs for daily grooming.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 18,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Combs",
+      "description": "Full-size combs for everyday hair care.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 19,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Wide-Tooth Combs",
+      "description": "Wide-tooth combs for detangling.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Wide-Tooth Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 20,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Mirrors",
+      "description": "Compact pocket mirrors.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 21,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Mirrors",
+      "description": "Handheld large mirrors for dressing.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 90.0,
+      "mrp": 140.0,
+      "source": "live",
+      "sourceId": 22,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Regular Bindis",
+      "description": "Everyday round bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Regular Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 23,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Fancy Bindis",
+      "description": "Decorative fancy bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Fancy Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 24,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sindoor",
+      "description": "Sindoor for traditional daily use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Sindoor"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 25,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kumkum",
+      "description": "Kumkum for daily and festive use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Kumkum"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 26,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mehendi Cones",
+      "description": "Ready-to-use mehendi cones.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Mehendi Cones"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 27,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Safety Pins",
+      "description": "Assorted safety pins for clothing and draping.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Safety Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 30.0,
+      "source": "live",
+      "sourceId": 28,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Saree Pins",
+      "description": "Saree pins for securing pleats and pallu.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Saree Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 29,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Cutters",
+      "description": "Everyday nail cutters.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Cutters"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 65.0,
+      "source": "live",
+      "sourceId": 30,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish",
+      "description": "Nail polish in popular shades.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 60.0,
+      "mrp": 99.0,
+      "source": "live",
+      "sourceId": 31,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish Remover",
+      "description": "Nail polish remover for home use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish Remover"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 55.0,
+      "mrp": 85.0,
+      "source": "live",
+      "sourceId": 32,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Wallets",
+      "description": "Small daily-use wallets.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Wallets"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 33,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Wash",
+      "description": "Daily face wash for regular cleansing.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Wash"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 149.0,
+      "source": "live",
+      "sourceId": 34,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Cream",
+      "description": "Everyday face cream for routine care.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Cream"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 175.0,
+      "source": "live",
+      "sourceId": 35,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Moisturizer",
+      "description": "Daily moisturizer for face and skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Moisturizer"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 36,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sunscreen",
+      "description": "Sunscreen lotion for daytime protection.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Sunscreen"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 37,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Body Lotion",
+      "description": "Body lotion for daily moisturising.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Body Lotion"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 38,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Glow & Lovely",
+      "description": "Glow & Lovely face cream for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Glow & Lovely"
+      ],
+      "brands": [
+        "Glow & Lovely"
+      ],
+      "hsnCode": null,
+      "amount": 85.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 39,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lipstick",
+      "description": "Lipstick in everyday and festive shades.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lipstick"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 40,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Gloss",
+      "description": "Shiny lip gloss for daily makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Gloss"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 41,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Liner",
+      "description": "Lip liner pencil for defined lips.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Liner"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 129.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 42,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kajal",
+      "description": "Kajal for everyday eye definition.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Kajal"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 150.0,
+      "source": "live",
+      "sourceId": 43,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Eyeliner",
+      "description": "Liquid or pencil eyeliner.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Eyeliner"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 44,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mascara",
+      "description": "Mascara for everyday lashes.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Mascara"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 45,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Foundation",
+      "description": "Foundation for even skin tone.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Foundation"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 375.0,
+      "source": "live",
+      "sourceId": 46,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Compact Powder",
+      "description": "Compact powder for daily touch-up.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Compact Powder"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 250.0,
+      "source": "live",
+      "sourceId": 47,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Concealer",
+      "description": "Concealer for covering spots and dark circles.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Concealer"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 48,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Blush",
+      "description": "Blush for a natural cheek colour.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Blush"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 49,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Highlighter",
+      "description": "Highlighter for a soft glow.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Highlighter"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 225.0,
+      "mrp": 349.0,
+      "source": "live",
+      "sourceId": 50,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Brushes",
+      "description": "Brush set for applying makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Brushes"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 399.0,
+      "source": "live",
+      "sourceId": 51,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Sponges",
+      "description": "Makeup sponges for blending.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Sponges"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 79.0,
+      "mrp": 129.0,
+      "source": "live",
+      "sourceId": 52,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Men's Cotton Formal Shirt",
+      "description": "Full-sleeve cotton formal shirt.",
+      "searchNames": [
+        "ఫార్మల్ షర్ట్",
+        "फॉर्मल शर्ट"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6205",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Formal Trousers",
+      "description": "Office formal trousers.",
+      "searchNames": [
+        "ఫార్మల్ ప్యాంట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Casual Jeans",
+      "description": "Regular-fit casual jeans.",
+      "searchNames": [
+        "జీన్స్",
+        "जींस"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Polo T-Shirt",
+      "description": "Cotton polo t-shirt.",
+      "searchNames": [
+        "పోలో టీషర్ట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Innerwear Pack",
+      "description": "Cotton vest and brief pack.",
+      "searchNames": [
+        "ఇన్నర్ వేర్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6107",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Cotton Saree",
+      "description": "Daily cotton saree with blouse piece.",
+      "searchNames": [
+        "చీర",
+        "साड़ी"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Silk Blend Saree",
+      "description": "Festive silk-blend saree.",
+      "searchNames": [
+        "పట్టు చీర",
+        "सिल्क साड़ी"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Salwar Suit",
+      "description": "Ready salwar kameez set.",
+      "searchNames": [
+        "సల్వార్ సూట్",
+        "सलवार सूट"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6211",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Kurti",
+      "description": "Printed daily-wear kurti.",
+      "searchNames": [
+        "కుర్తీ",
+        "कुर्ती"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6211",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Leggings",
+      "description": "Stretch cotton leggings.",
+      "searchNames": [
+        "లెగ్గింగ్స్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Nightwear Set",
+      "description": "Cotton night suit.",
+      "searchNames": [
+        "నైటీ"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6108",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Shirt and Shorts",
+      "description": "Boys casual shirt and shorts set.",
+      "searchNames": [
+        "కిడ్స్ సెట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Girls Frock",
+      "description": "Cotton frock for young girls.",
+      "searchNames": [
+        "ఫ్రాక్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids School Uniform",
+      "description": "School shirt and trouser set.",
+      "searchNames": [
+        "స్కూల్ యూనిఫాం"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Formal Shoes",
+      "description": "Black formal leather shoes.",
+      "searchNames": [
+        "ఫార్మల్ షూస్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Sandals",
+      "description": "Everyday comfort sandals.",
+      "searchNames": [
+        "శాండల్స్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Sports Shoes",
+      "description": "School sports shoes.",
+      "searchNames": [
+        "కిడ్స్ షూస్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leather Belt",
+      "description": "Men's formal leather belt.",
+      "searchNames": [
+        "బెల్ట్"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "4203",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ladies Handbag",
+      "description": "Office and daily handbag.",
+      "searchNames": [
+        "హ్యాండ్ బ్యాగ్"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Bag",
+      "description": "Padded school backpack.",
+      "searchNames": [
+        "స్కూల్ బ్యాగ్"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cabin Luggage",
+      "description": "Hard-shell cabin trolley.",
+      "searchNames": [
+        "ట్రాలీ"
+      ],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Bedsheet Double",
+      "description": "Double bedsheet with pillow covers.",
+      "searchNames": [
+        "బెడ్ షీట్",
+        "चादर"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Bath Towel",
+      "description": "Large cotton bath towel.",
+      "searchNames": [
+        "తువ్వాలు",
+        "तौलिया"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Door Curtain Pair",
+      "description": "Pair of door curtains.",
+      "searchNames": [
+        "కర్టెన్",
+        "पर्दा"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "6303",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cushion Cover Set",
+      "description": "Set of five cushion covers.",
+      "searchNames": [
+        "కుషన్ కవర్"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "6304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blanket Double",
+      "description": "Winter double blanket.",
+      "searchNames": [
+        "దుప్పటి",
+        "कंबल"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6301",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stainless Dinner Set",
+      "description": "Steel dinner set for four.",
+      "searchNames": [
+        "డిన్నర్ సెట్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7323",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Non-stick Kadai",
+      "description": "Non-stick kadai with lid.",
+      "searchNames": [
+        "కడాయి",
+        "कढ़ाई"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pressure Cooker 5 L",
+      "description": "Family pressure cooker.",
+      "searchNames": [
+        "కుక్కర్"
+      ],
+      "categories": [
+        "Kitchenware",
+        "Appliances"
+      ],
+      "brands": [
+        "Hawkins"
+      ],
+      "hsnCode": "7615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mixer Grinder",
+      "description": "750 W mixer grinder.",
+      "searchNames": [
+        "మిక్సీ"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Preethi"
+      ],
+      "hsnCode": "8509",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electric Iron",
+      "description": "Dry iron for clothes.",
+      "searchNames": [
+        "ఐరన్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "8516",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ceiling Fan",
+      "description": "1200 mm ceiling fan.",
+      "searchNames": [
+        "ఫ్యాన్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Crompton"
+      ],
+      "hsnCode": "8414",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Television 32 inch",
+      "description": "HD ready LED TV.",
+      "searchNames": [
+        "టీవీ"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Samsung"
+      ],
+      "hsnCode": "8528",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Washing Machine Semi Auto",
+      "description": "Semi-automatic washing machine.",
+      "searchNames": [
+        "వాషింగ్ మెషిన్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8450",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Refrigerator 190 L",
+      "description": "Single-door refrigerator.",
+      "searchNames": [
+        "ఫ్రిజ్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "LG"
+      ],
+      "hsnCode": "8418",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microwave Oven 20 L",
+      "description": "Solo microwave oven.",
+      "searchNames": [
+        "మైక్రోవేవ్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8516",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Study Table",
+      "description": "Wooden study table.",
+      "searchNames": [
+        "స్టడీ టేబుల్"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "9403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plastic Chair",
+      "description": "Moulded plastic chair.",
+      "searchNames": [
+        "ప్లాస్టిక్ కుర్చీ"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "9401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wall Clock",
+      "description": "Home wall clock.",
+      "searchNames": [
+        "గడియారం"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "9105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Table Lamp",
+      "description": "Bedside table lamp.",
+      "searchNames": [
+        "టేబుల్ ల్యాంప్"
+      ],
+      "categories": [
+        "Decor",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "9405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Face Cream 50 g",
+      "description": "Daily moisturising face cream.",
+      "searchNames": [
+        "ఫేస్ క్రీమ్"
+      ],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [
+        "Ponds"
+      ],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kajal Pencil",
+      "description": "Black kajal pencil.",
+      "searchNames": [
+        "కాజల్"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Oil 200 ml",
+      "description": "Amla hair oil.",
+      "searchNames": [
+        "హెయిర్ ఆయిల్"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Dabur"
+      ],
+      "hsnCode": "3305",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shampoo 340 ml",
+      "description": "Family shampoo bottle.",
+      "searchNames": [
+        "షాంపూ"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Dove"
+      ],
+      "hsnCode": "3305",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Perfume 100 ml",
+      "description": "Everyday perfume spray.",
+      "searchNames": [
+        "పెర్ఫ్యూమ్"
+      ],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [
+        "Fogg"
+      ],
+      "hsnCode": "3303",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bath Soap Pack",
+      "description": "Pack of four bathing soaps.",
+      "searchNames": [
+        "సబ్బు"
+      ],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [
+        "Lux"
+      ],
+      "hsnCode": "3401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Talcum Powder",
+      "description": "Perfumed talcum powder.",
+      "searchNames": [
+        "టాల్కమ్"
+      ],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [
+        "Ponds"
+      ],
+      "hsnCode": "3304",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gold Plated Chain",
+      "description": "Fashion gold-plated chain.",
+      "searchNames": [
+        "గొలుసు",
+        "चेन"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silver Anklets",
+      "description": "Pair of silver anklets.",
+      "searchNames": [
+        "పట్టీలు"
+      ],
+      "categories": [
+        "Silver Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7113",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bangles Set",
+      "description": "Set of fashion bangles.",
+      "searchNames": [
+        "గాజులు",
+        "चूड़ियाँ"
+      ],
+      "categories": [
+        "Bangles",
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Clip Set",
+      "description": "Set of daily hair clips.",
+      "searchNames": [
+        "హెయిర్ క్లిప్"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Analog Watch",
+      "description": "Everyday analog watch.",
+      "searchNames": [
+        "వాచ్"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "9102",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sunglasses",
+      "description": "Fashion sunglasses.",
+      "searchNames": [
+        "సన్ గ్లాసెస్"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Smartphone Budget",
+      "description": "Budget Android smartphone.",
+      "searchNames": [
+        "స్మార్ట్‌ఫోన్"
+      ],
+      "categories": [
+        "Mobiles"
+      ],
+      "brands": [],
+      "hsnCode": "8517",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Earphones Wired",
+      "description": "Wired earphones with mic.",
+      "searchNames": [
+        "ఇయర్‌ఫోన్స్"
+      ],
+      "categories": [
+        "Audio Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8518",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Power Bank",
+      "description": "10000 mAh power bank.",
+      "searchNames": [
+        "పవర్ బ్యాంక్"
+      ],
+      "categories": [
+        "Mobiles",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8507",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "USB Cable",
+      "description": "Type-C charging cable.",
+      "searchNames": [
+        "యూఎస్‌బీ కేబుల్"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8544",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cricket Bat",
+      "description": "Kashmir willow cricket bat.",
+      "searchNames": [
+        "క్రికెట్ బ్యాట్"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Badminton Racket",
+      "description": "Practice badminton racket.",
+      "searchNames": [
+        "బ్యాడ్మింటన్ రాకెట్"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Yoga Mat",
+      "description": "Exercise yoga mat.",
+      "searchNames": [
+        "యోగా మ్యాట్"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Bicycle Helmet",
+      "description": "Kids safety helmet.",
+      "searchNames": [
+        "హెల్మెట్"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Toy Teddy",
+      "description": "Medium teddy bear.",
+      "searchNames": [
+        "టెడ్డీ"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9503",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Remote Car Toy",
+      "description": "Battery remote car.",
+      "searchNames": [
+        "రిమోట్ కార్"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9503",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Story Book Set",
+      "description": "Set of children's story books.",
+      "searchNames": [
+        "స్టోరీ బుక్స్"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Notebook Pack",
+      "description": "Pack of four school notebooks.",
+      "searchNames": [
+        "నోట్‌బుక్"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4820",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geometry Box",
+      "description": "Student geometry box.",
+      "searchNames": [
+        "జామెట్రీ బాక్స్"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "9017",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Baby Onesie",
+      "description": "Cotton baby onesie.",
+      "searchNames": [
+        "బేబీ డ్రెస్"
+      ],
+      "categories": [
+        "Baby Products",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6111",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Baby Blanket",
+      "description": "Soft baby blanket.",
+      "searchNames": [
+        "బేబీ బ్లాంకెట్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "6301",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Feeding Bottle",
+      "description": "Baby feeding bottle.",
+      "searchNames": [
+        "ఫీడింగ్ బాటిల్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "3924",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pet Collar",
+      "description": "Adjustable dog collar.",
+      "searchNames": [
+        "పెట్ కాలర్"
+      ],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Storage Basket",
+      "description": "Plastic storage basket.",
+      "searchNames": [
+        "బాస్కెట్"
+      ],
+      "categories": [
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "3923",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lunch Box Steel",
+      "description": "Steel lunch box.",
+      "searchNames": [
+        "లంచ్ బాక్స్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7323",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Water Bottle 1 L",
+      "description": "Steel water bottle.",
+      "searchNames": [
+        "వాటర్ బాటిల్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7323",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Umbrella",
+      "description": "Foldable rain umbrella.",
+      "searchNames": [
+        "గొడుగు",
+        "छाता"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6601",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Raincoat",
+      "description": "Adult waterproof raincoat.",
+      "searchNames": [
+        "రెయిన్ కోట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Socks Pack",
+      "description": "Pack of three cotton socks.",
+      "searchNames": [
+        "సాక్స్",
+        "मोजे"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6115",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Handkerchief Pack",
+      "description": "Pack of cotton handkerchiefs.",
+      "searchNames": [
+        "చేతి రుమాలు"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6213",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gift Hamper Dry Fruits",
+      "description": "Department store dry fruit hamper.",
+      "searchNames": [
+        "గిఫ్ట్ హ్యాంపర్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0813",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Assortment",
+      "description": "Assorted chocolate box.",
+      "searchNames": [
+        "చాక్లెట్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1806",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Gift Wrapping",
+      "description": "Wrap a department store purchase as a gift.",
+      "searchNames": [
+        "gift wrap"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Delivery",
+      "description": "Deliver large purchases to the customer home.",
+      "searchNames": [
+        "home delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garment Alteration",
+      "description": "Alter trousers, shirts or blouses after purchase.",
+      "searchNames": [
+        "alteration",
+        "ఆల్టరేషన్"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9988",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Saree Fall and Pico",
+      "description": "Stitch fall and pico on a purchased saree.",
+      "searchNames": [
+        "fall pico",
+        "పికో"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "9988",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Appliance Installation",
+      "description": "Install a TV, washing machine or AC at home.",
+      "searchNames": [
+        "installation"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9987",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Furniture Assembly",
+      "description": "Assemble a purchased study table or chair at home.",
+      "searchNames": [
+        "assembly"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9987",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Personal Shopper",
+      "description": "Assist a customer across departments for one hour.",
+      "searchNames": [
+        "personal shopper"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9985",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Watch Battery Replacement",
+      "description": "Replace a watch battery at the counter.",
+      "searchNames": [
+        "watch battery"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9987",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

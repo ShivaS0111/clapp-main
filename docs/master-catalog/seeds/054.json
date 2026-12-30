@@ -1,0 +1,855 @@
+{
+  "products": [
+    {
+      "name": "Child Safety Seat",
+      "description": "Rear-facing or forward child seat sold or issued with a rental.",
+      "searchNames": [
+        "baby car seat"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "94012000"
+    },
+    {
+      "name": "Booster Seat",
+      "description": "Booster seat for older children in a rental car.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "94012000"
+    },
+    {
+      "name": "Portable GPS Navigator",
+      "description": "Handheld GPS unit sold at the rental counter.",
+      "searchNames": [
+        "GPS device"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "85269190"
+    },
+    {
+      "name": "Car Phone Mount",
+      "description": "Dashboard phone holder sold as a rental add-on.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "USB Car Charger Dual Port",
+      "description": "Dual USB charger for phones during a self-drive trip.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "Dash Camera 1080p",
+      "description": "Windscreen dash camera sold at the rental desk.",
+      "searchNames": [
+        "dashcam"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "85258090"
+    },
+    {
+      "name": "Car First Aid Kit",
+      "description": "Compact first-aid kit for self-drive rentals.",
+      "searchNames": [],
+      "categories": [
+        "First Aid",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "30065000"
+    },
+    {
+      "name": "Emergency Warning Triangle",
+      "description": "Reflective triangle kept in rental cars or sold extra.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Portable Tyre Inflator",
+      "description": "12V tyre inflator sold for self-drive highway trips.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "84148011"
+    },
+    {
+      "name": "Windshield Sun Shade",
+      "description": "Foldable sun shade sold at the rental counter.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "63079090"
+    },
+    {
+      "name": "FASTag Prepaid Tag",
+      "description": "FASTag issued or sold for tolls on a self-drive rental.",
+      "searchNames": [
+        "fastag"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "85235290"
+    },
+    {
+      "name": "Microfiber Car Cloth Pack",
+      "description": "Cleaning cloths sold for wiping a rental car.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "63071090"
+    }
+  ],
+  "services": [
+    {
+      "name": "Self Drive Hatchback 8 Hours",
+      "description": "Self-drive hatchback for 8 hours inside city limits.",
+      "searchNames": [
+        "self drive car"
+      ],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Hatchback 24 Hours",
+      "description": "Self-drive hatchback for a full day.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Hatchback Weekly",
+      "description": "Self-drive hatchback for seven days.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10080,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Hatchback Monthly",
+      "description": "Self-drive hatchback on a monthly rental.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 43200,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Sedan 24 Hours",
+      "description": "Self-drive sedan for a full day.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive SUV 24 Hours",
+      "description": "Self-drive compact SUV for a full day.",
+      "searchNames": [
+        "SUV rental"
+      ],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Luxury Sedan Day",
+      "description": "Self-drive luxury sedan for a full day.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Electric Car Day",
+      "description": "Self-drive electric car for a full day.",
+      "searchNames": [
+        "EV rental"
+      ],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Chauffeur Hatchback Local 8 Hours",
+      "description": "Hatchback with driver for 8 hours in the city.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Chauffeur Sedan Local 8 Hours",
+      "description": "Sedan with driver for 8 hours in the city.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Chauffeur SUV Outstation Day",
+      "description": "SUV with driver for an outstation day.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Airport Pickup Self Drive",
+      "description": "Hand over a self-drive car at the airport.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Airport Drop Self Drive Return",
+      "description": "Collect a self-drive car at the airport on return.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Wedding Car with Chauffeur",
+      "description": "Decorated car with chauffeur for a wedding.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Tempo Traveller with Driver Day",
+      "description": "Tempo traveller with driver for a day hire.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Mini Bus with Driver Day",
+      "description": "Mini bus with driver for a day hire.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "One Way Self Drive Drop",
+      "description": "Self-drive rental dropped in another listed city.",
+      "searchNames": [
+        "one way rental"
+      ],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Extra Kilometre Self Drive",
+      "description": "Each extra kilometre beyond the rental package.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Extra Hour Self Drive",
+      "description": "Each extra hour beyond the rental package.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Fuel Prepaid Package",
+      "description": "Prepaid fuel package added to a self-drive rental.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Damage Waiver Cover",
+      "description": "Reduce customer liability for accidental damage.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Zero Depreciation Add-on",
+      "description": "Zero-dep cover add-on for a self-drive rental.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Additional Driver Registration",
+      "description": "Register a second driver on the rental agreement.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Young Driver Surcharge Handling",
+      "description": "Process rental for a driver under the standard age slab.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Interstate Permit for Rental",
+      "description": "Arrange interstate permit papers for a rental car.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "GPS Tracking of Rental Car",
+      "description": "Live tracking of a rented vehicle during the hire.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Child Seat Fitting Service",
+      "description": "Fit a child seat in the rented car.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Late Return Handling",
+      "description": "Process a late return and extra hour charges.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Car Delivery to Home",
+      "description": "Deliver the rental car to the customer's home.",
+      "searchNames": [
+        "home delivery car"
+      ],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Car Pickup after Rental",
+      "description": "Collect the rental car from the customer's address.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Corporate Monthly Car Lease",
+      "description": "Monthly chauffeur or self-drive lease for a company.",
+      "searchNames": [
+        "car lease"
+      ],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Long Term Self Drive 3 Months",
+      "description": "Self-drive rental for three months.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Car Subscription Monthly",
+      "description": "Monthly subscription car with maintenance included.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Replacement Car during Repair",
+      "description": "Provide a replacement car while the hired car is repaired.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Roadside Assistance Add-on",
+      "description": "Roadside help add-on for a self-drive rental.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Rental Insurance Add-on",
+      "description": "Add comprehensive hire insurance for the rental period.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Toll Package Self Drive",
+      "description": "Prepaid toll package for a self-drive itinerary.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Outstation Self Drive Weekend",
+      "description": "Weekend self-drive package for a nearby outstation.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Innova with Driver Local Day",
+      "description": "Innova with driver for a local day.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Innova with Driver Outstation",
+      "description": "Innova with driver for an outstation trip.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Self Drive Manual Hatchback",
+      "description": "Manual transmission hatchback self-drive day hire.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Automatic Hatchback",
+      "description": "Automatic hatchback self-drive day hire.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Automatic Sedan",
+      "description": "Automatic sedan self-drive day hire.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Chauffeur Night Duty 12 Hours",
+      "description": "Car with driver for a 12-hour night duty.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Hotel Guest Car Hire Day",
+      "description": "Day hire arranged for a hotel guest.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Film Shoot Car Hire Day",
+      "description": "Picture car hire for a film or ad shoot day.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Self Drive Security Deposit Handling",
+      "description": "Collect and refund the self-drive security deposit.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Vehicle Inspection at Handover",
+      "description": "Inspect and record the car condition at handover.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Vehicle Inspection at Return",
+      "description": "Inspect and record the car condition at return.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Cleaning Fee after Rental",
+      "description": "Interior cleaning when the car is returned soiled.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Chauffeur Overtime per Hour",
+      "description": "Driver overtime beyond the booked duty hours.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Outstation Driver Allowance",
+      "description": "Driver bata for an outstation rental day.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Self Drive Kilometre Package 300",
+      "description": "Self-drive day package with 300 km included.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Self Drive Unlimited Kilometre Day",
+      "description": "Self-drive day with unlimited kilometres.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Corporate Airport Chauffeur",
+      "description": "Company-billed chauffeur transfer from the airport.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Monthly Employee Car with Driver",
+      "description": "Monthly car and driver for a company employee.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996601"
+    },
+    {
+      "name": "Self Drive Booking at Counter",
+      "description": "Walk-in booking and document check at the rental desk.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Online Self Drive Reservation",
+      "description": "Reserve a self-drive car online for a later pickup.",
+      "searchNames": [],
+      "categories": [
+        "Car Rental Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997311"
+    }
+  ],
+  "packages": []
+}

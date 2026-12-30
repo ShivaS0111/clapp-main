@@ -1,0 +1,844 @@
+{
+  "products": [
+    {
+      "name": "Yoga Mat 6 mm",
+      "description": "Non-slip 6 mm mat for floor workouts and stretching.",
+      "searchNames": [
+        "exercise mat"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Adjustable Dumbbell Pair 5 kg",
+      "description": "Pair of adjustable dumbbells up to 5 kg each.",
+      "searchNames": [
+        "dumbbells"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Hex Dumbbell Pair 10 kg",
+      "description": "Rubber hex dumbbells, 10 kg each.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Kettlebell 8 kg",
+      "description": "Cast-iron kettlebell for swings and squats.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Resistance Band Set",
+      "description": "Set of loop and tube bands with handles.",
+      "searchNames": [
+        "exercise bands"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Skipping Rope",
+      "description": "Adjustable speed skipping rope.",
+      "searchNames": [
+        "jump rope"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Gym Gloves",
+      "description": "Padded gloves for weight training.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Lifting Belt",
+      "description": "Leather-style belt for heavy lifts.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Wrist Wraps Pair",
+      "description": "Wrist wraps for pressing movements.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Shaker Bottle 700 ml",
+      "description": "Leak-proof shaker for protein drinks.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [],
+      "hsnCode": "39241090"
+    },
+    {
+      "name": "Whey Protein 1 kg",
+      "description": "Whey protein tub for post-workout shakes.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [
+        "MuscleBlaze"
+      ],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Mass Gainer 1 kg",
+      "description": "Calorie-dense mass gainer powder.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Creatine Monohydrate 250 g",
+      "description": "Micronised creatine monohydrate powder.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "BCAA Powder 200 g",
+      "description": "Branched-chain amino acid drink powder.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Pre-Workout Powder 200 g",
+      "description": "Caffeinated pre-workout drink mix.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Electrolyte Drink Mix",
+      "description": "Electrolyte powder for long training sessions.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Gym Duffel Bag",
+      "description": "Ventilated duffel for shoes and kit.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "42029200"
+    },
+    {
+      "name": "Stainless Sipper Bottle 1 L",
+      "description": "Insulated sipper for the gym floor.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "73239390"
+    },
+    {
+      "name": "Foam Roller",
+      "description": "High-density foam roller for muscle release.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Ankle Weights Pair 1 kg",
+      "description": "Pair of 1 kg ankle weights.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Pull-Up Assist Band",
+      "description": "Heavy loop band for assisted pull-ups.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Gym Towel",
+      "description": "Quick-dry towel for equipment wipe-down.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "63026090"
+    },
+    {
+      "name": "Skipping Mat",
+      "description": "Thin mat that protects floors during rope work.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Hand Grip Strengthener",
+      "description": "Adjustable gripper for forearm training.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Ab Wheel",
+      "description": "Ab wheel with knee pad for core rollouts.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    },
+    {
+      "name": "Protein Bar Pack of 6",
+      "description": "Ready-to-eat protein bars.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [],
+      "hsnCode": "21069099"
+    },
+    {
+      "name": "Peanut Butter 500 g",
+      "description": "High-protein peanut butter jar.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Nutrition"
+      ],
+      "brands": [],
+      "hsnCode": "20081100"
+    },
+    {
+      "name": "Training T-Shirt",
+      "description": "Moisture-wicking training t-shirt.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "61091000"
+    },
+    {
+      "name": "Training Shorts",
+      "description": "Lightweight gym shorts with a pocket.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "61034300"
+    },
+    {
+      "name": "Lifting Straps Pair",
+      "description": "Cotton lifting straps for pulling exercises.",
+      "searchNames": [],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "95069190"
+    }
+  ],
+  "services": [
+    {
+      "name": "Gym day pass",
+      "description": "Single-day access to cardio and strength floors.",
+      "searchNames": [
+        "day pass"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Monthly gym membership",
+      "description": "Unlimited gym-floor access for 30 days.",
+      "searchNames": [
+        "gym membership"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Quarterly gym membership",
+      "description": "Gym-floor access for 90 days.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Annual gym membership",
+      "description": "Gym-floor access for 12 months.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Personal training session",
+      "description": "One-to-one coached workout on the gym floor.",
+      "searchNames": [
+        "PT session"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Personal training pack intro",
+      "description": "Assessment plus the first coached session.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Group HIIT class",
+      "description": "Instructor-led high-intensity interval class.",
+      "searchNames": [
+        "HIIT"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Spin class",
+      "description": "Indoor cycling class with coached intervals.",
+      "searchNames": [
+        "indoor cycling"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Zumba class",
+      "description": "Dance fitness class set to music.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Strength training class",
+      "description": "Small-group barbell and dumbbell class.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Functional training class",
+      "description": "Kettlebell, sled and bodyweight circuit class.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Core and mobility class",
+      "description": "Class focused on core strength and joint mobility.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Beginner gym orientation",
+      "description": "Equipment tour and starter programme for new members.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Body composition analysis",
+      "description": "InBody-style scan with a printed report.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Fitness assessment",
+      "description": "Strength, flexibility and cardio baseline tests.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Custom workout plan",
+      "description": "Written four-week plan based on the fitness assessment.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Diet counseling for training",
+      "description": "Sports nutrition consult covering calories and protein targets.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Online personal training session",
+      "description": "Live video coaching session using home equipment.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Home personal training session",
+      "description": "Coach-led workout at the member's home.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Couples personal training",
+      "description": "Shared PT session for two members.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Senior fitness class",
+      "description": "Low-impact strength and balance class for older adults.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Teen strength class",
+      "description": "Supervised strength class for ages 14 to 17.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Boxing fitness class",
+      "description": "Pad-work and bag class without sparring.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Kickboxing fitness class",
+      "description": "Cardio kickboxing class with bags and pads.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Cross-training class",
+      "description": "Mixed Olympic-lift and conditioning class.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 55,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Stretching recovery session",
+      "description": "Coach-assisted stretching after heavy training.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Locker rental monthly",
+      "description": "Monthly rental of a personal gym locker.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Steam room add-on",
+      "description": "Post-workout steam session for members.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Sauna add-on",
+      "description": "Post-workout sauna session for members.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Guest pass",
+      "description": "Accompanied guest entry for one gym visit.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Weekend warrior membership",
+      "description": "Gym access limited to Saturday and Sunday.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Ladies batch membership",
+      "description": "Monthly membership for the ladies-only floor hours.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Morning batch membership",
+      "description": "Monthly membership valid for morning hours only.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Transformation coaching month",
+      "description": "Month of PT, diet notes and weekly check-ins.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Posture correction session",
+      "description": "Assessment and corrective exercise session for desk posture.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Injury return-to-gym session",
+      "description": "Graded session after a minor strain, with clearance notes.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Open gym floor access hourly",
+      "description": "Hourly drop-in access outside membership hours.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Kettlebell workshop",
+      "description": "Two-hour workshop on swing, clean and goblet squat.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Deadlift technique clinic",
+      "description": "Small-group clinic on hip hinge and deadlift setup.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Nutrition grocery workshop",
+      "description": "In-studio workshop on reading labels and packing gym meals.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Corporate fitness batch",
+      "description": "On-site or studio batch for a company group.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Trial gym session",
+      "description": "Trial workout with a floor coach for new visitors.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Heart-rate zone test",
+      "description": "Treadmill or bike test to set training zones.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Battle rope class",
+      "description": "Short class built around battle-rope intervals.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "TRX suspension class",
+      "description": "Group class using suspension straps.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Pilates mat class at gym",
+      "description": "Mat Pilates class offered on the studio floor.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    },
+    {
+      "name": "Member progress review",
+      "description": "Monthly review of measurements, lifts and attendance.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999723"
+    }
+  ],
+  "packages": []
+}

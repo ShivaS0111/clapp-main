@@ -1,0 +1,799 @@
+{
+  "products": [
+    {
+      "name": "General Admission Concert Ticket",
+      "description": "Standing or unreserved general admission ticket for a concert.",
+      "searchNames": [
+        "concert ticket"
+      ],
+      "categories": [
+        "Concert Tickets",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Silver Concert Ticket",
+      "description": "Reserved silver-category concert ticket.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Gold Concert Ticket",
+      "description": "Reserved gold-category concert ticket with better sightline.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Platinum Concert Ticket",
+      "description": "Reserved platinum-category concert ticket close to the stage.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Fan Pit Concert Ticket",
+      "description": "Fan-pit ticket for standing access nearest the stage.",
+      "searchNames": [
+        "fan pit"
+      ],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "VIP Lounge Concert Ticket",
+      "description": "Concert ticket with VIP lounge access and a welcome drink.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Student Concert Ticket",
+      "description": "Discounted concert ticket for a student with valid ID.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Early Bird Concert Ticket",
+      "description": "Discounted early-bird concert ticket sold before the regular window.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Meet and Greet Concert Ticket",
+      "description": "Concert ticket bundled with a post-show meet-and-greet slot.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Season Concert Pass",
+      "description": "Pass covering a series of concerts at the venue this season.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Parking Pass Concert Night",
+      "description": "Parking pass for a concert night at the venue.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Cloakroom Token",
+      "description": "Cloakroom token for bags and jackets on concert night.",
+      "searchNames": [],
+      "categories": [
+        "Concert Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Concert T-Shirt",
+      "description": "Official concert T-shirt sold at the merchandise stall.",
+      "searchNames": [
+        "concert merch"
+      ],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Concert Hoodie",
+      "description": "Official concert hoodie sold at the merchandise stall.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6110"
+    },
+    {
+      "name": "Concert Poster",
+      "description": "Official concert poster.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Tour Programme Book",
+      "description": "Printed tour programme with artist notes and photos.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Light Stick",
+      "description": "LED light stick sold for audience participation.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8513"
+    },
+    {
+      "name": "Artist Wristband",
+      "description": "Official artist wristband sold as concert merchandise.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Vinyl Tour Edition",
+      "description": "Tour-edition vinyl of the performing artist.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments",
+        "Collectibles"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Bottled Water Concert",
+      "description": "Sealed drinking-water bottle sold at concert concessions.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "220110"
+    },
+    {
+      "name": "Soft Drink Concert",
+      "description": "Chilled soft drink sold at concert concessions.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Coca-Cola",
+        "PepsiCo"
+      ],
+      "hsnCode": "220210"
+    },
+    {
+      "name": "Nachos Concert Cup",
+      "description": "Nachos cup sold at concert concessions.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190590"
+    },
+    {
+      "name": "Veg Wrap Concert",
+      "description": "Vegetarian wrap sold at concert concessions.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "210690"
+    },
+    {
+      "name": "Popcorn Concert Tub",
+      "description": "Popcorn tub sold at concert concessions.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190410"
+    }
+  ],
+  "services": [
+    {
+      "name": "Concert Hall Hire",
+      "description": "Hire of the concert hall for a promoter or private performance.",
+      "searchNames": [
+        "venue hire"
+      ],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Rehearsal Hall Hire",
+      "description": "Daytime rehearsal hire of the concert stage.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Sound Check Session",
+      "description": "Scheduled sound-check session with house PA and monitors.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services",
+        "Audio Devices"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "House PA and Monitor Mix",
+      "description": "House PA and monitor mix engineering for a concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Stage Lighting Plot",
+      "description": "Lighting plot, focus and operator for a concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Backline Instrument Hire",
+      "description": "Hire of drums, amplifiers and keyboards from venue backline.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services",
+        "Music Instruments"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Green Room Hospitality",
+      "description": "Green-room hospitality for artists and crew.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Artist Liaison Service",
+      "description": "Artist liaison covering arrival, call times and rider checks.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Load In and Load Out Crew",
+      "description": "Stage crew for load-in, changeover and load-out.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Barricade and Crowd Setup",
+      "description": "Barricade, pit and crowd-flow setup for a standing concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Ticketing Box Office Support",
+      "description": "On-site box office support for will-call and door sales.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Will Call Ticket Pickup",
+      "description": "Will-call pickup of prepaid concert tickets.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "VIP Lounge Hosting",
+      "description": "Hosting of the VIP lounge during a concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Meet and Greet Coordination",
+      "description": "Coordination of a post-show meet-and-greet line.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Merchandise Stall Operation",
+      "description": "Operation of the official merchandise stall on concert night.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Concert Photography Pass Handling",
+      "description": "Handling of photo-pit passes and time limits for accredited photographers.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Live Stream of Concert",
+      "description": "Live stream of the concert to a remote audience.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "Multitrack Concert Recording",
+      "description": "Multitrack recording of the concert from the house desk.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999613"
+    },
+    {
+      "name": "Concert Videography",
+      "description": "Multi-camera video coverage of the concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Security Deployment Concert",
+      "description": "Security and usher deployment for a concert night.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Medical Desk Concert",
+      "description": "Medical desk cover during a concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services",
+        "First Aid"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Accessible Seating Assistance",
+      "description": "Assistance and reserved seating for differently-abled guests.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Sign Language Interpreter Concert",
+      "description": "Sign-language interpreter for a concert performance.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Parking Management Concert",
+      "description": "Parking management and traffic marshals on concert night.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Coat Check Operation",
+      "description": "Coat-check operation during the concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Concession Preorder Pickup",
+      "description": "Pre-order pickup of drinks and snacks before the show.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Sponsor Activation Booth",
+      "description": "Setup of a sponsor activation booth in the foyer.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Press Conference at Venue",
+      "description": "Hosting of an artist press conference at the venue.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Album Launch Concert Support",
+      "description": "Production support for an album-launch concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Classical Recital Hosting",
+      "description": "Hosting of a classical vocal or instrumental recital.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Ghazal Night Hosting",
+      "description": "Hosting of a ghazal or Sufi music night.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Indie Band Night Hosting",
+      "description": "Hosting of a multi-act indie band night.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "DJ Club Night at Venue",
+      "description": "DJ club night using the venue sound and lighting.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services",
+        "DJ Equipment"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Open Air Concert Setup",
+      "description": "Stage, delay towers and weather plan for an open-air concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Power Backup Concert",
+      "description": "Generator backup for a concert production.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Artist Rider Fulfilment",
+      "description": "Fulfilment of technical and hospitality rider items.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Changeover Between Acts",
+      "description": "Stage changeover between supporting and headline acts.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Late Entry Management",
+      "description": "Managed late entry of guests after the show has started.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Lost Child Point Concert",
+      "description": "Lost-child point operation during a family concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Refund After Cancellation",
+      "description": "Refund or transfer handling after a cancelled concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Group Booking Concert",
+      "description": "Group booking of ten or more concert tickets.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Corporate Box Hire",
+      "description": "Hire of a corporate box for a concert night.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "After Party Foyer Hire",
+      "description": "Foyer hire for a private after-party after the concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Instrument Storage Overnight",
+      "description": "Overnight storage of artist instruments at the venue.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Piano Tuning Before Recital",
+      "description": "Piano tuning before a classical recital.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services",
+        "Music Instruments"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Hearing Loop Assistance",
+      "description": "Assistance with the venue hearing-loop system.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Festival Wristband Exchange",
+      "description": "Exchange of prepaid vouchers for festival wristbands at the gate.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    },
+    {
+      "name": "Sound Limit Compliance Check",
+      "description": "Decibel monitoring and compliance check during a concert.",
+      "searchNames": [],
+      "categories": [
+        "Concert Venue Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999621"
+    }
+  ],
+  "packages": []
+}

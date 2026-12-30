@@ -1,0 +1,1104 @@
+{
+  "businessTypeId": 105,
+  "businessTypeName": "Textile Mill",
+  "businessTypeStatus": 1,
+  "description": "Manufactures fabric and textiles.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Cotton Yarn 20s Cone",
+      "description": "20s cotton yarn cone for weaving and knitting.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5205",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Yarn 30s Cone",
+      "description": "30s cotton yarn cone for finer fabrics.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5205",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Yarn 40s Cone",
+      "description": "40s combed cotton yarn cone.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5205",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Polyester Yarn 150 D",
+      "description": "150 denier polyester yarn cone.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Viscose Yarn Cone",
+      "description": "Viscose filament yarn cone.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blended Yarn PC Cone",
+      "description": "Polyester-cotton blended yarn cone.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5509",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grey Cotton Fabric Roll",
+      "description": "Unbleached grey cotton fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bleached Cotton Fabric Roll",
+      "description": "Bleached cotton fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dyed Cotton Poplin Roll",
+      "description": "Piece-dyed cotton poplin sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Printed Cotton Fabric Roll",
+      "description": "Printed cotton fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Cambric Roll",
+      "description": "Cotton cambric fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Voile Roll",
+      "description": "Lightweight cotton voile sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Drill Roll",
+      "description": "Cotton drill fabric for workwear.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Canvas Roll",
+      "description": "Cotton canvas sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Denim Fabric Roll",
+      "description": "Cotton denim fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Twill Fabric Roll",
+      "description": "Cotton twill fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5209",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Polyester Suiting Roll",
+      "description": "Polyester suiting fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Polyester Shirting Roll",
+      "description": "Polyester shirting fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rayon Fabric Roll",
+      "description": "Rayon fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5408",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Linen Blend Fabric Roll",
+      "description": "Linen-blend fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5309",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Terry Towel Fabric Roll",
+      "description": "Terry fabric used for towels.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "5802",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bath Towel 70x140",
+      "description": "Finished cotton bath towel.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hand Towel 40x60",
+      "description": "Finished cotton hand towel.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Face Towel Pack",
+      "description": "Pack of cotton face towels.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bedsheet Single",
+      "description": "Finished single cotton bedsheet.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bedsheet Double",
+      "description": "Finished double cotton bedsheet.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pillow Cover Pair",
+      "description": "Pair of cotton pillow covers.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Towel Pack",
+      "description": "Pack of cotton kitchen towels.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Hank Yarn Bundle",
+      "description": "Hank yarn bundle for handloom buyers.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5205",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sewing Thread Cone",
+      "description": "Polyester sewing thread cone.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Embroidery Thread Pack",
+      "description": "Pack of embroidery thread skeins.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Waste Bale",
+      "description": "Compressed cotton waste bale for industrial buyers.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Swatch Card",
+      "description": "Swatch card of mill fabric qualities.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5801",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dyed Yarn Hank",
+      "description": "Piece-dyed yarn hank for weavers.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5205",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Narrow Elastic Tape",
+      "description": "Woven elastic tape sold by roll.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5806",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Tape Roll",
+      "description": "Cotton binding tape sold by roll.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5806",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Label Tape Roll",
+      "description": "Woven label tape for garment makers.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "5807",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Interlining Fabric Roll",
+      "description": "Fusible interlining sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5903",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mosquito Net Fabric Roll",
+      "description": "Mesh fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "5804",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Canvas Tote Blank",
+      "description": "Unprinted cotton canvas tote for converters.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Apron Blank",
+      "description": "Unprinted cotton apron for converters.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6211",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hotel Bedsheet Set",
+      "description": "Mill-finished hotel bedsheet and pillow set.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bath Mat Cotton",
+      "description": "Cotton bath mat from terry fabric.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curtain Fabric Roll",
+      "description": "Furnishing curtain fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "5407",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Upholstery Fabric Roll",
+      "description": "Heavy furnishing fabric sold by metre.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "5407",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Yarn Dyeing Job Work",
+      "description": "Dyeing of customer yarn lots to a shade card.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Dyeing Job Work",
+      "description": "Piece dyeing of customer fabric lots.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Printing Job Work",
+      "description": "Rotary or screen printing on customer fabric.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Bleaching Job Work",
+      "description": "Bleaching of grey fabric lots.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Mercerising Job Work",
+      "description": "Mercerising of cotton fabric lots.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Calendering Job Work",
+      "description": "Calender finishing of fabric rolls.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sanforising Job Work",
+      "description": "Sanforising for shrinkage control.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weaving Job Work",
+      "description": "Weaving of customer yarn into grey fabric.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Warping Job Work",
+      "description": "Warping of yarn beams for looms.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sizing Job Work",
+      "description": "Sizing of warp yarn for weaving.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Knitting Job Work",
+      "description": "Circular knitting of customer yarn.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Inspection and Rolling",
+      "description": "Inspection, grading and rolling of fabric lots.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shade Matching Lab",
+      "description": "Lab dip and shade matching for a buyer.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Testing Report",
+      "description": "GSM, shrinkage and colour-fastness test report.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Made-up Stitching Job Work",
+      "description": "Stitching of towels, sheets and napkins from mill fabric.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Embroidery Job Work",
+      "description": "Embroidery on customer fabric or made-ups.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packing of Fabric Rolls",
+      "description": "Rolling, tagging and packing of finished fabric.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998540",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sample Yardage Cutting",
+      "description": "Cutting of sample yardage for buyers.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998821",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "On-site Loom Service",
+      "description": "Technician visit for a buyer loom issue.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pickup of Grey Fabric",
+      "description": "Collection of grey fabric lots from a converter.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Delivery of Finished Fabric",
+      "description": "Delivery of finished fabric rolls to a buyer.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Design Repeat Development",
+      "description": "Development of a print repeat from buyer artwork.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

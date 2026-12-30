@@ -1,0 +1,1484 @@
+{
+  "businessTypeId": 10,
+  "businessTypeName": "Pizzeria",
+  "businessTypeStatus": 1,
+  "description": "Specializes in pizza preparation and delivery.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Margherita Pizza Regular",
+      "description": "Classic cheese and tomato pizza.",
+      "searchNames": [
+        "మార్గరీటా పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Margherita Pizza Medium",
+      "description": "Medium margherita pizza.",
+      "searchNames": [
+        "మీడియం మార్గరీటా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Margherita Pizza Large",
+      "description": "Large margherita pizza.",
+      "searchNames": [
+        "లార్జ్ మార్గరీటా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Farmhouse Pizza",
+      "description": "Onion, capsicum, tomato and mushroom pizza.",
+      "searchNames": [
+        "ఫార్మ్‌హౌస్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veggie Supreme Pizza",
+      "description": "Loaded vegetable pizza.",
+      "searchNames": [
+        "వెజ్జీ సుప్రీమ్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Tikka Pizza",
+      "description": "Paneer tikka pizza.",
+      "searchNames": [
+        "పనీర్ టిక్కా పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Peppy Paneer Pizza",
+      "description": "Spicy paneer pizza.",
+      "searchNames": [
+        "పెప్పీ పనీర్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corn and Cheese Pizza",
+      "description": "Sweet corn cheese pizza.",
+      "searchNames": [
+        "కార్న్ చీజ్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mushroom Pizza",
+      "description": "Mushroom pizza.",
+      "searchNames": [
+        "మష్రూమ్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onion Capsicum Pizza",
+      "description": "Onion and capsicum pizza.",
+      "searchNames": [
+        "ఆనియన్ క్యాప్సికమ్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Burst Pizza",
+      "description": "Cheese burst veg pizza.",
+      "searchNames": [
+        "చీజ్ బర్స్ట్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Tikka Pizza",
+      "description": "Chicken tikka pizza.",
+      "searchNames": [
+        "చికెన్ టిక్కా పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Pepperoni Pizza",
+      "description": "Chicken pepperoni pizza.",
+      "searchNames": [
+        "పెప్పరోని పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "BBQ Chicken Pizza",
+      "description": "Barbecue chicken pizza.",
+      "searchNames": [
+        "బార్బిక్యూ చికెన్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Supreme Pizza",
+      "description": "Loaded chicken pizza.",
+      "searchNames": [
+        "చికెన్ సుప్రీమ్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Peri Peri Chicken Pizza",
+      "description": "Peri peri chicken pizza.",
+      "searchNames": [
+        "పెరి పెరి పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tandoori Chicken Pizza",
+      "description": "Tandoori chicken pizza.",
+      "searchNames": [
+        "తందూరీ చికెన్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Keema Pizza",
+      "description": "Mutton keema pizza.",
+      "searchNames": [
+        "కీమా పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Prawn Pizza",
+      "description": "Prawn pizza.",
+      "searchNames": [
+        "ప్రాన్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Double Cheese Pizza",
+      "description": "Extra cheese pizza.",
+      "searchNames": [
+        "డబుల్ చీజ్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jain Veg Pizza",
+      "description": "Jain pizza without onion and garlic.",
+      "searchNames": [
+        "జైన్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Thin Crust Margherita",
+      "description": "Thin crust margherita.",
+      "searchNames": [
+        "థిన్ క్రస్ట్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wheat Crust Veg Pizza",
+      "description": "Wheat crust vegetable pizza.",
+      "searchNames": [
+        "వీట్ క్రస్ట్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Personal Veg Pizza",
+      "description": "Personal size veg pizza.",
+      "searchNames": [
+        "పర్సనల్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garlic Bread",
+      "description": "Toasted garlic bread.",
+      "searchNames": [
+        "గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Pizza",
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Garlic Bread",
+      "description": "Garlic bread with cheese.",
+      "searchNames": [
+        "చీజ్ గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Pizza",
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stuffed Garlic Bread",
+      "description": "Garlic bread stuffed with corn and cheese.",
+      "searchNames": [
+        "స్టఫ్డ్ గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garlic Breadsticks",
+      "description": "Garlic breadsticks with dip.",
+      "searchNames": [
+        "బ్రెడ్‌స్టిక్స్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheesy Dip",
+      "description": "Cheese dip cup.",
+      "searchNames": [
+        "చీజీ డిప్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "2103",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "White Sauce Pasta",
+      "description": "Creamy white sauce pasta.",
+      "searchNames": [
+        "వైట్ సాస్ పాస్తా"
+      ],
+      "categories": [
+        "Pizza",
+        "Cafe Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Red Sauce Pasta",
+      "description": "Tomato pasta.",
+      "searchNames": [
+        "రెడ్ సాస్ పాస్తా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mixed Sauce Pasta",
+      "description": "Pink sauce pasta.",
+      "searchNames": [
+        "మిక్స్‌డ్ సాస్ పాస్తా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Pasta",
+      "description": "Chicken pasta.",
+      "searchNames": [
+        "చికెన్ పాస్తా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Lasagna",
+      "description": "Vegetable lasagna.",
+      "searchNames": [
+        "లసాగ్నా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Lasagna",
+      "description": "Chicken lasagna.",
+      "searchNames": [
+        "చికెన్ లసాగ్నా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Burger",
+      "description": "Pizzeria veg burger.",
+      "searchNames": [
+        "వెజ్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Burger",
+      "description": "Pizzeria chicken burger.",
+      "searchNames": [
+        "చికెన్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "French Fries",
+      "description": "Salted fries.",
+      "searchNames": [
+        "ఫ్రైస్"
+      ],
+      "categories": [
+        "Snacks",
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Peri Peri Fries",
+      "description": "Peri peri fries.",
+      "searchNames": [
+        "పెరి పెరి ఫ్రైస్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Potato Wedges",
+      "description": "Seasoned potato wedges.",
+      "searchNames": [
+        "వెడ్జెస్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Wings",
+      "description": "Baked chicken wings.",
+      "searchNames": [
+        "చికెన్ వింగ్స్"
+      ],
+      "categories": [
+        "Snacks",
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Nuggets",
+      "description": "Vegetable nuggets.",
+      "searchNames": [
+        "వెజ్ నగ్గెట్స్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Nuggets",
+      "description": "Chicken nuggets.",
+      "searchNames": [
+        "చికెన్ నగ్గెట్స్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Caesar Salad",
+      "description": "Caesar salad bowl.",
+      "searchNames": [
+        "సీజర్ సలాడ్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Greek Salad",
+      "description": "Greek salad bowl.",
+      "searchNames": [
+        "గ్రీక్ సలాడ్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tomato Soup",
+      "description": "Tomato soup.",
+      "searchNames": [
+        "టమాటా సూప్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "2104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Minestrone Soup",
+      "description": "Vegetable minestrone.",
+      "searchNames": [
+        "మినెస్ట్రోన్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "2104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Calzone",
+      "description": "Folded veg calzone.",
+      "searchNames": [
+        "కాల్జోన్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Calzone",
+      "description": "Chicken calzone.",
+      "searchNames": [
+        "చికెన్ కాల్జోన్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Wrap",
+      "description": "Vegetable wrap.",
+      "searchNames": [
+        "వెజ్ ర్యాప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Wrap",
+      "description": "Chicken wrap.",
+      "searchNames": [
+        "చికెన్ ర్యాప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Taco Veg",
+      "description": "Veg taco.",
+      "searchNames": [
+        "వెజ్ టాకో"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Choco Lava Cake",
+      "description": "Chocolate lava cake.",
+      "searchNames": [
+        "లావా కేక్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Brownie",
+      "description": "Chocolate brownie.",
+      "searchNames": [
+        "బ్రౌనీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butterscotch Mousse",
+      "description": "Butterscotch mousse cup.",
+      "searchNames": [
+        "మౌస్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vanilla Ice Cream",
+      "description": "Vanilla ice cream cup.",
+      "searchNames": [
+        "ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Drink Regular",
+      "description": "Regular soft drink.",
+      "searchNames": [
+        "కూల్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Drink Large",
+      "description": "Large soft drink.",
+      "searchNames": [
+        "లార్జ్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cold Coffee",
+      "description": "Chilled cold coffee.",
+      "searchNames": [
+        "కోల్డ్ కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Shake",
+      "description": "Chocolate shake.",
+      "searchNames": [
+        "చాక్లెట్ షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "description": "Lime soda.",
+      "searchNames": [
+        "లైమ్ సోడా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Iced Tea",
+      "description": "Peach iced tea.",
+      "searchNames": [
+        "ఐస్డ్ టీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water",
+      "description": "Packaged water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Lemonade",
+      "description": "Masala lemonade.",
+      "searchNames": [
+        "మసాలా లెమనేడ్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pizza Combo Meal",
+      "description": "Medium pizza, garlic bread and drink.",
+      "searchNames": [
+        "పిజ్జా కాంబో"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Pizza Combo",
+      "description": "Two medium pizzas, sides and drinks.",
+      "searchNames": [
+        "ఫ్యామిలీ కాంబో"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pasta Combo",
+      "description": "Pasta, garlic bread and drink.",
+      "searchNames": [
+        "పాస్తా కాంబో"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Extra Cheese Topping",
+      "description": "Extra cheese topping.",
+      "searchNames": [
+        "ఎక్స్‌ట్రా చీజ్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "0406",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Extra Chicken Topping",
+      "description": "Extra chicken topping.",
+      "searchNames": [
+        "ఎక్స్‌ట్రా చికెన్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jalapeno Topping",
+      "description": "Jalapeno topping.",
+      "searchNames": [
+        "జలపీనో"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "2001",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Olive Topping",
+      "description": "Black olive topping.",
+      "searchNames": [
+        "ఆలివ్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "2005",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Tikka Pasta",
+      "description": "Paneer tikka pasta.",
+      "searchNames": [
+        "పనీర్ పాస్తా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Arrabbiata Pasta",
+      "description": "Spicy arrabbiata pasta.",
+      "searchNames": [
+        "అరబియాటా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garlic Bread with Cheese Dip Combo",
+      "description": "Garlic bread with cheese dip.",
+      "searchNames": [
+        "గార్లిక్ బ్రెడ్ కాంబో"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Pizza Meal",
+      "description": "Personal pizza, fries and drink.",
+      "searchNames": [
+        "కిడ్స్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veggie Delight Pizza",
+      "description": "Onion, capsicum and tomato pizza.",
+      "searchNames": [
+        "వెజ్జీ డిలైట్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mexican Wave Pizza",
+      "description": "Spicy Mexican veg pizza.",
+      "searchNames": [
+        "మెక్సికన్ పిజ్జా"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Golden Delight",
+      "description": "Chicken golden delight pizza.",
+      "searchNames": [
+        "గోల్డెన్ డిలైట్"
+      ],
+      "categories": [
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Home Delivery",
+      "description": "Deliver pizza orders to a nearby address.",
+      "searchNames": [
+        "pizza delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Table Reservation",
+      "description": "Reserve a pizzeria table.",
+      "searchNames": [
+        "table booking"
+      ],
+      "categories": [
+        "Restaurant Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Party Pizza Catering",
+      "description": "Cater pizzas for a party.",
+      "searchNames": [
+        "pizza catering"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Takeaway Packing",
+      "description": "Pack a takeaway pizza order.",
+      "searchNames": [
+        "parcel"
+      ],
+      "categories": [
+        "Restaurant Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Late Night Delivery",
+      "description": "Deliver pizzas during late-night hours.",
+      "searchNames": [
+        "late night pizza"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Lunch Delivery",
+      "description": "Deliver pizza combos to an office.",
+      "searchNames": [
+        "office pizza"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Custom Pizza Order",
+      "description": "Build a custom pizza with chosen toppings.",
+      "searchNames": [
+        "custom pizza"
+      ],
+      "categories": [
+        "Restaurant Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

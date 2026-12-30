@@ -1,0 +1,1499 @@
+{
+  "businessTypeId": 8,
+  "businessTypeName": "Fast Food Chain",
+  "businessTypeStatus": 1,
+  "description": "Quick service restaurant with standardized menu.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Veg Burger",
+      "description": "Classic veg burger with mayo and salad.",
+      "searchNames": [
+        "వెజ్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aloo Tikki Burger",
+      "description": "Potato tikki burger.",
+      "searchNames": [
+        "ఆలూ టిక్కీ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Veg Burger",
+      "description": "Veg burger with cheese slice.",
+      "searchNames": [
+        "చీజ్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Burger",
+      "description": "Crispy chicken burger.",
+      "searchNames": [
+        "చికెన్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crispy Chicken Burger",
+      "description": "Fried chicken fillet burger.",
+      "searchNames": [
+        "క్రిస్పీ చికెన్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Burger",
+      "description": "Spiced paneer burger.",
+      "searchNames": [
+        "పనీర్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Maharaja Veg Burger",
+      "description": "Double patty veg burger.",
+      "searchNames": [
+        "మహారాజా బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Maharaja Burger",
+      "description": "Double chicken burger.",
+      "searchNames": [
+        "చికెన్ మహారాజా"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "French Fries Regular",
+      "description": "Regular salted fries.",
+      "searchNames": [
+        "ఫ్రెంచ్ ఫ్రైస్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "French Fries Large",
+      "description": "Large salted fries.",
+      "searchNames": [
+        "లార్జ్ ఫ్రైస్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Peri Peri Fries",
+      "description": "Fries with peri peri spice.",
+      "searchNames": [
+        "పెరి పెరి ఫ్రైస్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Fries",
+      "description": "Fries with cheese sauce.",
+      "searchNames": [
+        "చీజ్ ఫ్రైస్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Nuggets 6 pc",
+      "description": "Six vegetable nuggets.",
+      "searchNames": [
+        "వెజ్ నగ్గెట్స్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Nuggets 6 pc",
+      "description": "Six chicken nuggets.",
+      "searchNames": [
+        "చికెన్ నగ్గెట్స్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Nuggets 9 pc",
+      "description": "Nine chicken nuggets.",
+      "searchNames": [
+        "నగ్గెట్స్ 9"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Wings 4 pc",
+      "description": "Four fried chicken wings.",
+      "searchNames": [
+        "చికెన్ వింగ్స్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hot and Crispy Chicken 2 pc",
+      "description": "Two pieces hot and crispy chicken.",
+      "searchNames": [
+        "హాట్ అండ్ క్రిస్పీ"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Popcorn",
+      "description": "Bite-size chicken popcorn.",
+      "searchNames": [
+        "చికెన్ పాప్‌కార్న్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Wrap",
+      "description": "Vegetable tortilla wrap.",
+      "searchNames": [
+        "వెజ్ ర్యాప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Wrap",
+      "description": "Chicken tortilla wrap.",
+      "searchNames": [
+        "చికెన్ ర్యాప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Wrap",
+      "description": "Paneer wrap with salad.",
+      "searchNames": [
+        "పనీర్ ర్యాప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Pizza Personal",
+      "description": "Personal veg pizza.",
+      "searchNames": [
+        "వెజ్ పిజ్జా"
+      ],
+      "categories": [
+        "Fast Food",
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Pizza Personal",
+      "description": "Personal chicken pizza.",
+      "searchNames": [
+        "చికెన్ పిజ్జా"
+      ],
+      "categories": [
+        "Fast Food",
+        "Pizza"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garlic Breadsticks",
+      "description": "Cheesy garlic breadsticks.",
+      "searchNames": [
+        "గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Meal Combo",
+      "description": "Veg burger, fries and drink.",
+      "searchNames": [
+        "వెజ్ కాంబో"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Meal Combo",
+      "description": "Chicken burger, fries and drink.",
+      "searchNames": [
+        "చికెన్ కాంబో"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Meal",
+      "description": "Kids burger, fries, drink and toy.",
+      "searchNames": [
+        "కిడ్స్ మీల్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Feast",
+      "description": "Family combo of burgers, chicken and fries.",
+      "searchNames": [
+        "ఫ్యామిలీ ఫీస్ట్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Fries",
+      "description": "Fries tossed in masala.",
+      "searchNames": [
+        "మసాలా ఫ్రైస్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onion Rings",
+      "description": "Crisp onion rings.",
+      "searchNames": [
+        "ఆనియన్ రింగ్స్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Momos 6 pc",
+      "description": "Steamed veg momos.",
+      "searchNames": [
+        "వెజ్ మోమోస్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Momos 6 pc",
+      "description": "Steamed chicken momos.",
+      "searchNames": [
+        "చికెన్ మోమోస్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fried Momos",
+      "description": "Fried veg momos.",
+      "searchNames": [
+        "ఫ్రైడ్ మోమోస్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Roll",
+      "description": "Chicken kathi roll.",
+      "searchNames": [
+        "చికెన్ రోల్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Roll",
+      "description": "Egg kathi roll.",
+      "searchNames": [
+        "ఎగ్ రోల్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Roll",
+      "description": "Paneer kathi roll.",
+      "searchNames": [
+        "పనీర్ రోల్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Frankie",
+      "description": "Mumbai-style veg frankie.",
+      "searchNames": [
+        "వెజ్ ఫ్రాంకీ"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Frankie",
+      "description": "Chicken frankie.",
+      "searchNames": [
+        "చికెన్ ఫ్రాంకీ"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pav Bhaji",
+      "description": "Butter pav bhaji plate.",
+      "searchNames": [
+        "పావ్ భాజీ",
+        "पाव भाजी"
+      ],
+      "categories": [
+        "Fast Food",
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vada Pav",
+      "description": "Mumbai vada pav.",
+      "searchNames": [
+        "వడా పావ్",
+        "वड़ा पाव"
+      ],
+      "categories": [
+        "Fast Food",
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Samosa 2 pc",
+      "description": "Two potato samosas.",
+      "searchNames": [
+        "సమోసా",
+        "समोसा"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aloo Tikki Chaat",
+      "description": "Aloo tikki with chutneys.",
+      "searchNames": [
+        "ఆలూ టిక్కీ"
+      ],
+      "categories": [
+        "Fast Food",
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Dosa",
+      "description": "Quick-service masala dosa.",
+      "searchNames": [
+        "మసాలా దోశ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Idli Sambar",
+      "description": "Quick-service idli sambar.",
+      "searchNames": [
+        "ఇడ్లీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Biryani Bowl",
+      "description": "Single chicken biryani bowl.",
+      "searchNames": [
+        "చికెన్ బిర్యానీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Fried Rice",
+      "description": "Quick veg fried rice.",
+      "searchNames": [
+        "వెజ్ ఫ్రైడ్ రైస్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Fried Rice",
+      "description": "Quick chicken fried rice.",
+      "searchNames": [
+        "చికెన్ ఫ్రైడ్ రైస్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hakka Noodles",
+      "description": "Veg hakka noodles.",
+      "searchNames": [
+        "హక్కా నూడుల్స్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chilli Chicken Dry",
+      "description": "Dry chilli chicken.",
+      "searchNames": [
+        "చిల్లీ చికెన్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gobi Manchurian",
+      "description": "Gobi manchurian dry.",
+      "searchNames": [
+        "గోబీ మంచూరియా"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Drink Regular",
+      "description": "Regular fountain soft drink.",
+      "searchNames": [
+        "కూల్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Drink Large",
+      "description": "Large fountain soft drink.",
+      "searchNames": [
+        "లార్జ్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cold Coffee",
+      "description": "Chilled cold coffee.",
+      "searchNames": [
+        "కోల్డ్ కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Shake",
+      "description": "Chocolate milkshake.",
+      "searchNames": [
+        "చాక్లెట్ షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vanilla Shake",
+      "description": "Vanilla milkshake.",
+      "searchNames": [
+        "వెనిల్లా షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Oreo Shake",
+      "description": "Oreo milkshake.",
+      "searchNames": [
+        "ఓరియో షేక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "description": "Lime soda.",
+      "searchNames": [
+        "లైమ్ సోడా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water",
+      "description": "Packaged water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Chai",
+      "description": "Hot masala tea.",
+      "searchNames": [
+        "చాయ్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Filter Coffee",
+      "description": "Hot filter coffee.",
+      "searchNames": [
+        "ఫిల్టర్ కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Serve Cone",
+      "description": "Vanilla soft serve cone.",
+      "searchNames": [
+        "సాఫ్ట్ సర్వ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Sundae",
+      "description": "Chocolate sundae cup.",
+      "searchNames": [
+        "సండే"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Brownie",
+      "description": "Chocolate brownie.",
+      "searchNames": [
+        "బ్రౌనీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Apple Pie",
+      "description": "Fried apple pie.",
+      "searchNames": [
+        "ఆపిల్ పై"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Choco Lava Cake",
+      "description": "Warm chocolate lava cake.",
+      "searchNames": [
+        "లావా కేక్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Manchow Soup",
+      "description": "Manchow soup cup.",
+      "searchNames": [
+        "మంచో సూప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tomato Soup",
+      "description": "Tomato soup cup.",
+      "searchNames": [
+        "టమాటా సూప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Soup",
+      "description": "Chicken soup cup.",
+      "searchNames": [
+        "చికెన్ సూప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coleslaw",
+      "description": "Side coleslaw cup.",
+      "searchNames": [
+        "కోల్‌స్లా"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Extra Cheese Dip",
+      "description": "Cheese dip cup.",
+      "searchNames": [
+        "చీజ్ డిప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2103",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mayo Dip",
+      "description": "Mayonnaise dip cup.",
+      "searchNames": [
+        "మాయో"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2103",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Peri Peri Dip",
+      "description": "Peri peri dip cup.",
+      "searchNames": [
+        "పెరి పెరి డిప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2103",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Rice Bowl",
+      "description": "Chicken rice bowl with gravy.",
+      "searchNames": [
+        "చికెన్ రైస్ బౌల్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Rice Bowl",
+      "description": "Paneer rice bowl.",
+      "searchNames": [
+        "పనీర్ రైస్ బౌల్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Burger",
+      "description": "Fried egg burger.",
+      "searchNames": [
+        "ఎగ్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fish Burger",
+      "description": "Crispy fish burger.",
+      "searchNames": [
+        "ఫిష్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tandoori Chicken Wrap",
+      "description": "Tandoori chicken wrap.",
+      "searchNames": [
+        "తందూరీ ర్యాప్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Loaded Nachos",
+      "description": "Nachos with cheese and salsa.",
+      "searchNames": [
+        "నాచోస్"
+      ],
+      "categories": [
+        "Fast Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Home Delivery",
+      "description": "Deliver fast food orders nearby.",
+      "searchNames": [
+        "food delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 35,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drive Thru Order",
+      "description": "Take and hand over a drive-thru order.",
+      "searchNames": [
+        "drive thru"
+      ],
+      "categories": [
+        "Fast Food Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Party Bulk Order",
+      "description": "Prepare a bulk party order for pickup.",
+      "searchNames": [
+        "party order"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Birthday Meal Setup",
+      "description": "Set up a kids birthday meal table.",
+      "searchNames": [
+        "birthday meal"
+      ],
+      "categories": [
+        "Fast Food Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Lunch Delivery",
+      "description": "Deliver office lunch combos.",
+      "searchNames": [
+        "office lunch"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Takeaway Packing",
+      "description": "Pack a takeaway order at the counter.",
+      "searchNames": [
+        "parcel"
+      ],
+      "categories": [
+        "Fast Food Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Late Night Delivery",
+      "description": "Deliver orders during late-night hours.",
+      "searchNames": [
+        "late night delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

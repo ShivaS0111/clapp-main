@@ -1,0 +1,1466 @@
+{
+  "businessTypeId": 17,
+  "businessTypeName": "Software Development",
+  "businessTypeStatus": 1,
+  "description": "Develops custom software and applications.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Microsoft 365 Business Standard Annual License",
+      "description": "One-year Microsoft 365 Business Standard seat with Outlook, Teams, Word, Excel and 1 TB OneDrive for an Indian SME.",
+      "searchNames": [
+        "office 365",
+        "m365"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microsoft Windows 11 Pro License",
+      "description": "Genuine Windows 11 Pro retail or OEM license for a development or office workstation.",
+      "searchNames": [
+        "windows license"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Visual Studio Professional Subscription",
+      "description": "Annual Visual Studio Professional subscription for .NET, C++ and Azure development teams.",
+      "searchNames": [
+        "visual studio"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "JetBrains All Products Pack Annual License",
+      "description": "One-year JetBrains All Products Pack covering IntelliJ IDEA, PyCharm, WebStorm and related IDEs.",
+      "searchNames": [
+        "intellij",
+        "pycharm"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "JetBrains"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GitHub Team Annual Seat",
+      "description": "GitHub Team seat for private repositories, branch protection and Actions minutes for a software team.",
+      "searchNames": [
+        "github"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "GitHub"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Atlassian Jira Software Cloud License",
+      "description": "Jira Software Cloud user license for sprint planning, issue tracking and release boards.",
+      "searchNames": [
+        "jira"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Atlassian"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Figma Professional Design Seat",
+      "description": "Figma Professional editor seat for UI design, prototyping and developer handoff.",
+      "searchNames": [
+        "figma"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Figma"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Postman Professional API License",
+      "description": "Postman Professional license for API collections, mock servers and team workspaces.",
+      "searchNames": [
+        "postman"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Postman"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TallyPrime Silver Single User License",
+      "description": "TallyPrime Silver license commonly bundled when a software firm delivers accounting integrations for Indian businesses.",
+      "searchNames": [
+        "tally",
+        "tallyprime"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Tally"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "React Admin Dashboard Template",
+      "description": "Licensed React admin dashboard template with charts, tables and role-based layout for internal tools.",
+      "searchNames": [
+        "admin template",
+        "react template"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Android Kotlin Starter App Template",
+      "description": "Ready Android Kotlin starter project with login, API layer and Play Store packaging notes.",
+      "searchNames": [
+        "android template"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "iOS SwiftUI Starter App Template",
+      "description": "SwiftUI starter project with authentication, networking and App Store build settings.",
+      "searchNames": [
+        "ios template"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "REST API Boilerplate Source Kit",
+      "description": "Node.js or Spring Boot REST API boilerplate with JWT auth, logging and OpenAPI documentation.",
+      "searchNames": [
+        "api boilerplate"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SSL DV Certificate Annual",
+      "description": "Domain-validated SSL certificate for one year, issued for a client production website or API.",
+      "searchNames": [
+        "ssl certificate"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "USB Software Installation Drive 32 GB",
+      "description": "Branded USB drive preloaded with a client's desktop installer, license file and setup guide.",
+      "searchNames": [
+        "pendrive software"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85235100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Printed Software User Manual Set",
+      "description": "Printed A4 user and admin manuals handed over with a custom software go-live.",
+      "searchNames": [
+        "user manual"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Logitech MK270 Wireless Keyboard Mouse Combo",
+      "description": "Wireless keyboard and mouse combo supplied with developer workstations or client training rooms.",
+      "searchNames": [
+        "keyboard mouse"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Logitech"
+      ],
+      "hsnCode": "84716060",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seagate 2 TB External Backup Drive",
+      "description": "Portable 2 TB drive used for source-code archives, database dumps and client handover backups.",
+      "searchNames": [
+        "external hard disk"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Seagate"
+      ],
+      "hsnCode": "84717020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Custom Web Application Development",
+      "description": "Design and build a custom browser application for Indian business workflows, including admin screens and reports.",
+      "searchNames": [
+        "web app development"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Android Mobile App Development",
+      "description": "Native Android app development with Play Store listing support and device testing on common Indian handsets.",
+      "searchNames": [
+        "android app"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "iOS Mobile App Development",
+      "description": "Native iPhone app development with TestFlight builds and App Store submission support.",
+      "searchNames": [
+        "iphone app"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cross-Platform Flutter App Development",
+      "description": "Single Flutter codebase for Android and iOS with shared business logic and store builds.",
+      "searchNames": [
+        "flutter app"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Desktop Application Development",
+      "description": "Windows desktop application for billing, inventory or shop-floor use, including installer packaging.",
+      "searchNames": [
+        "desktop software"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "REST API Design and Development",
+      "description": "Design and implement REST APIs with authentication, validation and integration documentation.",
+      "searchNames": [
+        "api development"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microservices Architecture Implementation",
+      "description": "Split a monolith or greenfield system into independently deployable services with API gateways.",
+      "searchNames": [
+        "microservices"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SaaS Product MVP Build",
+      "description": "Build a minimum viable SaaS product with signup, billing hooks, tenant isolation and an admin console.",
+      "searchNames": [
+        "saas mvp"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "E-Commerce Website Development",
+      "description": "Custom online store with catalogue, cart, Indian payment gateway and GST invoice flow.",
+      "searchNames": [
+        "ecommerce development"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ERP Module Customisation",
+      "description": "Customise inventory, purchase, sales or production modules on an existing ERP for an Indian manufacturer or trader.",
+      "searchNames": [
+        "erp customisation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CRM Implementation and Customisation",
+      "description": "Configure and extend a CRM for leads, follow-ups, quotations and after-sales for Indian sales teams.",
+      "searchNames": [
+        "crm setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Payment Gateway Integration",
+      "description": "Integrate Razorpay, PayU, Cashfree or similar gateways with success, failure and refund webhooks.",
+      "searchNames": [
+        "razorpay integration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "UPI and Bharat QR Payment Integration",
+      "description": "Add UPI collect, intent and Bharat QR payment flows to a website or mobile app.",
+      "searchNames": [
+        "upi integration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST E-Invoice API Integration",
+      "description": "Connect billing software to GST e-invoice and e-way bill APIs used by Indian businesses.",
+      "searchNames": [
+        "einvoice integration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aadhaar eKYC Integration Advisory",
+      "description": "Implement Aadhaar-based eKYC or offline KYC flows in line with UIDAI partner requirements.",
+      "searchNames": [
+        "ekyc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "WhatsApp Business API Integration",
+      "description": "Connect order updates, OTPs and support messages through the WhatsApp Business API.",
+      "searchNames": [
+        "whatsapp api"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SMS Gateway Integration",
+      "description": "Integrate transactional SMS for OTPs and alerts with DLT template registration support.",
+      "searchNames": [
+        "sms gateway"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Third-Party Logistics API Integration",
+      "description": "Connect Shiprocket, Delhivery or similar courier APIs for pickup, tracking and NDR handling.",
+      "searchNames": [
+        "courier api"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Legacy Software Modernisation",
+      "description": "Rewrite or wrap ageing Visual Basic, PHP or desktop systems into a supported web stack.",
+      "searchNames": [
+        "legacy modernisation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Database Design and Optimisation",
+      "description": "Schema design, indexing and query tuning for MySQL, PostgreSQL or SQL Server workloads.",
+      "searchNames": [
+        "database tuning"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Migration for Custom Software",
+      "description": "Move an on-premise application to AWS, Azure or Google Cloud with backup and cutover planning.",
+      "searchNames": [
+        "cloud migration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CI/CD Pipeline Setup",
+      "description": "Set up automated build, test and deploy pipelines using GitHub Actions, GitLab CI or Jenkins.",
+      "searchNames": [
+        "cicd"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Manual Software Testing Cycle",
+      "description": "Structured manual test cycle covering functional, regression and UAT support for a release.",
+      "searchNames": [
+        "software testing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Automated Test Suite Development",
+      "description": "Write automated UI and API tests for critical journeys and include them in the release pipeline.",
+      "searchNames": [
+        "automation testing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Performance and Load Testing",
+      "description": "Load-test a website or API against expected Indian festival or salary-day traffic and report bottlenecks.",
+      "searchNames": [
+        "load testing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Code Review and Architecture Audit",
+      "description": "Independent review of source code, architecture and security hygiene with a written findings report.",
+      "searchNames": [
+        "code audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "UI UX Design for Software Products",
+      "description": "Wireframes, visual design and clickable prototypes for web or mobile product screens.",
+      "searchNames": [
+        "ui ux design"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Software Requirement Discovery Workshop",
+      "description": "Facilitated workshop to capture processes, users, reports and integrations before estimation.",
+      "searchNames": [
+        "requirement workshop"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Agile Project Delivery Sprint",
+      "description": "Two-week delivery sprint with planning, development, demo and retrospective for an ongoing product.",
+      "searchNames": [
+        "agile sprint"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dedicated Developer Monthly Retainer",
+      "description": "Named full-time developer allocated to a client backlog for one calendar month.",
+      "searchNames": [
+        "dedicated developer"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Application Maintenance and Support AMC",
+      "description": "Annual maintenance covering bug fixes, minor enhancements and weekday support hours.",
+      "searchNames": [
+        "software amc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Production Incident Support",
+      "description": "On-call investigation and hotfix for a live application outage or payment failure.",
+      "searchNames": [
+        "production support"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Software Deployment and Go-Live",
+      "description": "Production deployment, smoke tests, rollback plan and go-live support for a release.",
+      "searchNames": [
+        "go live"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "User Training for Custom Software",
+      "description": "Hands-on training for client staff on admin, billing or operations screens.",
+      "searchNames": [
+        "software training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Technical Documentation and Runbooks",
+      "description": "Write admin guides, API docs and operations runbooks for handover to the client IT team.",
+      "searchNames": [
+        "technical documentation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Source Code Escrow and Handover",
+      "description": "Package repositories, credentials checklist and build instructions for client ownership transfer.",
+      "searchNames": [
+        "code handover"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "WordPress Plugin Development",
+      "description": "Custom WordPress plugin for memberships, bookings or Indian payment and GST needs.",
+      "searchNames": [
+        "wordpress plugin"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shopify App or Theme Customisation",
+      "description": "Customise a Shopify theme or private app for catalogue, checkout and Indian shipping rules.",
+      "searchNames": [
+        "shopify development"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Progressive Web App Development",
+      "description": "Installable PWA with offline catalogue and push notifications for mobile-first Indian users.",
+      "searchNames": [
+        "pwa"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chatbot Development for Customer Support",
+      "description": "Rule-based or LLM-assisted chatbot for FAQs, order status and lead capture on web or WhatsApp.",
+      "searchNames": [
+        "chatbot"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IoT Device Dashboard Development",
+      "description": "Web dashboard to monitor sensors, machines or GPS devices with alerts and historical charts.",
+      "searchNames": [
+        "iot dashboard"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blockchain Proof of Concept",
+      "description": "Limited proof of concept for document hashing, supply-chain tracking or tokenised records.",
+      "searchNames": [
+        "blockchain poc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Low-Code Internal Tool Build",
+      "description": "Build an internal approval or operations tool on a low-code platform with role-based access.",
+      "searchNames": [
+        "low code"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Software Localization for Indian Languages",
+      "description": "Add Hindi and other Indian language UI strings, date formats and invoice layouts.",
+      "searchNames": [
+        "hindi localisation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Accessibility Audit for Web Apps",
+      "description": "Review a web application against WCAG basics and fix keyboard, contrast and screen-reader issues.",
+      "searchNames": [
+        "accessibility audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Open Source License Compliance Review",
+      "description": "Inventory third-party libraries and flag GPL or commercial license obligations before a client release.",
+      "searchNames": [
+        "license review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onsite Discovery at Client Office",
+      "description": "Half-day onsite session to observe current software, hardware and staff workflows.",
+      "searchNames": [
+        "onsite discovery"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Remote Pair Programming Session",
+      "description": "Scheduled remote pairing session to unblock a client developer on a specific module.",
+      "searchNames": [
+        "pair programming"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Staging Environment Setup",
+      "description": "Provision a staging server that mirrors production for UAT and client demos.",
+      "searchNames": [
+        "staging server"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Backup and Disaster Recovery Setup",
+      "description": "Configure automated database backups, restore drills and a documented recovery time objective.",
+      "searchNames": [
+        "disaster recovery"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Single Sign-On Integration",
+      "description": "Integrate Google Workspace, Microsoft Entra ID or similar SSO for a business application.",
+      "searchNames": [
+        "sso"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multi-Tenant SaaS Architecture Review",
+      "description": "Review tenant isolation, billing and data residency for a multi-customer SaaS product.",
+      "searchNames": [
+        "multi tenant"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mobile App Store Listing Support",
+      "description": "Prepare Play Store and App Store listings, screenshots, privacy policy links and review replies.",
+      "searchNames": [
+        "app store listing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Software Estimation and Proposal",
+      "description": "Fixed-scope estimate covering modules, timeline, assumptions and commercial proposal.",
+      "searchNames": [
+        "software quotation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hackathon or Prototype Sprint",
+      "description": "One-week prototype sprint to validate a product idea with a clickable or working demo.",
+      "searchNames": [
+        "prototype sprint"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Quality Assurance Retainer",
+      "description": "Monthly QA retainer covering regression packs, release sign-off and defect triage.",
+      "searchNames": [
+        "qa retainer"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,958 @@
+{
+  "products": [
+    {
+      "name": "Engine Oil 3.5 Litre Petrol",
+      "description": "3.5-litre pack of petrol-engine oil for hatchbacks and sedans.",
+      "searchNames": [
+        "car engine oil"
+      ],
+      "categories": [
+        "Oils & Fluids",
+        "Car Accessories"
+      ],
+      "brands": [
+        "Castrol",
+        "Mobil 1"
+      ],
+      "hsnCode": "271019"
+    },
+    {
+      "name": "Engine Oil 5 Litre Diesel",
+      "description": "5-litre pack of diesel-engine oil for passenger cars.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids",
+        "Car Accessories"
+      ],
+      "brands": [
+        "Castrol"
+      ],
+      "hsnCode": "271019"
+    },
+    {
+      "name": "Engine Oil Filter Car",
+      "description": "Spin-on engine oil filter for passenger cars.",
+      "searchNames": [
+        "car oil filter"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "842123"
+    },
+    {
+      "name": "Air Filter Car",
+      "description": "Engine air filter for hatchbacks and sedans.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "842131"
+    },
+    {
+      "name": "Cabin AC Filter",
+      "description": "Cabin pollen filter for car air-conditioning.",
+      "searchNames": [
+        "ac filter"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "842139"
+    },
+    {
+      "name": "Fuel Filter Diesel Car",
+      "description": "Diesel fuel filter for passenger cars.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "842123"
+    },
+    {
+      "name": "Spark Plug Set Petrol Car",
+      "description": "Set of spark plugs for a four-cylinder petrol car.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [
+        "Bosch Automotive"
+      ],
+      "hsnCode": "8511"
+    },
+    {
+      "name": "Front Brake Pad Set Car",
+      "description": "Front disc brake pad set for passenger cars.",
+      "searchNames": [
+        "car brake pad"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [
+        "Bosch Automotive"
+      ],
+      "hsnCode": "870830"
+    },
+    {
+      "name": "Rear Brake Shoe Set Car",
+      "description": "Rear drum brake shoe set for passenger cars.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "870830"
+    },
+    {
+      "name": "Brake Fluid DOT 4",
+      "description": "DOT 4 brake fluid bottle for passenger cars.",
+      "searchNames": [
+        "brake oil"
+      ],
+      "categories": [
+        "Oils & Fluids",
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "381900"
+    },
+    {
+      "name": "Coolant Concentrate 1 Litre",
+      "description": "Engine coolant concentrate for radiator top-up or refill.",
+      "searchNames": [
+        "coolant"
+      ],
+      "categories": [
+        "Oils & Fluids",
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "382000"
+    },
+    {
+      "name": "Windshield Washer Fluid",
+      "description": "Ready-to-use windshield washer fluid.",
+      "searchNames": [],
+      "categories": [
+        "Oils & Fluids",
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Wiper Blade Pair",
+      "description": "Pair of front windshield wiper blades.",
+      "searchNames": [
+        "wiper"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [
+        "Bosch Automotive"
+      ],
+      "hsnCode": "851240"
+    },
+    {
+      "name": "Car Battery 12V",
+      "description": "12-volt car battery for hatchbacks and sedans.",
+      "searchNames": [
+        "car battery"
+      ],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [
+        "Exide"
+      ],
+      "hsnCode": "8507"
+    },
+    {
+      "name": "Headlight Bulb Car H4",
+      "description": "H4 halogen headlight bulb for passenger cars.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8539"
+    },
+    {
+      "name": "Tubeless Car Tyre 165/80 R14",
+      "description": "Tubeless passenger-car tyre size 165/80 R14.",
+      "searchNames": [
+        "car tyre"
+      ],
+      "categories": [
+        "Tyres",
+        "Car Accessories"
+      ],
+      "brands": [
+        "Bridgestone",
+        "Michelin"
+      ],
+      "hsnCode": "4011"
+    },
+    {
+      "name": "Tubeless Car Tyre 185/65 R15",
+      "description": "Tubeless passenger-car tyre size 185/65 R15.",
+      "searchNames": [],
+      "categories": [
+        "Tyres",
+        "Car Accessories"
+      ],
+      "brands": [
+        "Bridgestone"
+      ],
+      "hsnCode": "4011"
+    },
+    {
+      "name": "Alloy Wheel 14 Inch",
+      "description": "14-inch alloy wheel for compatible hatchbacks.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "870870"
+    },
+    {
+      "name": "Car Polish 500 ml",
+      "description": "Liquid polish for car paint.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "3405"
+    },
+    {
+      "name": "Car Shampoo 1 Litre",
+      "description": "Car wash shampoo concentrate.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Microfiber Cloth Pack",
+      "description": "Pack of microfiber cloths for interior and paint care.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Car Perfume",
+      "description": "Dashboard car perfume.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "3307"
+    },
+    {
+      "name": "Seat Cover Set",
+      "description": "Fabric seat-cover set for a hatchback.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "870899"
+    },
+    {
+      "name": "Floor Mat Set Car",
+      "description": "Rubber floor-mat set for a passenger car.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4016"
+    },
+    {
+      "name": "Horn Car 12V",
+      "description": "12-volt horn pair for passenger cars.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "851230"
+    },
+    {
+      "name": "Fuse Assortment Car",
+      "description": "Assorted blade fuses for passenger cars.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "853610"
+    },
+    {
+      "name": "Radiator Hose Upper",
+      "description": "Upper radiator hose for compatible passenger cars.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "4009"
+    },
+    {
+      "name": "Clutch Plate Car",
+      "description": "Clutch plate for a manual passenger car.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "870893"
+    },
+    {
+      "name": "Timing Belt Kit",
+      "description": "Timing belt kit with tensioner for compatible engines.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "4010"
+    },
+    {
+      "name": "Wheel Alignment Weights Pack",
+      "description": "Clip-on wheel weights used during balancing.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7806"
+    },
+    {
+      "name": "Puncture Repair Kit Car",
+      "description": "Tubeless puncture repair kit for passenger cars.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4016"
+    },
+    {
+      "name": "Jump Start Cable Set",
+      "description": "Booster cable set for jump-starting a car battery.",
+      "searchNames": [],
+      "categories": [
+        "Car Accessories",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "8544"
+    }
+  ],
+  "services": [
+    {
+      "name": "Periodic Car Service",
+      "description": "Scheduled periodic service covering oil, filters, fluids and a safety inspection.",
+      "searchNames": [
+        "car service",
+        "gaadi service"
+      ],
+      "categories": [
+        "Car Workshop Services",
+        "Automotive"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Engine Oil and Filter Change",
+      "description": "Engine oil drain, refill and oil-filter replacement.",
+      "searchNames": [
+        "car oil change"
+      ],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Air Filter Replacement Car",
+      "description": "Replacement of the engine air filter.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Cabin Filter Replacement",
+      "description": "Replacement of the cabin AC pollen filter.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Fuel Filter Replacement Car",
+      "description": "Replacement of the diesel or petrol fuel filter.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Spark Plug Replacement Car",
+      "description": "Replacement of petrol-engine spark plugs.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Brake Pad Replacement Car",
+      "description": "Replacement of front or rear brake pads.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Brake Shoe Replacement Car",
+      "description": "Replacement of rear drum brake shoes.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Brake Fluid Replacement Car",
+      "description": "Brake-fluid flush and bleed.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Wheel Alignment",
+      "description": "Computerised wheel alignment of a passenger car.",
+      "searchNames": [
+        "alignment"
+      ],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Wheel Balancing",
+      "description": "Wheel balancing of all four car wheels.",
+      "searchNames": [
+        "balancing"
+      ],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Tyre Rotation",
+      "description": "Rotation of car tyres to even out wear.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Tyre Replacement Car",
+      "description": "Fitment of a new passenger-car tyre.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Puncture Repair Car",
+      "description": "Tubeless puncture repair on a car tyre.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Battery Testing and Replacement",
+      "description": "Battery health test and replacement if required.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "AC Gas Refill Car",
+      "description": "Air-conditioning leak check and refrigerant refill.",
+      "searchNames": [
+        "car ac gas"
+      ],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "AC Service Car",
+      "description": "AC cooling check, filter clean and condenser wash.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Coolant Flush Car",
+      "description": "Radiator flush and coolant refill.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Clutch Replacement Car",
+      "description": "Clutch plate, pressure plate and release bearing replacement.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Timing Belt Replacement",
+      "description": "Timing belt and tensioner replacement.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Engine Scanning Diagnostics",
+      "description": "OBD scan and fault-code diagnosis.",
+      "searchNames": [
+        "car scanning"
+      ],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Engine Decarbonising",
+      "description": "Intake and throttle-body cleaning for petrol engines.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Diesel Injector Cleaning",
+      "description": "Diesel injector cleaning and idle check.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Suspension Inspection",
+      "description": "Inspection of shocks, bushes and ball joints.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Shock Absorber Replacement",
+      "description": "Replacement of front or rear shock absorbers.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Wheel Bearing Replacement Car",
+      "description": "Replacement of a front or rear wheel bearing.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Headlight Restoration",
+      "description": "Cleaning and restoration of fogged headlamp lenses.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Wiper Blade Replacement",
+      "description": "Replacement of front wiper blades.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Car Wash Exterior",
+      "description": "Exterior foam wash and tyre dressing.",
+      "searchNames": [
+        "car wash"
+      ],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Car Interior Vacuum",
+      "description": "Interior vacuum, dashboard wipe and glass clean.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Car Detailing Full",
+      "description": "Full interior and exterior detailing with polish.",
+      "searchNames": [
+        "car detailing"
+      ],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Denting and Painting Panel",
+      "description": "Dent repair and paint of one body panel.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Windshield Replacement Assist",
+      "description": "Assistance coordinating windshield replacement.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Insurance Claim Estimate Car",
+      "description": "Damage estimate and photos for a motor insurance claim.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Pickup and Drop Car Service",
+      "description": "Pickup and drop of the car for workshop service.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Roadside Breakdown Car",
+      "description": "On-site help for battery, puncture or minor starting trouble.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Jump Start Car",
+      "description": "Jump start of a discharged car battery.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Pre Purchase Car Inspection",
+      "description": "Used-car inspection covering engine, body, AC and documents.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    },
+    {
+      "name": "PUC Assistance Car",
+      "description": "Assistance preparing the car for a pollution check.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "CNG Kit Inspection",
+      "description": "Inspection of a fitted CNG kit, leaks and filter.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Silencer and Exhaust Check",
+      "description": "Inspection and repair advice for silencer and exhaust leaks.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Power Window Repair",
+      "description": "Diagnosis and repair of a faulty power window.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Central Locking Repair",
+      "description": "Diagnosis and repair of central locking faults.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Horn and Light Repair Car",
+      "description": "Repair of horn, headlight and indicator faults.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Radiator Repair Car",
+      "description": "Radiator leak check and repair or replacement advice.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Gear Oil Change Manual Car",
+      "description": "Manual gearbox oil replacement.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Automatic Transmission Fluid Check",
+      "description": "ATF level check and top-up on automatic cars.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Underbody Anti Rust Coating",
+      "description": "Underbody anti-rust coating application.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Ceramic Coating Consult",
+      "description": "Consultation and surface prep advice for ceramic coating.",
+      "searchNames": [],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Annual Maintenance Contract Car",
+      "description": "Enrolment into a yearly maintenance contract covering scheduled services.",
+      "searchNames": [
+        "amc car"
+      ],
+      "categories": [
+        "Car Workshop Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998714"
+    }
+  ],
+  "packages": []
+}

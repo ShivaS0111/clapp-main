@@ -1,0 +1,866 @@
+{
+  "products": [
+    {
+      "name": "GST Tax Invoice Book",
+      "description": "Printed GST tax invoice book for small traders.",
+      "searchNames": [
+        "invoice book"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "Cash Book Register",
+      "description": "Ruled cash book for daily receipts and payments.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "Ledger Book",
+      "description": "Bound ledger for account-wise posting.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "Payment Voucher Pad",
+      "description": "Pad of payment vouchers for petty cash.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48209090"
+    },
+    {
+      "name": "Receipt Voucher Pad",
+      "description": "Pad of receipt vouchers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48209090"
+    },
+    {
+      "name": "Journal Register",
+      "description": "Journal register for accounting entries.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "Attendance Register",
+      "description": "Staff attendance register used with payroll work.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010"
+    },
+    {
+      "name": "GST Return File Folder",
+      "description": "Folder for storing GST returns and challans.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48209090"
+    }
+  ],
+  "services": [
+    {
+      "name": "Monthly Bookkeeping",
+      "description": "Record monthly sales, purchases, bank and cash.",
+      "searchNames": [
+        "bookkeeping"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Quarterly Bookkeeping",
+      "description": "Bring books up to date for a quarter.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Annual Accounts Finalisation",
+      "description": "Finalise books, P&L and balance sheet.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "GST Registration",
+      "description": "Apply for new GST registration.",
+      "searchNames": [
+        "GST registration"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GSTR-1 Filing",
+      "description": "Prepare and file GSTR-1.",
+      "searchNames": [
+        "GSTR-1"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GSTR-3B Filing",
+      "description": "Prepare and file GSTR-3B.",
+      "searchNames": [
+        "GSTR-3B",
+        "GST filing"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GSTR-9 Annual Return",
+      "description": "Prepare and file GSTR-9.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GSTR-9C Reconciliation",
+      "description": "Prepare GSTR-9C reconciliation statement.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GST Amendment",
+      "description": "Amend GST registration particulars.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GST Cancellation",
+      "description": "Apply for GST registration cancellation.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GST LUT Filing",
+      "description": "File letter of undertaking for export without IGST.",
+      "searchNames": [
+        "LUT"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GST Refund Application",
+      "description": "Prepare and file a GST refund.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "E-Invoice Setup",
+      "description": "Set up e-invoicing for an eligible business.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "E-Way Bill Generation",
+      "description": "Generate e-way bills for outbound goods.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ITR-1 Filing",
+      "description": "File ITR-1 for a salaried individual.",
+      "searchNames": [
+        "ITR-1",
+        "ITR filing"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ITR-2 Filing",
+      "description": "File ITR-2 with capital gains or multiple houses.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ITR-3 Filing",
+      "description": "File ITR-3 for business or profession.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ITR-4 Filing",
+      "description": "File ITR-4 under presumptive tax.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ITR-5 Filing",
+      "description": "File ITR-5 for a firm or LLP.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ITR-6 Filing",
+      "description": "File ITR-6 for a company.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ITR-7 Filing",
+      "description": "File ITR-7 for a trust or institution.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "TDS Return 24Q",
+      "description": "Prepare and file quarterly 24Q salary TDS.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "TDS Return 26Q",
+      "description": "Prepare and file quarterly 26Q non-salary TDS.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "TDS Return 27Q",
+      "description": "Prepare and file 27Q for non-resident payments.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "TDS Payment Challan",
+      "description": "Compute and help pay monthly TDS.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Form 16 Issue Support",
+      "description": "Prepare Form 16 for employees.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Form 16A Issue Support",
+      "description": "Prepare Form 16A for deductees.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Lower TDS Certificate Help",
+      "description": "Help apply for a lower deduction certificate.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Advance Tax Computation",
+      "description": "Compute advance tax for the year.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Tax Audit 44AB",
+      "description": "Conduct tax audit under section 44AB.",
+      "searchNames": [
+        "tax audit"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Income Tax Notice Reply",
+      "description": "Prepare a reply to an income tax notice.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Income Tax Scrutiny Support",
+      "description": "Support scrutiny proceedings with papers.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Income Tax Appeal Support",
+      "description": "Prepare papers for a CIT(A) appeal.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Rectification 154 Request",
+      "description": "File a rectification request under section 154.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ROC Annual Filing Company",
+      "description": "File AOC-4 and MGT-7 for a company.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998224"
+    },
+    {
+      "name": "DIR-3 KYC Filing",
+      "description": "File DIR-3 KYC for a director.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998224"
+    },
+    {
+      "name": "Company Incorporation",
+      "description": "Incorporate a private limited company.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998224"
+    },
+    {
+      "name": "LLP Incorporation",
+      "description": "Incorporate a limited liability partnership.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998224"
+    },
+    {
+      "name": "OPC Incorporation",
+      "description": "Incorporate a one person company.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998224"
+    },
+    {
+      "name": "Partnership Deed Drafting",
+      "description": "Draft a partnership deed.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998224"
+    },
+    {
+      "name": "Udyam MSME Registration",
+      "description": "Register a business on Udyam.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "IEC Registration",
+      "description": "Apply for importer exporter code.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Payroll Processing Monthly",
+      "description": "Process monthly payroll, payslips and deductions.",
+      "searchNames": [
+        "payroll"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "PF Return Filing",
+      "description": "Prepare and file monthly PF returns.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ESI Return Filing",
+      "description": "Prepare and file monthly ESI returns.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Professional Tax Filing",
+      "description": "File professional tax returns.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Statutory Audit Company",
+      "description": "Conduct statutory audit of a company.",
+      "searchNames": [
+        "statutory audit"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 960,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Internal Audit Quarterly",
+      "description": "Conduct a quarterly internal audit.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Stock Audit for Bank",
+      "description": "Conduct stock audit for a bank borrower.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998221"
+    },
+    {
+      "name": "Project Report for Loan",
+      "description": "Prepare a project report for a bank loan.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "CMA Data for Bank",
+      "description": "Prepare CMA data for a working capital limit.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Net Worth Certificate",
+      "description": "Issue a net worth certificate.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Turnover Certificate",
+      "description": "Issue a turnover certificate.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Utilisation Certificate",
+      "description": "Issue a utilisation certificate for a grant or loan.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Tally Setup and Training",
+      "description": "Set up Tally and train staff on vouchers.",
+      "searchNames": [
+        "Tally"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Accounting Software Setup",
+      "description": "Set up cloud accounting software for a client.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Bank Reconciliation",
+      "description": "Reconcile bank statements with books.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "GSTR-2B Reconciliation",
+      "description": "Reconcile purchase register with GSTR-2B.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "26AS and AIS Reconciliation",
+      "description": "Reconcile 26AS and AIS with books.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Virtual CFO Monthly",
+      "description": "Monthly virtual CFO review and MIS.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Startup DPIIT Recognition Help",
+      "description": "Help apply for DPIIT startup recognition.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Trust 12A Registration Help",
+      "description": "Help apply for 12A registration.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Trust 80G Registration Help",
+      "description": "Help apply for 80G registration.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "NRI Tax Return Filing",
+      "description": "File an income tax return for an NRI.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Capital Gains Computation Firm",
+      "description": "Compute capital gains on shares or property.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Due Diligence Accounting",
+      "description": "Accounting due diligence for a transaction.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998221"
+    },
+    {
+      "name": "MIS Report Monthly",
+      "description": "Prepare monthly MIS for management.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Walk-in Tax Consultation",
+      "description": "Walk-in consultation on ITR or GST.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998223"
+    }
+  ],
+  "packages": []
+}

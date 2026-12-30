@@ -1,0 +1,871 @@
+{
+  "products": [
+    {
+      "name": "Gold Loan Packet Pouch",
+      "description": "Tamper-evident pouch used when gold is pledged for a loan.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "39232990"
+    },
+    {
+      "name": "SHG Passbook",
+      "description": "Passbook issued to a self-help group member.",
+      "searchNames": [
+        "SHG passbook"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Loan Repayment Card",
+      "description": "Printed card recording weekly or monthly repayments.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    }
+  ],
+  "services": [
+    {
+      "name": "Joint Liability Group Loan",
+      "description": "Process a JLG loan for income generation.",
+      "searchNames": [
+        "JLG loan"
+      ],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Self Help Group Loan",
+      "description": "Process an SHG bank linkage loan.",
+      "searchNames": [
+        "SHG loan"
+      ],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Individual Micro Enterprise Loan",
+      "description": "Process an individual micro enterprise loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Income Generation Loan",
+      "description": "Loan for a small income-generating activity.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Dairy Animal Loan",
+      "description": "Loan to buy a cow or buffalo for dairy.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Goat Rearing Loan",
+      "description": "Loan for goat rearing.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Poultry Micro Loan",
+      "description": "Loan for a small poultry unit.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Kirana Shop Loan",
+      "description": "Loan to stock a neighbourhood kirana shop.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Vegetable Vendor Loan",
+      "description": "Loan for a vegetable cart or stall.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Street Vendor Loan Support",
+      "description": "Help apply for a street vendor loan such as PM SVANidhi.",
+      "searchNames": [
+        "SVANidhi"
+      ],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Artisan Tool Loan",
+      "description": "Loan for artisan tools and raw material.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Weaver Loom Loan",
+      "description": "Loan for a handloom or powerloom weaver.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Tailor Machine Loan",
+      "description": "Loan to buy a sewing machine for livelihood.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Livelihood Two Wheeler Loan",
+      "description": "Loan for a two-wheeler used for work.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Gold Loan Processing Support MFI",
+      "description": "Help process a gold loan with appraisal support.",
+      "searchNames": [
+        "gold loan"
+      ],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Emergency Micro Loan",
+      "description": "Small emergency loan for a member.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Education Micro Loan",
+      "description": "Small loan for school fees or books.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Sanitation Loan",
+      "description": "Loan for a household toilet.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Housing Micro Loan",
+      "description": "Small loan for house repair or extension.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Water Connection Loan",
+      "description": "Loan for a household water connection.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Solar Lamp Loan",
+      "description": "Loan for a solar home lamp or kit.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "LPG Connection Loan",
+      "description": "Loan for an LPG connection and stove.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Crop Input Loan",
+      "description": "Loan for seeds, fertiliser and crop inputs.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Micro Savings Account Support",
+      "description": "Help open a small savings account.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Micro Recurring Deposit",
+      "description": "Open a small recurring deposit.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Micro Life Insurance Enrolment",
+      "description": "Enrol a member in micro life cover.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Micro Health Insurance Enrolment",
+      "description": "Enrol a member in micro health cover.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Credit Life Cover Enrolment",
+      "description": "Enrol credit life cover linked to a micro loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Financial Literacy Session",
+      "description": "Group session on savings, loans and insurance.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Centre Meeting Collection",
+      "description": "Weekly centre meeting and repayment collection.",
+      "searchNames": [
+        "centre meeting"
+      ],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Group Meeting SHG",
+      "description": "Monthly SHG meeting for savings and loan decisions.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Member KYC Collection",
+      "description": "Collect KYC for a new microfinance member.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Aadhaar Enrolment Support",
+      "description": "Help a member complete Aadhaar seeding.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Bank Linkage for SHG",
+      "description": "Help an SHG open and operate a bank account.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "BC Sakhi Doorstep Service",
+      "description": "Business correspondent doorstep banking for members.",
+      "searchNames": [
+        "BC sakhi"
+      ],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Doorstep Loan Repayment",
+      "description": "Collect loan repayment at the member's doorstep.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Loan Prepayment Micro",
+      "description": "Accept prepayment of a micro loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Top-up Micro Loan",
+      "description": "Process a top-up on a performing micro loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Repeat Cycle Loan",
+      "description": "Process the next cycle loan for a good borrower.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Graduation MSME Loan",
+      "description": "Larger loan for a member graduating to MSME.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Mudra Shishu Loan Support",
+      "description": "Help process a Mudra Shishu loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Mudra Kishore Loan Support",
+      "description": "Help process a Mudra Kishore loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Mudra Tarun Loan Support",
+      "description": "Help process a Mudra Tarun loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Women Entrepreneur Loan",
+      "description": "Loan for a woman-owned micro enterprise.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Disability Livelihood Loan",
+      "description": "Livelihood loan for a person with disability.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Utilisation Check Visit",
+      "description": "Visit to check that the loan was used as declared.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Business Training for Members",
+      "description": "Short training on pricing and stock for members.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997119"
+    },
+    {
+      "name": "SHG Bookkeeping Support",
+      "description": "Help an SHG keep savings and loan books.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Market Linkage Support",
+      "description": "Connect member products to a local market.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Insurance Claim Support Micro",
+      "description": "Help a member file a micro insurance claim.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Death Claim Credit Life",
+      "description": "Process a credit life claim after a borrower death.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Hospital Cash Claim Micro",
+      "description": "Help file a hospital cash micro claim.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Cattle Insurance Micro",
+      "description": "Enrol cattle insurance for a dairy member.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "997152"
+    },
+    {
+      "name": "APY Enrolment Micro",
+      "description": "Enrol a member in Atal Pension Yojana.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997154"
+    },
+    {
+      "name": "PMJJBY Enrolment Micro",
+      "description": "Enrol a member in PMJJBY.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "PMSBY Enrolment Micro",
+      "description": "Enrol a member in PMSBY.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Sukanya Support Micro",
+      "description": "Help a member open Sukanya Samriddhi.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Jan Dhan Account Support",
+      "description": "Help a member open a Jan Dhan account.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Jan Dhan Overdraft Support",
+      "description": "Help apply for Jan Dhan overdraft.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "AePS Cash Withdrawal",
+      "description": "Aadhaar-enabled cash withdrawal at a BC point.",
+      "searchNames": [
+        "AePS"
+      ],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "AePS Cash Deposit",
+      "description": "Aadhaar-enabled cash deposit at a BC point.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Micro ATM Cash Service",
+      "description": "Cash withdrawal or balance enquiry on a micro ATM.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Domestic Remittance Micro",
+      "description": "Send a domestic remittance for a member.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Bill Payment at BC Point",
+      "description": "Pay electricity or other bills at a BC point.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Gold Packet Release",
+      "description": "Release pledged gold after loan closure.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Gold Loan Part Payment",
+      "description": "Accept part payment on a gold loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Interest Certificate Micro",
+      "description": "Issue an interest certificate for a micro loan.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Loan Closure NOC Micro",
+      "description": "Issue a no-dues letter after loan closure.",
+      "searchNames": [],
+      "categories": [
+        "Microfinance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    }
+  ],
+  "packages": []
+}

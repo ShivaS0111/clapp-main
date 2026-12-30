@@ -1,0 +1,1364 @@
+{
+  "businessTypeId": 46,
+  "businessTypeName": "Skill Development Center",
+  "businessTypeStatus": 1,
+  "description": "Trains in professional and technical skills.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Electrician Trade Toolkit",
+      "description": "Basic toolkit issued for electrician practicals.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Hand Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82060090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fitter Trade Toolkit",
+      "description": "Files, hacksaw and measuring tools for fitter practicals.",
+      "searchNames": [],
+      "categories": [
+        "Hand Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82060090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sewing Machine Beginner",
+      "description": "Domestic sewing machine for tailoring batches.",
+      "searchNames": [],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "84521000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tailoring Measuring Kit",
+      "description": "Tape, chalk and tracing wheel for tailoring.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "90178090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Beauty Practical Kit Student",
+      "description": "Student kit with brushes, sponges and a mixing bowl.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "96032900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hairdressing Practice Dummy",
+      "description": "Training dummy head for hairdressing practice.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "96180000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Welding Safety Goggles",
+      "description": "Safety goggles for welding practicals.",
+      "searchNames": [],
+      "categories": [
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "90049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Workshop Apron",
+      "description": "Protective apron for workshop trades.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62114300",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Shoes Pair",
+      "description": "Safety shoes for workshop batches.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "64034000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multimeter Digital",
+      "description": "Digital multimeter for electrical practicals.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "90303100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laptop for Skill Lab",
+      "description": "Entry laptop issued or sold for computer skill batches.",
+      "searchNames": [],
+      "categories": [
+        "Laptops"
+      ],
+      "brands": [],
+      "hsnCode": "84713010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Skill Course Workbook Electrician",
+      "description": "Printed workbook for the electrician course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Skill Course Workbook Tailoring",
+      "description": "Printed workbook for the tailoring course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Skill Course Workbook Beauty",
+      "description": "Printed workbook for the beauty therapist course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Skill Course Workbook Retail",
+      "description": "Printed workbook for the retail associate course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Skill Assessment Booklet",
+      "description": "Assessment booklet used for skill tests.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tool Box Plastic",
+      "description": "Portable toolbox for trade kits.",
+      "searchNames": [],
+      "categories": [
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Measuring Tape 5 m",
+      "description": "Steel measuring tape for workshop use.",
+      "searchNames": [],
+      "categories": [
+        "Hand Tools"
+      ],
+      "brands": [],
+      "hsnCode": "90178010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Practice Fabric 2 m",
+      "description": "Practice fabric for stitching exercises.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "52085200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "First Aid Kit Workshop",
+      "description": "Workshop first-aid kit for skill labs.",
+      "searchNames": [],
+      "categories": [
+        "First Aid"
+      ],
+      "brands": [],
+      "hsnCode": "30065000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Electrician skill course",
+      "description": "Electrician course with classroom theory and workshop practicals.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fitter skill course",
+      "description": "Fitter course covering marking, filing and assembly.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Welder skill course",
+      "description": "Welder course with safety and bead practice.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plumber skill course",
+      "description": "Plumber course covering pipes, fittings and fixtures.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Automotive service technician course",
+      "description": "Course on two-wheeler and car service basics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "AC and refrigeration technician course",
+      "description": "Course on AC installation and servicing basics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mobile phone repair course",
+      "description": "Course on diagnosis and common mobile repairs.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Computer hardware technician course",
+      "description": "Course on assembling and troubleshooting PCs.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CCTV installation course",
+      "description": "Course on camera mounting, cabling and DVR setup.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Solar panel technician course",
+      "description": "Course on rooftop solar installation basics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tailoring and dressmaking course",
+      "description": "Course on measurements, cutting and stitching.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fashion design skill course",
+      "description": "Skill course on garment construction and finishing.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Beauty therapist course",
+      "description": "Course on facials, cleanup and salon hygiene.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hairdresser skill course",
+      "description": "Course on cuts, blow-dry and basic colour.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Makeup artist skill course",
+      "description": "Course on day, party and bridal makeup.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mehendi artist course",
+      "description": "Course on bridal and Arabic mehendi patterns.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retail sales associate course",
+      "description": "Course on billing, display and customer handling.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Warehouse associate course",
+      "description": "Course on picking, packing and inventory basics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospitality front office course",
+      "description": "Course on reception, check-in and guest handling.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Food and beverage service course",
+      "description": "Course on restaurant service standards.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Housekeeping skill course",
+      "description": "Course on room cleaning and linen handling.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Healthcare general duty assistant",
+      "description": "GDA course covering patient support tasks.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home health aide course",
+      "description": "Course on home care for elderly clients.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Phlebotomy assistant course",
+      "description": "Course on sample collection assistance and hygiene.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Data entry operator course",
+      "description": "Course on typing speed and spreadsheet entry.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tally with GST skill course",
+      "description": "Skill course on Tally vouchers and GST invoices.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Digital literacy course",
+      "description": "Course on email, internet and office files.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spoken English for jobs course",
+      "description": "Job-oriented spoken English course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Employability skills module",
+      "description": "Module on CV, interview and workplace behaviour.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Entrepreneurship starter course",
+      "description": "Course on costing, registration and first sales.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic farming skill course",
+      "description": "Course on compost, nursery and organic practices.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dairy farming skill course",
+      "description": "Course on dairy animal care and milk hygiene.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Food processing skill course",
+      "description": "Course on pickle, jam and snack processing.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bakery skill course",
+      "description": "Course on bread, cookies and basic cakes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CNC operator foundation course",
+      "description": "Foundation course on CNC machine operation.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Quality inspector course",
+      "description": "Course on measurement, gauges and inspection sheets.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fire and safety skill course",
+      "description": "Course on fire extinguishers and site safety.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Driving skill theory and yard",
+      "description": "Theory plus yard practice for light motor vehicles.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online theory for electrician",
+      "description": "Online theory modules for the electrician course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online theory for beauty therapist",
+      "description": "Online theory modules for the beauty course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Skill assessment sitting",
+      "description": "Practical and viva assessment for a listed trade.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Certificate issuance skill course",
+      "description": "Issue of a skill-course completion certificate.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Apprenticeship facilitation",
+      "description": "Facilitation of an industry apprenticeship.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Placement assistance skill batch",
+      "description": "Placement assistance after a skill batch.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Recognition of prior learning assessment",
+      "description": "RPL assessment for experienced workers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weekend skill batch",
+      "description": "Weekend batch for a listed trade course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women skill batch tailoring",
+      "description": "Tailoring batch scheduled for women learners.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate upskilling batch",
+      "description": "Upskilling batch delivered for a company.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tool handling safety induction",
+      "description": "Induction on workshop tools and PPE.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Career counseling skill centre",
+      "description": "Counseling on trade choice and job roles.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Demo workshop skill centre",
+      "description": "Open demo workshop for a listed trade.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft skills for technicians",
+      "description": "Soft-skills session for trade graduates.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "On-the-job training week",
+      "description": "Supervised OJT week at a partner workshop.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Alumni refresher trade skill",
+      "description": "Refresher practical for past trade graduates.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hybrid skill classroom",
+      "description": "Trade theory online plus workshop days on campus.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,1172 @@
+{
+  "businessTypeId": 128,
+  "businessTypeName": "Corporate Advisory",
+  "businessTypeStatus": 1,
+  "description": "Advises on business strategy and mergers.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Board Resolution Template Pack",
+      "description": "Template pack of common board resolutions.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Share Transfer Form Kit",
+      "description": "Share transfer form kit.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Minutes Book Company",
+      "description": "Minutes book for company meetings.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Register of Members Book",
+      "description": "Register of members book.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Share Certificate Blank Pack",
+      "description": "Blank share certificate forms.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Due Diligence Checklist Corporate",
+      "description": "Corporate due diligence checklist.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Term Sheet Template",
+      "description": "Investment term sheet template.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SHA Template Pack",
+      "description": "Shareholders agreement template pack.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ESOP Scheme Template",
+      "description": "ESOP scheme template document.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Secretarial Calendar",
+      "description": "Secretarial compliance calendar.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49100000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Valuation Working Paper USB",
+      "description": "USB with valuation working papers.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "M and A Process Playbook",
+      "description": "Playbook for a typical M and A process.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "KYC Document Folder Corporate",
+      "description": "KYC folder for company filings.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Board Pack Folder",
+      "description": "Folder for board meeting packs.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Corporate Advisory Consultation",
+      "description": "Consultation on structure, funding or transactions.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Corporate Advisory Session",
+      "description": "Video advisory session for promoters.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Company Incorporation Advisory",
+      "description": "Advisory and filing support for company incorporation.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LLP Incorporation Advisory",
+      "description": "Advisory for LLP incorporation.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Business Restructuring Advisory",
+      "description": "Advisory on merger, demerger or hive-off.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Merger Scheme Support",
+      "description": "Support for a merger scheme and filings.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Acquisition Due Diligence Corporate",
+      "description": "Due diligence for an acquisition.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sell Side Advisory",
+      "description": "Sell-side advisory for a business sale.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buy Side Advisory",
+      "description": "Buy-side advisory for an acquisition.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Valuation of Business",
+      "description": "Business valuation for transaction or compliance.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Valuation of Shares",
+      "description": "Share valuation for transfer or ESOP.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fairness Opinion Support",
+      "description": "Support for a fairness opinion process.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fundraising Advisory Seed",
+      "description": "Advisory for a seed fundraising round.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fundraising Advisory Series A",
+      "description": "Advisory for a Series A round.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Term Sheet Negotiation Support",
+      "description": "Support to negotiate an investment term sheet.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SHA Negotiation Support",
+      "description": "Support to negotiate a shareholders agreement.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ESOP Scheme Design",
+      "description": "Design of an ESOP scheme.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cap Table Management Advisory",
+      "description": "Advisory on cap table and dilution.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Board Governance Advisory",
+      "description": "Advisory on board composition and charters.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Independent Director Search Support",
+      "description": "Support to identify independent directors.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Secretarial Compliance Monthly",
+      "description": "Monthly secretarial compliance support.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Annual ROC Filing Support",
+      "description": "Support for annual ROC filings.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Board Meeting Coordination",
+      "description": "Coordination of board meeting papers and minutes.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "AGM Coordination",
+      "description": "Coordination of annual general meeting.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 150,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "EGM Coordination",
+      "description": "Coordination of extraordinary general meeting.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Share Transfer Processing",
+      "description": "Processing of share transfer documents.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Share Allotment Filing",
+      "description": "Filing support for share allotment.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Increase of Authorised Capital",
+      "description": "Support to increase authorised capital.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Change of Registered Office",
+      "description": "Support for change of registered office.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Director Appointment Filing",
+      "description": "Filing support for director appointment.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Director Resignation Filing",
+      "description": "Filing support for director resignation.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "DIN KYC Support",
+      "description": "Support for director KYC.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Related Party Transaction Advisory",
+      "description": "Advisory on related party approvals.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "FEMA Compliance Advisory",
+      "description": "Advisory on FEMA filings for FDI or ODI.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "FDI Reporting Support",
+      "description": "Support for FDI reporting filings.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ODI Advisory",
+      "description": "Advisory on overseas direct investment.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Joint Venture Structuring",
+      "description": "Structuring of a joint venture.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Settlement Advisory Corporate",
+      "description": "Advisory on family settlement of business interests.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Succession Planning Corporate",
+      "description": "Succession planning for promoter families.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Insolvency Advisory Pre Pack",
+      "description": "Pre-pack insolvency advisory.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Debt Restructuring Advisory",
+      "description": "Advisory on debt restructuring with lenders.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Working Capital Advisory",
+      "description": "Advisory on working capital limits and covenants.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Credit Rating Advisory",
+      "description": "Advisory ahead of a credit rating exercise.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "IPO Readiness Assessment",
+      "description": "Readiness assessment for an IPO.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SME Exchange Listing Advisory",
+      "description": "Advisory on SME exchange listing.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Private Equity Readiness Review",
+      "description": "Readiness review for private equity investment.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Post Deal Integration Advisory",
+      "description": "Advisory after a completed transaction.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shareholder Dispute Advisory",
+      "description": "Advisory on shareholder disputes.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Retainer Month",
+      "description": "Monthly corporate advisory retainer.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Site Visit Corporate Diligence",
+      "description": "Site visit as part of corporate diligence.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Virtual Data Room Setup",
+      "description": "Setup of a virtual data room for a deal.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Information Memorandum Preparation",
+      "description": "Preparation of an information memorandum.",
+      "searchNames": [],
+      "categories": [
+        "Corporate Advisory Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998311",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

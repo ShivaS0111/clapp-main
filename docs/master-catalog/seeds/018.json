@@ -1,0 +1,941 @@
+{
+  "products": [
+    {
+      "name": "WordPress Business Theme License",
+      "description": "Premium WordPress theme license suitable for Indian SME brochure and service websites.",
+      "searchNames": [
+        "wordpress theme"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Shopify Theme License",
+      "description": "Licensed Shopify theme for a retail or D2C storefront with mobile-first layouts.",
+      "searchNames": [
+        "shopify theme"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Shopify"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "HTML Landing Page Template Pack",
+      "description": "Pack of responsive HTML landing page templates for campaigns, clinics and local businesses.",
+      "searchNames": [
+        "landing page template"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Elementor Pro Annual License",
+      "description": "Elementor Pro license for WordPress page building, popups and theme builder.",
+      "searchNames": [
+        "elementor"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Elementor"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Webflow Site Plan Annual",
+      "description": "Webflow site plan for hosting a designed marketing website with CMS collections.",
+      "searchNames": [
+        "webflow"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Webflow"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Stock Photo Commercial License Pack",
+      "description": "Commercial stock photo pack for website banners, team pages and service illustrations.",
+      "searchNames": [
+        "stock photos"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Premium Icon and Illustration Kit",
+      "description": "Licensed icon and illustration kit used across website UI, pitch decks and social creatives.",
+      "searchNames": [
+        "icon kit"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Google Workspace Business Starter Seat",
+      "description": "Google Workspace Business Starter mailbox and Drive seat set up with a new domain website.",
+      "searchNames": [
+        "google workspace"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Google"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Domain Name Registration .in Annual",
+      "description": "One-year .in domain registration commonly sold with a new business website.",
+      "searchNames": [
+        "dot in domain"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [],
+      "hsnCode": "998315"
+    },
+    {
+      "name": "Domain Name Registration .com Annual",
+      "description": "One-year .com domain registration for a brand or export-facing website.",
+      "searchNames": [
+        "dot com domain"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [],
+      "hsnCode": "998315"
+    },
+    {
+      "name": "Shared Hosting Annual Plan",
+      "description": "Shared Linux hosting plan with cPanel, email and SSL for a brochure website.",
+      "searchNames": [
+        "web hosting"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [],
+      "hsnCode": "998315"
+    },
+    {
+      "name": "SSL DV Certificate for Website",
+      "description": "Domain-validated SSL certificate installed on a client website for HTTPS.",
+      "searchNames": [
+        "ssl"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Website Maintenance USB Backup Drive",
+      "description": "USB drive with a full website backup, theme files and login handover sheet.",
+      "searchNames": [
+        "website backup"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85235100"
+    },
+    {
+      "name": "Printed Website Style Guide",
+      "description": "Printed brand and website style guide covering colours, type, buttons and image rules.",
+      "searchNames": [
+        "style guide"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Wix Premium Site Plan Annual",
+      "description": "Wix premium plan used when a small business wants a hosted site without self-managed servers.",
+      "searchNames": [
+        "wix"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Wix"
+      ],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Cookie Consent Banner Plugin License",
+      "description": "Licensed cookie and consent banner plugin configured for a client website.",
+      "searchNames": [
+        "cookie banner"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    }
+  ],
+  "services": [
+    {
+      "name": "Business Brochure Website Design",
+      "description": "Five to eight page brochure website for an Indian SME with services, about, gallery and contact.",
+      "searchNames": [
+        "brochure website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Corporate Website Design and Build",
+      "description": "Multi-section corporate website with leadership, careers, investor and media pages.",
+      "searchNames": [
+        "corporate website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "E-Commerce Website Design",
+      "description": "Online store design with catalogue, filters, cart, checkout and Indian payment options.",
+      "searchNames": [
+        "online store website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Landing Page Design for Campaigns",
+      "description": "Single conversion-focused landing page for ads, product launches or event registrations.",
+      "searchNames": [
+        "landing page"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Portfolio Website for Professionals",
+      "description": "Portfolio site for architects, photographers, doctors or consultants with project galleries.",
+      "searchNames": [
+        "portfolio website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Restaurant and Cafe Website Design",
+      "description": "Menu, gallery, location map and WhatsApp order enquiry website for a food business.",
+      "searchNames": [
+        "restaurant website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Clinic and Hospital Website Design",
+      "description": "Doctor profiles, departments, appointment request and health-package pages for a healthcare brand.",
+      "searchNames": [
+        "hospital website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Real Estate Project Microsite",
+      "description": "Project microsite with floor plans, amenities, location map and enquiry form for a builder.",
+      "searchNames": [
+        "real estate website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "School and College Website Design",
+      "description": "Admissions, academics, notices and parent login pages for an educational institution.",
+      "searchNames": [
+        "school website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "NGO and Trust Website Design",
+      "description": "Donation, programmes, annual reports and volunteer pages for a nonprofit.",
+      "searchNames": [
+        "ngo website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "WordPress Website Development",
+      "description": "Custom WordPress build with theme setup, plugins, forms and editor training.",
+      "searchNames": [
+        "wordpress website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Shopify Store Setup",
+      "description": "Shopify store setup with theme, collections, payments, shipping and GST invoice apps.",
+      "searchNames": [
+        "shopify store"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "WooCommerce Store Setup",
+      "description": "WooCommerce catalogue, checkout, shipping zones and Indian payment gateway setup.",
+      "searchNames": [
+        "woocommerce"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Webflow Website Build",
+      "description": "Design and publish a Webflow marketing site with CMS collections and interactions.",
+      "searchNames": [
+        "webflow website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Website Redesign and Rebrand",
+      "description": "Refresh an existing website's layout, content structure and visual identity.",
+      "searchNames": [
+        "website redesign"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Mobile Responsive Retrofit",
+      "description": "Make an older desktop website usable on Android phones and tablets common in India.",
+      "searchNames": [
+        "responsive website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "UI Design for Website Screens",
+      "description": "High-fidelity website UI screens in Figma covering desktop and mobile breakpoints.",
+      "searchNames": [
+        "website ui"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "UX Audit of Existing Website",
+      "description": "Heuristic review of navigation, forms, speed and conversion paths with a fix list.",
+      "searchNames": [
+        "ux audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Wireframing and Information Architecture",
+      "description": "Sitemap and wireframes that organise services, products and enquiry journeys.",
+      "searchNames": [
+        "wireframes"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Brand Identity for Website Launch",
+      "description": "Logo lockup, colour palette and type system prepared for a new website.",
+      "searchNames": [
+        "brand identity"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Website Copywriting in English",
+      "description": "Service, about and CTA copy written for Indian customers in clear English.",
+      "searchNames": [
+        "website copy"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Website Copywriting in Hindi",
+      "description": "Hindi website copy for local businesses targeting Hindi-speaking customers.",
+      "searchNames": [
+        "hindi website content"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Bilingual English Hindi Website Setup",
+      "description": "Language switcher, translated pages and locale-aware contact details.",
+      "searchNames": [
+        "bilingual website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "On-Page SEO Setup for New Website",
+      "description": "Titles, meta descriptions, headings, schema and Search Console setup at launch.",
+      "searchNames": [
+        "on page seo"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Google Business Profile Website Linking",
+      "description": "Connect the website to Google Business Profile with consistent NAP and appointment links.",
+      "searchNames": [
+        "google business profile"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Website Speed Optimisation",
+      "description": "Compress images, cache pages and reduce scripts so the site loads faster on 4G.",
+      "searchNames": [
+        "website speed"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Core Web Vitals Improvement",
+      "description": "Fix LCP, INP and CLS issues reported in PageSpeed Insights and Search Console.",
+      "searchNames": [
+        "core web vitals"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Website Security Hardening",
+      "description": "Update CMS, remove unused plugins, enforce HTTPS and add login protection.",
+      "searchNames": [
+        "website security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Malware Cleanup for Hacked Website",
+      "description": "Clean injected spam, restore files and close the entry point on a compromised site.",
+      "searchNames": [
+        "hacked website cleanup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Website Backup and Restore Setup",
+      "description": "Daily backups with a tested restore procedure for CMS and database.",
+      "searchNames": [
+        "website backup setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315"
+    },
+    {
+      "name": "Domain DNS and Email Setup",
+      "description": "Point domain DNS, set MX records and create business email accounts.",
+      "searchNames": [
+        "dns setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315"
+    },
+    {
+      "name": "Website Hosting Migration",
+      "description": "Move a live website to a new host with minimal downtime and DNS cutover.",
+      "searchNames": [
+        "hosting migration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315"
+    },
+    {
+      "name": "Contact Form and CRM Integration",
+      "description": "Connect website enquiry forms to email, Google Sheets or a CRM inbox.",
+      "searchNames": [
+        "contact form"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "WhatsApp Chat Button Integration",
+      "description": "Add a WhatsApp click-to-chat button with a prefilled enquiry message.",
+      "searchNames": [
+        "whatsapp button"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Online Appointment Booking Widget",
+      "description": "Embed a booking calendar for clinics, salons or consultants on the website.",
+      "searchNames": [
+        "booking widget"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Payment Link Page for Services",
+      "description": "Simple payment page for deposits, course fees or retainers using an Indian gateway.",
+      "searchNames": [
+        "payment page"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Blog Setup and First Articles",
+      "description": "Blog structure, categories and three starter articles for organic search.",
+      "searchNames": [
+        "blog setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Product Catalogue Upload",
+      "description": "Upload products with images, prices, GST and variants into a new online store.",
+      "searchNames": [
+        "catalogue upload"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Website Content Management Training",
+      "description": "Train client staff to edit pages, blogs, products and banners without a developer.",
+      "searchNames": [
+        "cms training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Monthly Website Maintenance Retainer",
+      "description": "Monthly updates, plugin patches, uptime checks and small content edits.",
+      "searchNames": [
+        "website amc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Website Analytics Setup",
+      "description": "Install Google Analytics 4, conversion events and a simple monthly traffic dashboard.",
+      "searchNames": [
+        "google analytics"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Heatmap and Session Recording Setup",
+      "description": "Install heatmap tools to see where visitors click and drop off on key pages.",
+      "searchNames": [
+        "heatmap"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "A B Test Setup for Landing Pages",
+      "description": "Set up a simple A/B test on headline, CTA or form length for a campaign page.",
+      "searchNames": [
+        "ab testing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    },
+    {
+      "name": "Accessibility Fixes for Website",
+      "description": "Improve contrast, alt text, form labels and keyboard access on key pages.",
+      "searchNames": [
+        "website accessibility"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Privacy Policy and Terms Pages",
+      "description": "Draft website privacy policy, terms and refund pages suitable for Indian online businesses.",
+      "searchNames": [
+        "privacy policy page"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Cookie and Consent Banner Setup",
+      "description": "Add a consent banner and cookie notice aligned with the site's tracking tools.",
+      "searchNames": [
+        "cookie consent"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Multilingual Website Expansion",
+      "description": "Add another Indian language such as Tamil, Telugu, Marathi or Bengali to an existing site.",
+      "searchNames": [
+        "regional language website"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Microsite for Festival Campaign",
+      "description": "Short-lived Diwali, Independence Day or wedding-season campaign microsite.",
+      "searchNames": [
+        "festival microsite"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Website Photography Direction",
+      "description": "Art direction and shot list for product, team and location photos used on the site.",
+      "searchNames": [
+        "website photoshoot"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Favicon and Social Share Image Pack",
+      "description": "Favicon, Open Graph images and WhatsApp preview artwork for the website.",
+      "searchNames": [
+        "og image"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "404 and Maintenance Page Design",
+      "description": "Branded error and scheduled-maintenance pages that keep visitors on the site.",
+      "searchNames": [
+        "404 page"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Client Discovery Call for Website",
+      "description": "Structured call to capture goals, audience, competitors and must-have pages.",
+      "searchNames": [
+        "website discovery"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Onsite Website Review Meeting",
+      "description": "In-person review of designs or a staging site at the client's office.",
+      "searchNames": [
+        "website review meeting"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Staging Site Walkthrough",
+      "description": "Guided walkthrough of the staging website before go-live approval.",
+      "searchNames": [
+        "staging review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Website Go-Live and Launch Support",
+      "description": "DNS switch, SSL check, form tests and launch-day monitoring.",
+      "searchNames": [
+        "website launch"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Competitor Website Benchmark",
+      "description": "Compare three competitor websites on structure, speed, SEO and conversion cues.",
+      "searchNames": [
+        "competitor website audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998361"
+    }
+  ],
+  "packages": []
+}

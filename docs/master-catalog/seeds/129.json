@@ -1,0 +1,446 @@
+{
+  "products": [
+    {
+      "name": "Cotton Saree Daily Wear",
+      "description": "Everyday cotton saree for daily wear.",
+      "searchNames": [
+        "cotton saree",
+        "sadi"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "52085190"
+    },
+    {
+      "name": "Silk Saree Festive",
+      "description": "Festive silk saree for functions.",
+      "searchNames": [
+        "silk saree",
+        "pattu saree"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "50072010"
+    },
+    {
+      "name": "Banarasi Silk Saree",
+      "description": "Banarasi silk saree with woven border.",
+      "searchNames": [
+        "banarasi sari"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "50072010"
+    },
+    {
+      "name": "Kanjivaram Silk Saree",
+      "description": "Kanjivaram silk saree with temple border.",
+      "searchNames": [
+        "kanjeevaram"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "50072010"
+    },
+    {
+      "name": "Chiffon Saree Party Wear",
+      "description": "Lightweight chiffon saree for parties.",
+      "searchNames": [
+        "chiffon sari"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "54075490"
+    },
+    {
+      "name": "Georgette Saree Printed",
+      "description": "Printed georgette saree.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "54075490"
+    },
+    {
+      "name": "Linen Saree",
+      "description": "Linen saree for office and daytime wear.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "53091900"
+    },
+    {
+      "name": "Cotton Handloom Saree",
+      "description": "Handloom cotton saree.",
+      "searchNames": [
+        "handloom sari"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "52085190"
+    },
+    {
+      "name": "Printed Cotton Kurti",
+      "description": "Printed cotton kurti for daily wear.",
+      "searchNames": [
+        "kurti",
+        "kurta ladies"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62114290"
+    },
+    {
+      "name": "Embroidered Kurti",
+      "description": "Kurti with machine or hand embroidery.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62114290"
+    },
+    {
+      "name": "Anarkali Kurti",
+      "description": "Anarkali-style long kurti.",
+      "searchNames": [
+        "anarkali"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62114290"
+    },
+    {
+      "name": "Straight Cut Kurti",
+      "description": "Straight-cut kurti for office wear.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62114290"
+    },
+    {
+      "name": "Party Wear Lehenga",
+      "description": "Party wear lehenga with blouse and dupatta.",
+      "searchNames": [
+        "lehenga choli"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62114390"
+    },
+    {
+      "name": "Bridal Lehenga",
+      "description": "Bridal lehenga set with heavy work.",
+      "searchNames": [
+        "bridal lehenga"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62114390"
+    },
+    {
+      "name": "Kids Lehenga Set",
+      "description": "Lehenga set sized for girls.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "62114390"
+    },
+    {
+      "name": "Cotton Petticoat",
+      "description": "Cotton petticoat for saree wear.",
+      "searchNames": [
+        "petticoat",
+        "in skirt"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62081990"
+    },
+    {
+      "name": "Satin Petticoat",
+      "description": "Satin petticoat with drawstring waist.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62081990"
+    },
+    {
+      "name": "Saree Fall Fabric Roll",
+      "description": "Saree fall fabric sold by the metre or roll.",
+      "searchNames": [
+        "saree fall cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "58089090"
+    },
+    {
+      "name": "Cotton Dress Material Suit",
+      "description": "Unstitched cotton dress material suit set.",
+      "searchNames": [
+        "dress material"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "52085190"
+    },
+    {
+      "name": "Silk Dress Material Suit",
+      "description": "Unstitched silk dress material suit set.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "50072010"
+    },
+    {
+      "name": "Churidar Dress Material",
+      "description": "Unstitched churidar dress material.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "52085190"
+    },
+    {
+      "name": "Salwar Kameez Unstitched",
+      "description": "Unstitched salwar kameez set.",
+      "searchNames": [
+        "salwar suit"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "52085190"
+    },
+    {
+      "name": "Dupatta Cotton",
+      "description": "Cotton dupatta.",
+      "searchNames": [
+        "dupatta"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62141090"
+    },
+    {
+      "name": "Dupatta Silk",
+      "description": "Silk dupatta.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62141010"
+    },
+    {
+      "name": "Blouse Piece Matching",
+      "description": "Matching blouse piece sold with sarees.",
+      "searchNames": [
+        "blouse bit"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "52085190"
+    },
+    {
+      "name": "Palazzo Pants Ladies",
+      "description": "Ladies palazzo pants.",
+      "searchNames": [
+        "palazzo"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62046990"
+    },
+    {
+      "name": "Leggings Cotton Ladies",
+      "description": "Cotton ladies leggings.",
+      "searchNames": [
+        "leggings"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "61046200"
+    },
+    {
+      "name": "Nightgown Ladies",
+      "description": "Ladies nightgown.",
+      "searchNames": [
+        "nighty"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62082200"
+    },
+    {
+      "name": "Saree Shapewear Petticoat",
+      "description": "Shapewear petticoat for saree drape.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62122000"
+    },
+    {
+      "name": "Stitched Cotton Saree Blouse",
+      "description": "Ready stitched cotton saree blouse.",
+      "searchNames": [
+        "readymade blouse"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "62063000"
+    }
+  ],
+  "services": [
+    {
+      "name": "Blouse Embroidery",
+      "description": "Embroidery work on a blouse as per design.",
+      "searchNames": [
+        "blouse embroidery"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998821"
+    },
+    {
+      "name": "Saree Draping",
+      "description": "Saree draping for events and photos.",
+      "searchNames": [
+        "saree draping"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999599"
+    },
+    {
+      "name": "Lehenga Stitching",
+      "description": "Lehenga stitching as per measurement.",
+      "searchNames": [
+        "lehenga stitching"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Kurti Stitching",
+      "description": "Kurti stitching as per measurement.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Petticoat Stitching",
+      "description": "Petticoat stitching as per waist measurement.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Saree Pre Pleating",
+      "description": "Pre-pleating of a saree for easy draping.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998821"
+    },
+    {
+      "name": "Blouse Measurement Home Visit",
+      "description": "Home visit to take blouse measurements.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Bridal Saree Draping Home Visit",
+      "description": "Home visit for bridal saree draping.",
+      "searchNames": [],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999599"
+    }
+  ],
+  "packages": []
+}

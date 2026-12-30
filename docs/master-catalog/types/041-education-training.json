@@ -1,0 +1,1377 @@
+{
+  "businessTypeId": 41,
+  "businessTypeName": "Education & Training",
+  "businessTypeStatus": 1,
+  "description": "Offers educational courses and professional training.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Professional Skills Handbook",
+      "description": "Printed handbook covering workplace communication and time management.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [
+        "Pearson"
+      ],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Business Communication Workbook",
+      "description": "Workbook with email, meeting and presentation exercises.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Excel for Office Workbook",
+      "description": "Step-by-step Excel workbook for office staff.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Project Management Primer",
+      "description": "Introductory book on scope, schedule and stakeholders.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leadership Essentials Book",
+      "description": "Short book on first-time manager skills.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [
+        "Oxford Press"
+      ],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Training Notebook A4",
+      "description": "A4 ruled notebook issued for classroom training.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [
+        "Classmate"
+      ],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spiral Training Pad",
+      "description": "Spiral pad for workshop notes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [
+        "Navneet"
+      ],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ball Pen Pack of 10",
+      "description": "Blue ball pens for classroom use.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Pens & Pencils"
+      ],
+      "brands": [
+        "Reynolds"
+      ],
+      "hsnCode": "96081019",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Whiteboard Marker Set",
+      "description": "Set of four whiteboard markers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Pens & Pencils"
+      ],
+      "brands": [
+        "Camlin"
+      ],
+      "hsnCode": "96082000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sticky Notes Pack",
+      "description": "Assorted sticky notes for workshop boards.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Certificate Folder",
+      "description": "Folder for printed course certificates.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48203000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "USB Course Drive 16 GB",
+      "description": "USB drive preloaded with course slides and templates.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Printed Slide Pack",
+      "description": "Bound printout of a course slide deck.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49011010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Assessment Answer Booklet",
+      "description": "Booklet used for written course assessments.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Name Badge Holder Pack",
+      "description": "Clip badges for training batches.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Highlighter Pack of 4",
+      "description": "Highlighters for marking course notes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Pens & Pencils"
+      ],
+      "brands": [],
+      "hsnCode": "96082000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Geometry Box",
+      "description": "Student geometry box for technical drawing modules.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Camlin"
+      ],
+      "hsnCode": "90172090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Scientific Calculator",
+      "description": "Scientific calculator for finance and analytics courses.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "84701000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Desk Calendar Planner",
+      "description": "Year planner for training schedules.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49100090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lanyard with ID Card",
+      "description": "Lanyard and blank ID card for batch participants.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "56090090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Flip Chart Pad",
+      "description": "Flip chart pad for classroom facilitation.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Course Completion Certificate Print",
+      "description": "Printed certificate paper for a completed course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49119990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Workplace communication course",
+      "description": "Classroom course on email, meetings and spoken updates.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Business English for professionals",
+      "description": "Course on workplace English for client and team communication.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microsoft Excel beginner course",
+      "description": "Classroom Excel course covering formulas, charts and filters.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microsoft Excel advanced course",
+      "description": "Pivot tables, lookups and dashboards for office analysts.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PowerPoint presentation course",
+      "description": "Course on slide structure and delivery.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Project management foundation",
+      "description": "Foundation course on planning, risks and status reporting.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Agile and Scrum awareness",
+      "description": "Awareness workshop on sprints, stand-ups and backlogs.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "First-time manager programme",
+      "description": "Programme for new team leads.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Customer service excellence",
+      "description": "Course on handling queries, complaints and follow-up.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sales skills workshop",
+      "description": "Workshop on discovery questions and closing.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Negotiation skills workshop",
+      "description": "Workshop on preparing and running a negotiation.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Time management workshop",
+      "description": "Workshop on planning the week and protecting focus time.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Public speaking course",
+      "description": "Course with coached talks and feedback.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Interview skills workshop",
+      "description": "Workshop on CV, answers and mock interviews.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "HR payroll basics course",
+      "description": "Introductory course on payroll components and statutory basics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Accounting for non-accountants",
+      "description": "Course on reading P&L, balance sheet and cash flow.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST awareness for staff",
+      "description": "Awareness session on GST invoices and input credit basics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Digital marketing foundation",
+      "description": "Foundation course on search, social and email campaigns.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Data analysis with spreadsheets",
+      "description": "Course on cleaning data and building simple reports.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Python for beginners classroom",
+      "description": "Classroom Python course for first-time programmers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cyber hygiene for employees",
+      "description": "Awareness session on passwords, phishing and device care.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Design thinking workshop",
+      "description": "Workshop on problem framing and simple prototypes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Train the trainer workshop",
+      "description": "Workshop for internal trainers on session design.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online live professional course",
+      "description": "Live video delivery of a scheduled professional course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate batch on site",
+      "description": "Trainer-led batch delivered at the client office.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "One-to-one executive coaching",
+      "description": "Private coaching session for a manager.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mock interview session",
+      "description": "Timed mock interview with written feedback.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CV review session",
+      "description": "Review of a CV with rewrite notes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Course assessment sitting",
+      "description": "Invigilated written or practical assessment.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Certificate issuance service",
+      "description": "Printing and issuing of a course certificate.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weekend professional batch",
+      "description": "Weekend classroom batch for working learners.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Evening professional batch",
+      "description": "Weekday evening classroom batch.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft skills for freshers",
+      "description": "Course on workplace behaviour for campus hires.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Conflict resolution workshop",
+      "description": "Workshop on handling disagreement at work.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Emotional intelligence workshop",
+      "description": "Workshop on self-awareness and team climate.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Facilitation skills workshop",
+      "description": "Workshop on running meetings and training rooms.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Business writing course",
+      "description": "Course on clear reports, proposals and minutes.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Financial modelling intro",
+      "description": "Introductory spreadsheet modelling for analysts.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tally accounting course",
+      "description": "Classroom course on voucher entry and reports in Tally.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Campus placement readiness",
+      "description": "Short programme covering aptitude, GD and interviews.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Group discussion practice",
+      "description": "Moderated GD practice with feedback.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aptitude test practice sitting",
+      "description": "Timed aptitude test with scoring.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Learning needs assessment",
+      "description": "Pre-course assessment of a team or individual.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Post-training impact review",
+      "description": "Follow-up review 30 days after a corporate batch.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blended learning week",
+      "description": "Week combining classroom days and online modules.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Open enrolment demo class",
+      "description": "Demo class for a listed professional course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Custom curriculum design",
+      "description": "Design of a private curriculum for a client team.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LMS orientation for learners",
+      "description": "Orientation on logging in and submitting assignments.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mentored capstone review",
+      "description": "Review of a learner capstone project.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Alumni refresher session",
+      "description": "Short refresher for past participants.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Diversity and inclusion workshop",
+      "description": "Workplace inclusion awareness workshop.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "POSH awareness session",
+      "description": "Workplace POSH awareness session as required for staff.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety induction training",
+      "description": "Induction on office and site safety basics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999293",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

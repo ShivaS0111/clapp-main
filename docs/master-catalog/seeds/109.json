@@ -1,0 +1,766 @@
+{
+  "products": [
+    {
+      "name": "Wooden Dining Table 4 Seater",
+      "description": "Solid-wood dining table for four seats.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Wooden Dining Table 6 Seater",
+      "description": "Solid-wood dining table for six seats.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Dining Chair Wooden",
+      "description": "Wooden dining chair with cushioned seat.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Chairs"
+      ],
+      "brands": [],
+      "hsnCode": "94016100"
+    },
+    {
+      "name": "Office Chair Mesh",
+      "description": "Mesh-back office chair with wheels.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Chairs"
+      ],
+      "brands": [],
+      "hsnCode": "94013000"
+    },
+    {
+      "name": "Visitor Chair",
+      "description": "Fixed visitor chair for offices.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Chairs"
+      ],
+      "brands": [],
+      "hsnCode": "94016100"
+    },
+    {
+      "name": "Study Table",
+      "description": "Wooden study table with a drawer.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Tables"
+      ],
+      "brands": [],
+      "hsnCode": "94033000"
+    },
+    {
+      "name": "Computer Table",
+      "description": "Computer table with keyboard tray.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Tables"
+      ],
+      "brands": [],
+      "hsnCode": "94033000"
+    },
+    {
+      "name": "Coffee Table",
+      "description": "Wooden coffee table for living rooms.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Tables"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Side Table",
+      "description": "Small wooden side table.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Tables"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "TV Unit",
+      "description": "Wooden TV unit with open shelves.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Bookshelf 4 Tier",
+      "description": "Four-tier wooden bookshelf.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Shoe Rack 3 Tier",
+      "description": "Three-tier wooden shoe rack.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Wardrobe 2 Door",
+      "description": "Two-door wooden wardrobe.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Wardrobes"
+      ],
+      "brands": [],
+      "hsnCode": "94035000"
+    },
+    {
+      "name": "Wardrobe 3 Door",
+      "description": "Three-door wooden wardrobe.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Wardrobes"
+      ],
+      "brands": [],
+      "hsnCode": "94035000"
+    },
+    {
+      "name": "Single Bed Wooden",
+      "description": "Wooden single bed frame.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Beds"
+      ],
+      "brands": [],
+      "hsnCode": "94035000"
+    },
+    {
+      "name": "Queen Bed Wooden",
+      "description": "Wooden queen bed frame with headboard.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Beds"
+      ],
+      "brands": [],
+      "hsnCode": "94035000"
+    },
+    {
+      "name": "King Bed Wooden",
+      "description": "Wooden king bed frame with headboard.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Beds"
+      ],
+      "brands": [],
+      "hsnCode": "94035000"
+    },
+    {
+      "name": "Bunk Bed Wooden",
+      "description": "Wooden bunk bed for two sleepers.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Beds"
+      ],
+      "brands": [],
+      "hsnCode": "94035000"
+    },
+    {
+      "name": "Bedside Table",
+      "description": "Wooden bedside table with a drawer.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Tables"
+      ],
+      "brands": [],
+      "hsnCode": "94035000"
+    },
+    {
+      "name": "Dressing Table",
+      "description": "Wooden dressing table with mirror.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94035000"
+    },
+    {
+      "name": "Sofa 2 Seater",
+      "description": "Two-seater fabric sofa.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Sofas"
+      ],
+      "brands": [],
+      "hsnCode": "94016100"
+    },
+    {
+      "name": "Sofa 3 Seater",
+      "description": "Three-seater fabric sofa.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Sofas"
+      ],
+      "brands": [],
+      "hsnCode": "94016100"
+    },
+    {
+      "name": "Sofa Cum Bed",
+      "description": "Sofa that converts to a bed.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Sofas"
+      ],
+      "brands": [],
+      "hsnCode": "94016100"
+    },
+    {
+      "name": "Recliner Chair",
+      "description": "Single recliner chair.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Chairs"
+      ],
+      "brands": [],
+      "hsnCode": "94016100"
+    },
+    {
+      "name": "Wooden Bench",
+      "description": "Wooden bench for dining or foyer.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94016100"
+    },
+    {
+      "name": "Kitchen Cabinet Base",
+      "description": "Base kitchen cabinet module.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "94034000"
+    },
+    {
+      "name": "Kitchen Cabinet Wall",
+      "description": "Wall kitchen cabinet module.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "94034000"
+    },
+    {
+      "name": "Kitchen Trolley",
+      "description": "Wooden kitchen trolley on castors.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Pooja Mandir Wooden",
+      "description": "Wooden home pooja mandir.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Wooden Partition Screen",
+      "description": "Folding wooden partition screen.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Office Workstation 2 Seat",
+      "description": "Two-seat office workstation.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "94033000"
+    },
+    {
+      "name": "Office Table Executive",
+      "description": "Executive office table.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Tables"
+      ],
+      "brands": [],
+      "hsnCode": "94033000"
+    },
+    {
+      "name": "Filing Cabinet 3 Drawer",
+      "description": "Three-drawer filing cabinet.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "94031000"
+    },
+    {
+      "name": "Conference Table 8 Seat",
+      "description": "Eight-seat conference table.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Tables"
+      ],
+      "brands": [],
+      "hsnCode": "94033000"
+    },
+    {
+      "name": "School Desk Bench",
+      "description": "School desk with attached bench.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94033000"
+    },
+    {
+      "name": "Wooden Pallet",
+      "description": "Wooden shipping pallet.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44152000"
+    },
+    {
+      "name": "Wooden Crate",
+      "description": "Wooden packing crate.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44151000"
+    },
+    {
+      "name": "Plywood Sheet 18 mm",
+      "description": "18 mm plywood sheet, 8 by 4 feet.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "44123300"
+    },
+    {
+      "name": "MDF Board 18 mm",
+      "description": "18 mm MDF board, 8 by 4 feet.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies",
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "44111400"
+    },
+    {
+      "name": "Particle Board 18 mm",
+      "description": "18 mm particle board, 8 by 4 feet.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44101190"
+    },
+    {
+      "name": "Wooden Door Flush",
+      "description": "Flush wooden door shutter.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "44182000"
+    },
+    {
+      "name": "Wooden Window Frame",
+      "description": "Wooden window frame without glass.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "44181000"
+    },
+    {
+      "name": "Drawer Channel Pair",
+      "description": "Pair of telescopic drawer channels.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "83024200"
+    },
+    {
+      "name": "Cabinet Handle Pair",
+      "description": "Pair of cabinet handles.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "83024110"
+    },
+    {
+      "name": "Wood Polish 500 ml",
+      "description": "Furniture wood polish, 500 ml.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "34052000"
+    },
+    {
+      "name": "Wood Adhesive 1 kg",
+      "description": "Woodworking adhesive, 1 kg pack.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "35061000"
+    },
+    {
+      "name": "Mattress Single Foam",
+      "description": "Single foam mattress.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Beds"
+      ],
+      "brands": [],
+      "hsnCode": "94042100"
+    },
+    {
+      "name": "Mattress Queen Foam",
+      "description": "Queen foam mattress.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Beds"
+      ],
+      "brands": [],
+      "hsnCode": "94042100"
+    }
+  ],
+  "services": [
+    {
+      "name": "Custom Furniture Design",
+      "description": "Design of custom furniture from room measurements.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Custom Wardrobe Making",
+      "description": "Making of a custom wardrobe to site size.",
+      "searchNames": [],
+      "categories": [
+        "Furniture",
+        "Wardrobes"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Custom Kitchen Cabinet Making",
+      "description": "Making of custom kitchen cabinets.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Furniture Installation",
+      "description": "On-site installation of supplied furniture.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Modular Kitchen Installation",
+      "description": "On-site installation of modular kitchen units.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Wardrobe Installation",
+      "description": "On-site wardrobe installation.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Furniture Polishing",
+      "description": "On-site or workshop polishing of wooden furniture.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Furniture Repair",
+      "description": "Repair of joints, drawers and frames.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Upholstery Job Work",
+      "description": "Re-upholstery of sofas and chairs.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998821"
+    },
+    {
+      "name": "Cushion Making Job Work",
+      "description": "Making of sofa and chair cushions.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998821"
+    },
+    {
+      "name": "CNC Cutting of Panels",
+      "description": "CNC cutting of plywood or MDF panels.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Edge Banding Job Work",
+      "description": "Edge banding of cut panels.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Laminate Pressing Job Work",
+      "description": "Pressing of laminate onto boards.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Site Measurement Visit",
+      "description": "On-site measurement for custom furniture.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Furniture Delivery",
+      "description": "Delivery of finished furniture to site.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Old Furniture Dismantle",
+      "description": "Dismantling of old furniture before a new install.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Hardware Fitting Job Work",
+      "description": "Fitting of hinges, channels and handles.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Glass Fitting on Furniture",
+      "description": "Fitting of glass tops or shutters.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Office Fit-out Carpentry",
+      "description": "Carpentry fit-out for an office interior.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "School Furniture Supply Install",
+      "description": "Delivery and install of school desks and benches.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Pickup of Repair Item",
+      "description": "Collection of furniture for workshop repair.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Annual Furniture Maintenance",
+      "description": "Yearly tightening, polish and hardware check.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    }
+  ],
+  "packages": []
+}

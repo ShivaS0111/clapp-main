@@ -1,0 +1,683 @@
+{
+  "products": [
+    {
+      "name": "Studio Apartment Stay",
+      "description": "Catalog name for a furnished studio apartment stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "One Bedroom Apartment Stay",
+      "description": "Catalog name for a furnished one-bedroom apartment stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Two Bedroom Apartment Stay",
+      "description": "Catalog name for a furnished two-bedroom apartment stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Three Bedroom Apartment Stay",
+      "description": "Catalog name for a furnished three-bedroom apartment stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Serviced Apartment Stay",
+      "description": "Catalog name for a serviced apartment stay with housekeeping.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Penthouse Apartment Stay",
+      "description": "Catalog name for a penthouse apartment stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Weekly Studio Stay",
+      "description": "Catalog name for a weekly studio apartment stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Monthly One Bedroom Stay",
+      "description": "Catalog name for a monthly one-bedroom apartment stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Welcome Grocery Pack",
+      "description": "Starter grocery pack placed in the apartment kitchen.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Mineral Water Case 12",
+      "description": "Case of 12 drinking-water bottles for the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Tea and Coffee Starter",
+      "description": "Tea bags, coffee sachets and sugar for arrival.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Breakfast Hamper",
+      "description": "Hamper of bread, eggs, fruit and juice.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Milk Pouch 500 ml",
+      "description": "Fresh milk pouch delivered to the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "0401"
+    },
+    {
+      "name": "Bread Loaf",
+      "description": "Packed bread loaf for the apartment kitchen.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Egg Tray 6",
+      "description": "Tray of six eggs delivered with groceries.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0407"
+    },
+    {
+      "name": "Bath Towel Set",
+      "description": "Set of bath towels for the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Bed Linen Set Queen",
+      "description": "Queen bedsheet and pillowcase set.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Extra Pillow",
+      "description": "Spare pillow for the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen",
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "9404"
+    },
+    {
+      "name": "Extra Blanket",
+      "description": "Spare blanket for cooler nights.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6301"
+    },
+    {
+      "name": "Toiletry Kit",
+      "description": "Soap, shampoo and toothbrush kit.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Dishwash Liquid 500 ml",
+      "description": "Kitchen dishwash liquid for the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Laundry Detergent 1 kg",
+      "description": "Detergent pack for in-apartment laundry.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Garbage Bags Pack",
+      "description": "Pack of kitchen garbage bags.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3923"
+    },
+    {
+      "name": "Kitchen Starter Kit",
+      "description": "Basic spices, oil and salt for self-cooking.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Iron and Board Hire Token",
+      "description": "Token for an iron and board kept in the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Universal Adapter",
+      "description": "Plug adapter sold for overseas tenants.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8536"
+    },
+    {
+      "name": "Wi-Fi Dongle Day",
+      "description": "Portable Wi-Fi dongle issued as a catalog item.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8517"
+    },
+    {
+      "name": "Parking Slot Day Token",
+      "description": "Token for a reserved parking slot.",
+      "searchNames": [],
+      "categories": [
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "City Transit Card",
+      "description": "Prepaid local transit card sold at handover.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Apartment Guide Booklet",
+      "description": "Printed house rules and appliance guide.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Spare Key Fob",
+      "description": "Replacement key fob or card for the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "8301"
+    },
+    {
+      "name": "Baby Cot Linen Set",
+      "description": "Linen set for a baby cot placed in the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    }
+  ],
+  "services": [
+    {
+      "name": "Airport Pickup Sedan",
+      "description": "Sedan pickup from the airport to the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Airport Drop Sedan",
+      "description": "Sedan drop from the apartment to the airport.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Railway Station Pickup",
+      "description": "Pickup from the railway station to the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Key Handover Meet",
+      "description": "Staff meet for key handover at the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Self Check-in Assist",
+      "description": "Remote help with lockbox or smart-lock check-in.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Housekeeping Clean",
+      "description": "Full apartment clean during or after a stay.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Mid-Stay Clean",
+      "description": "Mid-stay tidy and linen refresh.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Deep Clean Checkout",
+      "description": "Checkout deep clean of kitchen and baths.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Linen Change Service",
+      "description": "Fresh bed linen and towels during a longer stay.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Laundry Pickup and Drop",
+      "description": "Pickup of laundry with return to the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Grocery Delivery Setup",
+      "description": "Staff unpack a grocery order in the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Breakfast Delivery",
+      "description": "Breakfast delivered to the apartment door.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Packed Dinner Delivery",
+      "description": "Packed dinner delivered to the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Extra Bed Setup",
+      "description": "Extra bed or sofa-bed setup in the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Furniture"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Baby Cot Setup",
+      "description": "Baby cot placed and made up in the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Baby Products"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Early Check-in",
+      "description": "Early access to the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Late Check-out",
+      "description": "Late hold of the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Luggage Storage Day",
+      "description": "Day storage of bags at the management office.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Parking Day Charge",
+      "description": "Day charge for a reserved parking slot.",
+      "searchNames": [],
+      "categories": [
+        "Automotive"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996743"
+    },
+    {
+      "name": "Wi-Fi Support Visit",
+      "description": "On-site help with apartment Wi-Fi.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "998313"
+    },
+    {
+      "name": "Appliance Demo",
+      "description": "Walkthrough of kitchen and laundry appliances.",
+      "searchNames": [],
+      "categories": [
+        "Appliances"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996311"
+    },
+    {
+      "name": "AC Service Visit",
+      "description": "Technician visit for apartment air-conditioning.",
+      "searchNames": [],
+      "categories": [
+        "Appliances"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998714"
+    },
+    {
+      "name": "Plumbing Callout",
+      "description": "Plumber callout for apartment fixtures.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Electrical Callout",
+      "description": "Electrician callout for apartment fittings.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Pest Control Visit",
+      "description": "Pest control treatment of the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Doctor on Call",
+      "description": "On-call doctor visit to the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Babysitting Hour",
+      "description": "Babysitting in the apartment for one hour.",
+      "searchNames": [],
+      "categories": [
+        "Baby Products"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999351"
+    },
+    {
+      "name": "Pet Sitting Hour",
+      "description": "Pet sitting in the apartment for one hour.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "999319"
+    },
+    {
+      "name": "Welcome Hamper Setup",
+      "description": "Placement of a welcome hamper before arrival.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996311"
+    },
+    {
+      "name": "City Orientation Call",
+      "description": "Phone or video orientation on the neighbourhood.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998555"
+    },
+    {
+      "name": "Airport Night Pickup",
+      "description": "Late-night airport pickup to the apartment.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Inventory Check Visit",
+      "description": "Staff visit to check apartment inventory at handover.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996311"
+    }
+  ],
+  "packages": []
+}

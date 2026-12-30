@@ -1,0 +1,810 @@
+{
+  "products": [],
+  "services": [
+    {
+      "name": "Equity PMS Onboarding",
+      "description": "Onboard a client into an equity portfolio management scheme.",
+      "searchNames": [
+        "PMS"
+      ],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Debt PMS Onboarding",
+      "description": "Onboard a client into a debt PMS.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "AIF Category II Onboarding",
+      "description": "Onboard an eligible investor into a Category II AIF.",
+      "searchNames": [
+        "AIF"
+      ],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "AIF Category III Onboarding",
+      "description": "Onboard an eligible investor into a Category III AIF.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Mutual Fund SIP Setup Firm",
+      "description": "Start a SIP through the investment firm.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Mutual Fund Lumpsum Firm",
+      "description": "Place a lumpsum mutual fund investment.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "STP Setup",
+      "description": "Set a systematic transfer plan between funds.",
+      "searchNames": [
+        "STP"
+      ],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "SWP Setup",
+      "description": "Set a systematic withdrawal plan.",
+      "searchNames": [
+        "SWP"
+      ],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "ELSS Tax Saving Investment",
+      "description": "Invest in an ELSS fund for 80C.",
+      "searchNames": [
+        "ELSS"
+      ],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Liquid Fund Investment",
+      "description": "Park surplus cash in a liquid fund.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Index Fund Investment",
+      "description": "Invest in a Nifty or Sensex index fund.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "ETF Purchase Support",
+      "description": "Help buy an equity or gold ETF.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "Sovereign Gold Bond Application",
+      "description": "Apply for a sovereign gold bond tranche.",
+      "searchNames": [
+        "SGB"
+      ],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "NPS Investment Support Firm",
+      "description": "Help invest in NPS through the firm.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997154"
+    },
+    {
+      "name": "Portfolio Review Quarterly",
+      "description": "Review holdings, returns and allocation each quarter.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Portfolio Rebalancing",
+      "description": "Rebalance the portfolio to the agreed allocation.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Goal Based Investment Plan",
+      "description": "Map investments to education, home or retirement goals.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Retirement Corpus Plan Firm",
+      "description": "Plan the retirement corpus and withdrawal path.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Child Education Investment Plan",
+      "description": "Plan investments for a child's education.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Wealth Report Annual",
+      "description": "Prepare an annual wealth and performance report.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Tax Loss Harvesting Review",
+      "description": "Review holdings for tax-loss harvesting.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "IPO Application Support Firm",
+      "description": "Help apply for an IPO through ASBA.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "NFO Investment",
+      "description": "Invest in a new fund offer.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "International Fund Investment",
+      "description": "Invest in a listed international mutual fund.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "REIT Investment Support",
+      "description": "Help invest in a listed REIT.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "InvIT Investment Support",
+      "description": "Help invest in a listed InvIT.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "Unlisted Share Purchase Support",
+      "description": "Help complete an unlisted share purchase.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "Pre IPO Investment Support",
+      "description": "Help evaluate and complete a pre-IPO investment.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Family Office Onboarding",
+      "description": "Onboard a family office mandate.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "HNI Client Onboarding",
+      "description": "Complete KYC and onboarding for an HNI client.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Risk Profiling Session",
+      "description": "Complete a risk profile questionnaire and discussion.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Asset Allocation Advice",
+      "description": "Recommend equity, debt and gold allocation.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Model Portfolio Subscription",
+      "description": "Subscribe to a model portfolio basket.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Capital Gain Statement Firm",
+      "description": "Issue a capital gain statement for tax filing.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "CAS Statement Support",
+      "description": "Help download and explain the consolidated account statement.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Nomination Update Folio",
+      "description": "Update nomination on mutual fund folios.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Transmission of Folio",
+      "description": "Process transmission of units after a death.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Fund Switch Request",
+      "description": "Switch units from one scheme to another.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Fund Redemption Request",
+      "description": "Redeem mutual fund units to the bank account.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "SIP Top-up Setup",
+      "description": "Set an annual SIP top-up.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "NACH Mandate Registration Firm",
+      "description": "Register a NACH mandate for SIPs.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Joint Holding Folio Opening",
+      "description": "Open a joint holding mutual fund folio.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Minor Folio Opening",
+      "description": "Open a minor folio with guardian KYC.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "NRI Investment Onboarding",
+      "description": "Onboard an NRI for mutual funds or PMS.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "FATCA Declaration Support",
+      "description": "Complete FATCA and CRS declarations.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "CKYC Update Firm",
+      "description": "Update CKYC records for the investor.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Video KYC Investment",
+      "description": "Complete video KYC for investment products.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Market Outlook Note",
+      "description": "Share a monthly market outlook note.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Sector Research Note",
+      "description": "Share a sector research note with clients.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Fixed Income Advisory",
+      "description": "Advise on bonds, NCDs and deposits.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "G-Sec Investment Support",
+      "description": "Help invest in government securities.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "T-Bill Investment Support",
+      "description": "Help invest in treasury bills.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "Corporate FD Placement",
+      "description": "Place a corporate fixed deposit.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "NCD Application Support",
+      "description": "Apply for a public NCD issue.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "Tax Free Bond Support",
+      "description": "Help invest in tax-free bonds on the exchange.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "54EC Bond Investment",
+      "description": "Invest capital gains in 54EC bonds.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "Digital Gold Purchase Support",
+      "description": "Help buy digital gold through a partner.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Portfolio Overlap Review",
+      "description": "Check mutual fund overlap in a portfolio.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Direct Plan Switch Support",
+      "description": "Help switch regular plans to direct plans.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "ESOP Liquidity Advice",
+      "description": "Advise on listed ESOP sale and tax.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Annual Investment Review Meeting",
+      "description": "Annual review meeting with the relationship manager.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Online Portfolio Access Setup",
+      "description": "Set up online access to holdings and reports.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "SIP Pause Request Firm",
+      "description": "Pause a SIP for a chosen period.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Bank Mandate Change Firm",
+      "description": "Change the bank mandate linked to investments.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Nominee Claim Support Firm",
+      "description": "Help a nominee claim investment holdings.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Walk-in Investment Consultation",
+      "description": "Walk-in consultation on funds and portfolios.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997171"
+    }
+  ],
+  "packages": []
+}

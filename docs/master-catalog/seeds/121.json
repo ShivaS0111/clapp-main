@@ -1,0 +1,701 @@
+{
+  "products": [
+    {
+      "name": "Non Judicial Stamp Paper Kit",
+      "description": "Assorted non-judicial stamp papers for agreements.",
+      "searchNames": [
+        "stamp paper"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Rental Agreement Stamp Kit",
+      "description": "Stamp paper and draft sheets for a rental agreement.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Sale Deed Stamp Kit",
+      "description": "Stamp and annexure kit for a property sale deed.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Affidavit Stamp Paper Pack",
+      "description": "Stamp papers and formats for common affidavits.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Power of Attorney Stamp Kit",
+      "description": "Stamp kit for a general or special power of attorney.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Partnership Deed Stamp Kit",
+      "description": "Stamp kit for a partnership deed.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Legal Notice Format Booklet",
+      "description": "Printed booklet of common legal notice formats.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Court Fee Stamp Pack",
+      "description": "Court fee stamps for filing support.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49070090"
+    },
+    {
+      "name": "Notary Stamp and Seal Kit",
+      "description": "Notary stamp pad and seal accessories.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "96110000"
+    },
+    {
+      "name": "Legal Document Folder Set",
+      "description": "Folders for case files and agreements.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Vakalatnama Form Pad",
+      "description": "Pad of vakalatnama forms for court appearance.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Agreement Draft Template USB",
+      "description": "USB with editable agreement templates.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100"
+    },
+    {
+      "name": "Company Incorporation Checklist Book",
+      "description": "Printed checklist for company incorporation filings.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Will Drafting Stationery Kit",
+      "description": "Stationery kit used while drafting a will.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    }
+  ],
+  "services": [
+    {
+      "name": "Initial Legal Consultation",
+      "description": "First consultation to understand the matter and next steps.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Online Legal Consultation",
+      "description": "Video consultation on a civil, criminal or commercial matter.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Legal Notice Drafting",
+      "description": "Drafting of a legal notice on client instructions.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Legal Notice Dispatch",
+      "description": "Dispatch of a drafted legal notice by post or courier.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Reply to Legal Notice",
+      "description": "Drafting of a reply to a received legal notice.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Rental Agreement Drafting",
+      "description": "Drafting of a residential or commercial rental agreement.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Sale Agreement Drafting",
+      "description": "Drafting of an agreement to sell immovable property.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Sale Deed Drafting",
+      "description": "Drafting of a sale deed for registration.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Partnership Deed Drafting",
+      "description": "Drafting of a partnership deed.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "LLP Agreement Drafting",
+      "description": "Drafting of an LLP agreement.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Shareholders Agreement Drafting",
+      "description": "Drafting of a shareholders agreement.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Employment Contract Drafting",
+      "description": "Drafting of an employment or consultancy contract.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Non Disclosure Agreement Drafting",
+      "description": "Drafting of a mutual or one-way NDA.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Will Drafting",
+      "description": "Drafting of a will with witness guidance.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Power of Attorney Drafting",
+      "description": "Drafting of a general or special power of attorney.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Affidavit Drafting",
+      "description": "Drafting of a sworn affidavit.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Notary Coordination",
+      "description": "Coordination of notarisation for drafted documents.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998216"
+    },
+    {
+      "name": "Property Title Search",
+      "description": "Title search and document review for a property.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Property Due Diligence Report",
+      "description": "Due diligence report on title, tax and litigation.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Company Incorporation Filing",
+      "description": "Filing support for private limited company incorporation.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "LLP Incorporation Filing",
+      "description": "Filing support for LLP incorporation.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "GST Registration Legal Support",
+      "description": "Legal support for GST registration documents.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Trademark Filing Support",
+      "description": "Support for trademark search and filing.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Consumer Complaint Drafting",
+      "description": "Drafting of a consumer commission complaint.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Cheque Bounce Notice",
+      "description": "Drafting of a notice under the Negotiable Instruments Act.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Divorce Petition Consultation",
+      "description": "Consultation and petition planning for matrimonial matters.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Bail Application Consultation",
+      "description": "Consultation on anticipatory or regular bail.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Court Appearance Civil",
+      "description": "Appearance in a civil court hearing.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998212"
+    },
+    {
+      "name": "Court Appearance Criminal",
+      "description": "Appearance in a criminal court hearing.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998212"
+    },
+    {
+      "name": "Mediation Representation",
+      "description": "Representation in a mediation sitting.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998212"
+    },
+    {
+      "name": "Arbitration Representation",
+      "description": "Representation in an arbitration hearing.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998212"
+    },
+    {
+      "name": "Legal Opinion Written",
+      "description": "Written legal opinion on a referred question.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Contract Review",
+      "description": "Review of a commercial contract with comments.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Employment Dispute Advisory",
+      "description": "Advisory on termination, dues and workplace disputes.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Startup Legal Retainer Month",
+      "description": "Monthly legal retainer for a startup.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Home Visit Legal Consultation",
+      "description": "Legal consultation at the client's home or office.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Document Vetting for Registration",
+      "description": "Vetting of documents before registrar presentation.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998214"
+    },
+    {
+      "name": "Succession Certificate Advisory",
+      "description": "Advisory on succession certificate procedure.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "RTI Application Drafting",
+      "description": "Drafting of an RTI application.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Police Complaint Drafting",
+      "description": "Drafting of a police complaint.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Cyber Crime Complaint Support",
+      "description": "Support to draft and file a cyber crime complaint.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Labour License Advisory",
+      "description": "Advisory on shops and establishment or labour licences.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Franchise Agreement Drafting",
+      "description": "Drafting of a franchise agreement.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Loan Agreement Review",
+      "description": "Review of a bank or private loan agreement.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Annual Legal Compliance Review",
+      "description": "Yearly review of contracts, licences and notices.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998211"
+    },
+    {
+      "name": "Witness Statement Drafting",
+      "description": "Drafting of a witness statement or affidavit of evidence.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Caveat Petition Drafting",
+      "description": "Drafting of a caveat petition.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998213"
+    },
+    {
+      "name": "Legal Translation Coordination",
+      "description": "Coordination of translation of legal documents.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "998399"
+    },
+    {
+      "name": "Case File Digitisation",
+      "description": "Scanning and indexing of a client case file.",
+      "searchNames": [],
+      "categories": [
+        "Legal Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    }
+  ],
+  "packages": []
+}

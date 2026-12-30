@@ -1,0 +1,798 @@
+{
+  "products": [],
+  "services": [
+    {
+      "name": "Comprehensive Financial Plan",
+      "description": "Prepare a full personal financial plan covering goals and cash flow.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Retirement Planning Advice",
+      "description": "Plan retirement age, corpus and income sources.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Child Education Planning",
+      "description": "Plan the education corpus and investment path.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Marriage Goal Planning",
+      "description": "Plan savings for a future marriage expense.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Emergency Fund Plan",
+      "description": "Size and place an emergency fund.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Insurance Needs Analysis Advice",
+      "description": "Calculate life and health cover gaps.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Tax Planning Advice",
+      "description": "Plan 80C, 80D, HRA and capital gains tax.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Estate Planning Discussion",
+      "description": "Discuss will, nomination and succession basics.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Will Drafting Support",
+      "description": "Help prepare instructions for a simple will.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998216"
+    },
+    {
+      "name": "Cash Flow and Budget Plan",
+      "description": "Build a monthly household cash-flow plan.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Debt Counselling Session",
+      "description": "Review loans and a repayment plan.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Home Loan Comparison Advice",
+      "description": "Compare home loan offers and charges.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Credit Card Debt Plan",
+      "description": "Plan payoff of credit card outstanding.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Investment Policy Statement",
+      "description": "Write an investment policy for the household.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Risk Profile Assessment",
+      "description": "Assess risk capacity and risk tolerance.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Goal Mapping Session",
+      "description": "List and prioritise financial goals.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Net Worth Statement",
+      "description": "Prepare a personal net worth statement.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Retirement Income Plan",
+      "description": "Plan monthly retirement income from corpus and pension.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Annuity Selection Advice",
+      "description": "Compare annuity options for retirement.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997154"
+    },
+    {
+      "name": "NPS Advice Session",
+      "description": "Advise on NPS contribution and asset mix.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997154"
+    },
+    {
+      "name": "PPF and EPF Review",
+      "description": "Review PPF, EPF and VPF contributions.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Gratuity and Superannuation Review",
+      "description": "Review employer retirement benefits.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "HUF Planning Advice",
+      "description": "Advise on HUF formation and tax basics.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "NRI Financial Plan",
+      "description": "Plan investments and accounts for an NRI.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Returning NRI Plan",
+      "description": "Plan finances for a returning NRI.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Senior Citizen Financial Plan",
+      "description": "Plan income, health cover and nominations for seniors.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Women Financial Plan",
+      "description": "Financial plan tailored for a working woman or homemaker.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Business Owner Financial Plan",
+      "description": "Plan personal finances of a business owner.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Doctor Professional Plan",
+      "description": "Financial plan for a medical professional.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Salaried Employee Plan",
+      "description": "Financial plan for a salaried employee.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Freelancer Financial Plan",
+      "description": "Plan taxes, insurance and savings for a freelancer.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Startup Founder Plan",
+      "description": "Plan founder salary, ESOP and personal runway.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "ESOP and RSU Advice",
+      "description": "Advise on ESOP exercise, RSU vesting and tax.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Property Sale Tax Advice",
+      "description": "Advise on capital gains tax after a property sale.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Section 80C Review",
+      "description": "Review 80C investments and gaps.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Section 80D Review",
+      "description": "Review health insurance deductions under 80D.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "HRA and Home Loan Tax Review",
+      "description": "Review HRA and home loan tax benefits.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "ITR Review for Salaried",
+      "description": "Review a salaried ITR before filing.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Advance Tax Advice",
+      "description": "Advise advance tax amounts and due dates.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Mutual Fund Portfolio Review Advice",
+      "description": "Review mutual fund holdings and overlap.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Insurance Policy Review",
+      "description": "Review existing life and health policies.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "ULIP Surrender vs Continue",
+      "description": "Compare continuing or surrendering a ULIP.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Claim Support Advisory",
+      "description": "Guide the family through an insurance claim.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Nomination Audit",
+      "description": "Audit nominations across accounts and policies.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Will Review Session",
+      "description": "Review an existing will and suggest updates.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998216"
+    },
+    {
+      "name": "Trust Setup Discussion",
+      "description": "Discuss private trust basics for succession.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "First Job Money Plan",
+      "description": "Plan budget, insurance and first SIPs for a first job.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Pre Retirement Review",
+      "description": "Review finances five years before retirement.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Post Retirement Review",
+      "description": "Review withdrawals and cover after retirement.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Medical Emergency Fund Plan",
+      "description": "Plan liquidity for a medical emergency.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Fee Only Plan Review",
+      "description": "Independent review of an existing financial plan.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Hourly Advisory Consultation",
+      "description": "One-hour paid financial consultation.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Annual Advisory Retainer",
+      "description": "Annual retainer covering reviews and calls.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Video Advisory Consultation",
+      "description": "Financial consultation over video call.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Home Visit Advisory",
+      "description": "Advisor visit for a financial planning meeting.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Office Advisory Meeting",
+      "description": "Financial planning meeting at the advisor office.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Couple Financial Planning",
+      "description": "Joint financial planning session for a couple.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Kids Money Education Session",
+      "description": "Session on saving and spending habits for children.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Loan Prepayment Advice",
+      "description": "Advise whether to prepay a home or personal loan.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Asset Allocation Review",
+      "description": "Review current allocation against the target mix.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Second Opinion on Investment",
+      "description": "Second opinion on a proposed investment product.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Succession Document Checklist",
+      "description": "Share a checklist of succession documents.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Philanthropy Giving Plan",
+      "description": "Plan charitable giving and 80G records.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Divorce Financial Settlement Advice",
+      "description": "Advise on asset split and cash needs after divorce.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Widow Financial Restart Plan",
+      "description": "Plan claims, income and investments after bereavement.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "GST for Professionals Advice",
+      "description": "Advise a professional on GST registration need.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    }
+  ],
+  "packages": []
+}

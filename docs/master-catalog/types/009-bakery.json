@@ -1,0 +1,1493 @@
+{
+  "businessTypeId": 9,
+  "businessTypeName": "Bakery",
+  "businessTypeStatus": 1,
+  "description": "Produces and sells baked goods and pastries.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "White Bread Loaf",
+      "description": "Soft white sandwich bread loaf.",
+      "searchNames": [
+        "బ్రెడ్",
+        "ब्रेड"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Brown Bread Loaf",
+      "description": "Whole wheat brown bread.",
+      "searchNames": [
+        "బ్రౌన్ బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multigrain Bread",
+      "description": "Multigrain sandwich bread.",
+      "searchNames": [
+        "మల్టీగ్రెయిన్ బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Milk Bread",
+      "description": "Soft milk bread loaf.",
+      "searchNames": [
+        "మిల్క్ బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pav Pack of 6",
+      "description": "Soft ladi pav.",
+      "searchNames": [
+        "పావ్",
+        "पाव"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Burger Buns Pack",
+      "description": "Sesame burger buns, pack of 4.",
+      "searchNames": [
+        "బర్గర్ బన్స్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pizza Base",
+      "description": "Ready pizza base.",
+      "searchNames": [
+        "పిజ్జా బేస్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fruit Bun",
+      "description": "Sweet bun with tutti frutti.",
+      "searchNames": [
+        "ఫ్రూట్ బన్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cream Bun",
+      "description": "Soft bun with vanilla cream.",
+      "searchNames": [
+        "క్రీమ్ బన్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jam Bun",
+      "description": "Bun filled with mixed fruit jam.",
+      "searchNames": [
+        "జామ్ బన్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coconut Bun",
+      "description": "Bun topped with coconut.",
+      "searchNames": [
+        "కొబ్బరి బన్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dilkhush",
+      "description": "Sweet dilkhush pastry.",
+      "searchNames": [
+        "దిల్‌ఖుష్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Puff",
+      "description": "Flaky vegetable puff.",
+      "searchNames": [
+        "వెజ్ పఫ్",
+        "पफ"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Puff",
+      "description": "Flaky egg puff.",
+      "searchNames": [
+        "ఎగ్ పఫ్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Puff",
+      "description": "Flaky chicken puff.",
+      "searchNames": [
+        "చికెన్ పఫ్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Puff",
+      "description": "Flaky paneer puff.",
+      "searchNames": [
+        "పనీర్ పఫ్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mushroom Puff",
+      "description": "Flaky mushroom puff.",
+      "searchNames": [
+        "మష్రూమ్ పఫ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Samosa",
+      "description": "Bakery potato samosa.",
+      "searchNames": [
+        "సమోసా",
+        "समोसा"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bread Pakora",
+      "description": "Fried bread pakora.",
+      "searchNames": [
+        "బ్రెడ్ పకోడా"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Osmania Biscuit",
+      "description": "Hyderabad Osmania biscuit.",
+      "searchNames": [
+        "ఉస్మానియా బిస్కెట్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butter Biscuit",
+      "description": "Bakery butter biscuits.",
+      "searchNames": [
+        "బటర్ బిస్కెట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jeera Biscuit",
+      "description": "Salty jeera biscuits.",
+      "searchNames": [
+        "జీరా బిస్కెట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coconut Cookie",
+      "description": "Coconut cookies.",
+      "searchNames": [
+        "కొబ్బరి కుకీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Cookie",
+      "description": "Chocolate cookies.",
+      "searchNames": [
+        "చాక్లెట్ కుకీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cashew Cookie",
+      "description": "Cashew butter cookies.",
+      "searchNames": [
+        "జీడిపప్పు కుకీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rusk Toast",
+      "description": "Crisp tea rusk.",
+      "searchNames": [
+        "రస్క్",
+        "टोस्ट"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garlic Toast",
+      "description": "Garlic flavoured toast.",
+      "searchNames": [
+        "గార్లిక్ టోస్ట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Khari Biscuit",
+      "description": "Puff pastry khari.",
+      "searchNames": [
+        "ఖారీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plum Cake 500 g",
+      "description": "Rich plum cake.",
+      "searchNames": [
+        "ప్లమ్ కేక్"
+      ],
+      "categories": [
+        "Bakery Products",
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fruit Cake Slice",
+      "description": "Slice of fruit cake.",
+      "searchNames": [
+        "ఫ్రూట్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vanilla Sponge Cake 500 g",
+      "description": "Plain vanilla sponge cake.",
+      "searchNames": [
+        "వెనిల్లా కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Cake 500 g",
+      "description": "Chocolate celebration cake.",
+      "searchNames": [
+        "చాక్లెట్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Black Forest Cake 1 kg",
+      "description": "Black forest cake.",
+      "searchNames": [
+        "బ్లాక్ ఫారెస్ట్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butterscotch Cake 1 kg",
+      "description": "Butterscotch cake.",
+      "searchNames": [
+        "బటర్‌స్కాచ్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pineapple Cake 1 kg",
+      "description": "Pineapple cream cake.",
+      "searchNames": [
+        "పైనాపిల్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Red Velvet Cake 1 kg",
+      "description": "Red velvet cake.",
+      "searchNames": [
+        "రెడ్ వెల్వెట్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Black Forest Pastry",
+      "description": "Black forest pastry.",
+      "searchNames": [
+        "బ్లాక్ ఫారెస్ట్ పేస్ట్రీ"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pineapple Pastry",
+      "description": "Pineapple pastry.",
+      "searchNames": [
+        "పైనాపిల్ పేస్ట్రీ"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Truffle Pastry",
+      "description": "Chocolate truffle pastry.",
+      "searchNames": [
+        "ట్రఫుల్ పేస్ట్రీ"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Red Velvet Pastry",
+      "description": "Red velvet pastry.",
+      "searchNames": [
+        "రెడ్ వెల్వెట్ పేస్ట్రీ"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butterscotch Pastry",
+      "description": "Butterscotch pastry.",
+      "searchNames": [
+        "బటర్‌స్కాచ్ పేస్ట్రీ"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Muffin",
+      "description": "Bakery chocolate muffin.",
+      "searchNames": [
+        "మఫిన్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vanilla Cupcake",
+      "description": "Vanilla cupcake with frosting.",
+      "searchNames": [
+        "కప్‌కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Cupcake",
+      "description": "Chocolate cupcake.",
+      "searchNames": [
+        "చాక్లెట్ కప్‌కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Brownie",
+      "description": "Fudgy brownie.",
+      "searchNames": [
+        "బ్రౌనీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Donut Glazed",
+      "description": "Sugar glazed donut.",
+      "searchNames": [
+        "డోనట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Donut",
+      "description": "Chocolate iced donut.",
+      "searchNames": [
+        "చాక్లెట్ డోనట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Croissant",
+      "description": "Butter croissant.",
+      "searchNames": [
+        "క్రోసాంట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garlic Bread Loaf",
+      "description": "Garlic bread loaf.",
+      "searchNames": [
+        "గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Garlic Bread",
+      "description": "Cheese garlic bread.",
+      "searchNames": [
+        "చీజ్ గార్లిక్ బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pizza Puff",
+      "description": "Pizza flavoured puff.",
+      "searchNames": [
+        "పిజ్జా పఫ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Sandwich Bread Pack",
+      "description": "Ready veg sandwich.",
+      "searchNames": [
+        "వెజ్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Sandwich",
+      "description": "Ready cheese sandwich.",
+      "searchNames": [
+        "చీజ్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Sandwich",
+      "description": "Ready chicken sandwich.",
+      "searchNames": [
+        "చికెన్ శాండ్‌విచ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tea Time Cake",
+      "description": "Plain tea-time cake slice.",
+      "searchNames": [
+        "టీ టైమ్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Marble Cake",
+      "description": "Marble cake slice.",
+      "searchNames": [
+        "మార్బుల్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Honey Cake",
+      "description": "Honey cake slice.",
+      "searchNames": [
+        "హనీ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Date and Walnut Cake",
+      "description": "Date walnut cake slice.",
+      "searchNames": [
+        "వాల్‌నట్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swiss Roll",
+      "description": "Chocolate swiss roll.",
+      "searchNames": [
+        "స్విస్ రోల్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Eclair",
+      "description": "Chocolate eclair.",
+      "searchNames": [
+        "ఎక్లెయిర్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cream Roll",
+      "description": "Vanilla cream roll.",
+      "searchNames": [
+        "క్రీమ్ రోల్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Puff Pastry Sheet",
+      "description": "Ready puff pastry sheet.",
+      "searchNames": [
+        "పఫ్ పేస్ట్రీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bread Crumbs 200 g",
+      "description": "Dry bread crumbs.",
+      "searchNames": [
+        "బ్రెడ్ క్రంబ్స్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pizza Bread",
+      "description": "Soft pizza bread.",
+      "searchNames": [
+        "పిజ్జా బ్రెడ్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Focaccia",
+      "description": "Herb focaccia bread.",
+      "searchNames": [
+        "ఫొకాసియా"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Baguette",
+      "description": "French baguette.",
+      "searchNames": [
+        "బగెట్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cinnamon Roll",
+      "description": "Iced cinnamon roll.",
+      "searchNames": [
+        "సిన్నమన్ రోల్"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Apple Pie Slice",
+      "description": "Slice of apple pie.",
+      "searchNames": [
+        "ఆపిల్ పై"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Cake Slice",
+      "description": "Baked cheesecake slice.",
+      "searchNames": [
+        "చీజ్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tiramisu Cup",
+      "description": "Tiramisu dessert cup.",
+      "searchNames": [
+        "తిరామిసు"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Chai",
+      "description": "Hot tea at the bakery counter.",
+      "searchNames": [
+        "చాయ్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Filter Coffee",
+      "description": "Hot filter coffee.",
+      "searchNames": [
+        "ఫిల్టర్ కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cold Coffee",
+      "description": "Chilled cold coffee.",
+      "searchNames": [
+        "కోల్డ్ కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water",
+      "description": "Packaged water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Cream Pastry",
+      "description": "Fresh cream fruit pastry.",
+      "searchNames": [
+        "ఫ్రెష్ క్రీమ్ పేస్ట్రీ"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Black Currant Pastry",
+      "description": "Black currant pastry.",
+      "searchNames": [
+        "బ్లాక్ కరెంట్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mango Cake 1 kg",
+      "description": "Seasonal mango cake.",
+      "searchNames": [
+        "మామిడి కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Eggless Chocolate Cake 1 kg",
+      "description": "Eggless chocolate cake.",
+      "searchNames": [
+        "ఎగ్‌లెస్ కేక్"
+      ],
+      "categories": [
+        "Cakes & Pastries"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Cake Customization",
+      "description": "Customise a cake with name, flavour and design.",
+      "searchNames": [
+        "cake customization",
+        "కేక్ కస్టమైజేషన్"
+      ],
+      "categories": [
+        "Bakery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cake Delivery",
+      "description": "Deliver a celebration cake to a home.",
+      "searchNames": [
+        "cake delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Birthday Cake Preorder",
+      "description": "Take a preorder for a birthday cake.",
+      "searchNames": [
+        "birthday cake"
+      ],
+      "categories": [
+        "Bakery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wedding Cake Order",
+      "description": "Take an order for a multi-tier wedding cake.",
+      "searchNames": [
+        "wedding cake"
+      ],
+      "categories": [
+        "Bakery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Party Snack Platter",
+      "description": "Prepare a bakery snack platter for a party.",
+      "searchNames": [
+        "snack platter"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Delivery",
+      "description": "Deliver bakery items nearby.",
+      "searchNames": [
+        "bakery delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Photo Cake Printing",
+      "description": "Print an edible photo on a cake.",
+      "searchNames": [
+        "photo cake"
+      ],
+      "categories": [
+        "Bakery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

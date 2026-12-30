@@ -1,0 +1,2051 @@
+{
+  "businessTypeId": 111,
+  "businessTypeName": "Opticals",
+  "businessTypeStatus": 1,
+  "description": "Sells eyeglasses, lenses, and vision care products.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Hair Rubber Bands",
+      "description": "Pack of stretch hair rubber bands for everyday tying.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Rubber Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 1,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Tic-Tac Hair Clips",
+      "description": "Coloured tic-tac hair clips for daily styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Tic-Tac Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 2,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Clutches",
+      "description": "Plastic hair clutches for holding longer hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Clutches"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 3,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Designer Hair Clips",
+      "description": "Decorative designer hair clips for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Designer Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 80.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 4,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Black Hair Pins",
+      "description": "Black hair pins for secure everyday styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Black Hair Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 5,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Bobby Pins",
+      "description": "Metal bobby pins for neat hair setting.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Bobby Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 6,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "U-Pins",
+      "description": "U-shaped hair pins for buns and traditional styles.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "U-Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 7,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Small",
+      "description": "Small elastic hair bands for light hold.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Small"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 8,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Black",
+      "description": "Black elastic hair bands for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Black"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 9,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Colourful Hair Bands",
+      "description": "Assorted colourful hair bands.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Colourful Hair Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 10,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Scrunchies",
+      "description": "Fabric scrunchies in assorted colours.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Scrunchies"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 11,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kids Hair Accessories",
+      "description": "Hair clips and bands suited for children.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Kids Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 50.0,
+      "mrp": 80.0,
+      "source": "live",
+      "sourceId": 12,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Jada Billalu",
+      "description": "Traditional jada billalu hair ornaments for braids.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Jada Billalu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 150.0,
+      "mrp": 220.0,
+      "source": "live",
+      "sourceId": 13,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Savaralu",
+      "description": "Traditional savaralu hair accessory for braided hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Savaralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 180.0,
+      "mrp": 260.0,
+      "source": "live",
+      "sourceId": 14,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Jewellery",
+      "description": "Decorative hair jewellery for festive styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 180.0,
+      "source": "live",
+      "sourceId": 15,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Surya Chandralu",
+      "description": "Surya chandralu hair ornaments for traditional looks.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Surya Chandralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 160.0,
+      "mrp": 240.0,
+      "source": "live",
+      "sourceId": 16,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Maang Tikka",
+      "description": "Maang tikka forehead jewellery for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Maang Tikka"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 17,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Combs",
+      "description": "Pocket-size combs for daily grooming.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 18,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Combs",
+      "description": "Full-size combs for everyday hair care.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 19,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Wide-Tooth Combs",
+      "description": "Wide-tooth combs for detangling.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Wide-Tooth Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 20,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Mirrors",
+      "description": "Compact pocket mirrors.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 21,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Mirrors",
+      "description": "Handheld large mirrors for dressing.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 90.0,
+      "mrp": 140.0,
+      "source": "live",
+      "sourceId": 22,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Regular Bindis",
+      "description": "Everyday round bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Regular Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 23,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Fancy Bindis",
+      "description": "Decorative fancy bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Fancy Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 24,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sindoor",
+      "description": "Sindoor for traditional daily use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Sindoor"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 25,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kumkum",
+      "description": "Kumkum for daily and festive use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Kumkum"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 26,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mehendi Cones",
+      "description": "Ready-to-use mehendi cones.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Mehendi Cones"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 27,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Safety Pins",
+      "description": "Assorted safety pins for clothing and draping.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Safety Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 30.0,
+      "source": "live",
+      "sourceId": 28,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Saree Pins",
+      "description": "Saree pins for securing pleats and pallu.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Saree Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 29,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Cutters",
+      "description": "Everyday nail cutters.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Cutters"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 65.0,
+      "source": "live",
+      "sourceId": 30,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish",
+      "description": "Nail polish in popular shades.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 60.0,
+      "mrp": 99.0,
+      "source": "live",
+      "sourceId": 31,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish Remover",
+      "description": "Nail polish remover for home use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish Remover"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 55.0,
+      "mrp": 85.0,
+      "source": "live",
+      "sourceId": 32,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Wallets",
+      "description": "Small daily-use wallets.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Wallets"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 33,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Wash",
+      "description": "Daily face wash for regular cleansing.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Wash"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 149.0,
+      "source": "live",
+      "sourceId": 34,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Cream",
+      "description": "Everyday face cream for routine care.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Cream"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 175.0,
+      "source": "live",
+      "sourceId": 35,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Moisturizer",
+      "description": "Daily moisturizer for face and skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Moisturizer"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 36,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sunscreen",
+      "description": "Sunscreen lotion for daytime protection.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Sunscreen"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 37,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Body Lotion",
+      "description": "Body lotion for daily moisturising.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Body Lotion"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 38,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Glow & Lovely",
+      "description": "Glow & Lovely face cream for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Glow & Lovely"
+      ],
+      "brands": [
+        "Glow & Lovely"
+      ],
+      "hsnCode": null,
+      "amount": 85.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 39,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lipstick",
+      "description": "Lipstick in everyday and festive shades.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lipstick"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 40,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Gloss",
+      "description": "Shiny lip gloss for daily makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Gloss"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 41,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Liner",
+      "description": "Lip liner pencil for defined lips.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Liner"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 129.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 42,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kajal",
+      "description": "Kajal for everyday eye definition.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Kajal"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 150.0,
+      "source": "live",
+      "sourceId": 43,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Eyeliner",
+      "description": "Liquid or pencil eyeliner.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Eyeliner"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 44,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mascara",
+      "description": "Mascara for everyday lashes.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Mascara"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 45,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Foundation",
+      "description": "Foundation for even skin tone.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Foundation"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 375.0,
+      "source": "live",
+      "sourceId": 46,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Compact Powder",
+      "description": "Compact powder for daily touch-up.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Compact Powder"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 250.0,
+      "source": "live",
+      "sourceId": 47,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Concealer",
+      "description": "Concealer for covering spots and dark circles.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Concealer"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 48,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Blush",
+      "description": "Blush for a natural cheek colour.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Blush"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 49,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Highlighter",
+      "description": "Highlighter for a soft glow.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Highlighter"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 225.0,
+      "mrp": 349.0,
+      "source": "live",
+      "sourceId": 50,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Brushes",
+      "description": "Brush set for applying makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Brushes"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 399.0,
+      "source": "live",
+      "sourceId": 51,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Sponges",
+      "description": "Makeup sponges for blending.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Sponges"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 79.0,
+      "mrp": 129.0,
+      "source": "live",
+      "sourceId": 52,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Metal Full Rim Frame",
+      "description": "Metal full-rim spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "90031100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Metal Half Rim Frame",
+      "description": "Metal half-rim spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Acetate Full Rim Frame",
+      "description": "Acetate full-rim spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Acetate Cat Eye Frame",
+      "description": "Acetate cat-eye spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rimless Spectacle Frame",
+      "description": "Rimless spectacle frame with metal temples.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Spectacle Frame",
+      "description": "Flexible spectacle frame sized for children.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90031100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sports Spectacle Frame",
+      "description": "Wrap sports frame with strap option.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90031100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Reading Glasses Plus 1.00",
+      "description": "Ready readers with plus 1.00 power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Reading Glasses Plus 1.50",
+      "description": "Ready readers with plus 1.50 power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Reading Glasses Plus 2.00",
+      "description": "Ready readers with plus 2.00 power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Reading Glasses Plus 2.50",
+      "description": "Ready readers with plus 2.50 power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Single Vision Lens Pair CR-39",
+      "description": "Pair of CR-39 single-vision spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Single Vision Lens Pair Polycarbonate",
+      "description": "Pair of polycarbonate single-vision lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bifocal Lens Pair",
+      "description": "Pair of bifocal spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Progressive Lens Pair",
+      "description": "Pair of progressive spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anti-Glare Lens Pair",
+      "description": "Pair of anti-glare coated spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blue Cut Lens Pair",
+      "description": "Pair of blue-cut coated spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Photochromic Lens Pair",
+      "description": "Pair of photochromic spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "High Index Lens Pair 1.67",
+      "description": "Pair of 1.67 high-index spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Polarised Sunglass Lens Pair",
+      "description": "Pair of polarised sunglass lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Polarised Sunglasses",
+      "description": "Ready polarised sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [
+        "Fastrack"
+      ],
+      "hsnCode": "90041000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aviator Sunglasses",
+      "description": "Aviator-style sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90041000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wayfarer Sunglasses",
+      "description": "Wayfarer-style sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90041000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Sunglasses",
+      "description": "Sunglasses sized for children.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90041000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sports Sunglasses",
+      "description": "Wrap sports sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90041000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clip-on Sunglasses",
+      "description": "Clip-on sunglass attachment for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Solution 360 ml",
+      "description": "Multi-purpose contact lens solution, 360 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Solution 120 ml",
+      "description": "Travel contact lens solution, 120 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Case",
+      "description": "Twin contact lens storage case.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Daily Contact Lenses Pack",
+      "description": "Pack of daily disposable contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monthly Contact Lenses Pair",
+      "description": "Pair of monthly contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coloured Contact Lenses Pair",
+      "description": "Pair of plano coloured contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90013000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spectacle Hard Case",
+      "description": "Hard protective case for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "42023290",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spectacle Soft Pouch",
+      "description": "Soft pouch for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "42023290",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spectacle Cleaning Cloth",
+      "description": "Microfibre cloth for lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63071090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lens Cleaning Spray 30 ml",
+      "description": "Lens cleaning spray, 30 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "34029099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spectacle Cord",
+      "description": "Neck cord for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "56090090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spectacle Chain",
+      "description": "Decorative chain for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "71171900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nose Pad Pair",
+      "description": "Replacement silicone nose pads.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90039000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Temple Tip Pair",
+      "description": "Replacement temple tips.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90039000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spectacle Screw Kit",
+      "description": "Assorted spectacle repair screws.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90039000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mini Screwdriver for Frames",
+      "description": "Mini screwdriver for spectacle screws.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "82054000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Anti-Fog Lens Wipe",
+      "description": "Anti-fog wipe for spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "34029099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Computer Glasses",
+      "description": "Ready computer glasses with light blue tint.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Goggles Clear",
+      "description": "Clear protective safety goggles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "90049020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swimming Goggles",
+      "description": "Swim goggles with adjustable strap.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Magnifying Glass Handheld",
+      "description": "Handheld magnifying glass.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90138010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Eye Drop Lubricant 10 ml",
+      "description": "Lubricating eye drops, 10 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spectacle Display Stand",
+      "description": "Counter stand for displaying frames.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "94036000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Spectacle Strap",
+      "description": "Elastic strap for kids spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Basic Eye Test",
+      "description": "Visual acuity and basic refraction at the store.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Computerised Eye Test",
+      "description": "Computerised refraction and prescription printout.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spectacle Fitting",
+      "description": "Fitting of lenses into a chosen frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Frame Adjustment",
+      "description": "Adjustment of temples, pads and frame alignment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lens Replacement Pair",
+      "description": "Replacement of both lenses in an existing frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Single Lens Replacement",
+      "description": "Replacement of one broken spectacle lens.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Frame Repair Soldering",
+      "description": "Soldering or bonding repair of a metal frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nose Pad Replacement Service",
+      "description": "Fitting of new nose pads on a frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Screw Tightening Service",
+      "description": "Tightening or replacement of spectacle screws.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ultrasonic Frame Cleaning",
+      "description": "Ultrasonic cleaning of a spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Fitting Check",
+      "description": "Fit check and handling guidance for contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Contact Lens Trial",
+      "description": "Trial fitting of contact lenses at the store.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Progressive Lens Adaptation Check",
+      "description": "Follow-up check after progressive lens fitting.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Frame Fitting",
+      "description": "Fitting and adjustment of a kids spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sunglass Lens Fitting",
+      "description": "Fitting of prescription lenses into a sunglass frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Eye Test",
+      "description": "Eye test conducted at the customer's home.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Spectacle Delivery",
+      "description": "Delivery of finished spectacles to the customer.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Frame Consultation",
+      "description": "Video consult to choose a frame style.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Eye Camp Slot",
+      "description": "On-site eye screening slot for an office camp.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Warranty Frame Exchange Assist",
+      "description": "Assistance exchanging a frame under store warranty.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Old Lens Power Check",
+      "description": "Lensometer check of existing spectacle power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blue Cut Upgrade Fitting",
+      "description": "Upgrade fitting of blue-cut lenses into a current frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

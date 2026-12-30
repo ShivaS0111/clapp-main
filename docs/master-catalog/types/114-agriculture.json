@@ -1,0 +1,1233 @@
+{
+  "businessTypeId": 114,
+  "businessTypeName": "Agriculture",
+  "businessTypeStatus": 1,
+  "description": "Grows crops and raises livestock.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Paddy Grain 50 kg Bag",
+      "description": "Farm-gate paddy grain packed in a 50 kg sack.",
+      "searchNames": [
+        "rice paddy",
+        "dhan"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10061090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wheat Grain 50 kg Bag",
+      "description": "Cleaned wheat grain from the current harvest.",
+      "searchNames": [
+        "gehu"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10019910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Maize Grain 50 kg Bag",
+      "description": "Dried maize grain for food, feed or milling.",
+      "searchNames": [
+        "corn",
+        "makka"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10059000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jowar Grain 25 kg Bag",
+      "description": "Sorghum grain packed for household or mill use.",
+      "searchNames": [
+        "sorghum"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10079000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bajra Grain 25 kg Bag",
+      "description": "Pearl millet grain from the farm store.",
+      "searchNames": [
+        "pearl millet"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10082100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ragi Grain 25 kg Bag",
+      "description": "Finger millet grain packed for retail sale.",
+      "searchNames": [
+        "finger millet"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "10082900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toor Dal Whole 25 kg",
+      "description": "Whole pigeon pea before milling, sold farm-gate.",
+      "searchNames": [
+        "arhar"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07136000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Moong Whole 25 kg",
+      "description": "Whole green gram from the farm harvest.",
+      "searchNames": [
+        "green gram"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07133100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Urad Whole 25 kg",
+      "description": "Whole black gram packed for wholesale buyers.",
+      "searchNames": [
+        "black gram"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07133100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chana Whole 25 kg",
+      "description": "Whole chickpea grain from the farm.",
+      "searchNames": [
+        "bengal gram"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07132000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Groundnut Pods 25 kg",
+      "description": "Dried groundnut pods for oil mills or roasting.",
+      "searchNames": [
+        "peanut"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "12024100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mustard Seed 25 kg",
+      "description": "Mustard seed for oil extraction or spice trade.",
+      "searchNames": [
+        "sarson"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "12075000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soybean 50 kg Bag",
+      "description": "Farm soybean packed for crushers and traders.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "12019000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cotton Kapas 40 kg",
+      "description": "Seed cotton kapas sold after picking.",
+      "searchNames": [
+        "kapas"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "52010015",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sugarcane Bundle",
+      "description": "Fresh sugarcane stalks bundled for mill or juice buyers.",
+      "searchNames": [
+        "ganna"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "12129300",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Tomato Crate",
+      "description": "Farm-fresh tomatoes packed in a market crate.",
+      "searchNames": [
+        "tamatar"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07020000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Onion Sack 50 kg",
+      "description": "Cured onions packed for wholesale dispatch.",
+      "searchNames": [
+        "pyaz"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07031010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Potato Sack 50 kg",
+      "description": "Table potatoes packed from cold or field store.",
+      "searchNames": [
+        "aloo"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07019000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Green Chilli Crate",
+      "description": "Fresh green chillies packed for mandi sale.",
+      "searchNames": [
+        "hari mirch"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07096010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Banana Bunch",
+      "description": "Farm banana bunch sold by count or weight.",
+      "searchNames": [
+        "kela"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08039010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mango Crate Seasonal",
+      "description": "Seasonal mangoes packed in a ventilated crate.",
+      "searchNames": [
+        "aam"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08045020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coconut Lot",
+      "description": "Farm coconuts sold by the hundred or lot.",
+      "searchNames": [
+        "nariyal"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "08011910",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Green Fodder Bundle",
+      "description": "Fresh green fodder cut for dairy cattle.",
+      "searchNames": [
+        "hara chara"
+      ],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "12149000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dry Straw Bale",
+      "description": "Paddy or wheat straw bale for fodder and bedding.",
+      "searchNames": [
+        "bhoosa"
+      ],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "12130000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Farmyard Manure Trolley",
+      "description": "Aged farmyard manure sold by the trolley load.",
+      "searchNames": [
+        "gobar khad"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vermicompost 40 kg Bag",
+      "description": "Farm-made vermicompost for field application.",
+      "searchNames": [
+        "vermi compost"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paddy Seed Certified 10 kg",
+      "description": "Certified paddy seed for the next sowing.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "10061010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wheat Seed Certified 20 kg",
+      "description": "Certified wheat seed packed for sowing.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "10011100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hybrid Maize Seed 4 kg",
+      "description": "Hybrid maize seed packet for one acre sowing.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "10051000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vegetable Seed Assortment",
+      "description": "Farm-saved or packed vegetable seeds for kitchen gardens.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "12099190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cattle Milk Daily Can",
+      "description": "Fresh cow or buffalo milk sold from the farm dairy.",
+      "searchNames": [
+        "doodh"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "04012000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Country Eggs Tray",
+      "description": "Tray of farm country eggs collected daily.",
+      "searchNames": [
+        "desi anda"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "04072100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Broiler Bird",
+      "description": "Live broiler bird sold by weight from the farm shed.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "01059400",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Goat Farm Sale",
+      "description": "Live goat sold from the farm livestock unit.",
+      "searchNames": [
+        "bakra"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "01042000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Cow Dung Cakes Bundle",
+      "description": "Dried cow dung cakes for fuel or ritual use.",
+      "searchNames": [
+        "uple"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "44013900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jaggery Block Farm Made",
+      "description": "Farm-made jaggery blocks from sugarcane juice.",
+      "searchNames": [
+        "gur"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "17011310",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cold Pressed Groundnut Oil 5 L",
+      "description": "Farm-pressed groundnut oil in a 5 litre can.",
+      "searchNames": [],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "15081000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Turmeric Finger Dried 10 kg",
+      "description": "Dried turmeric fingers from the farm curing yard.",
+      "searchNames": [
+        "haldi"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09103020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Red Chilli Dried 10 kg",
+      "description": "Sun-dried red chillies packed for traders.",
+      "searchNames": [
+        "sukhi mirch"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09042110",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coriander Seed 10 kg",
+      "description": "Dried coriander seed from the farm.",
+      "searchNames": [
+        "dhania"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "09092190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sesame Seed 10 kg",
+      "description": "Cleaned sesame seed for oil or confectionery.",
+      "searchNames": [
+        "til"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "12074090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Honey Farm Jar 1 kg",
+      "description": "Raw farm honey packed in a 1 kg jar.",
+      "searchNames": [
+        "shahad"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "04090000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mushroom Fresh Box",
+      "description": "Fresh farm mushrooms packed for local sale.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "07095100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silage Bag 50 kg",
+      "description": "Chopped and packed silage for dairy feeding.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "23099090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neem Cake 40 kg Bag",
+      "description": "Neem cake used as organic manure and pest deterrent.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "23069090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Biofertilizer Pack",
+      "description": "Rhizobium or azotobacter culture pack for seed treatment.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drip Lateral Coil",
+      "description": "Drip irrigation lateral coil sold with farm inputs.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "39173290",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mulching Sheet Roll",
+      "description": "Plastic mulch roll for vegetable beds.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "39201019",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shade Net Roll",
+      "description": "Agro shade net for nursery or vegetable protection.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "56081900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Empty Grain Storage Bag",
+      "description": "HDPE grain storage bag for farm packing.",
+      "searchNames": [],
+      "categories": [
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "63053300",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Soil Testing Farm Visit",
+      "description": "On-farm soil sample collection with nutrient report.",
+      "searchNames": [
+        "mitti jaanch"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soil Testing Lab Report",
+      "description": "Laboratory soil test with pH, EC and NPK recommendations.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crop Advisory Field Visit",
+      "description": "Agronomist visit covering sowing, pests and harvest timing.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tractor Ploughing Service",
+      "description": "Tractor ploughing charged per acre on the customer's field.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rotavator Field Preparation",
+      "description": "Rotavator pass for seedbed preparation.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seed Sowing Service",
+      "description": "Machine or labour sowing of the customer's seed.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crop Spraying Service",
+      "description": "Boom or power spray of approved crop protection.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Harvesting Combine Service",
+      "description": "Combine harvesting of paddy, wheat or maize.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Threshing Service",
+      "description": "On-farm threshing of harvested crop.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Farm Produce Delivery",
+      "description": "Local delivery of grain, vegetables or fodder.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Livestock Vaccination Visit",
+      "description": "Farm visit to vaccinate cattle, goats or poultry.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cattle Deworming Visit",
+      "description": "On-farm deworming of dairy or draught animals.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Artificial Insemination Visit",
+      "description": "Doorstep artificial insemination for dairy cattle.",
+      "searchNames": [],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "998351",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Irrigation Layout Advisory",
+      "description": "Field visit to plan drip or sprinkler layout.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drip Irrigation Installation",
+      "description": "Installation of drip laterals and filters on the farm.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998739",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Farm Pond Cleaning",
+      "description": "Desilting and cleaning of a farm pond.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Input Advisory",
+      "description": "Advice on compost, biofertilizer and residue management.",
+      "searchNames": [],
+      "categories": [
+        "Organic Food"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mandi Dispatch Coordination",
+      "description": "Packing and dispatch of farm produce to the local mandi.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Crop Advisory Call",
+      "description": "Phone or video advisory for pest and nutrient questions.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Custom Hiring of Farm Implements",
+      "description": "Hourly hire of tractor, trailer or harrow with operator.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grain Moisture Testing",
+      "description": "Moisture and quality check of stored grain before sale.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998346",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Farm Labour Gang Booking",
+      "description": "Booking of a labour gang for weeding or harvest.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

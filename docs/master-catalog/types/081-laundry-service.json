@@ -1,0 +1,1496 @@
+{
+  "businessTypeId": 81,
+  "businessTypeName": "Laundry Service",
+  "businessTypeStatus": 1,
+  "description": "Washes and irons clothes for customers.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Front Load Detergent 2 kg",
+      "description": "Low-suds detergent powder for front-load washing machines.",
+      "searchNames": [
+        "washing powder",
+        "detergent"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Surf Excel"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Top Load Detergent 2 kg",
+      "description": "High-foam detergent powder for top-load and bucket wash.",
+      "searchNames": [
+        "surf"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Ariel"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Liquid Detergent 1 L",
+      "description": "Concentrated liquid detergent for daily machine wash.",
+      "searchNames": [
+        "liquid wash"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Surf Excel"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Delicate Fabric Wash 500 ml",
+      "description": "Mild liquid wash for silk, wool and embroidered garments.",
+      "searchNames": [
+        "silk wash",
+        "wool wash"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Conditioner 1 L",
+      "description": "Softener that reduces stiffness and adds a light fragrance after wash.",
+      "searchNames": [
+        "softener"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Comfort"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stain Remover Spray 400 ml",
+      "description": "Pre-wash spray for food, oil and collar stains.",
+      "searchNames": [
+        "daag remover"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Vanish"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Oxygen Bleach Powder 500 g",
+      "description": "Colour-safe oxygen bleach for whites and stained cotton.",
+      "searchNames": [
+        "whitener"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Vanish"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chlorine Bleach 1 L",
+      "description": "Household bleach for white cotton and hospital linen.",
+      "searchNames": [
+        "bleach"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "2828",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Collar and Cuff Cleaner",
+      "description": "Brush-on cleaner for shirt collars and cuffs.",
+      "searchNames": [
+        "collar cleaner"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Ujala"
+      ],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Whitener Liquid",
+      "description": "Optical whitener for cotton shirts and school uniforms.",
+      "searchNames": [
+        "ujala",
+        "neel"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Ujala"
+      ],
+      "hsnCode": "3204",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laundry Starch Spray 500 ml",
+      "description": "Crisp finish spray for cotton shirts and saree falls.",
+      "searchNames": [
+        "starch",
+        "kalaf"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Robin"
+      ],
+      "hsnCode": "3505",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ironing Spray 500 ml",
+      "description": "Spray that eases ironing and reduces shine on dark fabric.",
+      "searchNames": [
+        "press spray"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3809",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garment Steamer Handheld",
+      "description": "Portable steamer for suits, sarees and curtains.",
+      "searchNames": [
+        "steamer"
+      ],
+      "categories": [
+        "Appliances",
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "8516",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Steam Iron 1600 W",
+      "description": "Steam iron for daily pressing of shirts and trousers.",
+      "searchNames": [
+        "iron",
+        "istri"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "8516",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Travel Iron Foldable",
+      "description": "Compact iron for hostel and travel pressing.",
+      "searchNames": [
+        "mini iron"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8516",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ironing Board with Cover",
+      "description": "Full-size ironing board with heat-resistant cover.",
+      "searchNames": [
+        "istri board"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3924",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ironing Board Cover Spare",
+      "description": "Replacement padded cover for a standard ironing board.",
+      "searchNames": [
+        "board cover"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mesh Laundry Bag Large",
+      "description": "Zip mesh bag for delicates, socks and innerwear.",
+      "searchNames": [
+        "wash bag"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "6307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mesh Laundry Bag Small",
+      "description": "Small mesh bag for lingerie and baby clothes.",
+      "searchNames": [
+        "delicates bag"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laundry Basket with Lid",
+      "description": "Ventilated basket for soiled clothes before pickup.",
+      "searchNames": [
+        "kapde ki tokri"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "3924",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Foldable Drying Rack",
+      "description": "Indoor drying stand for shirts, towels and kids wear.",
+      "searchNames": [
+        "cloth stand"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "7323",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clothes Pegs Pack of 24",
+      "description": "Plastic pegs for line drying.",
+      "searchNames": [
+        "clips"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clothesline Rope 20 m",
+      "description": "Weather-resistant rope for balcony drying.",
+      "searchNames": [
+        "drying rope"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "5607",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garment Cover Pack of 6",
+      "description": "Breathable covers for stored suits and sarees.",
+      "searchNames": [
+        "suit cover"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "6307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plastic Hangers Pack of 12",
+      "description": "Everyday hangers for shirts and kurtas.",
+      "searchNames": [
+        "hangers"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wooden Suit Hangers Pack of 6",
+      "description": "Shoulder-shaped wooden hangers for coats and sherwanis.",
+      "searchNames": [
+        "coat hangers"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "4421",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lint Roller with Refills",
+      "description": "Roller that lifts lint and pet hair from dark clothes.",
+      "searchNames": [
+        "lint remover"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "9603",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clothes Brush Soft",
+      "description": "Soft brush for wool coats and school blazers.",
+      "searchNames": [
+        "kapda brush"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "9603",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Cleaning Kit",
+      "description": "Brush, cloth and mild cleaner for canvas and leather shoes.",
+      "searchNames": [
+        "shoe care"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leather Conditioner 200 ml",
+      "description": "Conditioner for leather jackets, bags and formal shoes.",
+      "searchNames": [
+        "leather cream"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Suede Cleaning Block",
+      "description": "Dry block for suede shoes and jackets.",
+      "searchNames": [
+        "suede cleaner"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6805",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Moth Repellent Balls 200 g",
+      "description": "Naphthalene balls for wardrobe storage of woollens.",
+      "searchNames": [
+        "naphthalene",
+        "moth balls"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cedar Wood Blocks Pack",
+      "description": "Natural cedar blocks for cupboards and garment covers.",
+      "searchNames": [
+        "cedar"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "4421",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Washing Machine Cleaner",
+      "description": "Descaler and drum cleaner for monthly machine care.",
+      "searchNames": [
+        "drum cleaner"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Colour Catcher Sheets Pack",
+      "description": "Sheets that absorb loose dye during mixed loads.",
+      "searchNames": [
+        "dye catcher"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "4818",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fabric Freshener Spray",
+      "description": "Light mist to refresh stored clothes between washes.",
+      "searchNames": [
+        "clothes perfume"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waterproof Laundry Bag",
+      "description": "Drawstring bag for wet gym clothes and swimwear.",
+      "searchNames": [
+        "wet bag"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "4202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Baby Clothes Detergent 1 L",
+      "description": "Gentle detergent for infant clothes and cloth nappies.",
+      "searchNames": [
+        "baby wash"
+      ],
+      "categories": [
+        "Baby Products",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sportswear Detergent 1 L",
+      "description": "Detergent that lifts sweat odour from gym and sports kits.",
+      "searchNames": [
+        "gym wash"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "3402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laundry Marker Pen",
+      "description": "Permanent marker for labelling school uniforms.",
+      "searchNames": [
+        "name marker"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [
+        "Camlin"
+      ],
+      "hsnCode": "9608",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Wash and Fold per kg",
+      "description": "Everyday wash, dry and fold for mixed household clothes, charged per kilogram.",
+      "searchNames": [
+        "laundry",
+        "dhulai"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wash and Iron per kg",
+      "description": "Wash, dry and steam iron of daily wear, returned on hangers or folded.",
+      "searchNames": [
+        "wash and press"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Steam Ironing per piece",
+      "description": "Professional steam press for shirts, trousers, kurtas and sarees.",
+      "searchNames": [
+        "istri",
+        "pressing"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Premium Steam Press Suit",
+      "description": "Two-piece suit steam pressed with lapel and crease finishing.",
+      "searchNames": [
+        "suit press"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shirt Dry Clean",
+      "description": "Solvent dry clean and press for formal and designer shirts.",
+      "searchNames": [
+        "shirt dryclean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Trouser Dry Clean",
+      "description": "Dry clean and crease press for formal trousers and chinos.",
+      "searchNames": [
+        "pant dryclean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Two Piece Suit Dry Clean",
+      "description": "Jacket and trouser dry clean with button check and press.",
+      "searchNames": [
+        "suit dryclean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Saree Dry Clean",
+      "description": "Gentle dry clean for silk, chiffon and embroidered sarees.",
+      "searchNames": [
+        "saree dryclean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Silk Saree Dry Clean",
+      "description": "Specialist clean for pure silk and zari sarees with fall care.",
+      "searchNames": [
+        "silk saree clean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lehenga Dry Clean",
+      "description": "Dry clean for bridal and party lehengas with dupatta.",
+      "searchNames": [
+        "lehenga clean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 4320,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sherwani Dry Clean",
+      "description": "Dry clean and steam finish for sherwanis and bandhgalas.",
+      "searchNames": [
+        "sherwani clean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wedding Gown Dry Clean",
+      "description": "Careful clean for wedding gowns, trains and veils.",
+      "searchNames": [
+        "gown clean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 4320,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blazer Dry Clean",
+      "description": "Dry clean and press for office blazers and school coats.",
+      "searchNames": [
+        "coat dryclean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Woollen Sweater Dry Clean",
+      "description": "Low-heat clean for wool, cashmere and knitted sweaters.",
+      "searchNames": [
+        "woolen clean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "BOTH",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leather Jacket Cleaning",
+      "description": "Specialist clean and condition for leather jackets.",
+      "searchNames": [
+        "leather clean"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blanket Wash Single",
+      "description": "Wash and dry of a single cotton or fleece blanket.",
+      "searchNames": [
+        "kambal wash"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blanket Wash Double",
+      "description": "Wash and dry of a double quilt or razai cover.",
+      "searchNames": [
+        "razai wash"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curtain Wash per panel",
+      "description": "Wash and press of window curtains, charged per panel.",
+      "searchNames": [
+        "curtain clean"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 2880,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Carpet Cleaning per sq ft",
+      "description": "On-site or workshop carpet shampoo and dry.",
+      "searchNames": [
+        "carpet wash"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sofa Cover Wash",
+      "description": "Wash of removable sofa covers and cushion covers.",
+      "searchNames": [
+        "sofa cover"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bedsheet Wash Set",
+      "description": "Wash and iron of a bedsheet, pillow covers and duvet cover.",
+      "searchNames": [
+        "bed linen"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Towel Wash per kg",
+      "description": "Hot wash of bath and hand towels.",
+      "searchNames": [
+        "towel laundry"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Cleaning Pair",
+      "description": "Deep clean of one pair of canvas, sports or leather shoes.",
+      "searchNames": [
+        "shoe wash"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Toy Wash",
+      "description": "Gentle wash and dry of stuffed toys.",
+      "searchNames": [
+        "teddy wash"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stain Removal Treatment",
+      "description": "Spot treatment for ink, oil, turmeric, wine or rust stains.",
+      "searchNames": [
+        "daag hatana"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Express Same Day Laundry",
+      "description": "Same-day wash and iron for garments dropped before 10 am.",
+      "searchNames": [
+        "urgent laundry"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pickup and Delivery Laundry",
+      "description": "Doorstep pickup and return of a household laundry bag.",
+      "searchNames": [
+        "laundry pickup"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "HOME",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monthly Household Laundry Plan",
+      "description": "Fixed monthly wash-and-iron plan for a family of four.",
+      "searchNames": [
+        "laundry subscription"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 43200,
+      "visitLocation": "HOME",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hostel Student Laundry Plan",
+      "description": "Weekly wash-and-fold plan for hostel students.",
+      "searchNames": [
+        "hostel laundry"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 10080,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Uniform Wash and Iron",
+      "description": "Wash and press of school or office uniforms.",
+      "searchNames": [
+        "uniform laundry"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hotel Linen Service per kg",
+      "description": "Commercial wash of hotel bed linen, towels and napkins.",
+      "searchNames": [
+        "hotel laundry"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Linen Service per kg",
+      "description": "High-temperature wash of hospital linen and staff coats.",
+      "searchNames": [
+        "hospital laundry"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Restaurant Table Linen Wash",
+      "description": "Wash and starch of tablecloths and napkins.",
+      "searchNames": [
+        "table linen"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Wear Gentle Wash",
+      "description": "Mild wash cycle for infant and toddler clothes.",
+      "searchNames": [
+        "baby laundry"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sportswear Odour Wash",
+      "description": "Wash cycle for gym kits, jerseys and yoga wear.",
+      "searchNames": [
+        "gym laundry"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Saree Roll Press",
+      "description": "Steam roll press for cotton and silk sarees after wash.",
+      "searchNames": [
+        "saree press"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curtain Steam on Site",
+      "description": "On-site steaming of hanging curtains without removal.",
+      "searchNames": [
+        "curtain steam"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "999712",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bridal Wear Preservation Pack",
+      "description": "Clean, acid-free wrap and boxed storage of bridal outfits.",
+      "searchNames": [
+        "bridal packing"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "999713",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

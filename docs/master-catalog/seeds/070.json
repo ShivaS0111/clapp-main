@@ -1,0 +1,833 @@
+{
+  "products": [
+    {
+      "name": "Studio Indie Game Download Code",
+      "description": "Digital download code for an original indie title published by the studio.",
+      "searchNames": [
+        "game code",
+        "indie game"
+      ],
+      "categories": [
+        "Software",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Studio Mobile Game Pass",
+      "description": "Prepaid pass unlocking premium levels of the studio mobile game.",
+      "searchNames": [],
+      "categories": [
+        "Software",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Physical Game Disc PC",
+      "description": "Physical PC game disc of a studio title with printed manual.",
+      "searchNames": [],
+      "categories": [
+        "Software",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Console Game Disc PlayStation",
+      "description": "Physical console disc of a studio title for PlayStation.",
+      "searchNames": [],
+      "categories": [
+        "Gaming Consoles",
+        "Software"
+      ],
+      "brands": [
+        "Sony PlayStation"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Console Game Disc Xbox",
+      "description": "Physical console disc of a studio title for Xbox.",
+      "searchNames": [],
+      "categories": [
+        "Gaming Consoles",
+        "Software"
+      ],
+      "brands": [
+        "Microsoft Xbox"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Nintendo Switch Game Card",
+      "description": "Physical game card of a studio title for Nintendo Switch.",
+      "searchNames": [],
+      "categories": [
+        "Gaming Consoles",
+        "Software"
+      ],
+      "brands": [
+        "Nintendo"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Game Season Pass",
+      "description": "Season pass unlocking planned downloadable chapters of a studio title.",
+      "searchNames": [],
+      "categories": [
+        "Software",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "In Game Currency Pack Small",
+      "description": "Small pack of in-game currency for a studio live-service title.",
+      "searchNames": [],
+      "categories": [
+        "Software",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "In Game Currency Pack Large",
+      "description": "Large pack of in-game currency for a studio live-service title.",
+      "searchNames": [],
+      "categories": [
+        "Software",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Cosmetic Skin Pack",
+      "description": "Pack of cosmetic character skins for a studio title.",
+      "searchNames": [],
+      "categories": [
+        "Software",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Studio Artbook",
+      "description": "Printed artbook of concept art from a studio game.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Original Soundtrack CD",
+      "description": "CD of the original soundtrack from a studio game.",
+      "searchNames": [],
+      "categories": [
+        "Music Instruments",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Studio Logo T-Shirt",
+      "description": "Cotton T-shirt printed with the studio logo.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Studio Logo Hoodie",
+      "description": "Hoodie printed with the studio logo and game artwork.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6110"
+    },
+    {
+      "name": "Collector Pin Set",
+      "description": "Enamel pin set featuring characters from a studio title.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Collectibles"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Character Figurine",
+      "description": "Desk figurine of a lead character from a studio game.",
+      "searchNames": [],
+      "categories": [
+        "Toys & Games",
+        "Collectibles"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Game Poster Print",
+      "description": "A2 poster of key art from a studio title.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Mouse Pad Game Art",
+      "description": "Desk mouse pad printed with game artwork.",
+      "searchNames": [],
+      "categories": [
+        "Accessories",
+        "Merchandise"
+      ],
+      "brands": [
+        "Logitech",
+        "Razer"
+      ],
+      "hsnCode": "4016"
+    },
+    {
+      "name": "Gaming Headset",
+      "description": "Wired gaming headset sold at the studio store.",
+      "searchNames": [],
+      "categories": [
+        "Audio Devices",
+        "Accessories"
+      ],
+      "brands": [
+        "Razer",
+        "Logitech"
+      ],
+      "hsnCode": "8518"
+    },
+    {
+      "name": "Game Controller",
+      "description": "Wired controller compatible with PC play of studio titles.",
+      "searchNames": [],
+      "categories": [
+        "Gaming Consoles",
+        "Accessories"
+      ],
+      "brands": [
+        "Sony PlayStation",
+        "Microsoft Xbox"
+      ],
+      "hsnCode": "9504"
+    },
+    {
+      "name": "Studio Sticker Pack",
+      "description": "Vinyl sticker pack with studio and game logos.",
+      "searchNames": [],
+      "categories": [
+        "Merchandise",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "3919"
+    },
+    {
+      "name": "Strategy Guide Book",
+      "description": "Printed strategy guide for a studio campaign game.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    }
+  ],
+  "services": [
+    {
+      "name": "Game Design Consultation",
+      "description": "Consultation on core loop, audience and platform for a new game idea.",
+      "searchNames": [
+        "game design"
+      ],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Prototype Development Sprint",
+      "description": "Two-week prototype sprint delivering a playable vertical slice.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Unity Game Development",
+      "description": "Development of a Unity title covering gameplay, UI and build export.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Unreal Game Development",
+      "description": "Development of an Unreal title covering gameplay, lighting and packaging.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Mobile Game Porting",
+      "description": "Port of an existing title to Android and iOS with store builds.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Console Porting Support",
+      "description": "Porting support for PlayStation, Xbox or Switch certification builds.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Gaming Consoles"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "2D Character Art",
+      "description": "2D character concept and sprite sheet production.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "3D Character Modelling",
+      "description": "3D character model, UV and texture set for a game pipeline.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Environment Art Production",
+      "description": "Environment concept and modular 3D kit for a game level.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Game Animation Service",
+      "description": "Character or prop animation set for gameplay and cinematics.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "UI UX Design for Games",
+      "description": "HUD, menu and onboarding flow design for a game.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Game Audio Design",
+      "description": "Sound effects, ambience and mix for a game build.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Audio Devices"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Original Game Soundtrack",
+      "description": "Original soundtrack composition for a game title.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Music Instruments"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "999613"
+    },
+    {
+      "name": "Narrative and Quest Writing",
+      "description": "Story, dialogue and quest writing for a campaign game.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Level Design Service",
+      "description": "Blockout and polish of a playable game level.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Multiplayer Backend Setup",
+      "description": "Setup of matchmaking, accounts and leaderboards for a multiplayer title.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Live Ops Event Setup",
+      "description": "Setup of a timed in-game event, rewards and store offer.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Game QA Playtest",
+      "description": "Structured QA pass covering bugs, progression and device checks.",
+      "searchNames": [
+        "game testing"
+      ],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Compatibility Testing",
+      "description": "Device and OS compatibility testing for a mobile or PC build.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Performance Optimisation",
+      "description": "Frame-rate, memory and load-time optimisation of a game build.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Store Listing Preparation",
+      "description": "Preparation of store screenshots, trailer cut and description copy.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Trailer Editing for Game",
+      "description": "Edit of a gameplay trailer for store and social launch.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Community Management Retainer",
+      "description": "Monthly community moderation and player-support coverage.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Player Support Desk",
+      "description": "Ticketed player-support handling for account and purchase issues.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Localisation into Hindi",
+      "description": "Translation and in-game text fit for Hindi.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Localisation into Regional Language",
+      "description": "Translation and text fit for a selected Indian regional language.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Age Rating Submission Support",
+      "description": "Paperwork support for age-rating submission of a game build.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Game Analytics Setup",
+      "description": "Setup of funnel, retention and purchase analytics events.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Monetisation Design Review",
+      "description": "Review of ads, IAP and battle-pass design against player fairness.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Anti Cheat Integration",
+      "description": "Integration support for anti-cheat and abuse reporting.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Cloud Save Integration",
+      "description": "Integration of cloud save and account restore.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services",
+        "Software"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Controller Support Pass",
+      "description": "Implementation and testing of controller support on PC.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Accessibility Pass for Game",
+      "description": "Subtitles, colour-blind modes and remapping pass for a title.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Studio Playtest Night",
+      "description": "Hosted playtest night with recruited players and note-taking.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Game Jam Mentoring",
+      "description": "Mentoring session for a student or indie game-jam team.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Pitch Deck for Publisher",
+      "description": "Preparation of a publisher pitch deck and playable demo notes.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Build Release Management",
+      "description": "Release management of a store build, hotfix and rollback plan.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Hotfix Patch Development",
+      "description": "Development and verification of a post-launch hotfix patch.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Server Load Test",
+      "description": "Load test of login and matchmaking servers before a launch.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Discord Server Setup",
+      "description": "Setup of a moderated Discord community for a game launch.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Influencer Build Distribution",
+      "description": "Preparation and tracked distribution of preview builds to creators.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Esports Tournament Hosting",
+      "description": "Hosting of a local or online tournament for a studio title.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "999692"
+    },
+    {
+      "name": "Game Capture and Streaming Setup",
+      "description": "Setup of capture, overlays and stream audio for a studio broadcast.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998439"
+    },
+    {
+      "name": "VR Prototype Session",
+      "description": "Prototype session for a VR interaction or training experience.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998314"
+    },
+    {
+      "name": "AR Mobile Experience Build",
+      "description": "Build of a location or marker-based AR mobile experience.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Serious Game for Training",
+      "description": "Development of a training or simulation game for a corporate client.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Kids Educational Game Design",
+      "description": "Design of an educational mini-game for children.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Source Code Handover",
+      "description": "Documented handover of source, build steps and asset lists.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Post Launch Roadmap Workshop",
+      "description": "Workshop to plan post-launch content, fixes and live-ops cadence.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998314"
+    },
+    {
+      "name": "Player Data Privacy Review",
+      "description": "Review of account data, consent and deletion flows for a live game.",
+      "searchNames": [],
+      "categories": [
+        "Game Development Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314"
+    }
+  ],
+  "packages": []
+}

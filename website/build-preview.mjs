@@ -1,0 +1,14 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import assert from 'node:assert/strict';
+const directory = new URL('./dist/', import.meta.url);
+let html = await readFile(new URL('index.html', directory), 'utf8');
+const script = html.match(/<script type="module" crossorigin src="\/([^"]+)"><\/script>/);
+const style = html.match(/<link rel="stylesheet" crossorigin href="\/([^"]+)">/);
+assert.ok(script && style, 'Expected a single JavaScript bundle and stylesheet.');
+const js = await readFile(new URL(script[1], directory), 'utf8');
+const css = await readFile(new URL(style[1], directory), 'utf8');
+html = html.replace(script[0], () => '<script type="module">' + js.replace(/<\/script/gi, '<\\/script') + '</script>');
+html = html.replace(style[0], () => '<style>' + css + '</style>');
+assert.ok(!html.includes('src="/assets/') && !html.includes('href="/assets/'));
+await writeFile(new URL('Clapp-preview.html', directory), html);
+console.log('Created dist/Clapp-preview.html');

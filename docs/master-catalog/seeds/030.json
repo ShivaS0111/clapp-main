@@ -1,0 +1,1037 @@
+{
+  "products": [
+    {
+      "name": "Brokerage Listing Brochure",
+      "description": "Printed listing brochure for a resale or rental mandate.",
+      "searchNames": [
+        "listing brochure"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111010"
+    },
+    {
+      "name": "For Sale Yard Sign",
+      "description": "Yard or balcony for-sale sign for a brokerage listing.",
+      "searchNames": [
+        "for sale sign"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111090"
+    },
+    {
+      "name": "To Let Yard Sign",
+      "description": "To-let sign for a rental mandate.",
+      "searchNames": [
+        "to let sign"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111090"
+    },
+    {
+      "name": "Buyer Requirement Form Pad",
+      "description": "Printed buyer requirement forms used during counselling.",
+      "searchNames": [
+        "buyer form"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Seller Mandate Form Kit",
+      "description": "Printed exclusive or open mandate forms for sellers.",
+      "searchNames": [
+        "seller mandate"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Deal File Folder with Checklist",
+      "description": "Deal file with KYC, token and registration checklist.",
+      "searchNames": [
+        "deal file"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Listing Photography Pack",
+      "description": "Edited listing photos for portals and broker WhatsApp groups.",
+      "searchNames": [
+        "listing photos"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020"
+    },
+    {
+      "name": "Neighbourhood Fact Sheet Print",
+      "description": "One-page locality fact sheet given to buyers during site visits.",
+      "searchNames": [
+        "locality fact sheet"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111010"
+    },
+    {
+      "name": "Key Tag and Handover Envelope",
+      "description": "Tagged keys in a handover envelope after brokerage closure.",
+      "searchNames": [
+        "handover keys"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "83017000"
+    },
+    {
+      "name": "RERA Agent ID Card Holder Kit",
+      "description": "Printed compliance kit reminding agents of RERA disclosure on listings.",
+      "searchNames": [
+        "rera agent kit"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    }
+  ],
+  "services": [
+    {
+      "name": "Buyer Representation for Home Purchase",
+      "description": "Represent a buyer through search, visits, negotiation and closure.",
+      "searchNames": [
+        "buyer broker"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Seller Representation for Home Sale",
+      "description": "Represent a seller with pricing, marketing, visits and negotiation.",
+      "searchNames": [
+        "seller broker"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Exclusive Sale Mandate Marketing",
+      "description": "Market an exclusive sale mandate across portals and broker networks.",
+      "searchNames": [
+        "exclusive mandate"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Open Listing Sale Marketing",
+      "description": "Market an open sale listing and coordinate cooperating brokers.",
+      "searchNames": [
+        "open listing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Rental Mandate for Landlord",
+      "description": "Take a rental mandate, market the unit and introduce tenants.",
+      "searchNames": [
+        "rental mandate"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "Tenant Representation for Rental Search",
+      "description": "Represent a tenant in finding and negotiating a rental home.",
+      "searchNames": [
+        "tenant broker"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "Accompanied Site Visit with Buyer",
+      "description": "Broker-accompanied site visit to a shortlisted property.",
+      "searchNames": [
+        "broker site visit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Multiple Property Tour Half Day",
+      "description": "Half-day tour covering three to five shortlisted properties.",
+      "searchNames": [
+        "property tour"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Price Discovery and Listing Advice",
+      "description": "Advise a seller on asking price using recent comparables.",
+      "searchNames": [
+        "listing price advice"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Buyer Budget and EMI Counselling",
+      "description": "Help a buyer map budget, down payment and EMI comfort.",
+      "searchNames": [
+        "emi counselling"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Home Loan Desk Assistance",
+      "description": "Connect buyer to lenders and track sanction documents.",
+      "searchNames": [
+        "home loan desk"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Token Negotiation and Closure",
+      "description": "Negotiate token amount and closure timeline between parties.",
+      "searchNames": [
+        "token closure"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Agreement to Sell Coordination",
+      "description": "Coordinate ATS drafting, signing and payment milestones.",
+      "searchNames": [
+        "ats coordination"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Registration Day Assistance",
+      "description": "Assist parties on registration day with documents and slot.",
+      "searchNames": [
+        "registration assistance"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Title Document Checklist Review",
+      "description": "Review seller document set against a standard purchase checklist.",
+      "searchNames": [
+        "document checklist"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Advocate Introduction for Title Search",
+      "description": "Introduce a title advocate and coordinate search report.",
+      "searchNames": [
+        "title advocate"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Society Transfer Follow Up",
+      "description": "Follow up society transfer after registration.",
+      "searchNames": [
+        "society transfer follow up"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Rent Agreement Execution Support",
+      "description": "Support stamp, signing and registration of rent agreement.",
+      "searchNames": [
+        "rent agreement support"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "Tenant Background Check Coordination",
+      "description": "Coordinate ID, employment and reference checks for a tenant.",
+      "searchNames": [
+        "tenant background check"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "Police Verification Support for Rental",
+      "description": "Support police verification paperwork for a rental deal.",
+      "searchNames": [
+        "rental police verification"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "Inventory Check at Rental Handover",
+      "description": "Prepare photo inventory at rental handover.",
+      "searchNames": [
+        "rental inventory"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997211"
+    },
+    {
+      "name": "New Project Channel Partner Sale",
+      "description": "Sell inventory of a RERA-registered project as channel partner.",
+      "searchNames": [
+        "channel partner sale"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Project Site Visit with Developer",
+      "description": "Coordinate buyer visit to a developer site office and sample flat.",
+      "searchNames": [
+        "project site visit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Sample Flat Walkthrough",
+      "description": "Walk a buyer through a sample flat and finish specifications.",
+      "searchNames": [
+        "sample flat"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Allotment Letter Follow Up",
+      "description": "Follow up allotment letter and demand schedule after booking.",
+      "searchNames": [
+        "allotment letter"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Resale of Under Construction Booking",
+      "description": "Broker resale or transfer of an under-construction booking.",
+      "searchNames": [
+        "booking resale"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Plot Brokerage",
+      "description": "Broker purchase or sale of a residential plot.",
+      "searchNames": [
+        "plot brokerage"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Independent House Brokerage",
+      "description": "Broker sale or rent of an independent house or bungalow.",
+      "searchNames": [
+        "house brokerage"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Builder Floor Brokerage",
+      "description": "Broker builder-floor sale including parking and terrace rights.",
+      "searchNames": [
+        "builder floor brokerage"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Studio and 1 RK Rental Brokerage",
+      "description": "Broker compact studio or 1 RK rentals for students and professionals.",
+      "searchNames": [
+        "1rk rental"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "PG Bed Placement",
+      "description": "Place a client in a paying-guest accommodation.",
+      "searchNames": [
+        "pg placement"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "Co Living Bed Placement",
+      "description": "Place a client in a co-living property.",
+      "searchNames": [
+        "coliving placement"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "Corporate Lease Brokerage",
+      "description": "Broker company lease of staff or guest accommodation.",
+      "searchNames": [
+        "corporate lease"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "NRI Buyer Remote Brokerage",
+      "description": "Support NRI buyers with video visits and POA coordination.",
+      "searchNames": [
+        "nri buyer broker"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "NRI Seller Remote Brokerage",
+      "description": "Support NRI sellers with listing, visits and POA sale.",
+      "searchNames": [
+        "nri seller broker"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Virtual Site Visit Call",
+      "description": "Live video visit of a listing for an outstation client.",
+      "searchNames": [
+        "virtual site visit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Weekend Open House Hosting",
+      "description": "Host an open house for a brokerage listing.",
+      "searchNames": [
+        "broker open house"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Portal Listing and Boost Management",
+      "description": "Publish and boost a listing on major Indian property portals.",
+      "searchNames": [
+        "portal listing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "WhatsApp Broadcast of New Listings",
+      "description": "Share matching new listings with registered buyers.",
+      "searchNames": [
+        "listing broadcast"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Buyer Requirement Matching",
+      "description": "Match a registered buyer requirement against current inventory.",
+      "searchNames": [
+        "requirement matching"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Seller Weekly Activity Report",
+      "description": "Weekly report of enquiries, visits and feedback for a seller.",
+      "searchNames": [
+        "seller report"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Photography Coordination for Listing",
+      "description": "Coordinate listing photography and floor-plan capture.",
+      "searchNames": [
+        "listing photography"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Staging Advice Before Listing",
+      "description": "Advise decluttering and minor repairs before listing photos.",
+      "searchNames": [
+        "listing staging"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Negotiation Meeting Facilitation",
+      "description": "Facilitate a face-to-face negotiation between buyer and seller.",
+      "searchNames": [
+        "negotiation meeting"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Counter Offer Handling",
+      "description": "Communicate and document counter offers between parties.",
+      "searchNames": [
+        "counter offer"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Deal Fall Through Mediation",
+      "description": "Mediate when a deal is at risk after token.",
+      "searchNames": [
+        "deal mediation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Brokerage Invoice and Receipt",
+      "description": "Issue brokerage invoice and receipt after successful closure.",
+      "searchNames": [
+        "brokerage invoice"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Referral Partner Coordination",
+      "description": "Coordinate co-broking with a referring agent and split terms.",
+      "searchNames": [
+        "co broking"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Locality Familiarisation Tour",
+      "description": "Tour a locality to explain commute, markets and schools.",
+      "searchNames": [
+        "locality tour"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "School and Amenity Mapping",
+      "description": "Map schools, hospitals and daily needs around shortlisted homes.",
+      "searchNames": [
+        "amenity mapping"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Vastu Walkthrough with Buyer",
+      "description": "Walk through a property noting Vastu points requested by the buyer.",
+      "searchNames": [
+        "vastu walkthrough"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Possession Day Coordination",
+      "description": "Coordinate keys, dues and meter readings on possession day.",
+      "searchNames": [
+        "possession day"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Snag List Support for New Flat",
+      "description": "Help buyer record snags during builder possession.",
+      "searchNames": [
+        "builder snag support"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Resale Flat Snag and Repair Advice",
+      "description": "Note visible defects in a resale flat and suggest repair holds.",
+      "searchNames": [
+        "resale inspection"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Parking and Society Charge Briefing",
+      "description": "Brief buyer on parking allotment and society charges.",
+      "searchNames": [
+        "society charge briefing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Maintenance Dues Check with Society",
+      "description": "Check outstanding maintenance dues with the society office.",
+      "searchNames": [
+        "maintenance dues"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Property Tax Dues Check",
+      "description": "Check municipal property tax dues before closure.",
+      "searchNames": [
+        "tax dues check"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Electricity Dues Check",
+      "description": "Check electricity dues and meter status before handover.",
+      "searchNames": [
+        "electricity dues"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Water Connection Status Check",
+      "description": "Check water connection and dues before handover.",
+      "searchNames": [
+        "water dues"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Loan Pre Approval Coordination",
+      "description": "Coordinate buyer loan pre-approval before serious negotiation.",
+      "searchNames": [
+        "loan pre approval"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Down Payment Planning Session",
+      "description": "Plan token, own contribution and disbursement timeline.",
+      "searchNames": [
+        "down payment plan"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Second Visit with Family",
+      "description": "Second site visit with family members before token.",
+      "searchNames": [
+        "family site visit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Night Visit for Lighting and Noise",
+      "description": "Evening visit to check lighting, noise and neighbourhood activity.",
+      "searchNames": [
+        "evening site visit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Monsoon Visit for Seepage Check",
+      "description": "Monsoon visit to check seepage and drainage around a property.",
+      "searchNames": [
+        "monsoon site visit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Office Walk-in Buyer Counselling",
+      "description": "Walk-in buyer counselling at the brokerage office.",
+      "searchNames": [
+        "buyer counselling"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Office Walk-in Seller Counselling",
+      "description": "Walk-in seller counselling on listing process and brokerage.",
+      "searchNames": [
+        "seller counselling"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Online Brokerage Consultation",
+      "description": "Video consultation to capture requirement or listing details.",
+      "searchNames": [
+        "online broker consult"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Post Sale Relationship Follow Up",
+      "description": "Follow up after registration on transfer, utilities and referrals.",
+      "searchNames": [
+        "post sale follow up"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222"
+    },
+    {
+      "name": "Rental Renewal Brokerage",
+      "description": "Assist landlord and tenant with rental renewal and revised terms.",
+      "searchNames": [
+        "rental renewal brokerage"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    },
+    {
+      "name": "Notice Period Exit Coordination",
+      "description": "Coordinate tenant exit notice, inspection and deposit discussion.",
+      "searchNames": [
+        "tenant exit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997211"
+    }
+  ],
+  "packages": []
+}

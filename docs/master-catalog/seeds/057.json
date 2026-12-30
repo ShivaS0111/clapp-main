@@ -1,0 +1,819 @@
+{
+  "products": [
+    {
+      "name": "Cheque Book 25 Leaves",
+      "description": "Personal cheque book issued against a savings account.",
+      "searchNames": [
+        "cheque book"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "48201020"
+    },
+    {
+      "name": "Account Passbook",
+      "description": "Printed passbook for a savings or small account.",
+      "searchNames": [
+        "passbook"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Gold Coin 1 gram",
+      "description": "1 gram 24K gold coin sold at the financial services desk.",
+      "searchNames": [
+        "gold coin"
+      ],
+      "categories": [
+        "Gold Jewelry",
+        "Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "71081300"
+    },
+    {
+      "name": "Gold Coin 8 gram",
+      "description": "8 gram 24K gold coin sold at the financial services desk.",
+      "searchNames": [],
+      "categories": [
+        "Gold Jewelry",
+        "Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "71081300"
+    },
+    {
+      "name": "Demand Draft Form Booklet",
+      "description": "Printed DD request forms for walk-in customers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48209090"
+    }
+  ],
+  "services": [
+    {
+      "name": "Savings Account Opening Support",
+      "description": "Help open a savings account with KYC papers.",
+      "searchNames": [
+        "savings account"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Current Account Opening Support",
+      "description": "Help open a current account for a business.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Fixed Deposit Booking",
+      "description": "Book a fixed deposit and issue the advice.",
+      "searchNames": [
+        "FD"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Recurring Deposit Opening",
+      "description": "Open a recurring deposit with monthly instalments.",
+      "searchNames": [
+        "RD"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "PPF Account Support",
+      "description": "Help open or contribute to a PPF account.",
+      "searchNames": [
+        "PPF"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "NPS Account Opening Support",
+      "description": "Help open an NPS Tier I account.",
+      "searchNames": [
+        "NPS"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997154"
+    },
+    {
+      "name": "Home Loan Processing Support",
+      "description": "Collect papers and process a home loan file.",
+      "searchNames": [
+        "home loan"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Personal Loan Processing",
+      "description": "Process a personal loan application.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Business Loan Processing",
+      "description": "Process a business or MSME loan file.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Gold Loan Processing Support",
+      "description": "Appraise gold and process a gold loan file.",
+      "searchNames": [
+        "gold loan"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Vehicle Loan Processing",
+      "description": "Process a car or two-wheeler loan.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Education Loan Processing",
+      "description": "Process an education loan for studies in India or abroad.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Loan Against Property Support",
+      "description": "Process a loan against residential or commercial property.",
+      "searchNames": [
+        "LAP"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Credit Card Application Support",
+      "description": "Help apply for a credit card with KYC.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Term Insurance Advice",
+      "description": "Explain term cover options and help with the proposal.",
+      "searchNames": [
+        "term insurance"
+      ],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Health Insurance Advice",
+      "description": "Explain health plans and help with enrolment.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Motor Insurance Renewal Help",
+      "description": "Help renew car or two-wheeler insurance.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Mutual Fund SIP Setup",
+      "description": "Start a monthly SIP in a chosen mutual fund.",
+      "searchNames": [
+        "SIP"
+      ],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Mutual Fund Lumpsum Investment",
+      "description": "Place a lumpsum mutual fund purchase.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Demat Account Opening Support",
+      "description": "Help open a demat and trading account.",
+      "searchNames": [
+        "demat"
+      ],
+      "categories": [
+        "Brokerage Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997162"
+    },
+    {
+      "name": "ITR Filing Support",
+      "description": "Prepare and file an individual income tax return.",
+      "searchNames": [
+        "ITR filing"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GST Registration Support",
+      "description": "Help register a business under GST.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "GST Return Filing Support",
+      "description": "Prepare and file monthly GST returns.",
+      "searchNames": [
+        "GST filing"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Monthly Bookkeeping Support",
+      "description": "Record monthly sales, purchases and bank entries.",
+      "searchNames": [
+        "bookkeeping"
+      ],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998222"
+    },
+    {
+      "name": "Personal Financial Plan",
+      "description": "Prepare a goal-based personal financial plan.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Retirement Planning Session",
+      "description": "Plan retirement corpus, NPS and pension income.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Tax Planning Session",
+      "description": "Review 80C, 80D and other tax-saving options.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Loan Against Securities Support",
+      "description": "Process a loan against shares or mutual funds.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Overdraft Facility Support",
+      "description": "Help apply for an overdraft against FD or property.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Working Capital Limit Support",
+      "description": "Prepare papers for a cash credit or working capital limit.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Forex Card Issue Support",
+      "description": "Help issue a prepaid forex card for travel.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Outward Remittance Support",
+      "description": "Help send an outward remittance under LRS.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Bank Locker Application",
+      "description": "Help apply for a safe deposit locker.",
+      "searchNames": [
+        "locker"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "NEFT RTGS IMPS Assistance",
+      "description": "Help initiate NEFT, RTGS or IMPS at the desk.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "UPI Merchant Onboarding",
+      "description": "Onboard a shop for UPI QR collections.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "POS Machine Onboarding",
+      "description": "Install and activate a card POS machine.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997119"
+    },
+    {
+      "name": "CIBIL Score Check Support",
+      "description": "Help pull and explain a credit score report.",
+      "searchNames": [
+        "CIBIL"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "KYC Update Support",
+      "description": "Update KYC, address or mobile on financial accounts.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Aadhaar Bank Seeding",
+      "description": "Seed Aadhaar to a bank account for DBT.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "PAN Linking Support",
+      "description": "Link PAN to bank, demat or mutual fund folios.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Nomination Update Support",
+      "description": "Add or change nomination on accounts and policies.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Account Statement Issue",
+      "description": "Issue a stamped account statement.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Interest Certificate Issue",
+      "description": "Issue an interest certificate for tax filing.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Form 16 Collection Support",
+      "description": "Help collect and review Form 16 for ITR.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "TDS Return Support",
+      "description": "Prepare quarterly TDS returns for a small business.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Advance Tax Calculation",
+      "description": "Compute advance tax instalments for the year.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "Capital Gains Computation",
+      "description": "Compute capital gains on shares or property.",
+      "searchNames": [],
+      "categories": [
+        "Accounting Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998223"
+    },
+    {
+      "name": "NRI Account Opening Support",
+      "description": "Help open NRE or NRO accounts.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Senior Citizen FD Booking",
+      "description": "Book a senior citizen fixed deposit with extra rate.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Sukanya Samriddhi Support",
+      "description": "Help open a Sukanya Samriddhi account.",
+      "searchNames": [
+        "SSY"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "SCSS Account Support",
+      "description": "Help open a Senior Citizen Savings Scheme account.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Mudra Loan Processing",
+      "description": "Process a Mudra Shishu, Kishore or Tarun loan.",
+      "searchNames": [
+        "Mudra"
+      ],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "MSME Udyam and Loan File",
+      "description": "Register Udyam and prepare an MSME loan file.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "CGTMSE Guarantee Support",
+      "description": "Prepare a CGTMSE-covered MSME loan file.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Letter of Credit Support",
+      "description": "Help open or advise a letter of credit.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "997120"
+    },
+    {
+      "name": "Bank Guarantee Support",
+      "description": "Help issue a bank guarantee.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "997120"
+    },
+    {
+      "name": "Invoice Discounting Support",
+      "description": "Process invoice discounting for a supplier.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997133"
+    },
+    {
+      "name": "Insurance Claim Assistance",
+      "description": "Help intimate and file an insurance claim.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "SIP Pause or Stop Request",
+      "description": "Pause or stop a running mutual fund SIP.",
+      "searchNames": [],
+      "categories": [
+        "Investment Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Will and Nomination Review",
+      "description": "Review nominations and basic will readiness.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Video KYC Assistance",
+      "description": "Help complete video KYC for a financial product.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Doorstep Banking Assistance",
+      "description": "Arrange doorstep cash or document collection where offered.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "997119"
+    },
+    {
+      "name": "Financial Product Comparison",
+      "description": "Compare loans, FDs or insurance quotes for a customer.",
+      "searchNames": [],
+      "categories": [
+        "Financial Advisory Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997171"
+    },
+    {
+      "name": "Walk-in Financial Consultation",
+      "description": "Walk-in consultation covering banking, insurance and investments.",
+      "searchNames": [],
+      "categories": [
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997119"
+    }
+  ],
+  "packages": []
+}

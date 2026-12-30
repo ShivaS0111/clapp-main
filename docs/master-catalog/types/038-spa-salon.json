@@ -1,0 +1,2666 @@
+{
+  "businessTypeId": 38,
+  "businessTypeName": "Spa & Salon",
+  "businessTypeStatus": 1,
+  "description": "Provides beauty, wellness, and relaxation services.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Hair Rubber Bands",
+      "description": "Pack of stretch hair rubber bands for everyday tying.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Rubber Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 1,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Tic-Tac Hair Clips",
+      "description": "Coloured tic-tac hair clips for daily styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Tic-Tac Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 2,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Clutches",
+      "description": "Plastic hair clutches for holding longer hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Clutches"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 3,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Designer Hair Clips",
+      "description": "Decorative designer hair clips for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Designer Hair Clips"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 80.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 4,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Black Hair Pins",
+      "description": "Black hair pins for secure everyday styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Black Hair Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 5,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Bobby Pins",
+      "description": "Metal bobby pins for neat hair setting.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Bobby Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 6,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "U-Pins",
+      "description": "U-shaped hair pins for buns and traditional styles.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "U-Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 7,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Small",
+      "description": "Small elastic hair bands for light hold.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Small"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 8,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Bands – Black",
+      "description": "Black elastic hair bands for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Black"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 9,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Colourful Hair Bands",
+      "description": "Assorted colourful hair bands.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Colourful Hair Bands"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 10,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Scrunchies",
+      "description": "Fabric scrunchies in assorted colours.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Scrunchies"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 11,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kids Hair Accessories",
+      "description": "Hair clips and bands suited for children.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Kids Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 50.0,
+      "mrp": 80.0,
+      "source": "live",
+      "sourceId": 12,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Jada Billalu",
+      "description": "Traditional jada billalu hair ornaments for braids.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Jada Billalu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 150.0,
+      "mrp": 220.0,
+      "source": "live",
+      "sourceId": 13,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Savaralu",
+      "description": "Traditional savaralu hair accessory for braided hair.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Savaralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 180.0,
+      "mrp": 260.0,
+      "source": "live",
+      "sourceId": 14,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Hair Jewellery",
+      "description": "Decorative hair jewellery for festive styling.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 180.0,
+      "source": "live",
+      "sourceId": 15,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Surya Chandralu",
+      "description": "Surya chandralu hair ornaments for traditional looks.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Surya Chandralu"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 160.0,
+      "mrp": 240.0,
+      "source": "live",
+      "sourceId": 16,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Maang Tikka",
+      "description": "Maang tikka forehead jewellery for festive wear.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Maang Tikka"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 17,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Combs",
+      "description": "Pocket-size combs for daily grooming.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 35.0,
+      "source": "live",
+      "sourceId": 18,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Combs",
+      "description": "Full-size combs for everyday hair care.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 19,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Wide-Tooth Combs",
+      "description": "Wide-tooth combs for detangling.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Wide-Tooth Combs"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 60.0,
+      "source": "live",
+      "sourceId": 20,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Mirrors",
+      "description": "Compact pocket mirrors.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 21,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Large Mirrors",
+      "description": "Handheld large mirrors for dressing.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Mirrors"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 90.0,
+      "mrp": 140.0,
+      "source": "live",
+      "sourceId": 22,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Regular Bindis",
+      "description": "Everyday round bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Regular Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 23,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Fancy Bindis",
+      "description": "Decorative fancy bindi packs.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Fancy Bindis"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 45.0,
+      "mrp": 70.0,
+      "source": "live",
+      "sourceId": 24,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sindoor",
+      "description": "Sindoor for traditional daily use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Sindoor"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 30.0,
+      "mrp": 50.0,
+      "source": "live",
+      "sourceId": 25,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kumkum",
+      "description": "Kumkum for daily and festive use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Kumkum"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 26,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mehendi Cones",
+      "description": "Ready-to-use mehendi cones.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Mehendi Cones"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 35.0,
+      "mrp": 55.0,
+      "source": "live",
+      "sourceId": 27,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Safety Pins",
+      "description": "Assorted safety pins for clothing and draping.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Safety Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 20.0,
+      "mrp": 30.0,
+      "source": "live",
+      "sourceId": 28,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Saree Pins",
+      "description": "Saree pins for securing pleats and pallu.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Saree Pins"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 25.0,
+      "mrp": 40.0,
+      "source": "live",
+      "sourceId": 29,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Cutters",
+      "description": "Everyday nail cutters.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Cutters"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 40.0,
+      "mrp": 65.0,
+      "source": "live",
+      "sourceId": 30,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish",
+      "description": "Nail polish in popular shades.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 60.0,
+      "mrp": 99.0,
+      "source": "live",
+      "sourceId": 31,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Nail Polish Remover",
+      "description": "Nail polish remover for home use.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish Remover"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 55.0,
+      "mrp": 85.0,
+      "source": "live",
+      "sourceId": 32,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Small Wallets",
+      "description": "Small daily-use wallets.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Wallets"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 33,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Wash",
+      "description": "Daily face wash for regular cleansing.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Wash"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 149.0,
+      "source": "live",
+      "sourceId": 34,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Face Cream",
+      "description": "Everyday face cream for routine care.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Cream"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 120.0,
+      "mrp": 175.0,
+      "source": "live",
+      "sourceId": 35,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Moisturizer",
+      "description": "Daily moisturizer for face and skin.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Moisturizer"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 36,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Sunscreen",
+      "description": "Sunscreen lotion for daytime protection.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Sunscreen"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 37,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Body Lotion",
+      "description": "Body lotion for daily moisturising.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Body Lotion"
+      ],
+      "brands": [
+        "Nivea"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 249.0,
+      "source": "live",
+      "sourceId": 38,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Glow & Lovely",
+      "description": "Glow & Lovely face cream for daily use.",
+      "searchNames": [],
+      "categories": [
+        "Skincare and Personal Care",
+        "Glow & Lovely"
+      ],
+      "brands": [
+        "Glow & Lovely"
+      ],
+      "hsnCode": null,
+      "amount": 85.0,
+      "mrp": 120.0,
+      "source": "live",
+      "sourceId": 39,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lipstick",
+      "description": "Lipstick in everyday and festive shades.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lipstick"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 40,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Gloss",
+      "description": "Shiny lip gloss for daily makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Gloss"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 41,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Lip Liner",
+      "description": "Lip liner pencil for defined lips.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Lip Liner"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 129.0,
+      "mrp": 199.0,
+      "source": "live",
+      "sourceId": 42,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Kajal",
+      "description": "Kajal for everyday eye definition.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Kajal"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 99.0,
+      "mrp": 150.0,
+      "source": "live",
+      "sourceId": 43,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Eyeliner",
+      "description": "Liquid or pencil eyeliner.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Eyeliner"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 149.0,
+      "mrp": 225.0,
+      "source": "live",
+      "sourceId": 44,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Mascara",
+      "description": "Mascara for everyday lashes.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Mascara"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 45,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Foundation",
+      "description": "Foundation for even skin tone.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Foundation"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 375.0,
+      "source": "live",
+      "sourceId": 46,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Compact Powder",
+      "description": "Compact powder for daily touch-up.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Compact Powder"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 175.0,
+      "mrp": 250.0,
+      "source": "live",
+      "sourceId": 47,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Concealer",
+      "description": "Concealer for covering spots and dark circles.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Concealer"
+      ],
+      "brands": [
+        "Maybelline"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 48,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Blush",
+      "description": "Blush for a natural cheek colour.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Blush"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 199.0,
+      "mrp": 299.0,
+      "source": "live",
+      "sourceId": 49,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Highlighter",
+      "description": "Highlighter for a soft glow.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Highlighter"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": null,
+      "amount": 225.0,
+      "mrp": 349.0,
+      "source": "live",
+      "sourceId": 50,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Brushes",
+      "description": "Brush set for applying makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Brushes"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 249.0,
+      "mrp": 399.0,
+      "source": "live",
+      "sourceId": 51,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Makeup Sponges",
+      "description": "Makeup sponges for blending.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products",
+        "Makeup Sponges"
+      ],
+      "brands": [],
+      "hsnCode": null,
+      "amount": 79.0,
+      "mrp": 129.0,
+      "source": "live",
+      "sourceId": 52,
+      "sourceBusinessId": 101
+    },
+    {
+      "name": "Anti-Dandruff Shampoo 340 ml",
+      "description": "Salon shampoo for flaky, itchy scalp.",
+      "searchNames": [
+        "dandruff shampoo"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "L’Oreal"
+      ],
+      "hsnCode": "33051090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Keratin Care Shampoo 250 ml",
+      "description": "Sulphate-light shampoo for keratin-treated hair.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "L’Oreal"
+      ],
+      "hsnCode": "33051090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Salon Hair Conditioner 200 ml",
+      "description": "Rinse-out conditioner for smooth, detangled hair.",
+      "searchNames": [
+        "conditioner"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Dove"
+      ],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Argan Hair Serum 50 ml",
+      "description": "Leave-in serum that tames frizz and adds shine.",
+      "searchNames": [
+        "hair serum"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coconut Hair Oil 200 ml",
+      "description": "Coconut hair oil for pre-wash champi.",
+      "searchNames": [
+        "hair oil",
+        "coconut oil"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059011",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Almond Hair Oil 200 ml",
+      "description": "Almond oil for dry lengths and ends.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059019",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ammonia-Free Hair Color Cream",
+      "description": "Salon hair colour cream with developer sold separately.",
+      "searchNames": [
+        "hair colour"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "L’Oreal"
+      ],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Color Developer 20 Vol",
+      "description": "Cream developer for mixing with salon hair colour.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Spa Cream 500 g",
+      "description": "Salon hair-spa cream for dry and damaged hair.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leave-In Conditioner Spray",
+      "description": "Spray leave-in for detangling after wash.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Heat Protectant Spray",
+      "description": "Spray that shields hair during blow-dry and ironing.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dry Shampoo 150 ml",
+      "description": "Aerosol dry shampoo for between-wash freshness.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33051090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Scalp Scrub 150 ml",
+      "description": "Exfoliating scalp scrub used before shampoo.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33051090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair Repair Mask 200 g",
+      "description": "Weekly mask for chemically treated hair.",
+      "searchNames": [
+        "hair mask"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Strong Hold Hair Spray",
+      "description": "Finishing spray for updos and blowouts.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33053000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Salon Hair Gel 150 ml",
+      "description": "Firm-hold gel for short styles.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clip-In Hair Extensions Set",
+      "description": "Synthetic clip-in extensions for length and volume.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "67041990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spa Massage Oil 200 ml",
+      "description": "Blended massage oil for full-body spa sessions.",
+      "searchNames": [
+        "massage oil"
+      ],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lavender Aromatherapy Oil 15 ml",
+      "description": "Lavender essential-oil blend for spa rituals.",
+      "searchNames": [],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "33012990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coffee Body Scrub 200 g",
+      "description": "Granular body scrub used in spa polishing.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shea Body Butter 150 g",
+      "description": "Rich body butter for dry skin after spa.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vitamin C Face Serum 30 ml",
+      "description": "Brightening face serum for home use after facials.",
+      "searchNames": [
+        "face serum"
+      ],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Under-Eye Cream 15 g",
+      "description": "Light cream for the under-eye area.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Beard Oil 30 ml",
+      "description": "Conditioning oil for beard and moustache.",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "hsnCode": "33059040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Alcohol-Free Aftershave Lotion",
+      "description": "Soothing lotion used after a salon shave.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "33071090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ready Wax Strips Pack",
+      "description": "Cold wax strips for facial and body hair.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "33079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cuticle Oil Pen",
+      "description": "Pen applicator with oil for nails and cuticles.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "33043000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gel Nail Polish Bottle",
+      "description": "Soak-off gel polish for salon nail colour.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [],
+      "hsnCode": "33043000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Makeup Setting Spray",
+      "description": "Finishing spray used after party and bridal makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hydrating Sheet Mask Pack of 5",
+      "description": "Single-use sheet masks for home care after facials.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Haircut",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": 200.0,
+      "mrp": 300.0,
+      "minCost": 150.0,
+      "source": "live",
+      "sourceId": 101,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair styling",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 102,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair wash",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 103,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair blow-dry",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 104,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair spa",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 105,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair smoothening",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 106,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair straightening",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 107,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair keratin treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 108,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair botox treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 109,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair rebonding",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 110,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair coloring",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 111,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Global hair color",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 112,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Root touch-up",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 113,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Highlights",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 114,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Balayage",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 115,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hair repair treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 116,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Anti-dandruff treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 117,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Basic facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 118,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Advanced facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 119,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Cleanup",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 120,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Deep cleansing",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 121,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hydrating facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 122,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Anti-aging facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 123,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Acne treatment facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": 400.0,
+      "minCost": 200.0,
+      "source": "live",
+      "sourceId": 124,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Skin polishing",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 125,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Face de-tan",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 126,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Face bleach",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 127,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Face masks and skin treatments",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 128,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Beard trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 129,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Beard styling",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 130,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Shaving",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 131,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Mustache trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 132,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Head massage",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 133,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Hairline grooming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 134,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Eyebrow trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 135,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Full arms waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 136,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Half arms waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 137,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Full legs waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 138,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Half legs waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 139,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Underarm waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 140,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Full body waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 141,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Face waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 142,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Eyebrow threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 143,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Upper lip threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 144,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Forehead threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 145,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Full face threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 146,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Basic manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 147,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Premium manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 148,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Spa manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 149,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Basic pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 150,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Premium pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 151,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Spa pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 152,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Nail shaping",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 153,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Nail care",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "live",
+      "sourceId": 154,
+      "sourceBusinessId": 151
+    },
+    {
+      "name": "Bridal makeup",
+      "description": "Full bridal makeup with draping-ready base, eyes and lips.",
+      "searchNames": [
+        "bridal makeup",
+        "dulhan makeup"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Party makeup",
+      "description": "Evening party makeup with lashes and setting spray.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "BOTH",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Engagement makeup",
+      "description": "Soft glam makeup for engagement functions.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Groom makeup",
+      "description": "Light grooming makeup for the groom on the wedding day.",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Saree draping",
+      "description": "Saree draping in the requested regional style.",
+      "searchNames": [
+        "saree draping"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids haircut",
+      "description": "Haircut for children under 12.",
+      "searchNames": [
+        "kids haircut"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Swedish spa massage",
+      "description": "Full-body Swedish massage with spa oil.",
+      "searchNames": [
+        "spa massage"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Deep tissue massage",
+      "description": "Firm-pressure massage for tight back and shoulders.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aromatherapy massage",
+      "description": "Full-body massage using essential-oil blends.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hot stone massage",
+      "description": "Massage using warmed basalt stones.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Foot reflexology",
+      "description": "Reflexology session focused on feet and lower legs.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Body polishing",
+      "description": "Full-body exfoliation and moisturising ritual.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Body wrap",
+      "description": "Detox or hydrating body wrap with a short rest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gel nail extensions",
+      "description": "Gel extensions with shaping and colour.",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Nail art",
+      "description": "Decorative nail art on natural or extended nails.",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair extensions fitting",
+      "description": "Fitting of clip-in or tape-in hair extensions.",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hair perming",
+      "description": "Chemical perm for curls or waves.",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pre-bridal skin sitting",
+      "description": "Consultation and first sitting of a pre-bridal skin plan.",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

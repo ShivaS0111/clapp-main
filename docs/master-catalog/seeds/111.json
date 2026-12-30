@@ -1,0 +1,768 @@
+{
+  "products": [
+    {
+      "name": "Metal Full Rim Frame",
+      "description": "Metal full-rim spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Metal Half Rim Frame",
+      "description": "Metal half-rim spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Acetate Full Rim Frame",
+      "description": "Acetate full-rim spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Acetate Cat Eye Frame",
+      "description": "Acetate cat-eye spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Rimless Spectacle Frame",
+      "description": "Rimless spectacle frame with metal temples.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90031900"
+    },
+    {
+      "name": "Kids Spectacle Frame",
+      "description": "Flexible spectacle frame sized for children.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Sports Spectacle Frame",
+      "description": "Wrap sports frame with strap option.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90031100"
+    },
+    {
+      "name": "Reading Glasses Plus 1.00",
+      "description": "Ready readers with plus 1.00 power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Reading Glasses Plus 1.50",
+      "description": "Ready readers with plus 1.50 power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Reading Glasses Plus 2.00",
+      "description": "Ready readers with plus 2.00 power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Reading Glasses Plus 2.50",
+      "description": "Ready readers with plus 2.50 power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Single Vision Lens Pair CR-39",
+      "description": "Pair of CR-39 single-vision spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Single Vision Lens Pair Polycarbonate",
+      "description": "Pair of polycarbonate single-vision lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Bifocal Lens Pair",
+      "description": "Pair of bifocal spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Progressive Lens Pair",
+      "description": "Pair of progressive spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Anti-Glare Lens Pair",
+      "description": "Pair of anti-glare coated spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Blue Cut Lens Pair",
+      "description": "Pair of blue-cut coated spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Photochromic Lens Pair",
+      "description": "Pair of photochromic spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "High Index Lens Pair 1.67",
+      "description": "Pair of 1.67 high-index spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Polarised Sunglass Lens Pair",
+      "description": "Pair of polarised sunglass lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90015000"
+    },
+    {
+      "name": "Polarised Sunglasses",
+      "description": "Ready polarised sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [
+        "Fastrack"
+      ],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Aviator Sunglasses",
+      "description": "Aviator-style sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Wayfarer Sunglasses",
+      "description": "Wayfarer-style sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Kids Sunglasses",
+      "description": "Sunglasses sized for children.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Sports Sunglasses",
+      "description": "Wrap sports sunglasses.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90041000"
+    },
+    {
+      "name": "Clip-on Sunglasses",
+      "description": "Clip-on sunglass attachment for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Contact Lens Solution 360 ml",
+      "description": "Multi-purpose contact lens solution, 360 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "33079090"
+    },
+    {
+      "name": "Contact Lens Solution 120 ml",
+      "description": "Travel contact lens solution, 120 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "33079090"
+    },
+    {
+      "name": "Contact Lens Case",
+      "description": "Twin contact lens storage case.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Daily Contact Lenses Pack",
+      "description": "Pack of daily disposable contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Monthly Contact Lenses Pair",
+      "description": "Pair of monthly contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Coloured Contact Lenses Pair",
+      "description": "Pair of plano coloured contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "90013000"
+    },
+    {
+      "name": "Spectacle Hard Case",
+      "description": "Hard protective case for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "42023290"
+    },
+    {
+      "name": "Spectacle Soft Pouch",
+      "description": "Soft pouch for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "42023290"
+    },
+    {
+      "name": "Spectacle Cleaning Cloth",
+      "description": "Microfibre cloth for lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63071090"
+    },
+    {
+      "name": "Lens Cleaning Spray 30 ml",
+      "description": "Lens cleaning spray, 30 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "34029099"
+    },
+    {
+      "name": "Spectacle Cord",
+      "description": "Neck cord for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "56090090"
+    },
+    {
+      "name": "Spectacle Chain",
+      "description": "Decorative chain for spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "71171900"
+    },
+    {
+      "name": "Nose Pad Pair",
+      "description": "Replacement silicone nose pads.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90039000"
+    },
+    {
+      "name": "Temple Tip Pair",
+      "description": "Replacement temple tips.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90039000"
+    },
+    {
+      "name": "Spectacle Screw Kit",
+      "description": "Assorted spectacle repair screws.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90039000"
+    },
+    {
+      "name": "Mini Screwdriver for Frames",
+      "description": "Mini screwdriver for spectacle screws.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "82054000"
+    },
+    {
+      "name": "Anti-Fog Lens Wipe",
+      "description": "Anti-fog wipe for spectacle lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "34029099"
+    },
+    {
+      "name": "Computer Glasses",
+      "description": "Ready computer glasses with light blue tint.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Safety Goggles Clear",
+      "description": "Clear protective safety goggles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "90049020"
+    },
+    {
+      "name": "Swimming Goggles",
+      "description": "Swim goggles with adjustable strap.",
+      "searchNames": [],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "90049090"
+    },
+    {
+      "name": "Magnifying Glass Handheld",
+      "description": "Handheld magnifying glass.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "90138010"
+    },
+    {
+      "name": "Eye Drop Lubricant 10 ml",
+      "description": "Lubricating eye drops, 10 ml.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "30049099"
+    },
+    {
+      "name": "Spectacle Display Stand",
+      "description": "Counter stand for displaying frames.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "94036000"
+    },
+    {
+      "name": "Kids Spectacle Strap",
+      "description": "Elastic strap for kids spectacles.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "63079090"
+    }
+  ],
+  "services": [
+    {
+      "name": "Basic Eye Test",
+      "description": "Visual acuity and basic refraction at the store.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Computerised Eye Test",
+      "description": "Computerised refraction and prescription printout.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Spectacle Fitting",
+      "description": "Fitting of lenses into a chosen frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Frame Adjustment",
+      "description": "Adjustment of temples, pads and frame alignment.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Lens Replacement Pair",
+      "description": "Replacement of both lenses in an existing frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Single Lens Replacement",
+      "description": "Replacement of one broken spectacle lens.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Frame Repair Soldering",
+      "description": "Soldering or bonding repair of a metal frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Nose Pad Replacement Service",
+      "description": "Fitting of new nose pads on a frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Screw Tightening Service",
+      "description": "Tightening or replacement of spectacle screws.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Ultrasonic Frame Cleaning",
+      "description": "Ultrasonic cleaning of a spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998729"
+    },
+    {
+      "name": "Contact Lens Fitting Check",
+      "description": "Fit check and handling guidance for contact lenses.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Contact Lens Trial",
+      "description": "Trial fitting of contact lenses at the store.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Progressive Lens Adaptation Check",
+      "description": "Follow-up check after progressive lens fitting.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Kids Frame Fitting",
+      "description": "Fitting and adjustment of a kids spectacle frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Sunglass Lens Fitting",
+      "description": "Fitting of prescription lenses into a sunglass frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Home Eye Test",
+      "description": "Eye test conducted at the customer's home.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Home Spectacle Delivery",
+      "description": "Delivery of finished spectacles to the customer.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Online Frame Consultation",
+      "description": "Video consult to choose a frame style.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Corporate Eye Camp Slot",
+      "description": "On-site eye screening slot for an office camp.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Warranty Frame Exchange Assist",
+      "description": "Assistance exchanging a frame under store warranty.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Old Lens Power Check",
+      "description": "Lensometer check of existing spectacle power.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Blue Cut Upgrade Fitting",
+      "description": "Upgrade fitting of blue-cut lenses into a current frame.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    }
+  ],
+  "packages": []
+}

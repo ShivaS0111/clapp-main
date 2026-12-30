@@ -1,0 +1,933 @@
+{
+  "products": [
+    {
+      "name": "Floor Cleaner 1 Litre",
+      "description": "One-litre phenyl or floral floor cleaner.",
+      "searchNames": [
+        "phenyl",
+        "floor cleaner"
+      ],
+      "categories": [
+        "Cleaning Supplies",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Floor Cleaner 5 Litre",
+      "description": "Five-litre floor cleaner can for homes and offices.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Toilet Cleaner 500 ml",
+      "description": "500 ml toilet-bowl cleaner.",
+      "searchNames": [
+        "harpic",
+        "toilet cleaner"
+      ],
+      "categories": [
+        "Cleaning Supplies",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Bathroom Cleaner Spray",
+      "description": "Bathroom tile and fitting cleaner spray.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Glass Cleaner 500 ml",
+      "description": "500 ml glass and mirror cleaner.",
+      "searchNames": [
+        "colin"
+      ],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Kitchen Degreaser Spray",
+      "description": "Kitchen chimney and slab degreaser spray.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Dishwash Liquid 750 ml",
+      "description": "750 ml dishwash liquid.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Dishwash Bar",
+      "description": "Dishwash bar for utensils.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Detergent Powder 1 kg",
+      "description": "One-kilogram detergent powder for mopping and laundry.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Liquid Handwash 750 ml",
+      "description": "750 ml liquid handwash refill.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Garbage Bags Medium Pack",
+      "description": "Pack of medium garbage bags.",
+      "searchNames": [
+        "dustbin bags"
+      ],
+      "categories": [
+        "Cleaning Supplies",
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3923"
+    },
+    {
+      "name": "Garbage Bags Large Pack",
+      "description": "Pack of large garbage bags.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3923"
+    },
+    {
+      "name": "Microfiber Cleaning Cloth Pack",
+      "description": "Pack of microfiber cloths for dusting and glass.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Cotton Mop Refill",
+      "description": "Cotton mop refill head.",
+      "searchNames": [
+        "pochha"
+      ],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Spin Mop Set",
+      "description": "Spin mop with bucket and refill.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Floor Wiper",
+      "description": "Floor wiper with rubber blade.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Soft Broom",
+      "description": "Soft broom for indoor floors.",
+      "searchNames": [
+        "jhadu"
+      ],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Hard Broom",
+      "description": "Hard broom for outdoor and balcony sweeping.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Toilet Brush with Holder",
+      "description": "Toilet brush with holder.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Scrub Pad Pack",
+      "description": "Pack of kitchen scrub pads.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "6805"
+    },
+    {
+      "name": "Steel Scrubber",
+      "description": "Stainless steel scrubber for utensils.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7323"
+    },
+    {
+      "name": "Rubber Gloves Pair",
+      "description": "Pair of rubber cleaning gloves.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4015"
+    },
+    {
+      "name": "Dustpan Set",
+      "description": "Dustpan with brush.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Air Freshener Spray",
+      "description": "Room air-freshener spray.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "3307"
+    },
+    {
+      "name": "Naphthalene Balls Pack",
+      "description": "Pack of naphthalene balls for cupboards.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "290290"
+    },
+    {
+      "name": "Mosquito and Fly Spray",
+      "description": "Household insect spray for flies and mosquitoes.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Bleaching Powder 500 g",
+      "description": "500 g bleaching powder for drains and outdoor wash.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "2828"
+    },
+    {
+      "name": "White Vinegar Cleaning 1 Litre",
+      "description": "One-litre vinegar used for descaling and glass cleaning.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "2209"
+    },
+    {
+      "name": "Baking Soda 500 g",
+      "description": "500 g baking soda for kitchen cleaning.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "2836"
+    },
+    {
+      "name": "Shoe Cleaning Brush",
+      "description": "Brush for shoe and floor-edge cleaning.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Window Squeegee",
+      "description": "Window squeegee for glass cleaning.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Disposable Face Mask Pack",
+      "description": "Pack of disposable masks for dusty cleaning work.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Supplies",
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    }
+  ],
+  "services": [
+    {
+      "name": "Full Home Deep Cleaning",
+      "description": "Deep cleaning of rooms, kitchen, bathrooms, fans and reachable windows.",
+      "searchNames": [
+        "deep cleaning",
+        "ghar safai"
+      ],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Occupied Home Regular Cleaning",
+      "description": "Regular cleaning of an occupied home covering floors, dusting and bathrooms.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Empty Flat Deep Cleaning",
+      "description": "Deep cleaning of an empty flat before move-in or handover.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 420,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Move In Cleaning",
+      "description": "Cleaning of a home before the family moves in.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Move Out Cleaning",
+      "description": "Cleaning of a home after move-out for deposit handover.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Kitchen Deep Cleaning",
+      "description": "Degreasing of kitchen slabs, tiles, sink and cabinet exteriors.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Bathroom Deep Cleaning",
+      "description": "Descaling and deep cleaning of bathroom tiles, WC and fittings.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Sofa Shampooing 3 Seater",
+      "description": "Shampooing and vacuum of a 3-seater sofa.",
+      "searchNames": [
+        "sofa cleaning"
+      ],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Sofa Shampooing 5 Seater",
+      "description": "Shampooing and vacuum of a 5-seater sofa set.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Carpet Shampooing",
+      "description": "Shampooing and drying support for a living-room carpet.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Mattress Cleaning",
+      "description": "Vacuum and spot cleaning of a double mattress.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Curtain Dry Cleaning Pickup",
+      "description": "Pickup, dry cleaning coordination and delivery of curtains.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Window Glass Cleaning",
+      "description": "Cleaning of interior and reachable exterior window glass.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Balcony Cleaning",
+      "description": "Sweeping, washing and drain cleaning of a balcony.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Ceiling Fan and Light Dusting",
+      "description": "Dusting of ceiling fans, lights and high corners.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Kitchen Chimney Cleaning",
+      "description": "Degreasing of kitchen chimney filters and hood.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Refrigerator Interior Cleaning",
+      "description": "Cleaning of refrigerator shelves, drawers and door seals.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Microwave Interior Cleaning",
+      "description": "Cleaning of microwave cavity and door.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Washing Machine Drum Cleaning",
+      "description": "Cleaning of washing-machine drum and detergent drawer.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "AC Filter Cleaning Visit",
+      "description": "Cleaning of split-AC indoor filters.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Office Daily Cleaning",
+      "description": "Daily cleaning of an office covering floors, desks and washrooms.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Office Deep Cleaning",
+      "description": "Deep cleaning of an office after hours.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Shop Floor Cleaning",
+      "description": "Cleaning of a retail shop floor, counters and glass.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Restaurant Kitchen Cleaning",
+      "description": "After-hours cleaning of a restaurant kitchen.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Clinic Cleaning",
+      "description": "Cleaning of a clinic waiting area, rooms and washrooms.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "School Classroom Cleaning",
+      "description": "Cleaning of classrooms, boards and corridors.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Society Common Area Cleaning",
+      "description": "Cleaning of apartment lobby, stairs and common washrooms.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Parking Area Sweeping",
+      "description": "Sweeping and wash of a residential parking area.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Water Tank Surround Cleaning",
+      "description": "Cleaning of the area around overhead and underground tanks.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Post Construction Cleaning",
+      "description": "Removal of cement dust, paint spots and debris after renovation.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Paint Spot Removal",
+      "description": "Removal of paint spots from floors and fittings after painting.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Marble Floor Polishing Clean",
+      "description": "Cleaning and basic polishing of marble floors.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Wooden Floor Cleaning",
+      "description": "Cleaning of wooden floors with suitable solution.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Upholstery Chair Cleaning",
+      "description": "Cleaning of dining or office upholstered chairs.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Car Interior Home Cleaning",
+      "description": "Interior vacuum and wipe of a car at the customer's home.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Festival Home Cleaning",
+      "description": "Pre-festival deep cleaning of home before Diwali or similar occasions.",
+      "searchNames": [
+        "diwali cleaning"
+      ],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "After Party Cleaning",
+      "description": "Cleaning of home or hall after a party.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Garbage Room Cleaning",
+      "description": "Cleaning and wash of a building garbage room.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Drain Surround Cleaning",
+      "description": "Cleaning of drain surrounds and foul-smelling corners.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Bird Dropping Cleaning",
+      "description": "Cleaning of bird droppings from balcony and window ledges.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Cobweb Removal",
+      "description": "Removal of cobwebs from ceilings, fans and corners.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Almirah Interior Cleaning",
+      "description": "Emptying support and interior cleaning of almirahs.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Modular Kitchen Interior Wipe",
+      "description": "Wipe-down of modular kitchen cabinet interiors.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Glass Facade Cleaning Low Rise",
+      "description": "Cleaning of low-rise shop or home glass facade.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Disinfection Fogging Home",
+      "description": "Disinfection fogging of rooms after illness or pest treatment.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Washroom Consumable Restocking",
+      "description": "Restocking of soap, tissue and fresheners in office washrooms.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Housekeeping Staff for Event",
+      "description": "Housekeeping staff deployment during a home or office event.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Monthly Home Cleaning Plan",
+      "description": "Enrolment into a monthly home cleaning plan with scheduled visits.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Weekly Office Cleaning Plan",
+      "description": "Enrolment into a weekly office cleaning plan.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998533"
+    },
+    {
+      "name": "One Day Maid Replacement",
+      "description": "One-day housekeeping cover when regular help is unavailable.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Utensil and Kitchen Reset",
+      "description": "Washing of pending utensils and reset of kitchen counters.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    },
+    {
+      "name": "Terrace Cleaning",
+      "description": "Sweeping and wash of a residential terrace.",
+      "searchNames": [],
+      "categories": [
+        "Cleaning Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998533"
+    }
+  ],
+  "packages": []
+}

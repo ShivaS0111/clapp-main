@@ -1,0 +1,1153 @@
+{
+  "products": [
+    {
+      "name": "Men's Cotton Formal Shirt",
+      "description": "Full-sleeve cotton formal shirt.",
+      "searchNames": [
+        "ఫార్మల్ షర్ట్",
+        "फॉर्मल शर्ट"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6205"
+    },
+    {
+      "name": "Men's Formal Trousers",
+      "description": "Office formal trousers.",
+      "searchNames": [
+        "ఫార్మల్ ప్యాంట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Casual Jeans",
+      "description": "Regular-fit casual jeans.",
+      "searchNames": [
+        "జీన్స్",
+        "जींस"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Polo T-Shirt",
+      "description": "Cotton polo t-shirt.",
+      "searchNames": [
+        "పోలో టీషర్ట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Men's Innerwear Pack",
+      "description": "Cotton vest and brief pack.",
+      "searchNames": [
+        "ఇన్నర్ వేర్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6107"
+    },
+    {
+      "name": "Women's Cotton Saree",
+      "description": "Daily cotton saree with blouse piece.",
+      "searchNames": [
+        "చీర",
+        "साड़ी"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Women's Silk Blend Saree",
+      "description": "Festive silk-blend saree.",
+      "searchNames": [
+        "పట్టు చీర",
+        "सिल्क साड़ी"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Women's Salwar Suit",
+      "description": "Ready salwar kameez set.",
+      "searchNames": [
+        "సల్వార్ సూట్",
+        "सलवार सूट"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6211"
+    },
+    {
+      "name": "Women's Kurti",
+      "description": "Printed daily-wear kurti.",
+      "searchNames": [
+        "కుర్తీ",
+        "कुर्ती"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6211"
+    },
+    {
+      "name": "Women's Leggings",
+      "description": "Stretch cotton leggings.",
+      "searchNames": [
+        "లెగ్గింగ్స్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6104"
+    },
+    {
+      "name": "Women's Nightwear Set",
+      "description": "Cotton night suit.",
+      "searchNames": [
+        "నైటీ"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6108"
+    },
+    {
+      "name": "Kids Shirt and Shorts",
+      "description": "Boys casual shirt and shorts set.",
+      "searchNames": [
+        "కిడ్స్ సెట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Girls Frock",
+      "description": "Cotton frock for young girls.",
+      "searchNames": [
+        "ఫ్రాక్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6204"
+    },
+    {
+      "name": "Kids School Uniform",
+      "description": "School shirt and trouser set.",
+      "searchNames": [
+        "స్కూల్ యూనిఫాం"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6203"
+    },
+    {
+      "name": "Men's Formal Shoes",
+      "description": "Black formal leather shoes.",
+      "searchNames": [
+        "ఫార్మల్ షూస్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403"
+    },
+    {
+      "name": "Women's Sandals",
+      "description": "Everyday comfort sandals.",
+      "searchNames": [
+        "శాండల్స్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402"
+    },
+    {
+      "name": "Kids Sports Shoes",
+      "description": "School sports shoes.",
+      "searchNames": [
+        "కిడ్స్ షూస్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404"
+    },
+    {
+      "name": "Leather Belt",
+      "description": "Men's formal leather belt.",
+      "searchNames": [
+        "బెల్ట్"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "4203"
+    },
+    {
+      "name": "Ladies Handbag",
+      "description": "Office and daily handbag.",
+      "searchNames": [
+        "హ్యాండ్ బ్యాగ్"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "School Bag",
+      "description": "Padded school backpack.",
+      "searchNames": [
+        "స్కూల్ బ్యాగ్"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Cabin Luggage",
+      "description": "Hard-shell cabin trolley.",
+      "searchNames": [
+        "ట్రాలీ"
+      ],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Cotton Bedsheet Double",
+      "description": "Double bedsheet with pillow covers.",
+      "searchNames": [
+        "బెడ్ షీట్",
+        "चादर"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Cotton Bath Towel",
+      "description": "Large cotton bath towel.",
+      "searchNames": [
+        "తువ్వాలు",
+        "तौलिया"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Door Curtain Pair",
+      "description": "Pair of door curtains.",
+      "searchNames": [
+        "కర్టెన్",
+        "पर्दा"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "6303"
+    },
+    {
+      "name": "Cushion Cover Set",
+      "description": "Set of five cushion covers.",
+      "searchNames": [
+        "కుషన్ కవర్"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "6304"
+    },
+    {
+      "name": "Blanket Double",
+      "description": "Winter double blanket.",
+      "searchNames": [
+        "దుప్పటి",
+        "कंबल"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6301"
+    },
+    {
+      "name": "Stainless Dinner Set",
+      "description": "Steel dinner set for four.",
+      "searchNames": [
+        "డిన్నర్ సెట్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7323"
+    },
+    {
+      "name": "Non-stick Kadai",
+      "description": "Non-stick kadai with lid.",
+      "searchNames": [
+        "కడాయి",
+        "कढ़ाई"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7615"
+    },
+    {
+      "name": "Pressure Cooker 5 L",
+      "description": "Family pressure cooker.",
+      "searchNames": [
+        "కుక్కర్"
+      ],
+      "categories": [
+        "Kitchenware",
+        "Appliances"
+      ],
+      "brands": [
+        "Hawkins"
+      ],
+      "hsnCode": "7615"
+    },
+    {
+      "name": "Mixer Grinder",
+      "description": "750 W mixer grinder.",
+      "searchNames": [
+        "మిక్సీ"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Preethi"
+      ],
+      "hsnCode": "8509"
+    },
+    {
+      "name": "Electric Iron",
+      "description": "Dry iron for clothes.",
+      "searchNames": [
+        "ఐరన్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Philips"
+      ],
+      "hsnCode": "8516"
+    },
+    {
+      "name": "Ceiling Fan",
+      "description": "1200 mm ceiling fan.",
+      "searchNames": [
+        "ఫ్యాన్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Crompton"
+      ],
+      "hsnCode": "8414"
+    },
+    {
+      "name": "LED Television 32 inch",
+      "description": "HD ready LED TV.",
+      "searchNames": [
+        "టీవీ"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Samsung"
+      ],
+      "hsnCode": "8528"
+    },
+    {
+      "name": "Washing Machine Semi Auto",
+      "description": "Semi-automatic washing machine.",
+      "searchNames": [
+        "వాషింగ్ మెషిన్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8450"
+    },
+    {
+      "name": "Refrigerator 190 L",
+      "description": "Single-door refrigerator.",
+      "searchNames": [
+        "ఫ్రిజ్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "LG"
+      ],
+      "hsnCode": "8418"
+    },
+    {
+      "name": "Microwave Oven 20 L",
+      "description": "Solo microwave oven.",
+      "searchNames": [
+        "మైక్రోవేవ్"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8516"
+    },
+    {
+      "name": "Study Table",
+      "description": "Wooden study table.",
+      "searchNames": [
+        "స్టడీ టేబుల్"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "9403"
+    },
+    {
+      "name": "Plastic Chair",
+      "description": "Moulded plastic chair.",
+      "searchNames": [
+        "ప్లాస్టిక్ కుర్చీ"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "9401"
+    },
+    {
+      "name": "Wall Clock",
+      "description": "Home wall clock.",
+      "searchNames": [
+        "గడియారం"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "9105"
+    },
+    {
+      "name": "Table Lamp",
+      "description": "Bedside table lamp.",
+      "searchNames": [
+        "టేబుల్ ల్యాంప్"
+      ],
+      "categories": [
+        "Decor",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "9405"
+    },
+    {
+      "name": "Face Cream 50 g",
+      "description": "Daily moisturising face cream.",
+      "searchNames": [
+        "ఫేస్ క్రీమ్"
+      ],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [
+        "Ponds"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Face Wash",
+      "description": "Daily face wash.",
+      "searchNames": [
+        "ఫేస్ వాష్"
+      ],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Kajal Pencil",
+      "description": "Black kajal pencil.",
+      "searchNames": [
+        "కాజల్"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Lipstick",
+      "description": "Cream lipstick.",
+      "searchNames": [
+        "లిప్‌స్టిక్"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Compact Powder",
+      "description": "Pressed compact powder.",
+      "searchNames": [
+        "కాంపాక్ట్"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Hair Oil 200 ml",
+      "description": "Amla hair oil.",
+      "searchNames": [
+        "హెయిర్ ఆయిల్"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Dabur"
+      ],
+      "hsnCode": "3305"
+    },
+    {
+      "name": "Shampoo 340 ml",
+      "description": "Family shampoo bottle.",
+      "searchNames": [
+        "షాంపూ"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Dove"
+      ],
+      "hsnCode": "3305"
+    },
+    {
+      "name": "Perfume 100 ml",
+      "description": "Everyday perfume spray.",
+      "searchNames": [
+        "పెర్ఫ్యూమ్"
+      ],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [
+        "Fogg"
+      ],
+      "hsnCode": "3303"
+    },
+    {
+      "name": "Bath Soap Pack",
+      "description": "Pack of four bathing soaps.",
+      "searchNames": [
+        "సబ్బు"
+      ],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [
+        "Lux"
+      ],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Talcum Powder",
+      "description": "Perfumed talcum powder.",
+      "searchNames": [
+        "టాల్కమ్"
+      ],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [
+        "Ponds"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Gold Plated Chain",
+      "description": "Fashion gold-plated chain.",
+      "searchNames": [
+        "గొలుసు",
+        "चेन"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Silver Anklets",
+      "description": "Pair of silver anklets.",
+      "searchNames": [
+        "పట్టీలు"
+      ],
+      "categories": [
+        "Silver Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7113"
+    },
+    {
+      "name": "Bangles Set",
+      "description": "Set of fashion bangles.",
+      "searchNames": [
+        "గాజులు",
+        "चूड़ियाँ"
+      ],
+      "categories": [
+        "Bangles",
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Hair Clip Set",
+      "description": "Set of daily hair clips.",
+      "searchNames": [
+        "హెయిర్ క్లిప్"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Analog Watch",
+      "description": "Everyday analog watch.",
+      "searchNames": [
+        "వాచ్"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "9102"
+    },
+    {
+      "name": "Sunglasses",
+      "description": "Fashion sunglasses.",
+      "searchNames": [
+        "సన్ గ్లాసెస్"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9004"
+    },
+    {
+      "name": "Smartphone Budget",
+      "description": "Budget Android smartphone.",
+      "searchNames": [
+        "స్మార్ట్‌ఫోన్"
+      ],
+      "categories": [
+        "Mobiles"
+      ],
+      "brands": [],
+      "hsnCode": "8517"
+    },
+    {
+      "name": "Earphones Wired",
+      "description": "Wired earphones with mic.",
+      "searchNames": [
+        "ఇయర్‌ఫోన్స్"
+      ],
+      "categories": [
+        "Audio Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8518"
+    },
+    {
+      "name": "Power Bank",
+      "description": "10000 mAh power bank.",
+      "searchNames": [
+        "పవర్ బ్యాంక్"
+      ],
+      "categories": [
+        "Mobiles",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8507"
+    },
+    {
+      "name": "USB Cable",
+      "description": "Type-C charging cable.",
+      "searchNames": [
+        "యూఎస్‌బీ కేబుల్"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8544"
+    },
+    {
+      "name": "Cricket Bat",
+      "description": "Kashmir willow cricket bat.",
+      "searchNames": [
+        "క్రికెట్ బ్యాట్"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Badminton Racket",
+      "description": "Practice badminton racket.",
+      "searchNames": [
+        "బ్యాడ్మింటన్ రాకెట్"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Yoga Mat",
+      "description": "Exercise yoga mat.",
+      "searchNames": [
+        "యోగా మ్యాట్"
+      ],
+      "categories": [
+        "Fitness Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "9506"
+    },
+    {
+      "name": "Kids Bicycle Helmet",
+      "description": "Kids safety helmet.",
+      "searchNames": [
+        "హెల్మెట్"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6506"
+    },
+    {
+      "name": "Soft Toy Teddy",
+      "description": "Medium teddy bear.",
+      "searchNames": [
+        "టెడ్డీ"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Remote Car Toy",
+      "description": "Battery remote car.",
+      "searchNames": [
+        "రిమోట్ కార్"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Story Book Set",
+      "description": "Set of children's story books.",
+      "searchNames": [
+        "స్టోరీ బుక్స్"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Notebook Pack",
+      "description": "Pack of four school notebooks.",
+      "searchNames": [
+        "నోట్‌బుక్"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Geometry Box",
+      "description": "Student geometry box.",
+      "searchNames": [
+        "జామెట్రీ బాక్స్"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "9017"
+    },
+    {
+      "name": "Baby Onesie",
+      "description": "Cotton baby onesie.",
+      "searchNames": [
+        "బేబీ డ్రెస్"
+      ],
+      "categories": [
+        "Baby Products",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6111"
+    },
+    {
+      "name": "Baby Blanket",
+      "description": "Soft baby blanket.",
+      "searchNames": [
+        "బేబీ బ్లాంకెట్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "6301"
+    },
+    {
+      "name": "Feeding Bottle",
+      "description": "Baby feeding bottle.",
+      "searchNames": [
+        "ఫీడింగ్ బాటిల్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [],
+      "hsnCode": "3924"
+    },
+    {
+      "name": "Pet Collar",
+      "description": "Adjustable dog collar.",
+      "searchNames": [
+        "పెట్ కాలర్"
+      ],
+      "categories": [
+        "Pet Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "4201"
+    },
+    {
+      "name": "Storage Basket",
+      "description": "Plastic storage basket.",
+      "searchNames": [
+        "బాస్కెట్"
+      ],
+      "categories": [
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "3923"
+    },
+    {
+      "name": "Lunch Box Steel",
+      "description": "Steel lunch box.",
+      "searchNames": [
+        "లంచ్ బాక్స్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7323"
+    },
+    {
+      "name": "Water Bottle 1 L",
+      "description": "Steel water bottle.",
+      "searchNames": [
+        "వాటర్ బాటిల్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7323"
+    },
+    {
+      "name": "Umbrella",
+      "description": "Foldable rain umbrella.",
+      "searchNames": [
+        "గొడుగు",
+        "छाता"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6601"
+    },
+    {
+      "name": "Raincoat",
+      "description": "Adult waterproof raincoat.",
+      "searchNames": [
+        "రెయిన్ కోట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6201"
+    },
+    {
+      "name": "Socks Pack",
+      "description": "Pack of three cotton socks.",
+      "searchNames": [
+        "సాక్స్",
+        "मोजे"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6115"
+    },
+    {
+      "name": "Handkerchief Pack",
+      "description": "Pack of cotton handkerchiefs.",
+      "searchNames": [
+        "చేతి రుమాలు"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6213"
+    },
+    {
+      "name": "Gift Hamper Dry Fruits",
+      "description": "Department store dry fruit hamper.",
+      "searchNames": [
+        "గిఫ్ట్ హ్యాంపర్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0813"
+    },
+    {
+      "name": "Chocolate Assortment",
+      "description": "Assorted chocolate box.",
+      "searchNames": [
+        "చాక్లెట్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1806"
+    }
+  ],
+  "services": [
+    {
+      "name": "Gift Wrapping",
+      "description": "Wrap a department store purchase as a gift.",
+      "searchNames": [
+        "gift wrap"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Home Delivery",
+      "description": "Deliver large purchases to the customer home.",
+      "searchNames": [
+        "home delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Garment Alteration",
+      "description": "Alter trousers, shirts or blouses after purchase.",
+      "searchNames": [
+        "alteration",
+        "ఆల్టరేషన్"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9988"
+    },
+    {
+      "name": "Saree Fall and Pico",
+      "description": "Stitch fall and pico on a purchased saree.",
+      "searchNames": [
+        "fall pico",
+        "పికో"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "9988"
+    },
+    {
+      "name": "Appliance Installation",
+      "description": "Install a TV, washing machine or AC at home.",
+      "searchNames": [
+        "installation"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Furniture Assembly",
+      "description": "Assemble a purchased study table or chair at home.",
+      "searchNames": [
+        "assembly"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Personal Shopper",
+      "description": "Assist a customer across departments for one hour.",
+      "searchNames": [
+        "personal shopper"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Watch Battery Replacement",
+      "description": "Replace a watch battery at the counter.",
+      "searchNames": [
+        "watch battery"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    }
+  ],
+  "packages": []
+}

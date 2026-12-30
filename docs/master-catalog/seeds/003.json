@@ -1,0 +1,1250 @@
+{
+  "products": [
+    {
+      "name": "Tomato 1 kg",
+      "description": "Fresh hybrid tomatoes for daily cooking.",
+      "searchNames": [
+        "tamata",
+        "టమాటా",
+        "टमाटर"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0702"
+    },
+    {
+      "name": "Onion 1 kg",
+      "description": "Fresh onions for tadka and gravies.",
+      "searchNames": [
+        "ullipaya",
+        "ఉల్లిపాయ",
+        "प्याज"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0703"
+    },
+    {
+      "name": "Potato 1 kg",
+      "description": "Fresh potatoes for curries and fries.",
+      "searchNames": [
+        "bangaladumpa",
+        "బంగాళాదుంప",
+        "आलू"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0701"
+    },
+    {
+      "name": "Green Chilli 250 g",
+      "description": "Fresh green chillies.",
+      "searchNames": [
+        "pachi mirchi",
+        "हरी मिर्च"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0709"
+    },
+    {
+      "name": "Coriander Bunch",
+      "description": "Fresh coriander leaves bunch.",
+      "searchNames": [
+        "kothimeera",
+        "ధనియా",
+        "dhaniya"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0709"
+    },
+    {
+      "name": "Curry Leaves Bunch",
+      "description": "Fresh curry leaves for tempering.",
+      "searchNames": [
+        "karivepaku",
+        "करी पत्ता"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0709"
+    },
+    {
+      "name": "Banana Dozen",
+      "description": "Ripe yellow bananas, one dozen.",
+      "searchNames": [
+        "arati pandu",
+        "केला",
+        "kela"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0803"
+    },
+    {
+      "name": "Apple 1 kg",
+      "description": "Fresh Shimla apples.",
+      "searchNames": [
+        "apple",
+        "सेब"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0808"
+    },
+    {
+      "name": "Pomegranate 1 kg",
+      "description": "Fresh pomegranate fruit.",
+      "searchNames": [
+        "danimma",
+        "अनार",
+        "anar"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0810"
+    },
+    {
+      "name": "Coconut Fresh 1 pc",
+      "description": "Fresh coconut for chutney and cooking.",
+      "searchNames": [
+        "kobbari kaya",
+        "नारियल"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0801"
+    },
+    {
+      "name": "Toor Dal 1 kg",
+      "description": "Supermarket pack of toor dal.",
+      "searchNames": [
+        "kandi pappu",
+        "तुअर दाल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Moong Dal 1 kg",
+      "description": "Yellow moong dal supermarket pack.",
+      "searchNames": [
+        "pesara pappu",
+        "मूंग दाल"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Rajma 500 g",
+      "description": "Kashmiri rajma for curry.",
+      "searchNames": [
+        "రాజ్మా",
+        "राजमा"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Kabuli Chana 500 g",
+      "description": "White chickpeas for chole.",
+      "searchNames": [
+        "శనగలు",
+        "काबुली चना",
+        "chole"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0713"
+    },
+    {
+      "name": "Sona Masoori Rice 10 kg",
+      "description": "Family bag of Sona Masoori rice.",
+      "searchNames": [
+        "biyyam",
+        "चावल"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1006"
+    },
+    {
+      "name": "Basmati Rice 5 kg",
+      "description": "Aged basmati rice family pack.",
+      "searchNames": [
+        "basmati",
+        "బాస్మతి"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Daawat"
+      ],
+      "hsnCode": "1006"
+    },
+    {
+      "name": "Whole Wheat Atta 10 kg",
+      "description": "Family pack chakki atta.",
+      "searchNames": [
+        "godhuma pindi",
+        "आटा"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Aashirvaad"
+      ],
+      "hsnCode": "1101"
+    },
+    {
+      "name": "Sugar 5 kg",
+      "description": "Family pack refined sugar.",
+      "searchNames": [
+        "cheeni",
+        "चीनी"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1701"
+    },
+    {
+      "name": "Iodised Salt 1 kg",
+      "description": "Iodised salt pack.",
+      "searchNames": [
+        "uppu",
+        "नमक"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2501"
+    },
+    {
+      "name": "Sunflower Oil 5 L",
+      "description": "Family jar of refined sunflower oil.",
+      "searchNames": [
+        "sunflower oil",
+        "సన్‌ఫ్లవర్ ఆయిల్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Fortune"
+      ],
+      "hsnCode": "1512"
+    },
+    {
+      "name": "Groundnut Oil 1 L",
+      "description": "Filtered groundnut oil.",
+      "searchNames": [
+        "verusenaga nune",
+        "मूंगफली तेल"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1508"
+    },
+    {
+      "name": "Cow Ghee 1 L",
+      "description": "Cow ghee jar for cooking and sweets.",
+      "searchNames": [
+        "neyyi",
+        "घी"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0405"
+    },
+    {
+      "name": "Full Cream Milk 1 L",
+      "description": "Full cream milk tetra pack.",
+      "searchNames": [
+        "paalu",
+        "दूध"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0401"
+    },
+    {
+      "name": "Toned Milk 1 L",
+      "description": "Toned milk pouch.",
+      "searchNames": [
+        "టోన్డ్ మిల్క్"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Heritage"
+      ],
+      "hsnCode": "0401"
+    },
+    {
+      "name": "Curd 1 kg",
+      "description": "Family pack set curd.",
+      "searchNames": [
+        "perugu",
+        "दही"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "0403"
+    },
+    {
+      "name": "Buttermilk 200 ml",
+      "description": "Spiced buttermilk pouch.",
+      "searchNames": [
+        "majjiga",
+        "छाछ"
+      ],
+      "categories": [
+        "Dairy Products",
+        "Beverages"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0403"
+    },
+    {
+      "name": "Paneer 500 g",
+      "description": "Fresh paneer family pack.",
+      "searchNames": [
+        "పనీర్",
+        "पनीर"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0406"
+    },
+    {
+      "name": "Cheese Slices 200 g",
+      "description": "Processed cheese slices.",
+      "searchNames": [
+        "చీజ్ స్లైస్"
+      ],
+      "categories": [
+        "Dairy Products"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "0406"
+    },
+    {
+      "name": "Brown Bread",
+      "description": "Whole wheat sandwich bread loaf.",
+      "searchNames": [
+        "బ్రెడ్",
+        "ब्रेड"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [
+        "Britannia"
+      ],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "White Sandwich Bread",
+      "description": "Soft white sandwich bread.",
+      "searchNames": [
+        "sandwich bread"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Pav Pack",
+      "description": "Soft pav buns, pack of 6.",
+      "searchNames": [
+        "పావ్",
+        "पाव"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Eggs Tray of 12",
+      "description": "Farm eggs, tray of 12.",
+      "searchNames": [
+        "gudlu",
+        "అండాలు",
+        "अंडे",
+        "anda"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0407"
+    },
+    {
+      "name": "Chicken Curry Cut 1 kg",
+      "description": "Fresh chicken curry cut.",
+      "searchNames": [
+        "kodi",
+        "चिकन"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0207"
+    },
+    {
+      "name": "Rohu Fish 1 kg",
+      "description": "Fresh rohu fish cleaned on request.",
+      "searchNames": [
+        "rohitha",
+        "रोहू"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0302"
+    },
+    {
+      "name": "Frozen Green Peas 500 g",
+      "description": "Frozen green peas pack.",
+      "searchNames": [
+        "బఠానీలు",
+        "मटर"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Safal"
+      ],
+      "hsnCode": "0710"
+    },
+    {
+      "name": "Frozen Sweet Corn 500 g",
+      "description": "Frozen sweet corn kernels.",
+      "searchNames": [
+        "స్వీట్ కార్న్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0710"
+    },
+    {
+      "name": "Vanilla Ice Cream 700 ml",
+      "description": "Family tub of vanilla ice cream.",
+      "searchNames": [
+        "ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Dairy Products",
+        "Ice Cream & Desserts"
+      ],
+      "brands": [
+        "Amul"
+      ],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Tea Powder 1 kg",
+      "description": "Family pack CTC tea.",
+      "searchNames": [
+        "chai",
+        "చాయ్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Red Label"
+      ],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Instant Coffee 50 g",
+      "description": "Instant coffee jar.",
+      "searchNames": [
+        "కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Nescafe"
+      ],
+      "hsnCode": "2101"
+    },
+    {
+      "name": "Bournvita 500 g",
+      "description": "Chocolate health drink mix.",
+      "searchNames": [
+        "బోర్న్‌విటా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Bournvita"
+      ],
+      "hsnCode": "1806"
+    },
+    {
+      "name": "Horlicks 500 g",
+      "description": "Malted health drink.",
+      "searchNames": [
+        "హార్లిక్స్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Horlicks"
+      ],
+      "hsnCode": "1901"
+    },
+    {
+      "name": "Real Mixed Fruit Juice 1 L",
+      "description": "Packed mixed fruit juice.",
+      "searchNames": [
+        "జ్యూస్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Real"
+      ],
+      "hsnCode": "2009"
+    },
+    {
+      "name": "Coca-Cola 2 L",
+      "description": "Family cola bottle.",
+      "searchNames": [
+        "కోక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Coca-Cola"
+      ],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Mineral Water 1 L",
+      "description": "Packaged drinking water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Kinley"
+      ],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Parle-G Family Pack",
+      "description": "Family pack of glucose biscuits.",
+      "searchNames": [
+        "పార్లే జి"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Parle"
+      ],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Hide and Seek Biscuits",
+      "description": "Chocolate chip cookies.",
+      "searchNames": [
+        "హైడ్ అండ్ సీక్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Parle"
+      ],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Lays Classic Salted",
+      "description": "Classic salted potato chips.",
+      "searchNames": [
+        "లేస్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Lays"
+      ],
+      "hsnCode": "2005"
+    },
+    {
+      "name": "Kurkure Masala Munch",
+      "description": "Crunchy masala snack.",
+      "searchNames": [
+        "కుర్కురే"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Kurkure"
+      ],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Haldiram Bhujia 400 g",
+      "description": "Family pack aloo bhujia.",
+      "searchNames": [
+        "భుజియా"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Haldiram's"
+      ],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Dark Fantasy Choco Fills",
+      "description": "Chocolate filled cookies.",
+      "searchNames": [
+        "డార్క్ ఫాంటసీ"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Sunfeast"
+      ],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Tomato Ketchup 1 kg",
+      "description": "Family ketchup bottle.",
+      "searchNames": [
+        "కెచప్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Kissan"
+      ],
+      "hsnCode": "2103"
+    },
+    {
+      "name": "Mixed Pickle 500 g",
+      "description": "Avakaya-style mixed pickle.",
+      "searchNames": [
+        "avakaya",
+        "అవకాయ",
+        "अचार"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Priya"
+      ],
+      "hsnCode": "2001"
+    },
+    {
+      "name": "Papad 400 g",
+      "description": "Family pack of papads.",
+      "searchNames": [
+        "appadam",
+        "पापड़"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Ready Sambar Powder 200 g",
+      "description": "Sambar masala supermarket pack.",
+      "searchNames": [
+        "sambar podi"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Chicken Masala 100 g",
+      "description": "Ready chicken masala powder.",
+      "searchNames": [
+        "చికెన్ మసాలా"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [
+        "Everest"
+      ],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Garam Masala 100 g",
+      "description": "Blended garam masala.",
+      "searchNames": [
+        "గరం మసాలా"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [
+        "MDH"
+      ],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Turmeric Powder 500 g",
+      "description": "Family pack turmeric powder.",
+      "searchNames": [
+        "pasupu",
+        "हल्दी"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0910"
+    },
+    {
+      "name": "Red Chilli Powder 500 g",
+      "description": "Family pack chilli powder.",
+      "searchNames": [
+        "karam podi",
+        "लाल मिर्च"
+      ],
+      "categories": [
+        "Cooking Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "0904"
+    },
+    {
+      "name": "Poha 1 kg",
+      "description": "Thick poha family pack.",
+      "searchNames": [
+        "atukulu",
+        "पोहा"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "Vermicelli 800 g",
+      "description": "Family pack roasted vermicelli.",
+      "searchNames": [
+        "semiya",
+        "सेवई"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Instant Noodles Family Pack",
+      "description": "Masala noodles family pack.",
+      "searchNames": [
+        "మ్యాగీ"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [
+        "Maggi"
+      ],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Pasta 500 g",
+      "description": "Durum wheat pasta.",
+      "searchNames": [
+        "పాస్తా"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Oats 1 kg",
+      "description": "Rolled oats for breakfast.",
+      "searchNames": [
+        "ఓట్స్"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Health & Wellness"
+      ],
+      "brands": [
+        "Quaker"
+      ],
+      "hsnCode": "1104"
+    },
+    {
+      "name": "Corn Flakes 875 g",
+      "description": "Breakfast corn flakes.",
+      "searchNames": [
+        "కార్న్ ఫ్లేక్స్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Kellogg's"
+      ],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "Honey 500 g",
+      "description": "Natural honey squeeze bottle.",
+      "searchNames": [
+        "తేనె",
+        "शहद"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [
+        "Dabur"
+      ],
+      "hsnCode": "0409"
+    },
+    {
+      "name": "Peanut Butter 350 g",
+      "description": "Creamy peanut butter jar.",
+      "searchNames": [
+        "పీనట్ బటర్"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2008"
+    },
+    {
+      "name": "Almonds 250 g",
+      "description": "Premium almonds pack.",
+      "searchNames": [
+        "బాదం",
+        "बादाम"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "0802"
+    },
+    {
+      "name": "Cashew 250 g",
+      "description": "Whole cashew nuts.",
+      "searchNames": [
+        "జీడిపప్పు",
+        "काजू",
+        "kaju"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "0801"
+    },
+    {
+      "name": "Raisins 200 g",
+      "description": "Seedless raisins.",
+      "searchNames": [
+        "ఎండు ద్రాక్ష",
+        "किशमिश",
+        "kismis"
+      ],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "0806"
+    },
+    {
+      "name": "Surf Excel 2 kg",
+      "description": "Family detergent pack.",
+      "searchNames": [
+        "సర్ఫ్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Surf Excel"
+      ],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Rin Bar",
+      "description": "Laundry soap bar.",
+      "searchNames": [
+        "రిన్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Rin"
+      ],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Comfort Fabric Conditioner 860 ml",
+      "description": "After-wash fabric conditioner.",
+      "searchNames": [
+        "కంఫర్ట్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Comfort"
+      ],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Vim Liquid 500 ml",
+      "description": "Dishwash liquid gel.",
+      "searchNames": [
+        "విమ్ లిక్విడ్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Vim"
+      ],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Lizol Floor Cleaner 975 ml",
+      "description": "Disinfectant floor cleaner.",
+      "searchNames": [
+        "లిజోల్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Lizol"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Harpic 1 L",
+      "description": "Toilet cleaner family bottle.",
+      "searchNames": [
+        "హార్పిక్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Harpic"
+      ],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Colin Glass Cleaner 500 ml",
+      "description": "Glass and surface cleaner.",
+      "searchNames": [
+        "కోలిన్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [
+        "Colin"
+      ],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Dove Soap 3-pack",
+      "description": "Moisturising bathing soap pack.",
+      "searchNames": [
+        "డవ్ సబ్బు"
+      ],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [
+        "Dove"
+      ],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Head and Shoulders 340 ml",
+      "description": "Anti-dandruff shampoo.",
+      "searchNames": [
+        "హెడ్ అండ్ షోల్డర్స్"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Head & Shoulders"
+      ],
+      "hsnCode": "3305"
+    },
+    {
+      "name": "Colgate MaxFresh 150 g",
+      "description": "Gel toothpaste.",
+      "searchNames": [
+        "కోల్గేట్"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Colgate"
+      ],
+      "hsnCode": "3306"
+    },
+    {
+      "name": "Whisper Ultra Pads",
+      "description": "Sanitary pads pack.",
+      "searchNames": [
+        "విస్పర్"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Whisper"
+      ],
+      "hsnCode": "9619"
+    },
+    {
+      "name": "Pampers Pants Large",
+      "description": "Baby diaper pants large.",
+      "searchNames": [
+        "పాంపర్స్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [
+        "Pampers"
+      ],
+      "hsnCode": "9619"
+    },
+    {
+      "name": "Cerelac Rice 300 g",
+      "description": "Infant rice cereal.",
+      "searchNames": [
+        "సెరిలాక్"
+      ],
+      "categories": [
+        "Baby Products"
+      ],
+      "brands": [
+        "Nestle"
+      ],
+      "hsnCode": "1901"
+    },
+    {
+      "name": "Dettol Handwash 200 ml",
+      "description": "Liquid handwash refill.",
+      "searchNames": [
+        "హ్యాండ్ వాష్"
+      ],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [
+        "Dettol"
+      ],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Tissue Paper Box",
+      "description": "Facial tissue box.",
+      "searchNames": [
+        "టిష్యూ"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "4818"
+    },
+    {
+      "name": "Aluminium Foil Roll",
+      "description": "Kitchen foil for packing.",
+      "searchNames": [
+        "ఫాయిల్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7607"
+    }
+  ],
+  "services": [
+    {
+      "name": "Home Delivery",
+      "description": "Deliver a supermarket bill to a nearby home.",
+      "searchNames": [
+        "grocery delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Gift Wrapping",
+      "description": "Wrap supermarket gift hampers at the counter.",
+      "searchNames": [
+        "hamper wrap"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Freezer Item Packing",
+      "description": "Pack frozen items with ice gel for travel.",
+      "searchNames": [
+        "frozen packing"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Bulk Order Packing",
+      "description": "Pack a bulk grocery order into crates or bags.",
+      "searchNames": [
+        "bulk packing"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Express Checkout Assistance",
+      "description": "Help pack and bill a large trolley quickly.",
+      "searchNames": [
+        "trolley help"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    }
+  ],
+  "packages": []
+}

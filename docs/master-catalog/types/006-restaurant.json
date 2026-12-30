@@ -1,0 +1,1521 @@
+{
+  "businessTypeId": 6,
+  "businessTypeName": "Restaurant",
+  "businessTypeStatus": 1,
+  "description": "An establishment where meals are prepared and served to customers.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Idli Sambar",
+      "description": "Two steamed idlis with sambar and chutney.",
+      "searchNames": [
+        "ఇడ్లీ",
+        "इडली"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plain Dosa",
+      "description": "Crisp plain dosa with chutney and sambar.",
+      "searchNames": [
+        "దోశ",
+        "डोसा",
+        "dosai"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Dosa",
+      "description": "Dosa filled with potato masala.",
+      "searchNames": [
+        "మసాలా దోశ",
+        "मसाला डोसा"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onion Rava Dosa",
+      "description": "Crisp rava dosa with onion.",
+      "searchNames": [
+        "రవ్వ దోశ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mysore Masala Dosa",
+      "description": "Dosa with red chutney and potato masala.",
+      "searchNames": [
+        "మైసూర్ మసాలా దోశ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Medu Vada",
+      "description": "Two crisp urad vadas with sambar.",
+      "searchNames": [
+        "గారె",
+        "मेदु वड़ा",
+        "vada"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pongal",
+      "description": "Ven pongal with ghee, sambar and chutney.",
+      "searchNames": [
+        "పొంగల్",
+        "पोंगल"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Upma",
+      "description": "Rava upma with coconut chutney.",
+      "searchNames": [
+        "ఉప్మా",
+        "उपमा"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Poori Bhaji",
+      "description": "Two pooris with potato bhaji.",
+      "searchNames": [
+        "పూరీ",
+        "पूरी भाजी"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Uttapam",
+      "description": "Onion tomato uttapam.",
+      "searchNames": [
+        "ఉత్తప్పం",
+        "उत्तपम"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lemon Rice",
+      "description": "South Indian lemon rice.",
+      "searchNames": [
+        "నిమ్మకాయ అన్నం",
+        "नींबू चावल"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curd Rice",
+      "description": "Tempered curd rice.",
+      "searchNames": [
+        "పెరుగన్నం",
+        "दही चावल",
+        "thayir sadam"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sambar Rice",
+      "description": "Rice mixed with sambar.",
+      "searchNames": [
+        "సాంబారు అన్నం"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Meals",
+      "description": "Full vegetarian meals with rice, sambar, rasam and curries.",
+      "searchNames": [
+        "వెజ్ మీల్స్",
+        "थाली"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Non Veg Meals",
+      "description": "Meals with chicken curry, rice and sides.",
+      "searchNames": [
+        "నాన్ వెజ్ మీల్స్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Biryani",
+      "description": "Hyderabadi-style chicken dum biryani.",
+      "searchNames": [
+        "చికెన్ బిర్యానీ",
+        "चिकन बिरयानी"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mutton Biryani",
+      "description": "Hyderabadi mutton dum biryani.",
+      "searchNames": [
+        "మటన్ బిర్యానీ",
+        "मटन बिरयानी"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Biryani",
+      "description": "Vegetable dum biryani with raita.",
+      "searchNames": [
+        "వెజ్ బిర్యానీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Biryani",
+      "description": "Egg biryani with raita.",
+      "searchNames": [
+        "ఎగ్ బిర్యానీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butter Chicken",
+      "description": "Creamy tomato butter chicken.",
+      "searchNames": [
+        "బటర్ చికెన్",
+        "बटर चिकन"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Curry",
+      "description": "Home-style chicken curry.",
+      "searchNames": [
+        "చికెన్ కర్రీ",
+        "चिकन करी"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mutton Curry",
+      "description": "Spicy mutton curry.",
+      "searchNames": [
+        "మటన్ కర్రీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fish Curry",
+      "description": "Coastal-style fish curry.",
+      "searchNames": [
+        "చేపల పులుసు",
+        "मछली करी"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Butter Masala",
+      "description": "Paneer in tomato butter gravy.",
+      "searchNames": [
+        "పనీర్ బటర్ మసాలా",
+        "पनीर बटर मसाला"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Palak Paneer",
+      "description": "Paneer in spinach gravy.",
+      "searchNames": [
+        "పాలక్ పనీర్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dal Tadka",
+      "description": "Yellow dal with ghee tadka.",
+      "searchNames": [
+        "దాల్ తడ్కా",
+        "दाल तड़का"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dal Makhani",
+      "description": "Slow-cooked black dal.",
+      "searchNames": [
+        "దాల్ మఖనీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chana Masala",
+      "description": "Punjabi chole masala.",
+      "searchNames": [
+        "ఛోలే",
+        "छोले"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aloo Gobi",
+      "description": "Potato and cauliflower dry curry.",
+      "searchNames": [
+        "ఆలూ గోబీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mix Veg Curry",
+      "description": "Seasonal mixed vegetable curry.",
+      "searchNames": [
+        "మిక్స్ వెజ్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jeera Rice",
+      "description": "Basmati rice tempered with cumin.",
+      "searchNames": [
+        "జీరా రైస్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Steamed Rice",
+      "description": "Plain steamed rice.",
+      "searchNames": [
+        "అన్నం",
+        "चावल"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butter Naan",
+      "description": "Tandoor butter naan.",
+      "searchNames": [
+        "బటర్ నాన్",
+        "बटर नान"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garlic Naan",
+      "description": "Tandoor garlic naan.",
+      "searchNames": [
+        "గార్లిక్ నాన్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tandoori Roti",
+      "description": "Whole wheat tandoori roti.",
+      "searchNames": [
+        "తందూరీ రోటీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Butter Roti",
+      "description": "Butter tawa roti.",
+      "searchNames": [
+        "బటర్ రోటీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laccha Paratha",
+      "description": "Layered laccha paratha.",
+      "searchNames": [
+        "లచ్చా పరాఠా"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken 65",
+      "description": "Spicy fried chicken 65.",
+      "searchNames": [
+        "చికెన్ 65"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gobi Manchurian",
+      "description": "Crisp gobi manchurian dry.",
+      "searchNames": [
+        "గోబీ మంచూరియా"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Tikka",
+      "description": "Tandoor paneer tikka.",
+      "searchNames": [
+        "పనీర్ టిక్కా"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Tikka",
+      "description": "Tandoor chicken tikka.",
+      "searchNames": [
+        "చికెన్ టిక్కా"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Manchow Soup",
+      "description": "Indo-Chinese manchow soup.",
+      "searchNames": [
+        "మంచో సూప్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tomato Soup",
+      "description": "Classic tomato soup.",
+      "searchNames": [
+        "టమాటా సూప్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2104",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Fried Rice",
+      "description": "Indo-Chinese vegetable fried rice.",
+      "searchNames": [
+        "వెజ్ ఫ్రైడ్ రైస్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Fried Rice",
+      "description": "Chicken fried rice.",
+      "searchNames": [
+        "చికెన్ ఫ్రైడ్ రైస్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Noodles",
+      "description": "Hakka vegetable noodles.",
+      "searchNames": [
+        "వెజ్ నూడుల్స్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Noodles",
+      "description": "Chicken hakka noodles.",
+      "searchNames": [
+        "చికెన్ నూడుల్స్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gobi 65",
+      "description": "Crisp fried cauliflower 65.",
+      "searchNames": [
+        "గోబీ 65"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chilli Chicken",
+      "description": "Indo-Chinese chilli chicken.",
+      "searchNames": [
+        "చిల్లీ చికెన్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Apollo Fish",
+      "description": "Hyderabadi apollo fish.",
+      "searchNames": [
+        "అపోలో ఫిష్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Prawns Fry",
+      "description": "Andhra-style prawns fry.",
+      "searchNames": [
+        "రొయ్యల వేపుడు"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Raita",
+      "description": "Onion cucumber raita.",
+      "searchNames": [
+        "రైతా",
+        "रायता"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Papad",
+      "description": "Roasted or fried papad.",
+      "searchNames": [
+        "అప్పడం",
+        "पापड़"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Green Salad",
+      "description": "Onion, cucumber and carrot salad.",
+      "searchNames": [
+        "సలాడ్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gulab Jamun",
+      "description": "Two gulab jamuns in sugar syrup.",
+      "searchNames": [
+        "గులాబ్ జామున్",
+        "गुलाब जामुन"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rasmalai",
+      "description": "Rasmalai dessert bowl.",
+      "searchNames": [
+        "రసమలై"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Double Ka Meetha",
+      "description": "Hyderabadi bread pudding dessert.",
+      "searchNames": [
+        "డబుల్ కా మీఠా"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ice Cream Scoop",
+      "description": "Single scoop vanilla ice cream.",
+      "searchNames": [
+        "ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Filter Coffee",
+      "description": "South Indian filter coffee.",
+      "searchNames": [
+        "ఫిల్టర్ కాఫీ",
+        "फ़िल्टर कॉफ़ी"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Chai",
+      "description": "Hot masala tea.",
+      "searchNames": [
+        "మసాలా చాయ్",
+        "मसाला चाय"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sweet Lassi",
+      "description": "Sweet yogurt lassi.",
+      "searchNames": [
+        "లస్సీ",
+        "लस्सी"
+      ],
+      "categories": [
+        "Beverages",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "0403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Salted Buttermilk",
+      "description": "Spiced majjiga.",
+      "searchNames": [
+        "మజ్జిగ",
+        "छाछ"
+      ],
+      "categories": [
+        "Beverages",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "0403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "description": "Sweet or salted lime soda.",
+      "searchNames": [
+        "లైమ్ సోడా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Drink",
+      "description": "Chilled bottled soft drink.",
+      "searchNames": [
+        "కూల్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water",
+      "description": "Packaged drinking water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mango Juice",
+      "description": "Fresh or packed mango juice.",
+      "searchNames": [
+        "మామిడి జ్యూస్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2009",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Lollipop",
+      "description": "Fried chicken lollipop starter.",
+      "searchNames": [
+        "చికెన్ లాలీపాప్"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Spring Roll",
+      "description": "Crisp vegetable spring rolls.",
+      "searchNames": [
+        "స్ప్రింగ్ రోల్"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Curry",
+      "description": "Two-egg curry.",
+      "searchNames": [
+        "ఎగ్ కర్రీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kadai Paneer",
+      "description": "Paneer kadai masala.",
+      "searchNames": [
+        "కడాయి పనీర్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Malai Kofta",
+      "description": "Malai kofta in creamy gravy.",
+      "searchNames": [
+        "మలై కోఫ్తా"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rajma Masala",
+      "description": "Rajma curry for rice or roti.",
+      "searchNames": [
+        "రాజ్మా"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bhindi Fry",
+      "description": "Andhra-style bhindi fry.",
+      "searchNames": [
+        "బెండకాయ వేపుడు"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Shawarma Plate",
+      "description": "Chicken shawarma plate with salad.",
+      "searchNames": [
+        "షవర్మా"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Chicken Biryani Pack",
+      "description": "Family pack chicken biryani for four.",
+      "searchNames": [
+        "ఫ్యామిలీ బిర్యానీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Meal",
+      "description": "Mild rice, dal and sweet for children.",
+      "searchNames": [
+        "కిడ్స్ మీల్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tandoori Chicken Half",
+      "description": "Half tandoori chicken.",
+      "searchNames": [
+        "తందూరీ చికెన్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mutton Seekh Kebab",
+      "description": "Tandoor mutton seekh kebab.",
+      "searchNames": [
+        "సీఖ్ కబాబ్"
+      ],
+      "categories": [
+        "Indian Cuisine",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Table Reservation",
+      "description": "Reserve a dining table for a given time.",
+      "searchNames": [
+        "table booking"
+      ],
+      "categories": [
+        "Restaurant Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Party Catering",
+      "description": "Cater a party with restaurant menu items.",
+      "searchNames": [
+        "party catering"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Delivery",
+      "description": "Deliver restaurant orders to a nearby address.",
+      "searchNames": [
+        "food delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parcel Packing",
+      "description": "Pack a takeaway order for pickup.",
+      "searchNames": [
+        "parcel"
+      ],
+      "categories": [
+        "Restaurant Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Birthday Table Setup",
+      "description": "Decorate a table for a birthday meal.",
+      "searchNames": [
+        "birthday setup"
+      ],
+      "categories": [
+        "Restaurant Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bulk Lunch Order",
+      "description": "Prepare a bulk office lunch order.",
+      "searchNames": [
+        "bulk lunch"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Live Dosa Counter",
+      "description": "Run a live dosa counter at a private event.",
+      "searchNames": [
+        "live counter"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,539 @@
+{
+  "products": [
+    {
+      "name": "Anti-Dandruff Shampoo 340 ml",
+      "description": "Salon shampoo for flaky, itchy scalp.",
+      "searchNames": [
+        "dandruff shampoo"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "L’Oreal"
+      ],
+      "hsnCode": "33051090"
+    },
+    {
+      "name": "Keratin Care Shampoo 250 ml",
+      "description": "Sulphate-light shampoo for keratin-treated hair.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "L’Oreal"
+      ],
+      "hsnCode": "33051090"
+    },
+    {
+      "name": "Salon Hair Conditioner 200 ml",
+      "description": "Rinse-out conditioner for smooth, detangled hair.",
+      "searchNames": [
+        "conditioner"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "Dove"
+      ],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Argan Hair Serum 50 ml",
+      "description": "Leave-in serum that tames frizz and adds shine.",
+      "searchNames": [
+        "hair serum"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Coconut Hair Oil 200 ml",
+      "description": "Coconut hair oil for pre-wash champi.",
+      "searchNames": [
+        "hair oil",
+        "coconut oil"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059011"
+    },
+    {
+      "name": "Almond Hair Oil 200 ml",
+      "description": "Almond oil for dry lengths and ends.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059019"
+    },
+    {
+      "name": "Ammonia-Free Hair Color Cream",
+      "description": "Salon hair colour cream with developer sold separately.",
+      "searchNames": [
+        "hair colour"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [
+        "L’Oreal"
+      ],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Hair Color Developer 20 Vol",
+      "description": "Cream developer for mixing with salon hair colour.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Hair Spa Cream 500 g",
+      "description": "Salon hair-spa cream for dry and damaged hair.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Leave-In Conditioner Spray",
+      "description": "Spray leave-in for detangling after wash.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Heat Protectant Spray",
+      "description": "Spray that shields hair during blow-dry and ironing.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Dry Shampoo 150 ml",
+      "description": "Aerosol dry shampoo for between-wash freshness.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33051090"
+    },
+    {
+      "name": "Scalp Scrub 150 ml",
+      "description": "Exfoliating scalp scrub used before shampoo.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33051090"
+    },
+    {
+      "name": "Hair Repair Mask 200 g",
+      "description": "Weekly mask for chemically treated hair.",
+      "searchNames": [
+        "hair mask"
+      ],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Strong Hold Hair Spray",
+      "description": "Finishing spray for updos and blowouts.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33053000"
+    },
+    {
+      "name": "Salon Hair Gel 150 ml",
+      "description": "Firm-hold gel for short styles.",
+      "searchNames": [],
+      "categories": [
+        "Haircare"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Clip-In Hair Extensions Set",
+      "description": "Synthetic clip-in extensions for length and volume.",
+      "searchNames": [],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "67041990"
+    },
+    {
+      "name": "Spa Massage Oil 200 ml",
+      "description": "Blended massage oil for full-body spa sessions.",
+      "searchNames": [
+        "massage oil"
+      ],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Lavender Aromatherapy Oil 15 ml",
+      "description": "Lavender essential-oil blend for spa rituals.",
+      "searchNames": [],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "33012990"
+    },
+    {
+      "name": "Coffee Body Scrub 200 g",
+      "description": "Granular body scrub used in spa polishing.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Shea Body Butter 150 g",
+      "description": "Rich body butter for dry skin after spa.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Vitamin C Face Serum 30 ml",
+      "description": "Brightening face serum for home use after facials.",
+      "searchNames": [
+        "face serum"
+      ],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Under-Eye Cream 15 g",
+      "description": "Light cream for the under-eye area.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Beard Oil 30 ml",
+      "description": "Conditioning oil for beard and moustache.",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "hsnCode": "33059040"
+    },
+    {
+      "name": "Alcohol-Free Aftershave Lotion",
+      "description": "Soothing lotion used after a salon shave.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "33071090"
+    },
+    {
+      "name": "Ready Wax Strips Pack",
+      "description": "Cold wax strips for facial and body hair.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "33079090"
+    },
+    {
+      "name": "Cuticle Oil Pen",
+      "description": "Pen applicator with oil for nails and cuticles.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care"
+      ],
+      "brands": [],
+      "hsnCode": "33043000"
+    },
+    {
+      "name": "Gel Nail Polish Bottle",
+      "description": "Soak-off gel polish for salon nail colour.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [],
+      "hsnCode": "33043000"
+    },
+    {
+      "name": "Makeup Setting Spray",
+      "description": "Finishing spray used after party and bridal makeup.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    },
+    {
+      "name": "Hydrating Sheet Mask Pack of 5",
+      "description": "Single-use sheet masks for home care after facials.",
+      "searchNames": [],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "33049990"
+    }
+  ],
+  "services": [
+    {
+      "name": "Bridal makeup",
+      "description": "Full bridal makeup with draping-ready base, eyes and lips.",
+      "searchNames": [
+        "bridal makeup",
+        "dulhan makeup"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Party makeup",
+      "description": "Evening party makeup with lashes and setting spray.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "BOTH",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Engagement makeup",
+      "description": "Soft glam makeup for engagement functions.",
+      "searchNames": [],
+      "categories": [
+        "Makeup Products"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Groom makeup",
+      "description": "Light grooming makeup for the groom on the wedding day.",
+      "searchNames": [],
+      "categories": [
+        "Grooming Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Saree draping",
+      "description": "Saree draping in the requested regional style.",
+      "searchNames": [
+        "saree draping"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Kids haircut",
+      "description": "Haircut for children under 12.",
+      "searchNames": [
+        "kids haircut"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Swedish spa massage",
+      "description": "Full-body Swedish massage with spa oil.",
+      "searchNames": [
+        "spa massage"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Deep tissue massage",
+      "description": "Firm-pressure massage for tight back and shoulders.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Aromatherapy massage",
+      "description": "Full-body massage using essential-oil blends.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Hot stone massage",
+      "description": "Massage using warmed basalt stones.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Foot reflexology",
+      "description": "Reflexology session focused on feet and lower legs.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Body polishing",
+      "description": "Full-body exfoliation and moisturising ritual.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Body wrap",
+      "description": "Detox or hydrating body wrap with a short rest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 50,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Gel nail extensions",
+      "description": "Gel extensions with shaping and colour.",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Nail art",
+      "description": "Decorative nail art on natural or extended nails.",
+      "searchNames": [],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Hair extensions fitting",
+      "description": "Fitting of clip-in or tape-in hair extensions.",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Hair perming",
+      "description": "Chemical perm for curls or waves.",
+      "searchNames": [],
+      "categories": [
+        "Hair Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    },
+    {
+      "name": "Pre-bridal skin sitting",
+      "description": "Consultation and first sitting of a pre-bridal skin plan.",
+      "searchNames": [],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999721"
+    }
+  ],
+  "packages": []
+}

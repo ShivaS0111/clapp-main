@@ -1,0 +1,956 @@
+{
+  "products": [
+    {
+      "name": "Moving Carton Small",
+      "description": "Small carton for books, kitchen items and heavy goods.",
+      "searchNames": [
+        "packing box small"
+      ],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Moving Carton Medium",
+      "description": "Medium carton for clothes and mixed household goods.",
+      "searchNames": [
+        "packing box"
+      ],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Moving Carton Large",
+      "description": "Large carton for linen, toys and light household goods.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Wardrobe Carton with Bar",
+      "description": "Tall carton with hanging bar for clothes on hangers.",
+      "searchNames": [
+        "wardrobe box"
+      ],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Book Carton Heavy Duty",
+      "description": "Double-wall carton sized for books and files.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Dish Barrel Carton",
+      "description": "Deep carton with dividers for crockery and glasses.",
+      "searchNames": [
+        "crockery box"
+      ],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Bubble Wrap Roll Moving",
+      "description": "Bubble wrap sold for packing glass and electronics.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Packing Paper Bundle",
+      "description": "Newsprint packing paper for wrapping utensils.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48010090"
+    },
+    {
+      "name": "Stretch Wrap Moving Roll",
+      "description": "Stretch film for bundling furniture and mattresses.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39201019"
+    },
+    {
+      "name": "Packing Tape Moving Roll",
+      "description": "Strong packing tape for sealing moving cartons.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39191000"
+    },
+    {
+      "name": "Furniture Moving Blanket",
+      "description": "Padded blanket to protect sofas and tables in transit.",
+      "searchNames": [
+        "moving blanket"
+      ],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "63014000"
+    },
+    {
+      "name": "Corrugated Sheet Pack",
+      "description": "Corrugated sheets to wrap furniture edges.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48081000"
+    },
+    {
+      "name": "Thermocol Corner Pack",
+      "description": "Thermocol corners for TV and appliance packing.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39211100"
+    },
+    {
+      "name": "Mattress Cover Bag",
+      "description": "Plastic mattress bag for a local or intercity move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "39232990"
+    },
+    {
+      "name": "TV Carton 43 to 55 inch",
+      "description": "Carton sized for a 43 to 55 inch television.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48191010"
+    },
+    {
+      "name": "Room Label Sticker Set",
+      "description": "Colour labels marking cartons by destination room.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "48211090"
+    },
+    {
+      "name": "Marker Pen Pack for Cartons",
+      "description": "Permanent markers for writing carton contents.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Office Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "96082000"
+    },
+    {
+      "name": "Nylon Rope Bundle",
+      "description": "Rope used for tying goods on a tempo or for high floors.",
+      "searchNames": [],
+      "categories": [
+        "Moving Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "56074900"
+    }
+  ],
+  "services": [
+    {
+      "name": "Local 1 BHK Household Move",
+      "description": "Pack, load, move and unload a 1 BHK within the city.",
+      "searchNames": [
+        "1BHK shifting"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Local 2 BHK Household Move",
+      "description": "Pack, load, move and unload a 2 BHK within the city.",
+      "searchNames": [
+        "2BHK shifting",
+        "packers and movers"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Local 3 BHK Household Move",
+      "description": "Pack, load, move and unload a 3 BHK within the city.",
+      "searchNames": [
+        "3BHK shifting"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 600,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Local 4 BHK Household Move",
+      "description": "Pack, load, move and unload a 4 BHK within the city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Local Villa Household Move",
+      "description": "Full packing and shifting of a villa within the city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 840,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Intercity 1 BHK Household Move",
+      "description": "Pack and move a 1 BHK household to another city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Intercity 2 BHK Household Move",
+      "description": "Pack and move a 2 BHK household to another city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Intercity 3 BHK Household Move",
+      "description": "Pack and move a 3 BHK household to another city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1800,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Small Office Relocation",
+      "description": "Move a small office of up to 10 workstations.",
+      "searchNames": [
+        "office shifting"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Medium Office Relocation",
+      "description": "Move a medium office with cabins and files.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Large Office Relocation",
+      "description": "Move a large office floor with IT and furniture.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 960,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Packing Only Service",
+      "description": "Pack household goods without transport.",
+      "searchNames": [
+        "packing service"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Unpacking Only Service",
+      "description": "Unpack cartons and place goods at the new home.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Loading Labour Only",
+      "description": "Labour to load already packed goods.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Unloading Labour Only",
+      "description": "Labour to unload goods at the destination.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Furniture Dismantling",
+      "description": "Dismantle beds, wardrobes and tables for the move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Furniture Reassembly",
+      "description": "Reassemble furniture at the new address.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "AC Uninstall for Moving",
+      "description": "Uninstall a split AC before the household move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "AC Install after Moving",
+      "description": "Install a split AC at the new home after shifting.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Geyser Uninstall and Install",
+      "description": "Remove and refit a geyser during relocation.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "TV Packing Service",
+      "description": "Bubble-wrap and carton-pack a television.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Car Transport Open Carrier",
+      "description": "Move a car on an open carrier to another city.",
+      "searchNames": [
+        "car transport"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Car Transport Enclosed Carrier",
+      "description": "Move a car in an enclosed carrier.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "BOTH",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Bike Transport with Packing",
+      "description": "Pack and transport a two-wheeler to another city.",
+      "searchNames": [
+        "bike transport"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "BOTH",
+      "sacCode": "996511"
+    },
+    {
+      "name": "In Transit Storage per Week",
+      "description": "Store household goods in transit for a week.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729"
+    },
+    {
+      "name": "Household Storage per Month",
+      "description": "Monthly storage of packed household goods.",
+      "searchNames": [
+        "household storage"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729"
+    },
+    {
+      "name": "Transit Insurance for Move",
+      "description": "Arrange transit cover for household goods.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Tempo 407 Local Hire",
+      "description": "Tempo 407 with crew for a local household shift.",
+      "searchNames": [
+        "tempo shifting"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Pickup 8 ft Local Hire",
+      "description": "8 ft pickup with crew for a small local move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Container 14 ft Local Move",
+      "description": "14 ft container truck for a larger local move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Container 17 ft Intercity",
+      "description": "17 ft container for an intercity household move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Container 19 ft Intercity",
+      "description": "19 ft container for a large intercity move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Container 22 ft Intercity",
+      "description": "22 ft container for a villa or office intercity move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 1800,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Home Survey for Quotation",
+      "description": "Visit the home and prepare a moving quotation.",
+      "searchNames": [
+        "shifting survey"
+      ],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Video Survey for Quotation",
+      "description": "Quote the move from a live video walkthrough.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Fragile Crockery Packing",
+      "description": "Extra packing for glass, crockery and showpieces.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Wooden Crating of Artwork",
+      "description": "Build a wooden crate for artwork or antiques.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Kitchen Packing Service",
+      "description": "Pack kitchen utensils, appliances and pantry.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Wardrobe Packing Service",
+      "description": "Pack clothes, including hanging garments.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "IT Equipment Moving",
+      "description": "Pack and move computers, printers and servers.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Pet Relocation Coordination",
+      "description": "Coordinate pet travel papers and a pet-friendly move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Plant Relocation Packing",
+      "description": "Pack indoor plants for a local household move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Same Day Local Move",
+      "description": "Complete a small local move on the same day.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Weekend Household Move",
+      "description": "Household shifting booked on Saturday or Sunday.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Night Household Move",
+      "description": "Night shifting slot for offices or busy societies.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Society Permission Assistance",
+      "description": "Help with society NOC and lift booking for the move.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "996511"
+    },
+    {
+      "name": "High Floor Rope Handling",
+      "description": "Rope and pulley handling when the lift cannot take goods.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Extra Floor without Lift",
+      "description": "Carry goods up or down extra floors without a lift.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Long Carry from Parking",
+      "description": "Carry goods a long distance from truck parking to the flat.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996719"
+    },
+    {
+      "name": "Corporate Employee Relocation",
+      "description": "Household move billed to a company for a transferring employee.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Student Hostel Move",
+      "description": "Small move of a student's luggage and study table.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Single Item Sofa Move",
+      "description": "Move a sofa within the city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Single Item Fridge Move",
+      "description": "Move a refrigerator within the city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Single Item Washing Machine Move",
+      "description": "Move a washing machine within the city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Single Item Bed Move",
+      "description": "Move a bed and mattress within the city.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Office Cubicle Shifting",
+      "description": "Dismantle, move and refit office cubicles.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Server Rack Relocation",
+      "description": "Move a server rack with anti-static packing.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Document Carton Office Move",
+      "description": "Move numbered document cartons for an office.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "International Household Move Survey",
+      "description": "Survey and quote an overseas household shipment.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "996742"
+    },
+    {
+      "name": "Storage Pickup and Delivery",
+      "description": "Collect goods into storage or deliver them back home.",
+      "searchNames": [],
+      "categories": [
+        "Moving Services",
+        "Transport Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    }
+  ],
+  "packages": []
+}

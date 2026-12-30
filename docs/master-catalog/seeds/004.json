@@ -1,0 +1,811 @@
+{
+  "products": [
+    {
+      "name": "Men's Casual T-Shirt",
+      "description": "Cotton round-neck t-shirt from the mall apparel store.",
+      "searchNames": [
+        "టీ షర్ట్",
+        "टीशर्ट"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Women's Palazzo Set",
+      "description": "Printed palazzo and kurta set.",
+      "searchNames": [
+        "పలాజో సెట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6211"
+    },
+    {
+      "name": "Kids Graphic T-Shirt",
+      "description": "Printed t-shirt for children.",
+      "searchNames": [
+        "కిడ్స్ టీషర్ట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Denim Jacket",
+      "description": "Unisex denim jacket.",
+      "searchNames": [
+        "డెనిమ్ జాకెట్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6201"
+    },
+    {
+      "name": "Sports Sneakers",
+      "description": "Casual sneakers from the mall footwear store.",
+      "searchNames": [
+        "స్నీకర్స్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404"
+    },
+    {
+      "name": "Leather Formal Shoes",
+      "description": "Men's formal leather shoes.",
+      "searchNames": [
+        "ఫార్మల్ షూస్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403"
+    },
+    {
+      "name": "Ladies Handbag",
+      "description": "Everyday mall-brand handbag.",
+      "searchNames": [
+        "హ్యాండ్ బ్యాగ్"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Travel Backpack",
+      "description": "Daypack for mall shopping and travel.",
+      "searchNames": [
+        "బ్యాక్‌ప్యాక్"
+      ],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Analog Wrist Watch",
+      "description": "Fashion analog watch.",
+      "searchNames": [
+        "వాచ్"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "9102"
+    },
+    {
+      "name": "Sunglasses",
+      "description": "UV-protection sunglasses.",
+      "searchNames": [
+        "సన్ గ్లాసెస్"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9004"
+    },
+    {
+      "name": "Gold Plated Earrings",
+      "description": "Fashion earrings from the jewellery kiosk.",
+      "searchNames": [
+        "చెవి దుద్దులు",
+        "झुमके"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Silver Toe Rings",
+      "description": "Pair of silver toe rings.",
+      "searchNames": [
+        "మెట్టెలు",
+        "बिछिया"
+      ],
+      "categories": [
+        "Silver Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7113"
+    },
+    {
+      "name": "Smartphone Mid Range",
+      "description": "Mid-range smartphone from the electronics store.",
+      "searchNames": [
+        "స్మార్ట్‌ఫోన్"
+      ],
+      "categories": [
+        "Mobiles"
+      ],
+      "brands": [],
+      "hsnCode": "8517"
+    },
+    {
+      "name": "Wireless Earbuds",
+      "description": "True wireless earbuds.",
+      "searchNames": [
+        "ఇయర్‌బడ్స్"
+      ],
+      "categories": [
+        "Audio Devices"
+      ],
+      "brands": [],
+      "hsnCode": "8518"
+    },
+    {
+      "name": "Bluetooth Neckband",
+      "description": "Wireless neckband earphones.",
+      "searchNames": [
+        "నెక్‌బ్యాండ్"
+      ],
+      "categories": [
+        "Audio Devices"
+      ],
+      "brands": [
+        "boAt"
+      ],
+      "hsnCode": "8518"
+    },
+    {
+      "name": "Power Bank 20000 mAh",
+      "description": "High-capacity power bank.",
+      "searchNames": [
+        "పవర్ బ్యాంక్"
+      ],
+      "categories": [
+        "Mobiles",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8507"
+    },
+    {
+      "name": "Laptop Sleeve 15 inch",
+      "description": "Padded laptop sleeve.",
+      "searchNames": [
+        "ల్యాప్‌టాప్ స్లీవ్"
+      ],
+      "categories": [
+        "Laptops",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Mixer Grinder",
+      "description": "Kitchen mixer grinder from the home store.",
+      "searchNames": [
+        "మిక్సీ"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8509"
+    },
+    {
+      "name": "Non-stick Cookware Set",
+      "description": "Three-piece non-stick cookware.",
+      "searchNames": [
+        "కుక్‌వేర్"
+      ],
+      "categories": [
+        "Kitchenware"
+      ],
+      "brands": [],
+      "hsnCode": "7615"
+    },
+    {
+      "name": "Cotton Bedsheet Set",
+      "description": "King-size bedsheet set.",
+      "searchNames": [
+        "బెడ్ షీట్"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Scented Candle",
+      "description": "Home fragrance candle.",
+      "searchNames": [
+        "క్యాండిల్"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "3406"
+    },
+    {
+      "name": "Photo Frame",
+      "description": "Wooden photo frame.",
+      "searchNames": [
+        "ఫోటో ఫ్రేమ్"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "4414"
+    },
+    {
+      "name": "Face Wash 100 ml",
+      "description": "Daily face wash from the beauty store.",
+      "searchNames": [
+        "ఫేస్ వాష్"
+      ],
+      "categories": [
+        "Skincare"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Lipstick",
+      "description": "Matte lipstick from the cosmetics counter.",
+      "searchNames": [
+        "లిప్‌స్టిక్"
+      ],
+      "categories": [
+        "Makeup Products"
+      ],
+      "brands": [
+        "Lakme"
+      ],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Perfume Gift Set",
+      "description": "Perfume gift set from the fragrance store.",
+      "searchNames": [
+        "పెర్ఫ్యూమ్ సెట్"
+      ],
+      "categories": [
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "3303"
+    },
+    {
+      "name": "Kids Soft Toy",
+      "description": "Plush soft toy from the toy store.",
+      "searchNames": [
+        "సాఫ్ట్ టాయ్"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Board Game",
+      "description": "Family board game.",
+      "searchNames": [
+        "బోర్డ్ గేమ్"
+      ],
+      "categories": [
+        "Toys & Games"
+      ],
+      "brands": [],
+      "hsnCode": "9504"
+    },
+    {
+      "name": "Bestseller Novel",
+      "description": "Paperback novel from the mall bookstore.",
+      "searchNames": [
+        "నవల",
+        "उपन्यास"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Greeting Card",
+      "description": "Occasion greeting card.",
+      "searchNames": [
+        "గ్రీటింగ్ కార్డ్"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4909"
+    },
+    {
+      "name": "Chocolate Gift Box",
+      "description": "Assorted chocolate gift box.",
+      "searchNames": [
+        "చాక్లెట్ బాక్స్"
+      ],
+      "categories": [
+        "Snacks",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1806"
+    },
+    {
+      "name": "Dry Fruit Gift Pack",
+      "description": "Assorted dry fruit gift pack.",
+      "searchNames": [
+        "డ్రై ఫ్రూట్ ప్యాక్"
+      ],
+      "categories": [
+        "Grocery & Gourmet",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "0813"
+    },
+    {
+      "name": "Filter Coffee 250 g",
+      "description": "Packaged filter coffee from the gourmet store.",
+      "searchNames": [
+        "ఫిల్టర్ కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901"
+    },
+    {
+      "name": "Food Court Veg Burger",
+      "description": "Veg burger from the mall food court.",
+      "searchNames": [
+        "వెజ్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Food Court Masala Dosa",
+      "description": "Masala dosa from the South Indian food court stall.",
+      "searchNames": [
+        "మసాలా దోశ",
+        "मसाला डोसा"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Food Court Chicken Roll",
+      "description": "Chicken kathi roll from the food court.",
+      "searchNames": [
+        "చికెన్ రోల్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Multiplex Popcorn Large",
+      "description": "Large salted popcorn from the cinema counter.",
+      "searchNames": [
+        "పాప్‌కార్న్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "Multiplex Cold Drink",
+      "description": "Fountain cold drink from the cinema counter.",
+      "searchNames": [
+        "కోల్డ్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202"
+    },
+    {
+      "name": "Ice Cream Cup",
+      "description": "Single cup ice cream from the dessert kiosk.",
+      "searchNames": [
+        "ఐస్ క్రీమ్"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "Fresh Juice Glass",
+      "description": "Fresh fruit juice from the mall juice counter.",
+      "searchNames": [
+        "ఫ్రెష్ జ్యూస్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2009"
+    },
+    {
+      "name": "Kids Meal Combo",
+      "description": "Kids meal with snack, drink and toy.",
+      "searchNames": [
+        "కిడ్స్ మీల్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Gift Voucher 500",
+      "description": "Mall gift voucher worth 500 rupees.",
+      "searchNames": [
+        "గిఫ్ట్ వోచర్"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Gift Voucher 1000",
+      "description": "Mall gift voucher worth 1000 rupees.",
+      "searchNames": [
+        "గిఫ్ట్ వోచర్ 1000"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Mall Carry Bag Large",
+      "description": "Reusable large mall shopping bag.",
+      "searchNames": [
+        "షాపింగ్ బ్యాగ్"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3923"
+    },
+    {
+      "name": "Phone Cover",
+      "description": "Universal smartphone back cover.",
+      "searchNames": [
+        "ఫోన్ కవర్"
+      ],
+      "categories": [
+        "Mobiles",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    },
+    {
+      "name": "Screen Guard",
+      "description": "Tempered glass screen guard.",
+      "searchNames": [
+        "స్క్రీన్ గార్డ్"
+      ],
+      "categories": [
+        "Mobiles",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7007"
+    },
+    {
+      "name": "Fashion Belt",
+      "description": "Men's casual belt.",
+      "searchNames": [
+        "బెల్ట్"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4203"
+    },
+    {
+      "name": "Silk Stole",
+      "description": "Light silk stole for evenings.",
+      "searchNames": [
+        "స్టోల్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6214"
+    },
+    {
+      "name": "Kids School Shoes",
+      "description": "Black school shoes for children.",
+      "searchNames": [
+        "స్కూల్ షూస్"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403"
+    },
+    {
+      "name": "Home Fragrance Diffuser",
+      "description": "Reed diffuser for living rooms.",
+      "searchNames": [
+        "డిఫ్యూజర్"
+      ],
+      "categories": [
+        "Decor",
+        "Fragrances"
+      ],
+      "brands": [],
+      "hsnCode": "3307"
+    },
+    {
+      "name": "Yoga T-Shirt",
+      "description": "Quick-dry yoga t-shirt.",
+      "searchNames": [
+        "యోగా టీషర్ట్"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Protein Bar",
+      "description": "Chocolate protein bar from the nutrition kiosk.",
+      "searchNames": [
+        "ప్రోటీన్ బార్"
+      ],
+      "categories": [
+        "Supplements",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Bottled Smoothie",
+      "description": "Ready fruit smoothie bottle.",
+      "searchNames": [
+        "స్మూతీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2009"
+    }
+  ],
+  "services": [
+    {
+      "name": "Valet Parking",
+      "description": "Valet park a visitor car at the mall entrance.",
+      "searchNames": [
+        "valet"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9967"
+    },
+    {
+      "name": "Paid Parking Hour",
+      "description": "One hour of paid mall parking.",
+      "searchNames": [
+        "parking"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9967"
+    },
+    {
+      "name": "Gift Wrapping Counter",
+      "description": "Wrap purchases at the mall gift desk.",
+      "searchNames": [
+        "gift wrap"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Personal Shopper",
+      "description": "Assist a visitor across mall stores for one hour.",
+      "searchNames": [
+        "personal shopper"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9985"
+    },
+    {
+      "name": "Kids Play Zone Hour",
+      "description": "One hour of supervised kids play zone access.",
+      "searchNames": [
+        "play zone"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9996"
+    },
+    {
+      "name": "Wheelchair Assistance",
+      "description": "Provide a wheelchair and escort inside the mall.",
+      "searchNames": [
+        "wheelchair"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9993"
+    },
+    {
+      "name": "Cloak Room",
+      "description": "Store visitor bags at the cloak room.",
+      "searchNames": [
+        "cloak room"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9967"
+    },
+    {
+      "name": "Movie Ticket Booking Help",
+      "description": "Help book multiplex tickets at the mall desk.",
+      "searchNames": [
+        "movie booking"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "9996"
+    },
+    {
+      "name": "Home Delivery of Mall Purchase",
+      "description": "Deliver a mall purchase to a nearby home.",
+      "searchNames": [
+        "mall delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9965"
+    },
+    {
+      "name": "Alteration Referral",
+      "description": "Take measurements and send garments for alteration.",
+      "searchNames": [
+        "alteration"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "9988"
+    },
+    {
+      "name": "Mobile Screen Guard Fitting",
+      "description": "Fit a screen guard at the electronics kiosk.",
+      "searchNames": [
+        "screen guard fitting"
+      ],
+      "categories": [
+        "Retail Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Event Stall Booking",
+      "description": "Book a promotional stall space in the mall atrium.",
+      "searchNames": [
+        "stall booking"
+      ],
+      "categories": [
+        "Mall Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9972"
+    }
+  ],
+  "packages": []
+}

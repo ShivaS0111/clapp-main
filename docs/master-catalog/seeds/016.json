@@ -1,0 +1,1161 @@
+{
+  "products": [
+    {
+      "name": "Windows 11 Home License",
+      "description": "Retail Windows 11 Home digital license.",
+      "searchNames": [
+        "విండోస్ లైసెన్స్"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Microsoft 365 Personal 1 Year",
+      "description": "One-year Microsoft 365 Personal subscription.",
+      "searchNames": [
+        "ఆఫీస్ 365"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Antivirus 1 Year",
+      "description": "One-year antivirus license key.",
+      "searchNames": [
+        "యాంటీవైరస్"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Quick Heal"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Tally Prime License",
+      "description": "Tally Prime accounting software license.",
+      "searchNames": [
+        "ట్యాలీ"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Tally"
+      ],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "HP 15s Laptop i5",
+      "description": "Business laptop for office work.",
+      "searchNames": [
+        "ల్యాప్‌టాప్"
+      ],
+      "categories": [
+        "Laptops"
+      ],
+      "brands": [
+        "HP"
+      ],
+      "hsnCode": "8471"
+    },
+    {
+      "name": "Dell Inspiron 15",
+      "description": "Everyday Dell laptop.",
+      "searchNames": [
+        "డెల్ ల్యాప్‌టాప్"
+      ],
+      "categories": [
+        "Laptops"
+      ],
+      "brands": [
+        "Dell"
+      ],
+      "hsnCode": "8471"
+    },
+    {
+      "name": "Desktop PC Assembled",
+      "description": "Assembled desktop with SSD and 8 GB RAM.",
+      "searchNames": [
+        "డెస్క్‌టాప్"
+      ],
+      "categories": [
+        "Electronics",
+        "Laptops"
+      ],
+      "brands": [],
+      "hsnCode": "8471"
+    },
+    {
+      "name": "WiFi Router Dual Band",
+      "description": "Dual-band wireless router.",
+      "searchNames": [
+        "రూటర్"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "TP-Link"
+      ],
+      "hsnCode": "8517"
+    },
+    {
+      "name": "Network Switch 8 Port",
+      "description": "8-port gigabit network switch.",
+      "searchNames": [
+        "నెట్‌వర్క్ స్విచ్"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8517"
+    },
+    {
+      "name": "Cat6 LAN Cable 10 m",
+      "description": "Cat6 ethernet cable.",
+      "searchNames": [
+        "ల్యాన్ కేబుల్"
+      ],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8544"
+    },
+    {
+      "name": "External Hard Disk 1 TB",
+      "description": "USB external hard disk.",
+      "searchNames": [
+        "హార్డ్ డిస్క్"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Seagate"
+      ],
+      "hsnCode": "8471"
+    },
+    {
+      "name": "Wireless Mouse and Keyboard Combo",
+      "description": "Wireless keyboard and mouse combo.",
+      "searchNames": [
+        "కీబోర్డ్ మౌస్"
+      ],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [
+        "Logitech"
+      ],
+      "hsnCode": "8471"
+    },
+    {
+      "name": "UPS 600 VA",
+      "description": "Backup UPS for a desktop.",
+      "searchNames": [
+        "యూపీఎస్"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "APC"
+      ],
+      "hsnCode": "8504"
+    },
+    {
+      "name": "CCTV Camera Kit 4 Channel",
+      "description": "4-camera CCTV kit with DVR.",
+      "searchNames": [
+        "సీసీటీవీ కిట్"
+      ],
+      "categories": [
+        "Smart Home Devices",
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "8525"
+    }
+  ],
+  "services": [
+    {
+      "name": "Laptop Diagnosis",
+      "description": "Diagnose laptop hardware and software faults.",
+      "searchNames": [
+        "laptop diagnosis"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Laptop Screen Replacement",
+      "description": "Replace a damaged laptop display.",
+      "searchNames": [
+        "screen replacement"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Laptop Keyboard Replacement",
+      "description": "Replace a laptop keyboard.",
+      "searchNames": [
+        "keyboard replacement"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Laptop Battery Replacement",
+      "description": "Replace a laptop battery.",
+      "searchNames": [
+        "battery replacement"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Laptop RAM Upgrade",
+      "description": "Upgrade laptop memory.",
+      "searchNames": [
+        "RAM upgrade"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Laptop SSD Upgrade",
+      "description": "Upgrade laptop storage to SSD.",
+      "searchNames": [
+        "SSD upgrade"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Desktop Repair",
+      "description": "Repair desktop hardware faults.",
+      "searchNames": [
+        "desktop repair"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Desktop Assembly",
+      "description": "Assemble a custom desktop PC.",
+      "searchNames": [
+        "PC assembly"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Operating System Installation",
+      "description": "Install Windows or Linux on a computer.",
+      "searchNames": [
+        "OS install"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Driver Installation",
+      "description": "Install missing device drivers.",
+      "searchNames": [
+        "driver install"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Software Installation",
+      "description": "Install office, accounting or design software.",
+      "searchNames": [
+        "software install"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Virus Removal",
+      "description": "Remove malware and clean the system.",
+      "searchNames": [
+        "virus removal"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Data Recovery",
+      "description": "Recover files from a failed disk or deleted partition.",
+      "searchNames": [
+        "data recovery"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Data Backup Setup",
+      "description": "Set up scheduled backups to disk or cloud.",
+      "searchNames": [
+        "backup setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Email Setup",
+      "description": "Configure email on laptop and mobile.",
+      "searchNames": [
+        "email setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Printer Installation",
+      "description": "Install and test a printer.",
+      "searchNames": [
+        "printer setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Printer Repair",
+      "description": "Repair printer paper jam or cartridge faults.",
+      "searchNames": [
+        "printer repair"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "WiFi Router Setup",
+      "description": "Install and secure a home or office router.",
+      "searchNames": [
+        "wifi setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Office Network Setup",
+      "description": "Set up LAN, WiFi and file sharing for an office.",
+      "searchNames": [
+        "network setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "CCTV Installation",
+      "description": "Install and configure CCTV cameras.",
+      "searchNames": [
+        "CCTV installation"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "CCTV Maintenance",
+      "description": "Clean, test and service CCTV cameras.",
+      "searchNames": [
+        "CCTV AMC visit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Biometric Attendance Setup",
+      "description": "Install biometric attendance device and software.",
+      "searchNames": [
+        "biometric setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Website Development Basic",
+      "description": "Build a basic business website.",
+      "searchNames": [
+        "website development"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Website Maintenance Monthly",
+      "description": "Monthly website updates and backups.",
+      "searchNames": [
+        "website maintenance"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Domain and Hosting Setup",
+      "description": "Register domain and set up hosting.",
+      "searchNames": [
+        "hosting setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Business Email Setup",
+      "description": "Set up domain email accounts.",
+      "searchNames": [
+        "business email"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Tally Installation and Setup",
+      "description": "Install Tally and create company books.",
+      "searchNames": [
+        "tally setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "GST Billing Software Setup",
+      "description": "Set up GST billing software.",
+      "searchNames": [
+        "GST software"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "POS Software Setup",
+      "description": "Install and configure POS billing software.",
+      "searchNames": [
+        "POS setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Remote IT Support Hour",
+      "description": "One hour of remote IT support.",
+      "searchNames": [
+        "remote support"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Onsite IT Support Visit",
+      "description": "Onsite technician visit for office IT issues.",
+      "searchNames": [
+        "onsite support"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Annual Maintenance Contract PC",
+      "description": "Yearly AMC for one desktop or laptop.",
+      "searchNames": [
+        "AMC"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Annual Maintenance Contract Network",
+      "description": "Yearly AMC for office network devices.",
+      "searchNames": [
+        "network AMC"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Server Installation",
+      "description": "Install and configure a small office server.",
+      "searchNames": [
+        "server setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Cloud Backup Setup",
+      "description": "Configure cloud backup for business files.",
+      "searchNames": [
+        "cloud backup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Microsoft 365 Setup",
+      "description": "Set up Microsoft 365 users and mail.",
+      "searchNames": [
+        "M365 setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Google Workspace Setup",
+      "description": "Set up Google Workspace email and drive.",
+      "searchNames": [
+        "Google Workspace"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Firewall Configuration",
+      "description": "Configure office firewall rules.",
+      "searchNames": [
+        "firewall"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "VPN Setup",
+      "description": "Set up remote VPN access for staff.",
+      "searchNames": [
+        "VPN"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Cybersecurity Audit",
+      "description": "Basic security audit of office systems.",
+      "searchNames": [
+        "security audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Password and Access Cleanup",
+      "description": "Reset staff passwords and review access.",
+      "searchNames": [
+        "access cleanup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Mobile App Basic",
+      "description": "Build a basic Android business app.",
+      "searchNames": [
+        "app development"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "E-commerce Store Setup",
+      "description": "Set up an online store catalog and payments.",
+      "searchNames": [
+        "online store setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "SEO Starter",
+      "description": "On-page SEO setup for a business website.",
+      "searchNames": [
+        "SEO"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Social Media Page Setup",
+      "description": "Create and brand business social pages.",
+      "searchNames": [
+        "social media setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Computer Training Basic",
+      "description": "Basic computer and internet training session.",
+      "searchNames": [
+        "computer training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "9992"
+    },
+    {
+      "name": "Tally Training",
+      "description": "Tally accounting training session.",
+      "searchNames": [
+        "tally training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "9992"
+    },
+    {
+      "name": "Excel Training",
+      "description": "Excel formulas and reports training.",
+      "searchNames": [
+        "excel training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "9992"
+    },
+    {
+      "name": "Laptop Cleaning Service",
+      "description": "Internal dust cleaning and thermal paste check.",
+      "searchNames": [
+        "laptop cleaning"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Desktop Cleaning Service",
+      "description": "Internal desktop cleaning.",
+      "searchNames": [
+        "desktop cleaning"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Motherboard Repair",
+      "description": "Diagnose and repair motherboard faults.",
+      "searchNames": [
+        "motherboard repair"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Power Supply Replacement",
+      "description": "Replace a desktop SMPS.",
+      "searchNames": [
+        "SMPS replacement"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Monitor Repair",
+      "description": "Repair or replace a monitor panel or board.",
+      "searchNames": [
+        "monitor repair"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "UPS Repair",
+      "description": "Repair UPS battery or charging circuit.",
+      "searchNames": [
+        "UPS repair"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9987"
+    },
+    {
+      "name": "UPS Battery Replacement",
+      "description": "Replace UPS batteries.",
+      "searchNames": [
+        "UPS battery"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Home WiFi Coverage Survey",
+      "description": "Survey home WiFi coverage and suggest mesh points.",
+      "searchNames": [
+        "wifi survey"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Mesh WiFi Installation",
+      "description": "Install mesh WiFi nodes at home.",
+      "searchNames": [
+        "mesh wifi"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Structured Cabling",
+      "description": "Lay LAN cabling for an office.",
+      "searchNames": [
+        "cabling"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Projector Installation",
+      "description": "Install and align an office projector.",
+      "searchNames": [
+        "projector setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9987"
+    },
+    {
+      "name": "Video Conference Setup",
+      "description": "Set up camera, mic and meeting software.",
+      "searchNames": [
+        "VC setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "NAS Storage Setup",
+      "description": "Set up network storage and shared folders.",
+      "searchNames": [
+        "NAS setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Linux Server Setup",
+      "description": "Install and harden a Linux server.",
+      "searchNames": [
+        "linux server"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Database Backup Service",
+      "description": "Backup and verify a business database.",
+      "searchNames": [
+        "database backup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "IT Asset Inventory",
+      "description": "Inventory office computers, licenses and network gear.",
+      "searchNames": [
+        "asset inventory"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "New Employee Laptop Setup",
+      "description": "Prepare a laptop with OS, mail and office apps.",
+      "searchNames": [
+        "employee laptop setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Old PC Data Migration",
+      "description": "Move files and apps from an old PC to a new one.",
+      "searchNames": [
+        "data migration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Software License Audit",
+      "description": "Check installed software against purchased licenses.",
+      "searchNames": [
+        "license audit"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Ransomware Recovery Support",
+      "description": "Isolate infected systems and restore from backup.",
+      "searchNames": [
+        "ransomware recovery"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Home Computer Setup",
+      "description": "Set up a new home computer and printer.",
+      "searchNames": [
+        "home PC setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Smart TV and Streaming Setup",
+      "description": "Connect smart TV apps and streaming devices.",
+      "searchNames": [
+        "smart TV setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Gaming PC Tuning",
+      "description": "Update drivers and tune a gaming PC.",
+      "searchNames": [
+        "gaming PC"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "MacBook Service",
+      "description": "Diagnose and service a MacBook.",
+      "searchNames": [
+        "MacBook service"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "9987"
+    },
+    {
+      "name": "iPhone Software Support",
+      "description": "Update iOS, backup and restore an iPhone.",
+      "searchNames": [
+        "iPhone support"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9983"
+    },
+    {
+      "name": "Android Phone Software Support",
+      "description": "Update Android, backup and restore a phone.",
+      "searchNames": [
+        "Android support"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9983"
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,1177 @@
+{
+  "businessTypeId": 116,
+  "businessTypeName": "Nursery",
+  "businessTypeStatus": 1,
+  "description": "Grows and sells plants and seeds.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Money Plant in Nursery Bag",
+      "description": "Rooted money plant supplied in a nursery grow bag.",
+      "searchNames": [
+        "pothos"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Snake Plant Nursery Pot",
+      "description": "Snake plant in a nursery pot for indoor corners.",
+      "searchNames": [
+        "sansevieria"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Areca Palm 3 ft",
+      "description": "Areca palm about 3 feet tall for indoor or balcony use.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Areca Palm 5 ft",
+      "description": "Taller areca palm for living rooms and offices.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Peace Lily Flowering Plant",
+      "description": "Peace lily with foliage and occasional white spathes.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spider Plant Hanging",
+      "description": "Spider plant suited to hanging baskets.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jade Plant Succulent",
+      "description": "Jade succulent in a small nursery pot.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aloe Vera Medicinal Plant",
+      "description": "Aloe vera plant for home and medicinal use.",
+      "searchNames": [
+        "gwarpatha"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tulsi Holy Basil Plant",
+      "description": "Tulsi plant in a nursery bag for home puja and garden.",
+      "searchNames": [
+        "holy basil"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curry Leaf Plant",
+      "description": "Curry leaf sapling for kitchen gardens.",
+      "searchNames": [
+        "kadi patta"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lemon Sapling",
+      "description": "Grafted lemon sapling ready for planting.",
+      "searchNames": [
+        "nimbu plant"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06022010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mango Grafted Sapling",
+      "description": "Grafted mango sapling of a named variety.",
+      "searchNames": [
+        "aam plant"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06022010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Guava Sapling",
+      "description": "Guava sapling for home orchards.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06022010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pomegranate Sapling",
+      "description": "Pomegranate sapling for garden planting.",
+      "searchNames": [
+        "anar plant"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06022010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coconut Seedling",
+      "description": "Coconut seedling for coastal and garden planting.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06022010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rose Plant Hybrid",
+      "description": "Hybrid rose plant in bud or bloom.",
+      "searchNames": [
+        "gulab"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06024000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jasmine Plant",
+      "description": "Jasmine plant for fragrance and flowers.",
+      "searchNames": [
+        "mogra"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hibiscus Plant",
+      "description": "Hibiscus plant with coloured blooms.",
+      "searchNames": [
+        "gudhal"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bougainvillea Plant",
+      "description": "Bougainvillea climber in a nursery bag.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Marigold Seedling Tray",
+      "description": "Tray of marigold seedlings for beds and pots.",
+      "searchNames": [
+        "genda"
+      ],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tomato Seedling Tray",
+      "description": "Tray of tomato seedlings ready to transplant.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chilli Seedling Tray",
+      "description": "Tray of chilli seedlings for kitchen gardens.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Brinjal Seedling Tray",
+      "description": "Tray of brinjal seedlings.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cabbage Seedling Tray",
+      "description": "Tray of cabbage seedlings.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tomato Seed Packet",
+      "description": "Packet of tomato seed for home sowing.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "12099190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Coriander Seed Packet",
+      "description": "Coriander seed packet for leaf harvest.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "09092190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Spinach Seed Packet",
+      "description": "Spinach seed packet for kitchen gardens.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "12099190",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Marigold Seed Packet",
+      "description": "Marigold flower seed packet.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "12093000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lawn Grass Seed 1 kg",
+      "description": "Lawn grass seed for patching or new lawns.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "12092990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cocopeat Block 5 kg",
+      "description": "Compressed cocopeat block for potting mix.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "53050040",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Red Soil Bag 20 kg",
+      "description": "Garden red soil for pots and beds.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "25309099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Potting Mix 10 kg",
+      "description": "Ready potting mix with compost and cocopeat.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vermicompost Nursery Pack 5 kg",
+      "description": "Nursery-packed vermicompost for potted plants.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neem Cake Powder 1 kg",
+      "description": "Neem cake powder for potting and pest care.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "23069090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bone Meal Fertilizer 1 kg",
+      "description": "Bone meal for flowering and fruiting plants.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31010099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NPK Water Soluble Fertilizer 1 kg",
+      "description": "Water-soluble NPK for foliar or drip feeding.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "31052000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plastic Nursery Pot 6 inch",
+      "description": "Six-inch plastic nursery pot with drainage holes.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "39241090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plastic Nursery Pot 10 inch",
+      "description": "Ten-inch plastic pot for larger plants.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "39241090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clay Pot Medium",
+      "description": "Medium terracotta pot for indoor plants.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "69149000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hanging Basket with Chain",
+      "description": "Hanging basket with chain for balcony plants.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "39241090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Grow Bag 12x12 inch",
+      "description": "HDPE grow bag for vegetables on terraces.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "63053300",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garden Trowel",
+      "description": "Hand trowel for potting and transplanting.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82011000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garden Hand Fork",
+      "description": "Hand fork for loosening potting mix.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82011000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pruning Secateur",
+      "description": "Bypass secateur for pruning shrubs and roses.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "82015000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Watering Can 5 L",
+      "description": "Five-litre watering can with rose head.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "39249090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garden Hose Pipe 15 m",
+      "description": "Fifteen-metre garden hose for watering.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "39173290",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plant Support Stake Pack",
+      "description": "Bamboo or plastic stakes for climbers and tomatoes.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "14011000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garden Gloves Pair",
+      "description": "Cotton garden gloves for planting work.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "hsnCode": "61161000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pebbles Decorative 1 kg",
+      "description": "Decorative pebbles for pot topping.",
+      "searchNames": [],
+      "categories": [
+        "Decor",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "25171010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Moss Stick for Climbers",
+      "description": "Moss stick support for money plant and philodendron.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "14049090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Indoor Plant Combo Pack",
+      "description": "Set of three easy indoor plants in nursery pots.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fruit Plant Combo Pack",
+      "description": "Set of lemon, guava and curry leaf saplings.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "06022010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seasonal Flower Seed Mix",
+      "description": "Mixed seasonal flower seeds for beds.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "12093000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Organic Pesticide Neem Spray 500 ml",
+      "description": "Ready neem spray for nursery and home plants.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds",
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "38089199",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Nursery Soil Testing",
+      "description": "Soil or potting-mix test before planting.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "998612",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plant Delivery Local",
+      "description": "Local delivery of plants, pots and garden inputs.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Garden Setup Visit",
+      "description": "Visit to plan and plant a home or terrace garden.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Balcony Garden Installation",
+      "description": "Installation of grow bags, pots and drip for a balcony.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998739",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Landscape Planting Visit",
+      "description": "On-site planting of shrubs, lawn and trees.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plant Pruning Visit",
+      "description": "Pruning of roses, hedges and fruit plants at home.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lawn Laying Service",
+      "description": "Laying of lawn grass or turf at the customer site.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drip Kit Installation for Garden",
+      "description": "Installation of a small drip kit for pots and beds.",
+      "searchNames": [],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998739",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plant Health Diagnosis Visit",
+      "description": "Visit to diagnose pests, yellowing or watering issues.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Plant Maintenance Monthly",
+      "description": "Monthly indoor plant care visit for offices.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Repotting Service In Store",
+      "description": "In-store repotting of customer plants.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Plant Care Consultation",
+      "description": "Video consult on plant selection and care.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wedding Floral Plant Decor Setup",
+      "description": "Setup of potted plants for a wedding or event.",
+      "searchNames": [],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998596",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Garden Starter Visit",
+      "description": "Visit to set up vegetable seedlings and grow bags.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tree Plantation Drive Support",
+      "description": "Supply and planting support for a community tree drive.",
+      "searchNames": [],
+      "categories": [
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998611",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garden Tool Sharpening",
+      "description": "Sharpening of secateurs, shears and sickles.",
+      "searchNames": [],
+      "categories": [
+        "Gardening Tools"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998714",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

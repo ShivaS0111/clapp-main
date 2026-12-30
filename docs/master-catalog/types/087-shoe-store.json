@@ -1,0 +1,1434 @@
+{
+  "businessTypeId": 87,
+  "businessTypeName": "Shoe Store",
+  "businessTypeStatus": 1,
+  "description": "Specializes in footwear sales.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Men's Formal Oxford Shoes",
+      "description": "Lace-up oxford shoes for office and functions.",
+      "searchNames": [
+        "oxford",
+        "formal shoes"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Derby Shoes",
+      "description": "Derby lace shoes in leather finish.",
+      "searchNames": [
+        "derby"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Loafers",
+      "description": "Slip-on loafers for office and casual wear.",
+      "searchNames": [
+        "loafers"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Monk Strap Shoes",
+      "description": "Monk strap formal shoes.",
+      "searchNames": [
+        "monk strap"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Brogue Shoes",
+      "description": "Brogue detailed formal shoes.",
+      "searchNames": [
+        "brogues"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Casual Sneakers",
+      "description": "Everyday sneakers.",
+      "searchNames": [
+        "sneakers"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Puma"
+      ],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Running Shoes",
+      "description": "Cushioned running shoes.",
+      "searchNames": [
+        "running shoes"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Nike"
+      ],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Walking Shoes",
+      "description": "Comfort walking shoes.",
+      "searchNames": [
+        "walking shoes"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Adidas"
+      ],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Sports Training Shoes",
+      "description": "Cross-training shoes.",
+      "searchNames": [
+        "training shoes"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Adidas"
+      ],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Canvas Shoes",
+      "description": "Casual canvas lace-ups.",
+      "searchNames": [
+        "canvas shoes"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Slip-on Shoes",
+      "description": "Casual slip-on shoes.",
+      "searchNames": [
+        "slip on"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Sandals Leather",
+      "description": "Open leather sandals.",
+      "searchNames": [
+        "sandals"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Floaters",
+      "description": "Closed-toe floaters.",
+      "searchNames": [
+        "floaters"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Flip Flops",
+      "description": "Daily flip flops.",
+      "searchNames": [
+        "hawaii chappal"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Bathroom Slippers",
+      "description": "Anti-skid bathroom slippers.",
+      "searchNames": [
+        "slippers"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Ethnic Mojari",
+      "description": "Embroidered mojari for ethnic wear.",
+      "searchNames": [
+        "mojari"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Kolhapuri Chappal",
+      "description": "Traditional Kolhapuri chappal.",
+      "searchNames": [
+        "kolhapuri"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Ankle Boots",
+      "description": "Casual ankle boots.",
+      "searchNames": [
+        "boots"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Chelsea Boots",
+      "description": "Chelsea boots.",
+      "searchNames": [
+        "chelsea"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Safety Shoes",
+      "description": "Steel-toe safety shoes.",
+      "searchNames": [
+        "safety shoes"
+      ],
+      "categories": [
+        "Fashion",
+        "Safety Equipment"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Trekking Shoes",
+      "description": "Ankle-support trekking shoes.",
+      "searchNames": [
+        "trekking"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Decathlon"
+      ],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Football Studs",
+      "description": "Football studs.",
+      "searchNames": [
+        "studs"
+      ],
+      "categories": [
+        "Sports & Outdoors",
+        "Football"
+      ],
+      "brands": [
+        "Nivia"
+      ],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Men's Cricket Spikes",
+      "description": "Cricket spikes.",
+      "searchNames": [
+        "cricket shoes"
+      ],
+      "categories": [
+        "Sports & Outdoors",
+        "Cricket"
+      ],
+      "brands": [],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Block Heels",
+      "description": "Comfort block heels.",
+      "searchNames": [
+        "heels"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Stiletto Heels",
+      "description": "Party stiletto heels.",
+      "searchNames": [
+        "stiletto"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Wedge Sandals",
+      "description": "Wedge sandals.",
+      "searchNames": [
+        "wedges"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Ballerina Flats",
+      "description": "Ballerina flats.",
+      "searchNames": [
+        "ballerina"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Belly Shoes",
+      "description": "Everyday belly shoes.",
+      "searchNames": [
+        "bellies"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Sandals Casual",
+      "description": "Casual women's sandals.",
+      "searchNames": [
+        "ladies sandals"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Kolhapuri Sandals",
+      "description": "Kolhapuri sandals for women.",
+      "searchNames": [
+        "ladies kolhapuri"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Ethnic Jutti",
+      "description": "Punjabi jutti for women.",
+      "searchNames": [
+        "jutti"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Bridal Heels",
+      "description": "Embellished bridal heels.",
+      "searchNames": [
+        "bridal heels"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Party Heels",
+      "description": "Evening party heels.",
+      "searchNames": [
+        "party heels"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Sneakers",
+      "description": "Casual women's sneakers.",
+      "searchNames": [
+        "ladies sneakers"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [
+        "Puma"
+      ],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Running Shoes",
+      "description": "Women's running shoes.",
+      "searchNames": [
+        "ladies running"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Nike"
+      ],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Flip Flops",
+      "description": "Women's flip flops.",
+      "searchNames": [
+        "ladies hawaii"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Mules",
+      "description": "Backless mules.",
+      "searchNames": [
+        "mules"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Espadrilles",
+      "description": "Canvas espadrilles.",
+      "searchNames": [
+        "espadrilles"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Women's Ankle Boots",
+      "description": "Women's ankle boots.",
+      "searchNames": [
+        "ladies boots"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids School Shoes Black",
+      "description": "Black school shoes for children.",
+      "searchNames": [
+        "school shoes"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids School Shoes White",
+      "description": "White PT school shoes.",
+      "searchNames": [
+        "pt shoes"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Sandals",
+      "description": "Children's sandals.",
+      "searchNames": [
+        "kids sandals"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Sneakers",
+      "description": "Children's sneakers.",
+      "searchNames": [
+        "kids shoes"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Flip Flops",
+      "description": "Children's flip flops.",
+      "searchNames": [
+        "kids hawaii"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Infant Soft Sole Shoes",
+      "description": "Soft sole shoes for infants.",
+      "searchNames": [
+        "baby shoes"
+      ],
+      "categories": [
+        "Baby Products",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6404",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Orthopedic Walking Shoes",
+      "description": "Cushioned orthopedic walking shoes.",
+      "searchNames": [
+        "ortho shoes"
+      ],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Diabetic Footwear Pair",
+      "description": "Soft diabetic footwear.",
+      "searchNames": [
+        "diabetic shoes"
+      ],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rain Gumboots",
+      "description": "Waterproof gumboots.",
+      "searchNames": [
+        "gumboot"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6401",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crochet Mojari Women",
+      "description": "Light mojari for festive wear.",
+      "searchNames": [
+        "ladies mojari"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "House Slippers Pair",
+      "description": "Indoor house slippers.",
+      "searchNames": [
+        "house chappal"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sports Socks Pack of 3",
+      "description": "Cushioned sports socks.",
+      "searchNames": [
+        "sports socks"
+      ],
+      "categories": [
+        "Fashion",
+        "Sports & Outdoors"
+      ],
+      "brands": [
+        "Nike"
+      ],
+      "hsnCode": "6115",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Formal Socks Pack of 3",
+      "description": "Formal cotton socks.",
+      "searchNames": [
+        "formal socks"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6115",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ankle Socks Pack of 3",
+      "description": "Low ankle socks.",
+      "searchNames": [
+        "ankle socks"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6115",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Polish Black",
+      "description": "Black cream polish.",
+      "searchNames": [
+        "polish"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Polish Brown",
+      "description": "Brown cream polish.",
+      "searchNames": [
+        "brown polish"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neutral Shoe Polish",
+      "description": "Neutral polish for all colours.",
+      "searchNames": [
+        "neutral polish"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Brush Pair",
+      "description": "Polish and buffing brushes.",
+      "searchNames": [
+        "shoe brush"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9603",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Laces Pair",
+      "description": "Replacement laces.",
+      "searchNames": [
+        "laces"
+      ],
+      "categories": [
+        "Fashion",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Insoles Pair",
+      "description": "Cushion insoles.",
+      "searchNames": [
+        "insole"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6406",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gel Heel Insoles",
+      "description": "Gel heel cups.",
+      "searchNames": [
+        "heel pad"
+      ],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "6406",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Arch Support Insoles",
+      "description": "Arch support insoles.",
+      "searchNames": [
+        "arch support"
+      ],
+      "categories": [
+        "Fashion",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "6406",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Deodorant Spray",
+      "description": "Odour spray for shoes.",
+      "searchNames": [
+        "shoe spray"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waterproofing Spray for Shoes",
+      "description": "Water-repellent spray for suede and leather.",
+      "searchNames": [
+        "shoe protector"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3405",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Horn Long",
+      "description": "Long shoe horn.",
+      "searchNames": [
+        "shoe horn"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3926",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Bags Pair",
+      "description": "Cloth bags for storing shoes.",
+      "searchNames": [
+        "shoe bag"
+      ],
+      "categories": [
+        "Fashion",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "6307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Heel Tips Pack",
+      "description": "Replacement heel tips.",
+      "searchNames": [
+        "heel tips"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6406",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Heel Grips Pair",
+      "description": "Anti-slip heel grips.",
+      "searchNames": [
+        "heel grip"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6406",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Glue Tube",
+      "description": "Adhesive for sole repair.",
+      "searchNames": [
+        "shoe gum"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "3506",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Shine Cloth",
+      "description": "Buffing cloth.",
+      "searchNames": [
+        "shine cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6307",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Suede Brush",
+      "description": "Brush for suede shoes.",
+      "searchNames": [
+        "suede brush"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9603",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Shoe Polishing Pair",
+      "description": "Clean and polish one pair of leather shoes.",
+      "searchNames": [
+        "shoe polish service"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Heel Replacement Pair",
+      "description": "Replace worn heels on one pair.",
+      "searchNames": [
+        "heel repair"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sole Replacement Pair",
+      "description": "Resole one pair of shoes.",
+      "searchNames": [
+        "sole repair"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Stitching Repair",
+      "description": "Stitch torn upper or strap.",
+      "searchNames": [
+        "shoe stitch"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Stretching",
+      "description": "Stretch tight leather shoes.",
+      "searchNames": [
+        "stretch shoes"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Insole Fitting",
+      "description": "Fit cushion or orthotic insoles.",
+      "searchNames": [
+        "insole fit"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Shoe Name Marking",
+      "description": "Mark child's name inside school shoes.",
+      "searchNames": [
+        "name mark"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Footwear Size Fitting",
+      "description": "Measure feet and recommend size and width.",
+      "searchNames": [
+        "size check"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sports Stud Replacement",
+      "description": "Replace football or cricket studs.",
+      "searchNames": [
+        "stud change"
+      ],
+      "categories": [
+        "Sports & Outdoors"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waterproofing Treatment Pair",
+      "description": "Apply protector spray to one pair.",
+      "searchNames": [
+        "shoe waterproof"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998822",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

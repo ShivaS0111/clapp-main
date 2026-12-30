@@ -1,0 +1,1529 @@
+{
+  "businessTypeId": 26,
+  "businessTypeName": "Interior Design",
+  "businessTypeStatus": 1,
+  "description": "Designs interior spaces and provides furniture solutions.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "3 Seater Fabric Sofa",
+      "description": "Fabric three-seater sofa for a living room interior project.",
+      "searchNames": [
+        "sofa"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94016100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Queen Size Hydraulic Storage Bed",
+      "description": "Queen bed with hydraulic storage for a master bedroom.",
+      "searchNames": [
+        "storage bed"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94035010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "6 Seater Dining Table Set",
+      "description": "Dining table with six chairs for an apartment dining area.",
+      "searchNames": [
+        "dining table"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94036000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Study Table with Drawer Unit",
+      "description": "Compact study table and drawer unit for a home office or kids room.",
+      "searchNames": [
+        "study table"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94033010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Kitchen Base Unit per Running Ft",
+      "description": "Modular kitchen base unit with shutter and hardware, priced per running foot.",
+      "searchNames": [
+        "modular kitchen"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94034000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Wardrobe Sliding Door",
+      "description": "Sliding-door wardrobe with loft for a bedroom.",
+      "searchNames": [
+        "sliding wardrobe"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94035010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "TV Unit Wall Mounted",
+      "description": "Wall-mounted TV unit with drawers and display shelves.",
+      "searchNames": [
+        "tv unit"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94036000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shoe Rack Cabinet",
+      "description": "Closed shoe cabinet for a foyer.",
+      "searchNames": [
+        "shoe rack"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94036000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Blackout Curtain Pair",
+      "description": "Blackout curtain pair made to window size.",
+      "searchNames": [
+        "curtains"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "63039200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sheer Curtain Pair",
+      "description": "Sheer curtain pair for living or bedroom windows.",
+      "searchNames": [
+        "sheer curtains"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "63039200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Roller Blind per Sq Ft",
+      "description": "Roller blind fabricated to window size.",
+      "searchNames": [
+        "roller blind"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "63039990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Designer Wallpaper per Roll",
+      "description": "Designer wallpaper roll for a feature wall.",
+      "searchNames": [
+        "wallpaper"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "48142000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wall Art Canvas Set",
+      "description": "Set of canvas wall art for living or bedroom.",
+      "searchNames": [
+        "wall art"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "97019100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Area Rug 5x7 ft",
+      "description": "Area rug for living room or bedroom seating.",
+      "searchNames": [
+        "carpet rug"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "57024290",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cushion Cover Set of 5",
+      "description": "Decorative cushion covers for sofa styling.",
+      "searchNames": [
+        "cushion covers"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "63049300",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pendant Light for Dining",
+      "description": "Pendant light fixture for a dining table.",
+      "searchNames": [
+        "pendant light"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "94051100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "LED Cove Light Strip 5 m",
+      "description": "LED strip for false-ceiling cove lighting.",
+      "searchNames": [
+        "cove light"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "94054200",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "False Ceiling Gypsum Board",
+      "description": "Gypsum board used for false ceiling in interiors.",
+      "searchNames": [
+        "gypsum board"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "68091100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Laminate Sheet 1 mm",
+      "description": "Decorative laminate sheet for wardrobes and kitchen shutters.",
+      "searchNames": [
+        "laminate"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [
+        "Greenlam"
+      ],
+      "hsnCode": "48239019",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Acrylic Solid Surface Sheet",
+      "description": "Solid surface sheet for kitchen counters or vanity tops.",
+      "searchNames": [
+        "corian"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39219099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Quartz Kitchen Countertop per Sq Ft",
+      "description": "Engineered quartz countertop for modular kitchen.",
+      "searchNames": [
+        "quartz counter"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "68101990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Chimney 60 cm",
+      "description": "60 cm kitchen chimney for a modular kitchen.",
+      "searchNames": [
+        "chimney"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "Faber"
+      ],
+      "hsnCode": "84146000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitchen Sink Stainless Steel",
+      "description": "Stainless steel kitchen sink with drain board option.",
+      "searchNames": [
+        "kitchen sink"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Nirali"
+      ],
+      "hsnCode": "73241000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bathroom Vanity Unit",
+      "description": "Vanity unit with basin for a designed bathroom.",
+      "searchNames": [
+        "vanity"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94036000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Indoor Planter with Plant",
+      "description": "Indoor planter with a low-maintenance plant for styling.",
+      "searchNames": [
+        "indoor plant"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "06029090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mattress Queen Size",
+      "description": "Queen mattress supplied as part of a bedroom package.",
+      "searchNames": [
+        "mattress"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94042110",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bean Bag Lounge Chair",
+      "description": "Lounge bean bag for a teen room or family lounge.",
+      "searchNames": [
+        "bean bag"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94018000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Workstation Desk",
+      "description": "Workstation desk for a home office or small studio.",
+      "searchNames": [
+        "workstation"
+      ],
+      "categories": [
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "94033010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Interior Mood Board Print Set",
+      "description": "Printed mood boards with finishes, fabrics and lighting references.",
+      "searchNames": [
+        "mood board"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Material Sample Box",
+      "description": "Box of laminate, fabric, tile and paint samples for client selection.",
+      "searchNames": [
+        "sample box"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "49119990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Full Home Interior Design Consultation",
+      "description": "Consultation covering layout, budget, style and scope for a full home.",
+      "searchNames": [
+        "interior consultation"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "2 BHK Full Home Interior Design",
+      "description": "Design and drawings for a typical 2 BHK including kitchen, wardrobes and living.",
+      "searchNames": [
+        "2bhk interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3 BHK Full Home Interior Design",
+      "description": "Design and drawings for a typical 3 BHK with furniture and lighting layouts.",
+      "searchNames": [
+        "3bhk interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Villa Interior Design",
+      "description": "Interior design for an independent villa including outdoor sit-outs.",
+      "searchNames": [
+        "villa interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Kitchen Design",
+      "description": "Kitchen layout, shutter finish, hardware and appliance placement design.",
+      "searchNames": [
+        "kitchen design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Modular Kitchen Installation",
+      "description": "Supply coordination and installation of modular kitchen units.",
+      "searchNames": [
+        "kitchen installation"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wardrobe Design and Installation",
+      "description": "Bedroom wardrobe design and installation with loft and internals.",
+      "searchNames": [
+        "wardrobe"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Living Room Interior Design",
+      "description": "Living room layout, TV wall, seating and lighting design.",
+      "searchNames": [
+        "living room design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Master Bedroom Interior Design",
+      "description": "Master bedroom furniture, wardrobe, lighting and soft furnishing design.",
+      "searchNames": [
+        "bedroom design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Room Interior Design",
+      "description": "Kids room furniture, storage and playful finishes.",
+      "searchNames": [
+        "kids room"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Office Interior Design",
+      "description": "Work-from-home desk, storage, lighting and acoustic treatment.",
+      "searchNames": [
+        "home office design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bathroom Interior Design",
+      "description": "Bathroom vanity, fittings, lighting and tile layout design.",
+      "searchNames": [
+        "bathroom design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "False Ceiling Design and Execution",
+      "description": "False ceiling design with cove lighting and execution.",
+      "searchNames": [
+        "false ceiling design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lighting Design for Home",
+      "description": "Layered lighting plan covering ambient, task and accent lights.",
+      "searchNames": [
+        "lighting design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3D Interior Visualization",
+      "description": "Photoreal 3D views of key rooms for client approval.",
+      "searchNames": [
+        "3d interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "2D Furniture Layout Drawing",
+      "description": "Furniture layout drawings for civil and electrical coordination.",
+      "searchNames": [
+        "furniture layout"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electrical Point Layout for Interiors",
+      "description": "Switch, light and appliance point layout coordinated with interiors.",
+      "searchNames": [
+        "electrical layout"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Turnkey Home Interior Execution",
+      "description": "Turnkey execution of designed interiors including vendors and site supervision.",
+      "searchNames": [
+        "turnkey interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Site Supervision for Interior Works",
+      "description": "Periodic site supervision of carpenters, painters and electricians.",
+      "searchNames": [
+        "interior supervision"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Material Selection Assistance",
+      "description": "Accompany client to select tiles, laminates, fabrics and lights.",
+      "searchNames": [
+        "material selection"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Custom Furniture Design",
+      "description": "Design a custom sofa, console, pooja unit or study as per site.",
+      "searchNames": [
+        "custom furniture"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pooja Unit Design",
+      "description": "Design a pooja unit suited to apartment or villa layouts.",
+      "searchNames": [
+        "pooja unit"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Foyer and Shoe Storage Design",
+      "description": "Foyer console, mirror and shoe storage design.",
+      "searchNames": [
+        "foyer design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Balcony Deck and Seating Design",
+      "description": "Balcony flooring, planters and seating design.",
+      "searchNames": [
+        "balcony design"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Furnishing Styling",
+      "description": "Select curtains, rugs, cushions and bedding after furniture install.",
+      "searchNames": [
+        "soft furnishing"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wallpaper Installation",
+      "description": "Supply coordination and installation of wallpaper on feature walls.",
+      "searchNames": [
+        "wallpaper installation"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Curtain and Blind Installation",
+      "description": "Measure, stitch or fabricate and install curtains and blinds.",
+      "searchNames": [
+        "curtain installation"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Painting and Texture Finish Interior",
+      "description": "Interior painting with optional texture or stencil feature walls.",
+      "searchNames": [
+        "interior painting"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "POP Work and Cornice",
+      "description": "POP cornice, moulding and ceiling detailing.",
+      "searchNames": [
+        "pop work"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wooden Flooring Installation",
+      "description": "Laminate or engineered wooden flooring installation.",
+      "searchNames": [
+        "wooden flooring"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Interior Design",
+      "description": "Interior design for a small office including workstations and meeting room.",
+      "searchNames": [
+        "office interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Retail Store Interior Design",
+      "description": "Interior design for a boutique, clinic or cafe retail space.",
+      "searchNames": [
+        "retail interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Restaurant Interior Design",
+      "description": "Dining layout, lighting and finishes for a restaurant or cafe.",
+      "searchNames": [
+        "restaurant interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Clinic Interior Design",
+      "description": "Reception, consult room and waiting interior for a clinic.",
+      "searchNames": [
+        "clinic interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vastu Interior Layout Review",
+      "description": "Review furniture and room usage against Vastu preferences.",
+      "searchNames": [
+        "vastu interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Space Planning for Compact Apartment",
+      "description": "Space planning to improve storage and circulation in a compact flat.",
+      "searchNames": [
+        "space planning"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Renovation Interior Coordination",
+      "description": "Coordinate interiors with civil renovation works on an occupied or vacant home.",
+      "searchNames": [
+        "renovation interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Interior Design Consultation",
+      "description": "Video consultation with photos and measurements shared by the client.",
+      "searchNames": [
+        "online interior consult"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Studio Walk-in Design Meeting",
+      "description": "Walk-in meeting at the design studio with samples and portfolio.",
+      "searchNames": [
+        "design studio meeting"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Site Measurement Visit",
+      "description": "Onsite measurement of rooms, openings and services.",
+      "searchNames": [
+        "site measurement"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "BOQ and Interior Cost Estimate",
+      "description": "Itemised interior BOQ and cost estimate from approved drawings.",
+      "searchNames": [
+        "interior estimate"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Snag and Handover of Interior Project",
+      "description": "Snag inspection and handover of a completed interior project.",
+      "searchNames": [
+        "interior handover"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Furniture Repair and Polish",
+      "description": "Repair and polish existing wooden furniture during a refresh.",
+      "searchNames": [
+        "furniture polish"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Upholstery Replacement",
+      "description": "Replace sofa or chair upholstery fabric.",
+      "searchNames": [
+        "upholstery"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Acoustic Panel Installation",
+      "description": "Install acoustic panels for a home theatre or office cabin.",
+      "searchNames": [
+        "acoustic panels"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Theatre Interior Setup",
+      "description": "Layout, seating and finishes for a compact home theatre.",
+      "searchNames": [
+        "home theatre"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Smart Home Device Integration Design",
+      "description": "Plan locations for smart lights, locks and sensors within interiors.",
+      "searchNames": [
+        "smart home interior"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Landscape Sit Out Styling",
+      "description": "Style a terrace or sit-out with furniture, lights and planters.",
+      "searchNames": [
+        "terrace styling"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Move In Styling and Accessorising",
+      "description": "Final styling with decor, art and plants before handover.",
+      "searchNames": [
+        "home styling"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Interior Project Photography",
+      "description": "Photograph completed interiors for portfolio and client records.",
+      "searchNames": [
+        "interior photography"
+      ],
+      "categories": [
+        "Interior Design Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998391",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,1267 @@
+{
+  "businessTypeId": 53,
+  "businessTypeName": "Warehouse Management",
+  "businessTypeStatus": 1,
+  "description": "Manages storage and distribution facilities.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Wooden Pallet Standard",
+      "description": "Four-way wooden pallet sold for client storage and dispatch.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44152000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plastic Pallet Hygienic",
+      "description": "Washable plastic pallet for food and pharma clients.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39239090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corrugated Carton Medium",
+      "description": "Medium carton sold for pick-pack and outbound orders.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48191010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corrugated Carton Large",
+      "description": "Large carton for bulk outbound warehouse orders.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48191010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stretch Wrap Machine Roll",
+      "description": "Machine stretch film roll for pallet wrapping.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39201019",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Barcode Label Roll 50x25",
+      "description": "Thermal barcode labels for SKU and location tagging.",
+      "searchNames": [
+        "barcode label"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48211020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Packing Tape Warehouse",
+      "description": "Heavy packing tape used on outbound cartons.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39191000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bubble Wrap Warehouse Roll",
+      "description": "Bubble wrap sold for fragile pick-pack jobs.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plastic Crate 600x400",
+      "description": "Stackable crate for small-parts storage and picking.",
+      "searchNames": [
+        "storage crate"
+      ],
+      "categories": [
+        "Warehouse Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39231090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "HDPE Storage Bin",
+      "description": "Open-front bin for shelf picking of small SKUs.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39231090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Zip Lock Bag Pack",
+      "description": "Clear zip bags for kitting small spare parts.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39232100",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rack Location Label Sheet",
+      "description": "Printed location labels for warehouse rack faces.",
+      "searchNames": [],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48211090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Safety Helmet for Visitors",
+      "description": "Visitor helmet issued or sold at the warehouse gate.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "65061090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Reflective Safety Vest",
+      "description": "High-visibility vest for warehouse floor visitors.",
+      "searchNames": [],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "61143000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Inbound Receiving per ASN",
+      "description": "Receive, count and GRN an inbound ASN.",
+      "searchNames": [
+        "GRN"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Putaway to Rack Location",
+      "description": "Put received stock away to the assigned bin or rack.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pallet Storage per Month",
+      "description": "Charge for one pallet position stored for a month.",
+      "searchNames": [
+        "pallet storage"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bin Storage per Month",
+      "description": "Charge for one bin location stored for a month.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Floor Bulk Storage per Month",
+      "description": "Floor storage of bulk bags or drums for a month.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cold Storage per Pallet Month",
+      "description": "Chilled pallet storage for a month.",
+      "searchNames": [
+        "cold storage"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Frozen Storage per Pallet Month",
+      "description": "Frozen pallet storage for a month.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bonded Warehouse Storage",
+      "description": "Customs-bonded storage of imported goods.",
+      "searchNames": [
+        "bonded warehouse"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pick and Pack Ecommerce Order",
+      "description": "Pick, pack and label one ecommerce order.",
+      "searchNames": [
+        "pick pack"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "B2B Carton Dispatch",
+      "description": "Pick and dispatch B2B cartons against a sales order.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kitting and Bundling",
+      "description": "Assemble promotional kits or combo packs.",
+      "searchNames": [
+        "kitting"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SKU Labelling Service",
+      "description": "Print and apply SKU or MRP labels.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Barcode Generation and Print",
+      "description": "Generate barcodes and print labels for unlabelled stock.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cycle Count of Locations",
+      "description": "Count assigned locations and report variances.",
+      "searchNames": [
+        "cycle count"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Annual Inventory Audit",
+      "description": "Full physical inventory count with variance report.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cross Dock Transfer",
+      "description": "Receive and immediately reload outbound vehicles.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sales Return Processing",
+      "description": "Receive, inspect and restock or quarantine returns.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Quality Inspection Inbound",
+      "description": "Sample inspection of inbound lots against specs.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "FIFO Stock Rotation",
+      "description": "Rotate stock so older lots ship first.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "FEFO Expiry Rotation",
+      "description": "Ship earliest-expiry lots first for dated goods.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ecommerce Fulfilment Monthly",
+      "description": "Monthly fulfilment retainer for an online seller.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Last Mile Handover to Courier",
+      "description": "Handover packed orders to the nominated courier.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shrink Wrapping of Pallets",
+      "description": "Wrap outbound pallets with stretch film.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Repacking Damaged Cartons",
+      "description": "Repack damaged inbound cartons into sound packs.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Expiry Alert Report",
+      "description": "Share a near-expiry stock report with the client.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Temperature Log Report",
+      "description": "Share cold-room temperature logs for a period.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "996721",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "24x7 CCTV Monitored Storage",
+      "description": "Storage in a CCTV-monitored warehouse bay.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pharma Licensed Storage",
+      "description": "Storage in a drug-licensed warehouse area.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "FMCG Warehouse Handling",
+      "description": "Inbound and outbound handling for FMCG cartons.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Auto Parts Bin Handling",
+      "description": "Bin handling of auto spare parts.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Garment Hanging Storage",
+      "description": "Hanging storage for garments on rails.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Document Records Storage",
+      "description": "Carton storage of office records with retrieval.",
+      "searchNames": [
+        "records storage"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Document Retrieval Request",
+      "description": "Retrieve a stored file carton for the client.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seasonal Overflow Storage",
+      "description": "Short-term overflow storage during peak season.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Labour Supply per Shift",
+      "description": "Provide warehouse labour for a client shift.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Forklift Handling per Hour",
+      "description": "Forklift with operator for loading or stacking.",
+      "searchNames": [
+        "forklift"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Container Destuff at Warehouse",
+      "description": "Destuff a container on the warehouse dock.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "996711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Container Stuff at Warehouse",
+      "description": "Stuff an outbound container on the warehouse dock.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "996711",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GST Warehouse Stock Report",
+      "description": "Share stock statements used for GST records.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stock Transfer Note Handling",
+      "description": "Process an inter-warehouse stock transfer.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vendor Managed Inventory",
+      "description": "Hold and replenish stock against a VMI agreement.",
+      "searchNames": [
+        "VMI"
+      ],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drop Ship Order Handling",
+      "description": "Pack and ship orders on behalf of the seller.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dark Store Slotting",
+      "description": "Slot fast-moving SKUs for quick-commerce picking.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Batch and Serial Tracking",
+      "description": "Record batch or serial numbers at inbound and outbound.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Quarantine Hold Storage",
+      "description": "Hold rejected or QC-pending stock in quarantine.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Scrap Disposal Handling",
+      "description": "Segregate and hand over scrap to a disposer.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pallet Repair Service",
+      "description": "Repair broken wooden pallets for reuse.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Client Stock MIS Daily",
+      "description": "Daily stock, inbound and outbound MIS to the client.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Appointment Unloading Slot",
+      "description": "Book a dock appointment for inbound unloading.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weighing and Cube Scan",
+      "description": "Weigh and dimension cartons for freight billing.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hazmat Segregated Storage",
+      "description": "Store permitted hazardous goods in a segregated bay.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Insurance Coordination for Stock",
+      "description": "Share stock values for the client's warehouse policy.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997156",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Night Shift Dispatch Window",
+      "description": "Dispatch packed orders during a night window.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Value Added Price Stickering",
+      "description": "Apply retailer price stickers before dispatch.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gift Wrap Warehouse Add-on",
+      "description": "Gift-wrap ecommerce orders before courier handover.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Serialised Asset Storage",
+      "description": "Store serialised IT or telecom assets with scan control.",
+      "searchNames": [],
+      "categories": [
+        "Warehouse Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996729",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

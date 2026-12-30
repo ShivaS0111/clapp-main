@@ -1,0 +1,935 @@
+{
+  "products": [
+    {
+      "name": "Downloadable Course Workbook PDF Pack",
+      "description": "Printable PDF workbook bundled with a listed online course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Course Completion Certificate Digital",
+      "description": "Digital certificate issued after course completion.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49119900"
+    },
+    {
+      "name": "Printed Certificate Courier",
+      "description": "Printed certificate couriered after an online course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "USB Offline Course Pack",
+      "description": "USB drive with offline videos for a purchased course.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85235100"
+    },
+    {
+      "name": "E-book Python Basics",
+      "description": "E-book companion for the Python beginner course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "E-book Digital Marketing",
+      "description": "E-book companion for the digital marketing course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Books"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Practice Dataset Pack",
+      "description": "Downloadable datasets for data-analysis assignments.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85234990"
+    },
+    {
+      "name": "Project Template Pack",
+      "description": "Downloadable project templates for capstone work.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85234990"
+    },
+    {
+      "name": "Annual Learning Planner PDF",
+      "description": "Printable planner for pacing online courses.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Notebooks"
+      ],
+      "brands": [],
+      "hsnCode": "49119900"
+    },
+    {
+      "name": "Gift Card Online Learning",
+      "description": "Gift card redeemable against listed online courses.",
+      "searchNames": [],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "Headset for Live Classes",
+      "description": "Wired headset sold for live online classes.",
+      "searchNames": [],
+      "categories": [
+        "Audio Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85183000"
+    },
+    {
+      "name": "Webcam HD for Live Classes",
+      "description": "HD webcam sold for live online classes.",
+      "searchNames": [],
+      "categories": [
+        "Cameras"
+      ],
+      "brands": [],
+      "hsnCode": "85258900"
+    }
+  ],
+  "services": [
+    {
+      "name": "Python programming online course",
+      "description": "Self-paced Python course with quizzes and a project.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Java programming online course",
+      "description": "Self-paced Java course covering OOP and collections.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "JavaScript web development course",
+      "description": "Self-paced JavaScript course for browser apps.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Full stack web development course",
+      "description": "Self-paced full-stack course with a capstone.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "React frontend online course",
+      "description": "Self-paced React course with component projects.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Node.js backend online course",
+      "description": "Self-paced Node.js API course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "SQL and databases online course",
+      "description": "Self-paced SQL course with practice schemas.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Data analysis with Python course",
+      "description": "Self-paced pandas and visualisation course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Machine learning foundation course",
+      "description": "Self-paced introduction to supervised learning.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Excel for business online course",
+      "description": "Self-paced Excel course for office reporting.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Power BI online course",
+      "description": "Self-paced Power BI dashboard course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Digital marketing online course",
+      "description": "Self-paced course on SEO, ads and analytics.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Social media marketing course",
+      "description": "Self-paced course on content calendars and ads.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Graphic design online course",
+      "description": "Self-paced design course covering layout and type.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "UI UX design online course",
+      "description": "Self-paced UI/UX course with a portfolio project.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Video editing online course",
+      "description": "Self-paced video editing course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Cloud computing AWS foundation",
+      "description": "Self-paced AWS foundation course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Cybersecurity awareness course",
+      "description": "Self-paced cybersecurity awareness course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "DevOps foundation online course",
+      "description": "Self-paced DevOps course on CI and containers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Android app development course",
+      "description": "Self-paced Android course with a sample app.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "iOS app development course",
+      "description": "Self-paced iOS course with a sample app.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Business analytics online course",
+      "description": "Self-paced business analytics course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Financial modeling online course",
+      "description": "Self-paced financial modeling course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Stock market basics online course",
+      "description": "Self-paced course on market structure and risk.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Spoken English online course",
+      "description": "Self-paced spoken English course with recordings.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "IELTS preparation online course",
+      "description": "Self-paced IELTS course covering all four skills.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Public speaking online course",
+      "description": "Self-paced public speaking course with video tasks.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Leadership online course",
+      "description": "Self-paced leadership course for new managers.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Project management online course",
+      "description": "Self-paced project management course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "HR analytics online course",
+      "description": "Self-paced HR analytics course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Tally prime online course",
+      "description": "Self-paced Tally course for accounting entries.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "GST practitioner online course",
+      "description": "Self-paced GST course for accounts staff.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Class 10 maths online course",
+      "description": "Self-paced class 10 mathematics course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Class 12 physics online course",
+      "description": "Self-paced class 12 physics course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "JEE maths online course",
+      "description": "Self-paced JEE mathematics course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "NEET biology online course",
+      "description": "Self-paced NEET biology course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Live cohort data science",
+      "description": "Instructor-led live cohort for data science.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Live cohort full stack",
+      "description": "Instructor-led live cohort for full-stack development.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Live doubt session online",
+      "description": "Scheduled live doubt session for enrolled learners.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Mentor office hours online",
+      "description": "Weekly mentor office hours by video.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Capstone project review online",
+      "description": "Mentor review of a capstone submission.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Online proctored assessment",
+      "description": "Proctored online assessment for a course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Course subscription monthly",
+      "description": "Monthly subscription unlocking the course library.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Course subscription annual",
+      "description": "Annual subscription unlocking the course library.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Corporate LMS seat monthly",
+      "description": "Monthly LMS seat for a corporate learner.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Team learning dashboard setup",
+      "description": "Setup of a team dashboard for a company cohort.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Career services resume review",
+      "description": "Online resume review for enrolled learners.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Career services mock interview",
+      "description": "Online mock interview for enrolled learners.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Job referral assistance",
+      "description": "Assistance with job referrals after course completion.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Portfolio review online",
+      "description": "Review of a design or coding portfolio.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Hackathon online event seat",
+      "description": "Seat in a timed online hackathon.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Webinar seat professional skill",
+      "description": "Seat in a live professional-skill webinar.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Kids coding online course",
+      "description": "Self-paced block-coding course for children.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Scratch programming online course",
+      "description": "Self-paced Scratch course for school students.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Photography online course",
+      "description": "Self-paced photography course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Content writing online course",
+      "description": "Self-paced content writing course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Freelancing skills online course",
+      "description": "Self-paced course on freelancing platforms and proposals.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Personal finance online course",
+      "description": "Self-paced personal finance course.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Yoga teacher online theory",
+      "description": "Self-paced theory modules for yoga teachers.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Nutrition basics online course",
+      "description": "Self-paced nutrition basics course.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Course extension 30 days",
+      "description": "Thirty-day extension of course access.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Certificate reissue digital",
+      "description": "Reissue of a digital course certificate.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Learning path consultation",
+      "description": "Online consult to pick a learning path.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Peer study group facilitation",
+      "description": "Facilitated online peer study group.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Assignment grading add-on",
+      "description": "Instructor grading of submitted assignments.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Live workshop weekend online",
+      "description": "Weekend live workshop on a listed skill.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    },
+    {
+      "name": "Alumni community annual access",
+      "description": "Annual access to the alumni community and archives.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Educational"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "999293"
+    }
+  ],
+  "packages": []
+}

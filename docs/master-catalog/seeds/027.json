@@ -1,0 +1,957 @@
+{
+  "products": [
+    {
+      "name": "Printed Architectural Drawing Set A1",
+      "description": "Printed A1 drawing set covering plans, elevations and sections.",
+      "searchNames": [
+        "architectural drawings"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "Printed Working Drawing Set A3",
+      "description": "A3 working drawing booklet for site execution.",
+      "searchNames": [
+        "working drawings"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "Scale Model of Building",
+      "description": "Physical scale model of a house or small building for client presentation.",
+      "searchNames": [
+        "architectural model"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "90230010"
+    },
+    {
+      "name": "Site Survey Print Pack",
+      "description": "Printed site survey, levels and existing-condition drawings.",
+      "searchNames": [
+        "survey drawings"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "Municipal Submission Drawing Set",
+      "description": "Drawing set formatted for municipal building permission submission.",
+      "searchNames": [
+        "sanction drawings"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "Material Board for Facade",
+      "description": "Physical material board showing facade stone, paint and metal finishes.",
+      "searchNames": [
+        "material board"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "49119990"
+    },
+    {
+      "name": "Architecture Portfolio Book",
+      "description": "Printed portfolio of completed projects for client meetings.",
+      "searchNames": [
+        "architecture portfolio"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Tracing Paper and Drawing Stationery Kit",
+      "description": "Studio stationery kit used during design workshops with clients.",
+      "searchNames": [
+        "drawing kit"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090"
+    },
+    {
+      "name": "Laser Cut Site Plan Model Base",
+      "description": "Laser-cut site plan base used with a massing model.",
+      "searchNames": [
+        "site model"
+      ],
+      "categories": [
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "44219990"
+    },
+    {
+      "name": "USB Handover of CAD and PDF Drawings",
+      "description": "USB drive with CAD, PDF and image files of approved drawings.",
+      "searchNames": [
+        "cad drawings usb"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85235100"
+    },
+    {
+      "name": "Vastu Compliant Plan Booklet",
+      "description": "Printed sample plans illustrating Vastu-oriented room placement.",
+      "searchNames": [
+        "vastu plans"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    },
+    {
+      "name": "Construction Specification Booklet",
+      "description": "Printed specification booklet for materials and workmanship.",
+      "searchNames": [
+        "specifications"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900"
+    }
+  ],
+  "services": [
+    {
+      "name": "Architectural Concept Design",
+      "description": "Concept plans, massing and mood for a house, villa or small building.",
+      "searchNames": [
+        "concept design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Residential House Architectural Design",
+      "description": "Full architectural design for an independent house including plans and elevations.",
+      "searchNames": [
+        "house design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Villa Architectural Design",
+      "description": "Architectural design for a villa with landscape interface and elevations.",
+      "searchNames": [
+        "villa design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Apartment Building Architectural Design",
+      "description": "Architectural design for a low-rise apartment or builder floor building.",
+      "searchNames": [
+        "apartment design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Commercial Building Architectural Design",
+      "description": "Design of shops, offices or mixed-use commercial buildings.",
+      "searchNames": [
+        "commercial architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Farmhouse Architectural Design",
+      "description": "Farmhouse design covering residence, sit-outs and service blocks.",
+      "searchNames": [
+        "farmhouse design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Weekend Home Design",
+      "description": "Compact weekend home design for hill or outskirts plots.",
+      "searchNames": [
+        "weekend home"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Interior Architecture Coordination",
+      "description": "Coordinate interior layouts with architectural drawings and services.",
+      "searchNames": [
+        "interior architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Working Drawings for Construction",
+      "description": "Detailed working drawings for civil, openings and finishes.",
+      "searchNames": [
+        "working drawings service"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Structural Drawing Coordination",
+      "description": "Coordinate with structural consultant and incorporate beam-column layouts.",
+      "searchNames": [
+        "structural coordination"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998323"
+    },
+    {
+      "name": "MEP Drawing Coordination",
+      "description": "Coordinate electrical, plumbing and HVAC drawings with architecture.",
+      "searchNames": [
+        "mep coordination"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Municipal Building Permission Drawings",
+      "description": "Prepare drawings and forms for municipal building permission.",
+      "searchNames": [
+        "building permission"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Building Permission Liaison",
+      "description": "Follow up sanction queries with municipal or development authority.",
+      "searchNames": [
+        "sanction liaison"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Occupancy Certificate Assistance",
+      "description": "Assist with completion drawings and occupancy certificate process.",
+      "searchNames": [
+        "occupancy certificate"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "RERA Drawing and Area Statement Support",
+      "description": "Prepare area statements and drawings commonly needed for RERA filings.",
+      "searchNames": [
+        "rera drawings"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Site Survey Coordination",
+      "description": "Coordinate total-station survey and plot boundary confirmation.",
+      "searchNames": [
+        "plot survey"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Site Analysis and Feasibility Study",
+      "description": "Study FSI, setbacks, height and yield for a plot.",
+      "searchNames": [
+        "feasibility study"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Vastu Planning for Building",
+      "description": "Plan room placement and openings with Vastu considerations.",
+      "searchNames": [
+        "vastu architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Facade Design",
+      "description": "Facade composition, materials and elevation detailing.",
+      "searchNames": [
+        "facade design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Landscape Architecture Concept",
+      "description": "Landscape concept for setbacks, courtyard and terrace.",
+      "searchNames": [
+        "landscape design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "3D Architectural Visualization",
+      "description": "Exterior and interior 3D views for client and sanction presentations.",
+      "searchNames": [
+        "3d elevation"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Walkthrough Animation of Building",
+      "description": "Short walkthrough animation of a proposed building.",
+      "searchNames": [
+        "walkthrough"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Physical Model Making",
+      "description": "Build a physical massing or detailed model of the proposal.",
+      "searchNames": [
+        "model making"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Site Visit and Design Review",
+      "description": "Architect site visit to review progress against drawings.",
+      "searchNames": [
+        "architect site visit"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Construction Administration",
+      "description": "Periodic site administration, RFIs and drawing clarifications during construction.",
+      "searchNames": [
+        "construction administration"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Contractor Tender Drawing Pack",
+      "description": "Issue tender drawings and specifications for contractor bidding.",
+      "searchNames": [
+        "tender drawings"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "BOQ Coordination with Quantity Surveyor",
+      "description": "Coordinate architectural quantities for a bill of quantities.",
+      "searchNames": [
+        "architecture boq"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998323"
+    },
+    {
+      "name": "As Built Drawing Preparation",
+      "description": "Prepare as-built drawings after construction or renovation.",
+      "searchNames": [
+        "as built drawings"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Renovation Architectural Design",
+      "description": "Architectural design for addition, alteration or floor-wise renovation.",
+      "searchNames": [
+        "renovation architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Additional Floor Design",
+      "description": "Design and permission drawings for an additional floor on an existing house.",
+      "searchNames": [
+        "additional floor"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Stilt Parking and Staircase Redesign",
+      "description": "Redesign stilt parking, staircase and lift core for a small building.",
+      "searchNames": [
+        "stilt parking"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Barrier Free Access Design",
+      "description": "Ramps, toilets and circulation designed for universal access.",
+      "searchNames": [
+        "barrier free design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Fire Escape and Refuge Planning",
+      "description": "Plan fire exits, refuge and stair widths with fire consultant inputs.",
+      "searchNames": [
+        "fire escape design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Green Building Advisory",
+      "description": "Advise on orientation, shading, water and energy measures for a project.",
+      "searchNames": [
+        "green building"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Rainwater Harvesting Design",
+      "description": "Design rooftop collection and recharge pits as part of site services.",
+      "searchNames": [
+        "rwh design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Solar Rooftop Layout Coordination",
+      "description": "Coordinate rooftop solar panel layout with architecture and structure.",
+      "searchNames": [
+        "solar layout"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Hospital or Clinic Architectural Planning",
+      "description": "Plan OPD, wards and services for a clinic or small hospital.",
+      "searchNames": [
+        "hospital architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "School Building Architectural Design",
+      "description": "Classroom, lab and playground planning for a school building.",
+      "searchNames": [
+        "school architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Hotel or Guest House Design",
+      "description": "Guest room, lobby and service planning for a small hotel.",
+      "searchNames": [
+        "hotel architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Warehouse Architectural Design",
+      "description": "Warehouse layout, docks and office block design.",
+      "searchNames": [
+        "warehouse design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Retail Showroom Architectural Design",
+      "description": "Showroom frontage, display and service planning.",
+      "searchNames": [
+        "showroom design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Restaurant Architectural Planning",
+      "description": "Kitchen, dining and exhaust planning for a restaurant.",
+      "searchNames": [
+        "restaurant architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Office Interior Architecture",
+      "description": "Space planning and cabin layouts for an office floor.",
+      "searchNames": [
+        "office architecture"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Housing Layout Planning",
+      "description": "Plotting or apartment layout planning for a residential layout.",
+      "searchNames": [
+        "layout planning"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Township Master Planning Concept",
+      "description": "Concept master plan for a small township or gated community.",
+      "searchNames": [
+        "master plan"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Heritage Building Condition Survey",
+      "description": "Document existing fabric and defects of an older building.",
+      "searchNames": [
+        "heritage survey"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Adaptive Reuse Design",
+      "description": "Design reuse of an old bungalow or industrial shed for a new use.",
+      "searchNames": [
+        "adaptive reuse"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Client Design Workshop",
+      "description": "Workshop with the client to freeze brief, budget and lifestyle needs.",
+      "searchNames": [
+        "design workshop"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Online Architecture Consultation",
+      "description": "Video consultation to review brief, sketches or site photos.",
+      "searchNames": [
+        "online architect consult"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Studio Presentation Meeting",
+      "description": "In-studio presentation of concept or sanction drawings.",
+      "searchNames": [
+        "studio presentation"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Neighbour NOC Drawing Support",
+      "description": "Prepare drawings commonly attached to neighbour consent applications.",
+      "searchNames": [
+        "neighbour noc"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Compound Wall and Gate Design",
+      "description": "Design compound wall, gate and security cabin.",
+      "searchNames": [
+        "gate design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Swimming Pool Architectural Coordination",
+      "description": "Coordinate pool location, deck and services with specialist vendors.",
+      "searchNames": [
+        "pool design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Lift and Shaft Coordination",
+      "description": "Coordinate lift shaft sizes and machine room with vendor drawings.",
+      "searchNames": [
+        "lift coordination"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Parking Layout Design",
+      "description": "Car and two-wheeler parking layout for stilt or open plots.",
+      "searchNames": [
+        "parking layout"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Signage and Wayfinding Design",
+      "description": "Building signage and wayfinding for a campus or commercial block.",
+      "searchNames": [
+        "wayfinding"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Lighting Concept for Facade",
+      "description": "Facade lighting concept coordinated with electrical consultant.",
+      "searchNames": [
+        "facade lighting"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Acoustic Coordination for Auditorium",
+      "description": "Coordinate auditorium geometry with acoustic consultant.",
+      "searchNames": [
+        "auditorium design"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Peer Review of Architectural Drawings",
+      "description": "Independent peer review of another firm's drawings for an owner.",
+      "searchNames": [
+        "drawing peer review"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Construction Cost Benchmarking",
+      "description": "Benchmark construction cost per sq ft for the proposed specification.",
+      "searchNames": [
+        "cost benchmark"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998323"
+    },
+    {
+      "name": "Handover Drawing Set Compilation",
+      "description": "Compile final drawing set for owner records at project close.",
+      "searchNames": [
+        "handover drawings"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998322"
+    },
+    {
+      "name": "Post Occupancy Evaluation Visit",
+      "description": "Visit after occupation to note performance of spaces and services.",
+      "searchNames": [
+        "post occupancy"
+      ],
+      "categories": [
+        "Architecture Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998322"
+    }
+  ],
+  "packages": []
+}

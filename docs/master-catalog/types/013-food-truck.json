@@ -1,0 +1,1495 @@
+{
+  "businessTypeId": 13,
+  "businessTypeName": "Food Truck",
+  "businessTypeStatus": 1,
+  "description": "Mobile food service operating from vehicle.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Pav Bhaji",
+      "description": "Butter pav bhaji from the truck.",
+      "searchNames": [
+        "పావ్ భాజీ",
+        "पाव भाजी"
+      ],
+      "categories": [
+        "Street Food",
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Pav Bhaji",
+      "description": "Pav bhaji with cheese.",
+      "searchNames": [
+        "చీజ్ పావ్ భాజీ"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Jain Pav Bhaji",
+      "description": "Pav bhaji without onion and garlic.",
+      "searchNames": [
+        "జైన్ పావ్ భాజీ"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vada Pav",
+      "description": "Mumbai vada pav.",
+      "searchNames": [
+        "వడా పావ్",
+        "वड़ा पाव"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cheese Vada Pav",
+      "description": "Vada pav with cheese.",
+      "searchNames": [
+        "చీజ్ వడా పావ్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Misal Pav",
+      "description": "Spicy misal with pav.",
+      "searchNames": [
+        "మిసల్ పావ్",
+        "मिसळ पाव"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dabeli",
+      "description": "Kutchi dabeli.",
+      "searchNames": [
+        "దాబేలి"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Samosa Pav",
+      "description": "Samosa pav.",
+      "searchNames": [
+        "సమోసా పావ్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pani Puri 6 pc",
+      "description": "Six pani puris.",
+      "searchNames": [
+        "పానీ పూరీ",
+        "पानी पूरी",
+        "golgappa"
+      ],
+      "categories": [
+        "Street Food",
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sev Puri",
+      "description": "Sev puri plate.",
+      "searchNames": [
+        "సేవ్ పూరీ"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bhel Puri",
+      "description": "Bhel puri.",
+      "searchNames": [
+        "భేల్ పూరీ",
+        "भेल पूरी"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dahi Puri",
+      "description": "Dahi puri.",
+      "searchNames": [
+        "దహీ పూరీ"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ragda Pattice",
+      "description": "Ragda pattice.",
+      "searchNames": [
+        "రగడా ప్యాటీస్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Aloo Tikki Chaat",
+      "description": "Aloo tikki chaat.",
+      "searchNames": [
+        "ఆలూ టిక్కీ"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Papdi Chaat",
+      "description": "Papdi chaat.",
+      "searchNames": [
+        "పాప్డీ చాట్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Samosa Chaat",
+      "description": "Samosa chaat.",
+      "searchNames": [
+        "సమోసా చాట్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Dosa",
+      "description": "Truck masala dosa.",
+      "searchNames": [
+        "మసాలా దోశ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onion Dosa",
+      "description": "Onion dosa.",
+      "searchNames": [
+        "ఉల్లి దోశ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Idli Sambar",
+      "description": "Idli sambar.",
+      "searchNames": [
+        "ఇడ్లీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Medu Vada",
+      "description": "Medu vada.",
+      "searchNames": [
+        "గారె"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Dosa",
+      "description": "Egg dosa.",
+      "searchNames": [
+        "ఎగ్ దోశ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Roll",
+      "description": "Chicken kathi roll.",
+      "searchNames": [
+        "చికెన్ రోల్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Roll",
+      "description": "Egg roll.",
+      "searchNames": [
+        "ఎగ్ రోల్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Paneer Roll",
+      "description": "Paneer roll.",
+      "searchNames": [
+        "పనీర్ రోల్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Roll",
+      "description": "Veg roll.",
+      "searchNames": [
+        "వెజ్ రోల్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Double Egg Roll",
+      "description": "Double egg chicken roll.",
+      "searchNames": [
+        "డబుల్ ఎగ్ రోల్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Shawarma",
+      "description": "Chicken shawarma wrap.",
+      "searchNames": [
+        "షవర్మా"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Shawarma",
+      "description": "Veg shawarma wrap.",
+      "searchNames": [
+        "వెజ్ షవర్మా"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Momos 6 pc",
+      "description": "Steamed veg momos.",
+      "searchNames": [
+        "వెజ్ మోమోస్",
+        "मोमोस"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Momos 6 pc",
+      "description": "Steamed chicken momos.",
+      "searchNames": [
+        "చికెన్ మోమోస్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fried Momos",
+      "description": "Fried momos.",
+      "searchNames": [
+        "ఫ్రైడ్ మోమోస్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tandoori Momos",
+      "description": "Tandoori momos.",
+      "searchNames": [
+        "తందూరీ మోమోస్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Burger",
+      "description": "Truck veg burger.",
+      "searchNames": [
+        "వెజ్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Burger",
+      "description": "Truck chicken burger.",
+      "searchNames": [
+        "చికెన్ బర్గర్"
+      ],
+      "categories": [
+        "Fast Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "French Fries",
+      "description": "Salted fries.",
+      "searchNames": [
+        "ఫ్రైస్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Peri Peri Fries",
+      "description": "Peri peri fries.",
+      "searchNames": [
+        "పెరి పెరి ఫ్రైస్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2004",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken 65",
+      "description": "Chicken 65.",
+      "searchNames": [
+        "చికెన్ 65"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Gobi Manchurian",
+      "description": "Gobi manchurian.",
+      "searchNames": [
+        "గోబీ మంచూరియా"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chilli Chicken",
+      "description": "Chilli chicken.",
+      "searchNames": [
+        "చిల్లీ చికెన్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Fried Rice",
+      "description": "Veg fried rice.",
+      "searchNames": [
+        "వెజ్ ఫ్రైడ్ రైస్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Fried Rice",
+      "description": "Chicken fried rice.",
+      "searchNames": [
+        "చికెన్ ఫ్రైడ్ రైస్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Fried Rice",
+      "description": "Egg fried rice.",
+      "searchNames": [
+        "ఎగ్ ఫ్రైడ్ రైస్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hakka Noodles",
+      "description": "Hakka noodles.",
+      "searchNames": [
+        "హక్కా నూడుల్స్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Noodles",
+      "description": "Chicken noodles.",
+      "searchNames": [
+        "చికెన్ నూడుల్స్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "1902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Biryani",
+      "description": "Single chicken biryani.",
+      "searchNames": [
+        "చికెన్ బిర్యానీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Biryani",
+      "description": "Egg biryani.",
+      "searchNames": [
+        "ఎగ్ బిర్యానీ"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Pulao",
+      "description": "Veg pulao.",
+      "searchNames": [
+        "వెజ్ పులావ్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Curry Rice",
+      "description": "Chicken curry with rice.",
+      "searchNames": [
+        "చికెన్ కర్రీ రైస్"
+      ],
+      "categories": [
+        "Indian Cuisine"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Samosa 2 pc",
+      "description": "Two samosas.",
+      "searchNames": [
+        "సమోసా"
+      ],
+      "categories": [
+        "Snacks",
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mirchi Bajji 4 pc",
+      "description": "Four mirchi bajji.",
+      "searchNames": [
+        "మిర్చి బజ్జీ",
+        "मिर्ची भज्जी"
+      ],
+      "categories": [
+        "Snacks",
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onion Pakoda",
+      "description": "Onion pakoda.",
+      "searchNames": [
+        "ఉల్లి పకోడీ",
+        "प्याज पकोड़ा"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Punugulu",
+      "description": "Andhra punugulu with chutney.",
+      "searchNames": [
+        "పునుగులు"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mysore Bonda",
+      "description": "Mysore bonda.",
+      "searchNames": [
+        "మైసూర్ బోండా"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bread Omelette",
+      "description": "Bread omelette.",
+      "searchNames": [
+        "బ్రెడ్ ఆమ్లెట్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Omelette",
+      "description": "Masala omelette.",
+      "searchNames": [
+        "మసాలా ఆమ్లెట్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Egg Bhurji Pav",
+      "description": "Egg bhurji with pav.",
+      "searchNames": [
+        "ఎగ్ భుర్జీ"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Masala Chai",
+      "description": "Cutting masala chai.",
+      "searchNames": [
+        "చాయ్",
+        "cutting chai"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Filter Coffee",
+      "description": "Filter coffee.",
+      "searchNames": [
+        "ఫిల్టర్ కాఫీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0901",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Fresh Lime Soda",
+      "description": "Lime soda.",
+      "searchNames": [
+        "లైమ్ సోడా"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Soft Drink",
+      "description": "Bottled soft drink.",
+      "searchNames": [
+        "కూల్ డ్రింక్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2202",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buttermilk",
+      "description": "Spiced buttermilk.",
+      "searchNames": [
+        "మజ్జిగ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sugarcane Juice",
+      "description": "Fresh sugarcane juice.",
+      "searchNames": [
+        "చెరకు రసం",
+        "गन्ने का रस"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2009",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mineral Water",
+      "description": "Packaged water.",
+      "searchNames": [
+        "మినరల్ వాటర్"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mango Lassi",
+      "description": "Mango lassi.",
+      "searchNames": [
+        "మామిడి లస్సీ"
+      ],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0403",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sweet Corn Cup",
+      "description": "Masala sweet corn cup.",
+      "searchNames": [
+        "స్వీట్ కార్న్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2005",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Roasted Corn",
+      "description": "Masala roasted corn.",
+      "searchNames": [
+        "మొక్కజొన్న"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2005",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ice Gola",
+      "description": "Flavoured ice gola.",
+      "searchNames": [
+        "ఐస్ గోలా",
+        "gola"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kulfi Stick",
+      "description": "Kulfi stick.",
+      "searchNames": [
+        "కుల్ఫీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Softy Cone",
+      "description": "Vanilla softy cone.",
+      "searchNames": [
+        "సాఫ్టీ"
+      ],
+      "categories": [
+        "Ice Cream & Desserts"
+      ],
+      "brands": [],
+      "hsnCode": "2105",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chocolate Brownie",
+      "description": "Brownie.",
+      "searchNames": [
+        "బ్రౌనీ"
+      ],
+      "categories": [
+        "Bakery Products"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veg Wrap",
+      "description": "Veg wrap.",
+      "searchNames": [
+        "వెజ్ ర్యాప్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Wrap",
+      "description": "Chicken wrap.",
+      "searchNames": [
+        "చికెన్ ర్యాప్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Loaded Nachos",
+      "description": "Loaded nachos.",
+      "searchNames": [
+        "నాచోస్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1905",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Chicken Popcorn",
+      "description": "Chicken popcorn.",
+      "searchNames": [
+        "చికెన్ పాప్‌కార్న్"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Combo Pav Bhaji Meal",
+      "description": "Pav bhaji with drink.",
+      "searchNames": [
+        "పావ్ భాజీ కాంబో"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Combo Roll Meal",
+      "description": "Roll, fries and drink.",
+      "searchNames": [
+        "రోల్ కాంబో"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kids Snack Pack",
+      "description": "Mild snack pack for children.",
+      "searchNames": [
+        "కిడ్స్ ప్యాక్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Family Street Food Platter",
+      "description": "Assorted street food platter.",
+      "searchNames": [
+        "ఫ్యామిలీ ప్లాటర్"
+      ],
+      "categories": [
+        "Street Food"
+      ],
+      "brands": [],
+      "hsnCode": "2106",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Event Food Truck Booking",
+      "description": "Book the food truck for a private event.",
+      "searchNames": [
+        "truck booking"
+      ],
+      "categories": [
+        "Food Truck Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Lunch Stop",
+      "description": "Park and serve lunch at an office campus.",
+      "searchNames": [
+        "office lunch"
+      ],
+      "categories": [
+        "Food Truck Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Delivery",
+      "description": "Deliver truck menu items nearby.",
+      "searchNames": [
+        "food delivery"
+      ],
+      "categories": [
+        "Delivery Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "9965",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Party Bulk Order",
+      "description": "Prepare a bulk street-food order for a party.",
+      "searchNames": [
+        "party order"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Late Night Service",
+      "description": "Serve late-night orders at the truck.",
+      "searchNames": [
+        "late night"
+      ],
+      "categories": [
+        "Food Truck Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Festival Stall Setup",
+      "description": "Set up the truck or stall at a festival.",
+      "searchNames": [
+        "festival stall"
+      ],
+      "categories": [
+        "Food Truck Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Custom Menu for Event",
+      "description": "Plan a custom event menu from the truck kitchen.",
+      "searchNames": [
+        "custom menu"
+      ],
+      "categories": [
+        "Catering Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "9963",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

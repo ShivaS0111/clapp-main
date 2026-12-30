@@ -1,0 +1,1418 @@
+{
+  "businessTypeId": 49,
+  "businessTypeName": "Logistics & Transportation",
+  "businessTypeStatus": 1,
+  "description": "Handles the movement of goods and people from one place to another.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Wooden Pallet 1200x1000 mm",
+      "description": "Standard four-way wooden pallet for FTL and warehouse dispatch.",
+      "searchNames": [
+        "wooden pallet",
+        "lakdi pallet"
+      ],
+      "categories": [
+        "Warehouse Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "44152000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plastic Pallet 1200x1000 mm",
+      "description": "Hygienic plastic pallet for FMCG and pharma loads.",
+      "searchNames": [
+        "plastic pallet"
+      ],
+      "categories": [
+        "Warehouse Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39239090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Stretch Wrap Roll 23 micron",
+      "description": "Hand stretch film roll used to secure palletised cartons.",
+      "searchNames": [
+        "stretch film",
+        "wrapping roll"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39201019",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corrugated Carton 18x12x12 inch",
+      "description": "Five-ply carton for mixed industrial consignments.",
+      "searchNames": [
+        "packing box",
+        "carton"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48191010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PP Strapping Roll 12 mm",
+      "description": "Polypropylene strap roll for carton and pallet bundling.",
+      "searchNames": [
+        "strapping roll"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39202090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Edge Protector 50 mm",
+      "description": "Paper edge board that protects cartons under strapping.",
+      "searchNames": [
+        "angle board"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48239019",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Thermal Shipping Label Roll",
+      "description": "4x6 inch thermal labels for consignment and LR stickers.",
+      "searchNames": [
+        "shipping label"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48211020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Container Bolt Seal",
+      "description": "High-security bolt seal for truck and container doors.",
+      "searchNames": [
+        "truck seal",
+        "container seal"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "83099090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dunnage Air Bag 90x180 cm",
+      "description": "Inflatable kraft dunnage bag to stop cargo shift in trucks.",
+      "searchNames": [
+        "air bag dunnage"
+      ],
+      "categories": [
+        "Packaging Supplies",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "48194000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cargo Lashing Belt 5 ton",
+      "description": "Ratchet lashing belt for securing machinery on open trucks.",
+      "searchNames": [
+        "lashing belt"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "63079090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Full Truck Load 20 ft Closed Body",
+      "description": "Dedicated 20 ft closed truck for a single consignor city-to-city.",
+      "searchNames": [
+        "FTL 20 ft",
+        "full truck"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Full Truck Load 32 ft Multi-Axle",
+      "description": "32 ft multi-axle truck for high-volume interstate freight.",
+      "searchNames": [
+        "FTL 32 ft"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Part Load LTL Consignment",
+      "description": "Shared truck space billed by weight or volume for smaller lots.",
+      "searchNames": [
+        "part load",
+        "LTL"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Last Mile Delivery City",
+      "description": "Door delivery of inbound freight inside city limits.",
+      "searchNames": [
+        "last mile"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "First Mile Pickup from Factory",
+      "description": "Pickup of finished goods from plant or godown to hub.",
+      "searchNames": [
+        "factory pickup"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cold Chain Reefer Truck",
+      "description": "Temperature-controlled reefer movement for dairy, pharma and produce.",
+      "searchNames": [
+        "reefer",
+        "cold chain"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Container Haulage 20 ft",
+      "description": "Road haul of a 20 ft container between port, ICD and factory.",
+      "searchNames": [
+        "container truck 20"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Container Haulage 40 ft",
+      "description": "Road haul of a 40 ft container on a trailer.",
+      "searchNames": [
+        "container truck 40"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 420,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Open Body Truck Hire",
+      "description": "Open truck for steel, timber and construction material.",
+      "searchNames": [
+        "open truck"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tanker Liquid Transport",
+      "description": "Road tanker for edible oil, chemicals or water as permitted.",
+      "searchNames": [
+        "tanker"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ODC Over Dimensional Cargo",
+      "description": "Escorted movement of oversize machinery with route survey.",
+      "searchNames": [
+        "ODC"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hazardous Goods Road Transport",
+      "description": "Licensed movement of classified hazardous cargo with papers.",
+      "searchNames": [
+        "hazmat transport"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Express Road Freight Next Day",
+      "description": "Priority interstate road freight with next-day hub arrival.",
+      "searchNames": [
+        "express freight"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dedicated Fleet Monthly Contract",
+      "description": "Monthly dedicated vehicles and drivers for a shipper lane.",
+      "searchNames": [
+        "dedicated fleet"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Milk Run Multi-Stop Pickup",
+      "description": "Fixed route collecting from several vendors into one plant.",
+      "searchNames": [
+        "milk run"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cross Dock Hub Handling",
+      "description": "Unload, sort and reload consignments at a transit hub.",
+      "searchNames": [
+        "cross dock"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Reverse Logistics Pickup",
+      "description": "Return pickup of unsold or rejected goods to the origin warehouse.",
+      "searchNames": [
+        "reverse logistics"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "E-Way Bill Generation Support",
+      "description": "Prepare and generate GST e-way bills for a consignment.",
+      "searchNames": [
+        "eway bill"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "ONLINE",
+      "sacCode": "996749",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GPS Consignment Tracking",
+      "description": "Live vehicle and consignment tracking for a booked trip.",
+      "searchNames": [
+        "GPS tracking"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "996749",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Proof of Delivery Copy",
+      "description": "Signed POD scan and dispatch confirmation to the shipper.",
+      "searchNames": [
+        "POD"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "ONLINE",
+      "sacCode": "996749",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Loading Labour at Origin",
+      "description": "Gang labour to load cartons or bags onto the vehicle.",
+      "searchNames": [
+        "loading labour"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Unloading Labour at Destination",
+      "description": "Gang labour to unload the vehicle at the consignee site.",
+      "searchNames": [
+        "unloading labour"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Crane Loading of Machinery",
+      "description": "Hydra or crane loading of heavy machinery onto a trailer.",
+      "searchNames": [
+        "crane loading"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Palletisation of Cartons",
+      "description": "Stack, wrap and label cartons onto pallets before dispatch.",
+      "searchNames": [
+        "palletisation"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996719",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Transit Insurance Arrangement",
+      "description": "Arrange marine or inland transit cover for a booked load.",
+      "searchNames": [
+        "transit insurance"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997156",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Interstate Permit Assistance",
+      "description": "Help obtain state entry permits for a hired goods vehicle.",
+      "searchNames": [
+        "state permit"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996749",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Port to ICD Container Move",
+      "description": "Move import containers from seaport to inland ICD.",
+      "searchNames": [
+        "port to ICD"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "ICD to Factory Delivery",
+      "description": "Deliver destuffed or sealed containers from ICD to factory.",
+      "searchNames": [
+        "ICD delivery"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rail Freight Coordination",
+      "description": "Book and coordinate railway parcel or rake movement.",
+      "searchNames": [
+        "rail freight"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "996512",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Air Cargo Road Feeder",
+      "description": "Road feeder between city warehouse and airport cargo terminal.",
+      "searchNames": [
+        "air cargo feeder"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Same Day City Freight",
+      "description": "Intra-city goods movement completed on the same calendar day.",
+      "searchNames": [
+        "same day freight"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Two Day Regional Freight",
+      "description": "Regional road freight with delivery within two days.",
+      "searchNames": [
+        "regional freight"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Temperature Data Logger Trip",
+      "description": "Place a logger and share the temperature chart after delivery.",
+      "searchNames": [
+        "temp logger"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "996749",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vehicle Seal Verification",
+      "description": "Check and record container or truck seals at handover.",
+      "searchNames": [
+        "seal check"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "996749",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Weighbridge Slip Service",
+      "description": "Arrange weighbridge weighing and share the slip.",
+      "searchNames": [
+        "weighbridge"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996749",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Route Survey for Heavy Cargo",
+      "description": "Survey bridges, turns and height limits before an ODC trip.",
+      "searchNames": [
+        "route survey"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996749",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3PL Distribution Monthly",
+      "description": "Monthly third-party distribution from hub to dealers.",
+      "searchNames": [
+        "3PL"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kirana Last Mile Beat",
+      "description": "Beat delivery of FMCG cartons to neighbourhood kirana stores.",
+      "searchNames": [
+        "kirana delivery"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pharma GDP Road Transport",
+      "description": "GDP-aligned road transport for medicines with batch papers.",
+      "searchNames": [
+        "pharma transport"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Auto Parts Milk Run",
+      "description": "Timed pickup of auto components from tier suppliers.",
+      "searchNames": [
+        "auto parts logistics"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "FMCG Primary Freight",
+      "description": "Plant to CFA or super-stockist primary freight.",
+      "searchNames": [
+        "primary freight"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "FMCG Secondary Freight",
+      "description": "Distributor to retailer secondary freight.",
+      "searchNames": [
+        "secondary freight"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cement Bag Truck Load",
+      "description": "Bagged cement movement on a covered truck.",
+      "searchNames": [
+        "cement transport"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Steel Coil Trailer Move",
+      "description": "Trailer movement of steel coils with coil saddles.",
+      "searchNames": [
+        "steel transport"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Agricultural Produce Truck",
+      "description": "Mandi to warehouse movement of grains, onion or potato.",
+      "searchNames": [
+        "agri transport"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Car Carrier Transport",
+      "description": "Multi-car carrier movement of new or used cars.",
+      "searchNames": [
+        "car carrier"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Two Wheeler Transport Crate",
+      "description": "Crated bike or scooter transport between cities.",
+      "searchNames": [
+        "bike transport"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Household Goods FTL",
+      "description": "Full truck for packed household goods on an interstate lane.",
+      "searchNames": [
+        "household FTL"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exhibition Cargo Movement",
+      "description": "Inbound and outbound movement of exhibition stalls and goods.",
+      "searchNames": [
+        "exhibition logistics"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bonded Trucking under Customs",
+      "description": "Customs-bonded trucking between port, CFS and bonded warehouse.",
+      "searchNames": [
+        "bonded trucking"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dark Store Replenishment Run",
+      "description": "Night replenishment of quick-commerce dark stores.",
+      "searchNames": [
+        "dark store"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Construction Material Haul",
+      "description": "Sand, aggregate or TMT movement to a project site.",
+      "searchNames": [
+        "construction haul"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hub to Hub Linehaul",
+      "description": "Scheduled linehaul between two company hubs.",
+      "searchNames": [
+        "linehaul"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Appointment Delivery Slot",
+      "description": "Timed delivery against a warehouse or modern-trade appointment.",
+      "searchNames": [
+        "appointment delivery"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multi Drop City Distribution",
+      "description": "One vehicle dropping at several city consignees.",
+      "searchNames": [
+        "multi drop"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Empty Container Return",
+      "description": "Return empty containers to the nominated yard or port.",
+      "searchNames": [
+        "empty return"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Driver and Vehicle Placement",
+      "description": "Place a verified driver and goods vehicle for a hired trip.",
+      "searchNames": [
+        "vehicle placement"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996602",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Consignment Booking at Branch",
+      "description": "Book an LR, collect freight and issue a consignment note.",
+      "searchNames": [
+        "LR booking",
+        "bilty"
+      ],
+      "categories": [
+        "Logistics Services",
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996511",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

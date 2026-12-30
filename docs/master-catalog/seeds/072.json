@@ -1,0 +1,799 @@
+{
+  "products": [
+    {
+      "name": "Adult Day Entry Ticket",
+      "description": "Full-day park entry ticket for an adult guest.",
+      "searchNames": [
+        "park ticket",
+        "theme park ticket"
+      ],
+      "categories": [
+        "Amusement Park Tickets",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Child Day Entry Ticket",
+      "description": "Full-day park entry ticket for a child within the park height and age rules.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Senior Day Entry Ticket",
+      "description": "Full-day park entry ticket for a senior citizen.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Weekend Adult Entry Ticket",
+      "description": "Weekend or holiday full-day entry ticket for an adult.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Evening Park Entry Ticket",
+      "description": "Entry ticket valid from late afternoon until park close.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Family Four Entry Pack",
+      "description": "Entry pack covering two adults and two children for one park day.",
+      "searchNames": [
+        "family park ticket"
+      ],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Fast Track Ride Pass",
+      "description": "Pass allowing priority queue access on selected rides for one day.",
+      "searchNames": [
+        "fast pass"
+      ],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Water Park Combo Ticket",
+      "description": "Combo ticket covering dry rides and the water park on the same day.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Annual Park Pass Adult",
+      "description": "Annual pass for unlimited standard entry for one adult.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Group School Entry Ticket",
+      "description": "Discounted entry ticket issued as part of a school group booking.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Locker Rental Token",
+      "description": "Token for a same-day locker near the water park or ride zone.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Parking Ticket Car",
+      "description": "Same-day car parking ticket at the park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Parking Ticket Two Wheeler",
+      "description": "Same-day two-wheeler parking ticket at the park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Tickets"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Ride Photo Print",
+      "description": "Printed on-ride photograph collected at the ride exit.",
+      "searchNames": [
+        "ride photo"
+      ],
+      "categories": [
+        "Merchandise",
+        "Movies & Entertainment"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Park Souvenir T-Shirt",
+      "description": "T-shirt printed with the park logo.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Park Souvenir Cap",
+      "description": "Cap printed with the park logo.",
+      "searchNames": [],
+      "categories": [
+        "Fashion",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "6505"
+    },
+    {
+      "name": "Soft Toy Mascot",
+      "description": "Soft toy of the park mascot.",
+      "searchNames": [],
+      "categories": [
+        "Toys & Games",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "9503"
+    },
+    {
+      "name": "Cotton Candy",
+      "description": "Fresh cotton candy sold on the park midway.",
+      "searchNames": [
+        "candy floss"
+      ],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1704"
+    },
+    {
+      "name": "Popcorn Tub Park",
+      "description": "Salted popcorn tub sold at a park kiosk.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "190410"
+    },
+    {
+      "name": "Ice Cream Cup",
+      "description": "Cup of ice cream sold at a park kiosk.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Dairy Products"
+      ],
+      "brands": [],
+      "hsnCode": "2105"
+    },
+    {
+      "name": "French Fries Park",
+      "description": "Portion of French fries sold at a park food stall.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "200410"
+    },
+    {
+      "name": "Veg Burger Park",
+      "description": "Vegetarian burger sold at a park food stall.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "210690"
+    },
+    {
+      "name": "Soft Drink Can",
+      "description": "Chilled canned soft drink sold at a park kiosk.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [
+        "Coca-Cola",
+        "PepsiCo"
+      ],
+      "hsnCode": "220210"
+    },
+    {
+      "name": "Mineral Water Bottle Park",
+      "description": "Sealed drinking-water bottle sold inside the park.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "220110"
+    },
+    {
+      "name": "Rain Poncho",
+      "description": "Disposable rain poncho sold near water rides.",
+      "searchNames": [],
+      "categories": [
+        "Accessories",
+        "Merchandise"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    },
+    {
+      "name": "Sunscreen Sachet",
+      "description": "Single-use sunscreen sachet sold at the park store.",
+      "searchNames": [],
+      "categories": [
+        "Beauty & Personal Care",
+        "Skincare"
+      ],
+      "brands": [],
+      "hsnCode": "3304"
+    }
+  ],
+  "services": [
+    {
+      "name": "Birthday Party at Park",
+      "description": "Hosted birthday party with reserved picnic area, cake table and ride coupons.",
+      "searchNames": [
+        "park birthday"
+      ],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "School Picnic Package Hosting",
+      "description": "Hosting of a school picnic with group entry, lunch area and safety briefing.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Corporate Outing Hosting",
+      "description": "Hosting of a corporate outing with group entry, lunch and team games.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Private Park Evening Hire",
+      "description": "After-hours private hire of selected park zones for a group.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Wheelchair Park Assistance",
+      "description": "Wheelchair loan and accessible route assistance inside the park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Stroller Rental Service",
+      "description": "Same-day stroller rental for families with young children.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Locker Assistance",
+      "description": "Help with locker assignment, payment and retrieval.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Lost Child Assistance",
+      "description": "Park protocol support for reuniting a lost child with guardians.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "First Aid Post Visit",
+      "description": "First-aid post care for minor injuries inside the park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services",
+        "First Aid"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Ride Height Check Support",
+      "description": "Staff assistance with ride height and safety checks for children.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Fast Track Wristband Issue",
+      "description": "Issue and briefing for a fast-track ride wristband.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Cabana Reservation",
+      "description": "Reservation of a shaded cabana near the water park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Picnic Lawn Booking",
+      "description": "Booking of a picnic lawn slot for a family or group.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Guided Park Tour",
+      "description": "Guided walking tour covering headline rides and show timings.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Character Meet and Greet",
+      "description": "Timed meet-and-greet with the park mascot or character.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Live Magic Show Seating",
+      "description": "Reserved seating for the scheduled live magic or stunt show.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Parade Viewing Reservation",
+      "description": "Reserved viewing spot for the evening park parade.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Water Park Costume Guidance",
+      "description": "Guidance and sale support for permitted water-park costumes.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Season Pass Enrolment",
+      "description": "Enrolment and photo capture for an annual park pass.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Group Meal Preorder",
+      "description": "Pre-order of group meals for pickup at a park restaurant.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Photography Session in Park",
+      "description": "Booked family photography session at park landmarks.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998387"
+    },
+    {
+      "name": "Proposal Setup in Park",
+      "description": "Private proposal setup with decor at a reserved park spot.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services",
+        "Decor"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Night Park Event Hosting",
+      "description": "Hosting of a ticketed night event with lights and music.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Halloween or Festival Night",
+      "description": "Hosting of a seasonal festival night with themed zones.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Queue Skip Assistance for Seniors",
+      "description": "Assisted boarding support for senior guests on selected rides.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Baby Care Room Access Park",
+      "description": "Access support for the park baby-care room.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Prayer Room Access",
+      "description": "Access support for the park prayer room.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Lost and Found Park",
+      "description": "Logged search and return of items lost inside the park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Refund Desk for Closed Rides",
+      "description": "Handling of eligible refunds or ride coupons when a headline ride is closed.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Annual Pass Renewal",
+      "description": "Renewal of an existing annual park pass.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Corporate Branding in Park",
+      "description": "Setup of sponsor branding on selected park zones for an event day.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Team Building Games Hosting",
+      "description": "Hosted outdoor team games on the park lawns.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Safety Briefing for Groups",
+      "description": "Safety briefing for school or corporate groups before rides.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "VIP Golf Cart Transfer",
+      "description": "Golf-cart transfer for VIP or differently-abled guests inside the park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Cloakroom for Water Park",
+      "description": "Cloakroom deposit of clothes and bags at the water park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Show Rehearsal Viewing",
+      "description": "Supervised viewing of a daytime show rehearsal for a booked group.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Park Map and App Help",
+      "description": "Guest help with park map, show times and mobile app tickets.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Dietary Meal Request",
+      "description": "Coordination of Jain, vegan or allergy-aware meals for a booked group.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Rain Check Rebooking",
+      "description": "Rebooking of dated tickets after a weather closure.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Early Entry Privilege",
+      "description": "Early park entry for hotel or annual-pass guests.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Fireworks Viewing Hosting",
+      "description": "Hosted viewing of the park fireworks or laser show.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Mascot Appearance at Party",
+      "description": "Mascot appearance during a booked birthday party slot.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Souvenir Engraving",
+      "description": "On-site name engraving on a purchased park souvenir.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Ride Photo Digital Delivery",
+      "description": "Digital delivery of on-ride photos to a guest phone or email.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Accessible Restroom Assistance",
+      "description": "Staff assistance locating and using accessible restrooms.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "999691"
+    },
+    {
+      "name": "Park Hotel Shuttle Coordination",
+      "description": "Coordination of shuttle timing between partner hotels and the park.",
+      "searchNames": [],
+      "categories": [
+        "Amusement Park Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "999691"
+    }
+  ],
+  "packages": []
+}

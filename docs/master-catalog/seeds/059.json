@@ -1,0 +1,836 @@
+{
+  "products": [],
+  "services": [
+    {
+      "name": "Term Life Insurance Proposal",
+      "description": "Explain and submit a term life proposal.",
+      "searchNames": [
+        "term plan"
+      ],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Endowment Policy Proposal",
+      "description": "Explain and submit an endowment life policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "ULIP Proposal Support",
+      "description": "Explain charges and submit a ULIP proposal.",
+      "searchNames": [
+        "ULIP"
+      ],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Money Back Policy Proposal",
+      "description": "Submit a money-back life insurance proposal.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Child Education Life Plan",
+      "description": "Submit a child education life insurance plan.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Pension and Annuity Plan",
+      "description": "Submit a pension or annuity plan proposal.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997154"
+    },
+    {
+      "name": "Individual Health Policy",
+      "description": "Enrol an individual in a health insurance policy.",
+      "searchNames": [
+        "health insurance"
+      ],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Family Floater Health Policy",
+      "description": "Enrol a family floater health policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Senior Citizen Health Policy",
+      "description": "Enrol a senior citizen health policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Critical Illness Cover",
+      "description": "Add or issue critical illness cover.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Personal Accident Policy",
+      "description": "Issue a personal accident policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Two Wheeler Insurance",
+      "description": "Issue or renew two-wheeler motor insurance.",
+      "searchNames": [
+        "bike insurance"
+      ],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Private Car Insurance",
+      "description": "Issue or renew private car insurance.",
+      "searchNames": [
+        "car insurance"
+      ],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Commercial Vehicle Insurance",
+      "description": "Issue commercial vehicle insurance.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Travel Insurance Policy",
+      "description": "Issue overseas or domestic travel insurance.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Home Insurance Policy",
+      "description": "Issue home structure and contents insurance.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Shopkeeper Insurance",
+      "description": "Issue a shopkeeper package policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Fire Insurance Policy",
+      "description": "Issue a standard fire and special perils policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Marine Cargo Insurance Policy",
+      "description": "Issue marine cargo cover for a shipment.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Professional Indemnity Policy",
+      "description": "Issue professional indemnity cover.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Cyber Insurance Policy",
+      "description": "Issue cyber insurance for a business.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Crop Insurance Enrolment",
+      "description": "Enrol a farmer under crop insurance.",
+      "searchNames": [
+        "PMFBY"
+      ],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Group Health Policy",
+      "description": "Issue a group health policy for employees.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Group Term Life Policy",
+      "description": "Issue a group term life policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Keyman Insurance Proposal",
+      "description": "Submit a keyman life insurance proposal.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Claim Intimation Life",
+      "description": "Intimate a life insurance death or maturity claim.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Claim Intimation Health",
+      "description": "Intimate a health insurance claim.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Cashless Hospitalisation Help",
+      "description": "Help obtain cashless approval at a network hospital.",
+      "searchNames": [
+        "cashless claim"
+      ],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Health Reimbursement Claim",
+      "description": "File a health reimbursement claim with bills.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Motor Own Damage Claim",
+      "description": "Intimate and file a motor own-damage claim.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Motor Third Party Claim Help",
+      "description": "Help with motor third-party claim papers.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Policy Revival Life",
+      "description": "Revive a lapsed life insurance policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Nomination Change Policy",
+      "description": "Change nomination on a life or health policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Premium Payment Collection",
+      "description": "Collect renewal premium and issue a receipt.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Health Policy Portability",
+      "description": "Port a health policy from another insurer.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Health Super Top-up Policy",
+      "description": "Issue a super top-up health policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "OPD Health Cover Add-on",
+      "description": "Add OPD cover to a health policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Maternity Cover Add-on",
+      "description": "Add maternity cover where the product allows.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Accidental Death Rider",
+      "description": "Add an accidental death rider to a life policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Waiver of Premium Rider",
+      "description": "Add waiver of premium rider.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Guaranteed Income Plan",
+      "description": "Submit a guaranteed income life plan.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Immediate Annuity Purchase",
+      "description": "Purchase an immediate annuity.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997154"
+    },
+    {
+      "name": "Micro Life Insurance",
+      "description": "Issue a micro life insurance policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Cattle Insurance Policy",
+      "description": "Issue cattle insurance for a dairy animal.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Tractor Insurance Policy",
+      "description": "Issue tractor insurance.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Burglary Insurance Policy",
+      "description": "Issue burglary insurance for home or shop.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Workmen Compensation Policy",
+      "description": "Issue workmen compensation insurance.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Public Liability Policy",
+      "description": "Issue a public liability policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Directors Officers Liability",
+      "description": "Issue directors and officers liability cover.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Pet Insurance Policy",
+      "description": "Issue pet insurance for a dog or cat.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Gadget Insurance Policy",
+      "description": "Issue insurance for a mobile or laptop.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Loan Protector Policy",
+      "description": "Issue loan protector cover against a loan.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Hospital Daily Cash Cover",
+      "description": "Issue hospital daily cash cover.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Policy Loan against Life Cover",
+      "description": "Process a loan against a life policy surrender value.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Surrender of Life Policy",
+      "description": "Process surrender of a life policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Maturity Claim Life Policy",
+      "description": "Process a life policy maturity claim.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997151"
+    },
+    {
+      "name": "Free Look Cancellation",
+      "description": "Process free-look cancellation of a new policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Duplicate Policy Bond",
+      "description": "Issue a duplicate policy bond.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Address Change on Policy",
+      "description": "Update address on an insurance policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Health Card Reissue",
+      "description": "Reissue a health insurance e-card.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Network Hospital Enquiry",
+      "description": "Share network hospital list for cashless care.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Premium Calculator Session",
+      "description": "Walk through premium quotes for a chosen cover.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Insurance Needs Analysis",
+      "description": "Assess life and health cover needed for a family.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Group Policy Member Addition",
+      "description": "Add a member to a group health policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Motor Policy Endorsement",
+      "description": "Endorse IDV, hypothecation or address on a motor policy.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997152"
+    },
+    {
+      "name": "Surveyor Appointment Motor",
+      "description": "Appoint a surveyor for a motor claim.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Home Visit Insurance Advice",
+      "description": "Advisor visit to explain policies at home.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997156"
+    },
+    {
+      "name": "Online Policy Purchase Help",
+      "description": "Help complete an online insurance purchase.",
+      "searchNames": [],
+      "categories": [
+        "Insurance Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "ONLINE",
+      "sacCode": "997156"
+    }
+  ],
+  "packages": []
+}

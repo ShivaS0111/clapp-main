@@ -1,0 +1,1004 @@
+{
+  "products": [
+    {
+      "name": "Cotton Fabric Plain per metre",
+      "description": "Plain cotton fabric sold per metre.",
+      "searchNames": [
+        "cotton cloth",
+        "kapda"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Cotton Fabric Printed per metre",
+      "description": "Printed cotton for kurtis and dresses.",
+      "searchNames": [
+        "printed cotton"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Mulmul Cotton per metre",
+      "description": "Soft mulmul cotton.",
+      "searchNames": [
+        "mulmul"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Cambric Cotton per metre",
+      "description": "Cambric cotton for shirts and suits.",
+      "searchNames": [
+        "cambric"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Poplin Cotton per metre",
+      "description": "Poplin shirting.",
+      "searchNames": [
+        "poplin"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Khadi Cotton per metre",
+      "description": "Handspun khadi cotton.",
+      "searchNames": [
+        "khadi"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Handloom Cotton per metre",
+      "description": "Handloom cotton fabric.",
+      "searchNames": [
+        "handloom"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Linen Fabric per metre",
+      "description": "Linen for shirts and sarees.",
+      "searchNames": [
+        "linen"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5309"
+    },
+    {
+      "name": "Silk Fabric Plain per metre",
+      "description": "Plain silk fabric.",
+      "searchNames": [
+        "silk cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Raw Silk per metre",
+      "description": "Raw silk for blouses and kurtas.",
+      "searchNames": [
+        "raw silk"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Tussar Silk per metre",
+      "description": "Tussar silk fabric.",
+      "searchNames": [
+        "tussar"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Banarasi Silk per metre",
+      "description": "Banarasi silk with zari.",
+      "searchNames": [
+        "banarasi fabric"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Kanjeevaram Silk per metre",
+      "description": "Kanjeevaram silk fabric.",
+      "searchNames": [
+        "kanjeevaram"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Chanderi Fabric per metre",
+      "description": "Chanderi silk-cotton.",
+      "searchNames": [
+        "chanderi"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Kota Doria per metre",
+      "description": "Kota doria fabric.",
+      "searchNames": [
+        "kota"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Chiffon Fabric per metre",
+      "description": "Chiffon for sarees and dupattas.",
+      "searchNames": [
+        "chiffon"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Georgette Fabric per metre",
+      "description": "Georgette fabric.",
+      "searchNames": [
+        "georgette"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Crepe Fabric per metre",
+      "description": "Crepe fabric.",
+      "searchNames": [
+        "crepe"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Satin Fabric per metre",
+      "description": "Satin fabric.",
+      "searchNames": [
+        "satin"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Velvet Fabric per metre",
+      "description": "Velvet for blouses and jackets.",
+      "searchNames": [
+        "velvet"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5801"
+    },
+    {
+      "name": "Organza Fabric per metre",
+      "description": "Organza for dupattas and overlays.",
+      "searchNames": [
+        "organza"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Net Fabric per metre",
+      "description": "Net fabric for lehengas.",
+      "searchNames": [
+        "net"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5804"
+    },
+    {
+      "name": "Tulle Fabric per metre",
+      "description": "Soft tulle.",
+      "searchNames": [
+        "tulle"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5804"
+    },
+    {
+      "name": "Denim Fabric per metre",
+      "description": "Denim for jeans and jackets.",
+      "searchNames": [
+        "denim"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5209"
+    },
+    {
+      "name": "Rayon Fabric per metre",
+      "description": "Rayon printed fabric.",
+      "searchNames": [
+        "rayon"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5408"
+    },
+    {
+      "name": "Viscose Fabric per metre",
+      "description": "Viscose fabric.",
+      "searchNames": [
+        "viscose"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5408"
+    },
+    {
+      "name": "Polyester Fabric per metre",
+      "description": "Polyester fabric.",
+      "searchNames": [
+        "polyester"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Lycra Fabric per metre",
+      "description": "Stretch lycra.",
+      "searchNames": [
+        "lycra"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6004"
+    },
+    {
+      "name": "Jersey Knit per metre",
+      "description": "Cotton jersey knit.",
+      "searchNames": [
+        "jersey"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6006"
+    },
+    {
+      "name": "Rib Knit per metre",
+      "description": "Rib knit for necklines.",
+      "searchNames": [
+        "rib"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6006"
+    },
+    {
+      "name": "Fleece Fabric per metre",
+      "description": "Fleece for winter wear.",
+      "searchNames": [
+        "fleece"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6001"
+    },
+    {
+      "name": "Wool Blend Fabric per metre",
+      "description": "Wool blend suiting.",
+      "searchNames": [
+        "wool"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5111"
+    },
+    {
+      "name": "Suiting Fabric per metre",
+      "description": "Men's suiting fabric.",
+      "searchNames": [
+        "suiting"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5515"
+    },
+    {
+      "name": "Shirting Fabric per metre",
+      "description": "Men's shirting fabric.",
+      "searchNames": [
+        "shirting"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Blouse Piece 1 m",
+      "description": "One-metre blouse piece.",
+      "searchNames": [
+        "blouse piece"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Saree Fall Fabric per metre",
+      "description": "Fall cloth for sarees.",
+      "searchNames": [
+        "fall"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Petticoat Fabric per metre",
+      "description": "Petticoat cotton.",
+      "searchNames": [
+        "petticoat cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Ikat Fabric per metre",
+      "description": "Ikat woven fabric.",
+      "searchNames": [
+        "ikat"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Bandhani Fabric per metre",
+      "description": "Bandhani dyed fabric.",
+      "searchNames": [
+        "bandhej"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Block Print Fabric per metre",
+      "description": "Hand block print fabric.",
+      "searchNames": [
+        "block print"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Kalamkari Fabric per metre",
+      "description": "Kalamkari print fabric.",
+      "searchNames": [
+        "kalamkari"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Ajrakh Fabric per metre",
+      "description": "Ajrakh print fabric.",
+      "searchNames": [
+        "ajrakh"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Batik Fabric per metre",
+      "description": "Batik fabric.",
+      "searchNames": [
+        "batik"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Brocade Fabric per metre",
+      "description": "Brocade for ethnic wear.",
+      "searchNames": [
+        "brocade"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5801"
+    },
+    {
+      "name": "Tissue Silk per metre",
+      "description": "Tissue silk.",
+      "searchNames": [
+        "tissue silk"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Dupion Silk per metre",
+      "description": "Dupion silk.",
+      "searchNames": [
+        "dupion"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5007"
+    },
+    {
+      "name": "Modal Fabric per metre",
+      "description": "Modal fabric.",
+      "searchNames": [
+        "modal"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5516"
+    },
+    {
+      "name": "Corduroy Fabric per metre",
+      "description": "Corduroy.",
+      "searchNames": [
+        "corduroy"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5801"
+    },
+    {
+      "name": "Twill Fabric per metre",
+      "description": "Cotton twill.",
+      "searchNames": [
+        "twill"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5209"
+    },
+    {
+      "name": "Oxford Cloth per metre",
+      "description": "Oxford shirting.",
+      "searchNames": [
+        "oxford cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Flannel Fabric per metre",
+      "description": "Flannel for winter shirts.",
+      "searchNames": [
+        "flannel"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Terry Cloth per metre",
+      "description": "Terry for towels and robes.",
+      "searchNames": [
+        "terry"
+      ],
+      "categories": [
+        "Fashion",
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "5802"
+    },
+    {
+      "name": "Canvas Fabric per metre",
+      "description": "Canvas for bags and upholstery.",
+      "searchNames": [
+        "canvas"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5209"
+    },
+    {
+      "name": "Curtain Fabric per metre",
+      "description": "Curtain fabric.",
+      "searchNames": [
+        "curtain cloth"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Decor"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Upholstery Fabric per metre",
+      "description": "Upholstery fabric.",
+      "searchNames": [
+        "sofa cloth"
+      ],
+      "categories": [
+        "Home & Kitchen",
+        "Furniture"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Sequin Fabric per metre",
+      "description": "Sequin fabric for parties.",
+      "searchNames": [
+        "sequin cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5810"
+    },
+    {
+      "name": "Embroidered Fabric per metre",
+      "description": "Embroidered fabric.",
+      "searchNames": [
+        "embroidered cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5810"
+    },
+    {
+      "name": "Lace Fabric per metre",
+      "description": "Lace fabric.",
+      "searchNames": [
+        "lace cloth"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5804"
+    },
+    {
+      "name": "Jacquard Fabric per metre",
+      "description": "Jacquard fabric.",
+      "searchNames": [
+        "jacquard"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5801"
+    },
+    {
+      "name": "Check Fabric per metre",
+      "description": "Checked cotton fabric.",
+      "searchNames": [
+        "checks"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Stripe Fabric per metre",
+      "description": "Striped fabric.",
+      "searchNames": [
+        "stripes"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5208"
+    },
+    {
+      "name": "Lining Fabric per metre",
+      "description": "Garment lining.",
+      "searchNames": [
+        "lining"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5407"
+    },
+    {
+      "name": "Fusing per metre",
+      "description": "Iron-on fusing.",
+      "searchNames": [
+        "fusing"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5903"
+    },
+    {
+      "name": "Buckram per metre",
+      "description": "Buckram canvas.",
+      "searchNames": [
+        "buckram"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5901"
+    },
+    {
+      "name": "Matching Thread Spool",
+      "description": "Thread matched to purchased fabric.",
+      "searchNames": [
+        "thread"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5401"
+    },
+    {
+      "name": "Zipper Assorted",
+      "description": "Zippers in common lengths.",
+      "searchNames": [
+        "zip"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9607"
+    },
+    {
+      "name": "Hook and Eye Card",
+      "description": "Hook and eye cards.",
+      "searchNames": [
+        "hooks"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "8308"
+    },
+    {
+      "name": "Fabric Scissors",
+      "description": "Cloth cutting scissors.",
+      "searchNames": [
+        "scissors"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "8213"
+    },
+    {
+      "name": "Measuring Tape Fabric Store",
+      "description": "Tape for fabric counters.",
+      "searchNames": [
+        "tape"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "9017"
+    },
+    {
+      "name": "Saree Border per metre",
+      "description": "Ready saree border.",
+      "searchNames": [
+        "saree border"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5809"
+    },
+    {
+      "name": "Blouse Border per metre",
+      "description": "Blouse border lace.",
+      "searchNames": [
+        "blouse border"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5804"
+    },
+    {
+      "name": "Zari Lace per metre",
+      "description": "Zari lace.",
+      "searchNames": [
+        "zari lace"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5809"
+    },
+    {
+      "name": "Elastic Tape Fabric Store",
+      "description": "Elastic sold at the fabric counter.",
+      "searchNames": [
+        "elastic"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5806"
+    },
+    {
+      "name": "Bias Binding Fabric Store",
+      "description": "Bias binding rolls.",
+      "searchNames": [
+        "bias"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "5806"
+    }
+  ],
+  "services": [
+    {
+      "name": "Fabric Cutting to Length",
+      "description": "Cut fabric to the customer's required metres.",
+      "searchNames": [
+        "kapda cutting"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Blouse Piece Cutting",
+      "description": "Cut a blouse piece from running fabric.",
+      "searchNames": [
+        "blouse cut"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Fabric Overlock Finish",
+      "description": "Overlock cut edges to prevent fray.",
+      "searchNames": [
+        "overlock"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Matching Thread Service",
+      "description": "Match thread and lining to a fabric purchase.",
+      "searchNames": [
+        "thread match"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Custom Fabric Dyeing",
+      "description": "Dye fabric to a requested shade.",
+      "searchNames": [
+        "dyeing",
+        "rangai"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 2880,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Fabric Printing Small Lot",
+      "description": "Print a small lot of fabric with a design.",
+      "searchNames": [
+        "fabric print"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 4320,
+      "visitLocation": "STORE",
+      "sacCode": "998912"
+    },
+    {
+      "name": "Saree Fall Stitch at Store",
+      "description": "Attach fall while the customer waits or next day.",
+      "searchNames": [
+        "fall stitch"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Home Fabric Selection Visit",
+      "description": "Bring swatches to the customer's home.",
+      "searchNames": [
+        "home swatch"
+      ],
+      "categories": [
+        "Fashion"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998399"
+    }
+  ],
+  "packages": []
+}

@@ -1,0 +1,1000 @@
+{
+  "products": [
+    {
+      "name": "Cockroach Gel Bait 20 g",
+      "description": "Gel bait for kitchen and bathroom cockroach control.",
+      "searchNames": [
+        "cockroach gel"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Hit"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Cockroach Killer Spray 400 ml",
+      "description": "Aerosol spray for visible cockroaches in corners and drains.",
+      "searchNames": [
+        "cockroach spray"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Hit"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Cockroach Chalk Pack",
+      "description": "Chalk sticks for drawing barrier lines along skirting.",
+      "searchNames": [
+        "lakshman rekha"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Mosquito Coil Pack of 10",
+      "description": "Slow-burn coils for evening mosquito protection.",
+      "searchNames": [
+        "machhar coil"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Goodknight"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Mosquito Liquid Vaporizer Refill",
+      "description": "45-night refill for plug-in mosquito machines.",
+      "searchNames": [
+        "all out refill"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "All Out"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Mosquito Vaporizer Machine",
+      "description": "Plug-in machine for liquid mosquito refills.",
+      "searchNames": [
+        "mosquito machine"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [
+        "All Out"
+      ],
+      "hsnCode": "8516"
+    },
+    {
+      "name": "Mosquito Racquet Rechargeable",
+      "description": "Electric racquet for killing flying mosquitoes.",
+      "searchNames": [
+        "mosquito bat"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "8543"
+    },
+    {
+      "name": "Mosquito Bed Net Double",
+      "description": "Fine mesh net for a double bed.",
+      "searchNames": [
+        "machhardani"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6304"
+    },
+    {
+      "name": "Window Mosquito Mesh per metre",
+      "description": "Fibreglass mesh for windows and ventilators.",
+      "searchNames": [
+        "jali"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "7019"
+    },
+    {
+      "name": "Rat Glue Trap Pack of 4",
+      "description": "Glue boards for catching rats along walls.",
+      "searchNames": [
+        "chuha trap"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Rat Snap Trap",
+      "description": "Mechanical snap trap for indoor rodent control.",
+      "searchNames": [
+        "rat trap"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "7326"
+    },
+    {
+      "name": "Rat Bait Cake Pack",
+      "description": "Bait cakes for rodent stations in stores and godowns.",
+      "searchNames": [
+        "rat cake"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Rodent Cage Trap",
+      "description": "Live-catch cage for rats in kitchens and shops.",
+      "searchNames": [
+        "cage trap"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "7326"
+    },
+    {
+      "name": "Ant Gel Bait Tube",
+      "description": "Sweet gel bait for sugar ants in kitchens.",
+      "searchNames": [
+        "ant gel"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Ant Killer Powder 100 g",
+      "description": "Dust powder for ant hills and wall cracks.",
+      "searchNames": [
+        "ant powder"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Fly Catcher Ribbon Pack",
+      "description": "Sticky ribbons for houseflies in kitchens and shops.",
+      "searchNames": [
+        "fly paper"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Housefly Killer Spray",
+      "description": "Aerosol for flies in dining and waste areas.",
+      "searchNames": [
+        "fly spray"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Hit"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Bed Bug Spray 400 ml",
+      "description": "Residual spray for mattress seams and bed frames.",
+      "searchNames": [
+        "khatmal spray"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Bed Bug Mattress Cover",
+      "description": "Zip encasement that seals mattresses against bed bugs.",
+      "searchNames": [
+        "mattress encasement"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Termite Treatment Chemical 1 L",
+      "description": "Concentrate for soil and wood termite treatment.",
+      "searchNames": [
+        "deemak chemical"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Wood Preservative 500 ml",
+      "description": "Brush-on preservative for furniture and door frames.",
+      "searchNames": [
+        "wood coat"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Lizard Repellent Spray",
+      "description": "Spray for corners and electrical ducts to deter lizards.",
+      "searchNames": [
+        "chipkali spray"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Insect Glue Trap Pack",
+      "description": "Sticky traps for crawling insects in stores.",
+      "searchNames": [
+        "glue trap"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Ultrasonic Pest Repeller",
+      "description": "Plug-in ultrasonic unit for rats and insects.",
+      "searchNames": [
+        "pest repeller"
+      ],
+      "categories": [
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "8543"
+    },
+    {
+      "name": "Citronella Oil 100 ml",
+      "description": "Natural oil for lamps and diffuser mosquito care.",
+      "searchNames": [
+        "citronella"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3301"
+    },
+    {
+      "name": "Neem Oil Spray 500 ml",
+      "description": "Ready neem spray for garden pests and indoor plants.",
+      "searchNames": [
+        "neem spray"
+      ],
+      "categories": [
+        "Garden & Tools",
+        "Plants & Seeds"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Herbal Pest Powder 200 g",
+      "description": "Herbal dust for kitchen shelves and grain storage.",
+      "searchNames": [
+        "herbal pesticide"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Patanjali"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Camphor Tablets Pack",
+      "description": "Camphor for cupboards and puja rooms.",
+      "searchNames": [
+        "kapoor"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "2914"
+    },
+    {
+      "name": "Naphthalene Balls 200 g",
+      "description": "Moth and insect balls for stored clothes and grains.",
+      "searchNames": [
+        "naphthalene"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "2707"
+    },
+    {
+      "name": "Drain Cover Mesh Pack",
+      "description": "Stainless mesh covers that block cockroaches in drains.",
+      "searchNames": [
+        "drain jali"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "7326"
+    },
+    {
+      "name": "Bird Spikes 1 m Strip",
+      "description": "Plastic spikes that stop pigeons from sitting on ledges.",
+      "searchNames": [
+        "pigeon spikes"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    },
+    {
+      "name": "Bird Net 10 sq m",
+      "description": "UV net for balconies and AC ledges.",
+      "searchNames": [
+        "pigeon net"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "5608"
+    },
+    {
+      "name": "Floor Disinfectant 1 L",
+      "description": "Phenyl-style disinfectant for floors after pest treatment.",
+      "searchNames": [
+        "phenyl"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Surface Disinfectant Spray",
+      "description": "Spray for kitchen counters after cockroach treatment.",
+      "searchNames": [
+        "disinfectant"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [
+        "Dettol"
+      ],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Fogging Solution 1 L",
+      "description": "Thermal fogging liquid for mosquito outdoor treatment.",
+      "searchNames": [
+        "fogging chemical"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Boric Acid Powder 200 g",
+      "description": "Powder used in crack-and-crevice cockroach treatment.",
+      "searchNames": [
+        "boric acid"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "2810"
+    },
+    {
+      "name": "Insecticide Dust 100 g",
+      "description": "Dust for electrical boxes and false ceilings.",
+      "searchNames": [
+        "pest dust"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    },
+    {
+      "name": "Garden Insect Spray 500 ml",
+      "description": "Ready spray for aphids, mealybugs and garden insects.",
+      "searchNames": [
+        "plant spray"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    }
+  ],
+  "services": [
+    {
+      "name": "Cockroach Gel Treatment 1 BHK",
+      "description": "Gel baiting of kitchen, bathroom and utility for a 1 BHK home.",
+      "searchNames": [
+        "cockroach control"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Cockroach Gel Treatment 2 BHK",
+      "description": "Gel baiting and crack treatment for a 2 BHK home.",
+      "searchNames": [
+        "cockroach 2bhk"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Cockroach Gel Treatment 3 BHK",
+      "description": "Full gel and spray treatment for a 3 BHK home.",
+      "searchNames": [
+        "cockroach 3bhk"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "General Pest Control 2 BHK",
+      "description": "Cockroach, ant and spider treatment for a 2 BHK apartment.",
+      "searchNames": [
+        "pest control home"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "General Pest Control 3 BHK",
+      "description": "General crawling-insect treatment for a 3 BHK home.",
+      "searchNames": [
+        "gpc 3bhk"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Termite Treatment Pre Construction",
+      "description": "Soil treatment of a plot before foundation and flooring.",
+      "searchNames": [
+        "pre construction termite"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Termite Treatment Post Construction",
+      "description": "Drill-fill-seal termite treatment for an occupied home.",
+      "searchNames": [
+        "deemak treatment"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Wood Borer Treatment",
+      "description": "Injection and coating for furniture and wooden frames with borers.",
+      "searchNames": [
+        "borer treatment"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Bed Bug Treatment 1 Room",
+      "description": "Mattress, furniture and skirting treatment for bed bugs.",
+      "searchNames": [
+        "khatmal treatment"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Bed Bug Treatment Full Home",
+      "description": "Whole-home bed bug treatment with follow-up visit.",
+      "searchNames": [
+        "bedbug full home"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Mosquito Fogging Outdoor",
+      "description": "Thermal fogging of gardens, parking and society common areas.",
+      "searchNames": [
+        "fogging"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Mosquito Indoor Spray",
+      "description": "Residual spray of rooms, balconies and drains for mosquitoes.",
+      "searchNames": [
+        "machhar spray"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Rodent Control Home",
+      "description": "Baiting, trapping and entry-point advice for rats in a home.",
+      "searchNames": [
+        "rat control"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Rodent Control Warehouse",
+      "description": "Rodent stations and monitoring for a warehouse or godown.",
+      "searchNames": [
+        "godown rat control"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Ant Control Kitchen",
+      "description": "Gel and dust treatment for sugar and carpenter ants.",
+      "searchNames": [
+        "ant treatment"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Fly Control Restaurant",
+      "description": "Fly traps, drain treatment and spray for a restaurant kitchen.",
+      "searchNames": [
+        "fly control"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Spider and Cobweb Cleaning",
+      "description": "Removal of cobwebs and residual spray for spiders.",
+      "searchNames": [
+        "spider treatment"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Lizard Control Treatment",
+      "description": "Repellent treatment of ducts, kitchens and store rooms.",
+      "searchNames": [
+        "lizard control"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Honey Bee Hive Removal",
+      "description": "Safe removal of a bee hive from a balcony or tree.",
+      "searchNames": [
+        "bee removal"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Wasp Nest Removal",
+      "description": "Removal of a wasp nest from eaves or windows.",
+      "searchNames": [
+        "wasp removal"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Bird Netting Installation",
+      "description": "Measure and install balcony or duct bird netting.",
+      "searchNames": [
+        "pigeon netting"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Bird Spike Installation",
+      "description": "Fit spikes on ledges, signage and AC outdoor units.",
+      "searchNames": [
+        "pigeon spikes install"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Drain Fly Treatment",
+      "description": "Clean and treat bathroom and kitchen drains for drain flies.",
+      "searchNames": [
+        "drain fly"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Kitchen Pest Treatment",
+      "description": "Focused treatment of modular kitchen cabinets and chimneys.",
+      "searchNames": [
+        "kitchen pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Office Pest Control",
+      "description": "After-hours pest treatment for a small office floor.",
+      "searchNames": [
+        "office pest"
+      ],
+      "categories": [
+        "Office Supplies"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Restaurant Pest Control",
+      "description": "Scheduled pest treatment for a restaurant kitchen and store.",
+      "searchNames": [
+        "restaurant pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 150,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Hotel Pest Control",
+      "description": "Room and kitchen pest treatment for a small hotel.",
+      "searchNames": [
+        "hotel pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "School Pest Control",
+      "description": "Weekend pest treatment for classrooms and canteen.",
+      "searchNames": [
+        "school pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Hospital Pest Control",
+      "description": "Sensitive-area pest treatment for clinics and wards.",
+      "searchNames": [
+        "hospital pest"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Society Common Area Treatment",
+      "description": "Fogging and drain treatment for a housing society.",
+      "searchNames": [
+        "society pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Garden Pest Spray",
+      "description": "Spray of lawn, hedges and potted plants for garden pests.",
+      "searchNames": [
+        "garden spray"
+      ],
+      "categories": [
+        "Garden & Tools"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Herbal Pest Treatment Home",
+      "description": "Low-odour herbal treatment for homes with children or pets.",
+      "searchNames": [
+        "herbal pest control"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Disinfection Spray Home",
+      "description": "Surface disinfection of rooms after illness or pest work.",
+      "searchNames": [
+        "sanitization"
+      ],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Annual Pest Control Contract",
+      "description": "Four scheduled visits covering general pests for one year.",
+      "searchNames": [
+        "amc pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Quarterly Pest Control Contract",
+      "description": "One general pest visit every three months.",
+      "searchNames": [
+        "quarterly pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Monthly Pest Visit",
+      "description": "Monthly inspection and spot treatment for shops and cafes.",
+      "searchNames": [
+        "monthly pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Emergency Pest Callout",
+      "description": "Same-day visit for sudden infestation or swarm.",
+      "searchNames": [
+        "urgent pest"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Warehouse Fumigation",
+      "description": "Sealed fumigation of a grain or goods warehouse.",
+      "searchNames": [
+        "fumigation"
+      ],
+      "categories": [
+        "Industrial Supplies"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Car Parking Pest Treatment",
+      "description": "Drain, rodent and mosquito treatment for basement parking.",
+      "searchNames": [
+        "parking pest"
+      ],
+      "categories": [
+        "Automotive"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    },
+    {
+      "name": "Pest Inspection Report",
+      "description": "Inspection and written report of pest activity and entry points.",
+      "searchNames": [
+        "pest audit"
+      ],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "998531"
+    }
+  ],
+  "packages": []
+}

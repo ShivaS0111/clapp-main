@@ -1,0 +1,688 @@
+{
+  "products": [
+    {
+      "name": "Dorm Bed Stay",
+      "description": "Catalog name for one dormitory bed stay in a shared hostel room.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Mixed Dorm Bed Stay",
+      "description": "Catalog name for a mixed-dorm bed stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Female Dorm Bed Stay",
+      "description": "Catalog name for a female-only dorm bed stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Private Twin Room Stay",
+      "description": "Catalog name for a private twin room stay at the hostel.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Private Double Room Stay",
+      "description": "Catalog name for a private double room stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Private Ensuite Room Stay",
+      "description": "Catalog name for a private room stay with attached bath.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Family Hostel Room Stay",
+      "description": "Catalog name for a family room stay at the hostel.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Bunk Bed Linen Set",
+      "description": "Sheet, pillowcase and blanket set issued or sold to guests.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Hostel Locker Token",
+      "description": "Token for a personal locker during the stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Padlock",
+      "description": "Small padlock sold for hostel lockers.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "8301"
+    },
+    {
+      "name": "Travel Towel",
+      "description": "Quick-dry towel sold at the hostel desk.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage",
+        "Bath & Body"
+      ],
+      "brands": [],
+      "hsnCode": "6302"
+    },
+    {
+      "name": "Flip Flops Pair",
+      "description": "Bathroom flip flops sold at reception.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6402"
+    },
+    {
+      "name": "Ear Plugs Pack",
+      "description": "Foam ear plugs for shared dorm sleep.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    },
+    {
+      "name": "Sleep Mask",
+      "description": "Soft sleep mask for dorm lighting.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "6307"
+    },
+    {
+      "name": "Mineral Water 1 L",
+      "description": "Sealed drinking water bottle from the hostel shop.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2201"
+    },
+    {
+      "name": "Instant Noodles Cup",
+      "description": "Cup noodles sold in the common kitchen shop.",
+      "searchNames": [],
+      "categories": [
+        "Snacks",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1902"
+    },
+    {
+      "name": "Bread Loaf",
+      "description": "Packed bread loaf from the hostel pantry.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "1905"
+    },
+    {
+      "name": "Peanut Butter Jar",
+      "description": "Small peanut butter jar for self-catering guests.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": "2008"
+    },
+    {
+      "name": "Tea Bag Box",
+      "description": "Box of tea bags for the common kitchen.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "0902"
+    },
+    {
+      "name": "Instant Coffee Sachet",
+      "description": "Single instant coffee sachet.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "brands": [],
+      "hsnCode": "2101"
+    },
+    {
+      "name": "Breakfast Plate Coupon",
+      "description": "Coupon for the hostel breakfast plate.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Grocery & Gourmet"
+      ],
+      "brands": [],
+      "hsnCode": null
+    },
+    {
+      "name": "Packed Lunch Box",
+      "description": "Simple packed lunch for day trips.",
+      "searchNames": [],
+      "categories": [
+        "Food",
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "2106"
+    },
+    {
+      "name": "Banana",
+      "description": "Single banana sold at the reception counter.",
+      "searchNames": [],
+      "categories": [
+        "Grocery & Gourmet",
+        "Organic Food"
+      ],
+      "brands": [],
+      "hsnCode": "0803"
+    },
+    {
+      "name": "Energy Bar",
+      "description": "Wrapped energy bar for travellers.",
+      "searchNames": [],
+      "categories": [
+        "Snacks"
+      ],
+      "brands": [],
+      "hsnCode": "1904"
+    },
+    {
+      "name": "City Walking Map",
+      "description": "Printed walking map of the neighbourhood.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery",
+        "Travel & Luggage"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "SIM Card Starter",
+      "description": "Prepaid SIM starter pack sold at reception.",
+      "searchNames": [],
+      "categories": [
+        "Mobiles",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8523"
+    },
+    {
+      "name": "Universal Adapter",
+      "description": "Travel plug adapter sold at the desk.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8536"
+    },
+    {
+      "name": "Phone Charging Cable",
+      "description": "USB cable sold for guest phones.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "8544"
+    },
+    {
+      "name": "Toiletry Kit",
+      "description": "Soap, toothbrush and paste kit for arrivals.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene"
+      ],
+      "brands": [],
+      "hsnCode": "9603"
+    },
+    {
+      "name": "Laundry Detergent Sachet",
+      "description": "Single-wash detergent sachet for guest laundry.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3402"
+    },
+    {
+      "name": "Reusable Shopping Bag",
+      "description": "Cloth bag sold for market trips.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Postcard Set",
+      "description": "Local postcard set sold at reception.",
+      "searchNames": [],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4909"
+    },
+    {
+      "name": "Hostel T-Shirt",
+      "description": "Cotton hostel T-shirt sold as a souvenir.",
+      "searchNames": [],
+      "categories": [
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6109"
+    },
+    {
+      "name": "Mosquito Repellent Spray",
+      "description": "Travel repellent spray for dorm use.",
+      "searchNames": [],
+      "categories": [
+        "Personal Hygiene",
+        "Health & Wellness"
+      ],
+      "brands": [],
+      "hsnCode": "3808"
+    }
+  ],
+  "services": [
+    {
+      "name": "Airport Pickup Shared Van",
+      "description": "Shared van pickup from the airport to the hostel.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Airport Drop Shared Van",
+      "description": "Shared van drop from the hostel to the airport.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Railway Station Pickup",
+      "description": "Pickup from the railway station to the hostel.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Bus Stand Pickup",
+      "description": "Pickup from the intercity bus stand.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Self-Service Laundry Cycle",
+      "description": "One washer and dryer cycle for guest clothes.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Staff Laundry Service",
+      "description": "Staff wash and dry of a guest clothing load.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 360,
+      "visitLocation": "STORE",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Ironing Service",
+      "description": "Ironing of shirts and trousers for guests.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Luggage Storage Day",
+      "description": "Day storage of bags before check-in or after check-out.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Early Bag Drop",
+      "description": "Morning bag drop before dorm check-in.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Late Check-out Hold",
+      "description": "Hold of a bed or room past standard check-out.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Walking City Tour",
+      "description": "Guided walking tour of nearby streets and markets.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "998555"
+    },
+    {
+      "name": "Bicycle Hire Day",
+      "description": "Day hire of a city bicycle.",
+      "searchNames": [],
+      "categories": [
+        "Cycling",
+        "Sports & Outdoors"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "997212"
+    },
+    {
+      "name": "Scooter Hire Day",
+      "description": "Day hire of a scooter with helmet.",
+      "searchNames": [],
+      "categories": [
+        "Automotive"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "997311"
+    },
+    {
+      "name": "Common Kitchen Slot",
+      "description": "Reserved common-kitchen cooking slot.",
+      "searchNames": [],
+      "categories": [
+        "Home & Kitchen"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Breakfast Service",
+      "description": "Hostel breakfast served in the dining area.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Dinner Service",
+      "description": "Simple hostel dinner served in the dining area.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Packed Breakfast",
+      "description": "Takeaway breakfast for early buses.",
+      "searchNames": [],
+      "categories": [
+        "Food"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "Towel Hire",
+      "description": "Hire of a bath towel for the stay.",
+      "searchNames": [],
+      "categories": [
+        "Bath & Body"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997212"
+    },
+    {
+      "name": "Locker Hire Stay",
+      "description": "Locker hire for the length of the stay.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "997212"
+    },
+    {
+      "name": "Printing and Scan",
+      "description": "Print or scan of travel documents at reception.",
+      "searchNames": [],
+      "categories": [
+        "Office Supplies"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998912"
+    },
+    {
+      "name": "SIM Activation Help",
+      "description": "Staff help activating a prepaid SIM.",
+      "searchNames": [],
+      "categories": [
+        "Mobiles"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Doctor on Call",
+      "description": "On-call clinic visit arranged for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Health & Wellness"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "999312"
+    },
+    {
+      "name": "Airport Night Pickup",
+      "description": "Late-night pickup from the airport.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "996411"
+    },
+    {
+      "name": "Group Dorm Booking Assist",
+      "description": "Front-desk handling of a group dorm booking.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    },
+    {
+      "name": "Event Common Room Hire",
+      "description": "Evening hire of the common room for a small group.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "997212"
+    },
+    {
+      "name": "Parking Two-Wheeler Day",
+      "description": "Day parking for a guest two-wheeler.",
+      "searchNames": [],
+      "categories": [
+        "Automotive"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "996743"
+    },
+    {
+      "name": "Welcome Chai",
+      "description": "Arrival chai served at reception.",
+      "searchNames": [],
+      "categories": [
+        "Beverages"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996331"
+    },
+    {
+      "name": "City Temple Tour",
+      "description": "Half-day guided visit to nearby temples.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998555"
+    },
+    {
+      "name": "Laundry Pickup from Dorm",
+      "description": "Collection of laundry bags from the dorm floor.",
+      "searchNames": [],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "999711"
+    },
+    {
+      "name": "Wake-up Call",
+      "description": "Morning wake-up call or knock for a guest.",
+      "searchNames": [],
+      "categories": [
+        "Travel & Luggage"
+      ],
+      "durationMinutes": 5,
+      "visitLocation": "STORE",
+      "sacCode": "996311"
+    }
+  ],
+  "packages": []
+}

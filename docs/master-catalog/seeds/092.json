@@ -1,0 +1,1125 @@
+{
+  "products": [
+    {
+      "name": "Hair Rubber Bands Pack",
+      "description": "Everyday hair rubber bands.",
+      "searchNames": [
+        "rubber bands"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Face Wash 100 ml",
+      "description": "Daily face wash sold at the accessories counter.",
+      "searchNames": [
+        "face wash"
+      ],
+      "categories": [
+        "Skincare and Personal Care"
+      ],
+      "brands": [
+        "Himalaya"
+      ],
+      "hsnCode": "3401"
+    },
+    {
+      "name": "Jhumkas Pair",
+      "description": "Traditional jhumka earrings.",
+      "searchNames": [
+        "jhumka"
+      ],
+      "categories": [
+        "Jewellery",
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Regular Bangles Set",
+      "description": "Everyday regular bangles.",
+      "searchNames": [
+        "bangles"
+      ],
+      "categories": [
+        "Bangles"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Handbags Everyday",
+      "description": "Everyday women's handbag.",
+      "searchNames": [
+        "handbag"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Sling Bag",
+      "description": "Crossbody sling bag.",
+      "searchNames": [
+        "sling"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Tote Bag Canvas",
+      "description": "Canvas tote bag.",
+      "searchNames": [
+        "tote"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Clutch Evening",
+      "description": "Evening clutch.",
+      "searchNames": [
+        "clutch"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Potli Bag",
+      "description": "Ethnic potli bag.",
+      "searchNames": [
+        "potli"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Backpack Mini Fashion",
+      "description": "Mini fashion backpack.",
+      "searchNames": [
+        "mini backpack"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [
+        "Skybags"
+      ],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Belt Bag",
+      "description": "Waist belt bag.",
+      "searchNames": [
+        "fanny pack"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Laptop Sleeve 14 inch",
+      "description": "Padded laptop sleeve.",
+      "searchNames": [
+        "laptop sleeve"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Wallet Women",
+      "description": "Women's wallet.",
+      "searchNames": [
+        "wallet"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Card Holder",
+      "description": "Slim card holder.",
+      "searchNames": [
+        "card case"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Small Purses",
+      "description": "Small coin purse.",
+      "searchNames": [
+        "purse"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Fashion Wallets",
+      "description": "Fashion wallet.",
+      "searchNames": [
+        "fashion wallet"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Leather Belt Women",
+      "description": "Women's leather belt.",
+      "searchNames": [
+        "belt"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "4203"
+    },
+    {
+      "name": "Leather Belt Men",
+      "description": "Men's leather belt.",
+      "searchNames": [
+        "mens belt"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "4203"
+    },
+    {
+      "name": "Silk Scarf",
+      "description": "Silk scarf.",
+      "searchNames": [
+        "scarf"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6214"
+    },
+    {
+      "name": "Cotton Stole",
+      "description": "Cotton stole.",
+      "searchNames": [
+        "stole"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6214"
+    },
+    {
+      "name": "Sunglasses Unisex",
+      "description": "Everyday sunglasses.",
+      "searchNames": [
+        "sunglasses"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Ray-Ban"
+      ],
+      "hsnCode": "9004"
+    },
+    {
+      "name": "Analog Watch Women",
+      "description": "Women's analog watch.",
+      "searchNames": [
+        "watch"
+      ],
+      "categories": [
+        "Accessories",
+        "Wearables"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "9102"
+    },
+    {
+      "name": "Analog Watch Men",
+      "description": "Men's analog watch.",
+      "searchNames": [
+        "mens watch"
+      ],
+      "categories": [
+        "Accessories",
+        "Wearables"
+      ],
+      "brands": [
+        "Titan"
+      ],
+      "hsnCode": "9102"
+    },
+    {
+      "name": "Fashion Watch Fastrack",
+      "description": "Casual fashion watch.",
+      "searchNames": [
+        "fastrack"
+      ],
+      "categories": [
+        "Accessories",
+        "Wearables"
+      ],
+      "brands": [
+        "Fastrack"
+      ],
+      "hsnCode": "9102"
+    },
+    {
+      "name": "Hair Claw Clip Large",
+      "description": "Large claw clip.",
+      "searchNames": [
+        "claw clip"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Hair Bow Clip",
+      "description": "Bow hair clip.",
+      "searchNames": [
+        "bow"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Hair Vine Bridal",
+      "description": "Bridal hair vine.",
+      "searchNames": [
+        "hair vine"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Scrunchies Pack",
+      "description": "Fabric scrunchies.",
+      "searchNames": [
+        "scrunchie"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Tic-Tac Hair Clips Pack",
+      "description": "Tic-tac clips.",
+      "searchNames": [
+        "tic tac"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Bobby Pins Pack",
+      "description": "Bobby pins.",
+      "searchNames": [
+        "bobby pins"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Jada Billalu Pair",
+      "description": "Jada billalu hair ornaments.",
+      "searchNames": [
+        "jada billalu"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Savaralu Pair",
+      "description": "Savaralu hair ornaments.",
+      "searchNames": [
+        "savaralu"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Maang Tikka",
+      "description": "Maang tikka.",
+      "searchNames": [
+        "maang tikka"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery",
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Matha Patti",
+      "description": "Matha patti.",
+      "searchNames": [
+        "matha patti"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Passa Side Tikka",
+      "description": "Side passa tikka.",
+      "searchNames": [
+        "passa"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Jhoomar",
+      "description": "Bridal jhoomar.",
+      "searchNames": [
+        "jhoomar"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Gajra Artificial",
+      "description": "Artificial gajra.",
+      "searchNames": [
+        "gajra"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6702"
+    },
+    {
+      "name": "Veni Hair String",
+      "description": "Hair veni string.",
+      "searchNames": [
+        "veni"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6702"
+    },
+    {
+      "name": "Floral Hair Pins Pack",
+      "description": "Floral hair pins.",
+      "searchNames": [
+        "flower pins"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Pearl Hair Pins Pack",
+      "description": "Pearl hair pins.",
+      "searchNames": [
+        "pearl pins"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Crystal Hair Comb",
+      "description": "Crystal hair comb.",
+      "searchNames": [
+        "hair comb"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "Tiara",
+      "description": "Party tiara.",
+      "searchNames": [
+        "tiara"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Flower Crown",
+      "description": "Flower crown.",
+      "searchNames": [
+        "flower crown"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6702"
+    },
+    {
+      "name": "Fashion Necklace",
+      "description": "Fashion necklace.",
+      "searchNames": [
+        "necklace"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Fashion Earrings Studs",
+      "description": "Fashion stud earrings.",
+      "searchNames": [
+        "tops"
+      ],
+      "categories": [
+        "Fashion Jewelry",
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Chandbali Earrings Fashion",
+      "description": "Fashion chandbali.",
+      "searchNames": [
+        "chandbali"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Oxidised Necklace",
+      "description": "Oxidised necklace.",
+      "searchNames": [
+        "oxidised"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Anklet Pair Fashion",
+      "description": "Fashion anklets.",
+      "searchNames": [
+        "payal"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Toe Rings Pair Fashion",
+      "description": "Fashion toe rings.",
+      "searchNames": [
+        "bichiya"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Charm Bracelet Fashion",
+      "description": "Charm bracelet.",
+      "searchNames": [
+        "bracelet"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Stackable Rings Set",
+      "description": "Stackable fashion rings.",
+      "searchNames": [
+        "rings"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Ear Cuff",
+      "description": "Ear cuff.",
+      "searchNames": [
+        "ear cuff"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Nose Pin Fashion",
+      "description": "Fashion nose pin.",
+      "searchNames": [
+        "nose pin"
+      ],
+      "categories": [
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Kamarbandh Fashion Boutique",
+      "description": "Fashion waist chain.",
+      "searchNames": [
+        "kamarbandh"
+      ],
+      "categories": [
+        "Fashion Jewelry"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Brooch Pin",
+      "description": "Decorative brooch.",
+      "searchNames": [
+        "brooch"
+      ],
+      "categories": [
+        "Jewellery",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Cufflinks Pair Boutique",
+      "description": "Cufflinks.",
+      "searchNames": [
+        "cufflinks"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Necktie",
+      "description": "Men's necktie.",
+      "searchNames": [
+        "tie"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6215"
+    },
+    {
+      "name": "Bow Tie",
+      "description": "Bow tie.",
+      "searchNames": [
+        "bow tie"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6215"
+    },
+    {
+      "name": "Pocket Square",
+      "description": "Pocket square.",
+      "searchNames": [
+        "pocket square"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6213"
+    },
+    {
+      "name": "Baseball Cap",
+      "description": "Casual cap.",
+      "searchNames": [
+        "cap"
+      ],
+      "categories": [
+        "Accessories",
+        "Fashion"
+      ],
+      "brands": [],
+      "hsnCode": "6505"
+    },
+    {
+      "name": "Sun Hat",
+      "description": "Wide brim sun hat.",
+      "searchNames": [
+        "hat"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6504"
+    },
+    {
+      "name": "Beanie Winter",
+      "description": "Winter beanie.",
+      "searchNames": [
+        "beanie"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6505"
+    },
+    {
+      "name": "Winter Gloves Pair",
+      "description": "Winter gloves.",
+      "searchNames": [
+        "gloves"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6116"
+    },
+    {
+      "name": "Fashion Socks Pack",
+      "description": "Fashion socks.",
+      "searchNames": [
+        "socks"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6115"
+    },
+    {
+      "name": "Keychain Charm",
+      "description": "Bag or key charm.",
+      "searchNames": [
+        "keychain"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Phone Charm",
+      "description": "Phone charm.",
+      "searchNames": [
+        "phone charm"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Bag Charm",
+      "description": "Handbag charm.",
+      "searchNames": [
+        "bag charm"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Compact Mirror",
+      "description": "Pocket compact mirror.",
+      "searchNames": [
+        "mirror"
+      ],
+      "categories": [
+        "Beauty & Personal Care",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7009"
+    },
+    {
+      "name": "Makeup Pouch",
+      "description": "Makeup pouch.",
+      "searchNames": [
+        "makeup bag"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Jewellery Organiser Box",
+      "description": "Travel jewellery organiser.",
+      "searchNames": [
+        "jewellery box"
+      ],
+      "categories": [
+        "Jewellery",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Travel Organiser Pouch",
+      "description": "Travel organiser pouch.",
+      "searchNames": [
+        "organiser"
+      ],
+      "categories": [
+        "Travel & Luggage",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Folding Umbrella",
+      "description": "Compact umbrella.",
+      "searchNames": [
+        "umbrella"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6601"
+    },
+    {
+      "name": "Shawl Pin",
+      "description": "Shawl pin.",
+      "searchNames": [
+        "shawl pin"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Saree Brooch Boutique",
+      "description": "Saree brooch.",
+      "searchNames": [
+        "saree pin brooch"
+      ],
+      "categories": [
+        "Jewellery"
+      ],
+      "brands": [],
+      "hsnCode": "7117"
+    },
+    {
+      "name": "Dupatta Pins Pack",
+      "description": "Dupatta pins.",
+      "searchNames": [
+        "dupatta pins"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "7319"
+    },
+    {
+      "name": "Regular Bindis Pack",
+      "description": "Regular bindi pack.",
+      "searchNames": [
+        "bindi"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Fancy Bindis Pack",
+      "description": "Fancy bindi pack.",
+      "searchNames": [
+        "fancy bindi"
+      ],
+      "categories": [
+        "Daily Use Essentials"
+      ],
+      "brands": [],
+      "hsnCode": "3304"
+    },
+    {
+      "name": "Hair Extensions Clip-in",
+      "description": "Clip-in hair extensions.",
+      "searchNames": [
+        "extensions"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6704"
+    },
+    {
+      "name": "Kids Hair Clips Pack",
+      "description": "Kids hair clips.",
+      "searchNames": [
+        "kids clips"
+      ],
+      "categories": [
+        "Hair Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "9615"
+    },
+    {
+      "name": "School Belt",
+      "description": "School uniform belt.",
+      "searchNames": [
+        "school belt"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4203"
+    },
+    {
+      "name": "School Tie",
+      "description": "School uniform tie.",
+      "searchNames": [
+        "school tie"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "6215"
+    },
+    {
+      "name": "Sunglasses Case",
+      "description": "Hard sunglasses case.",
+      "searchNames": [
+        "goggle case"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    }
+  ],
+  "services": [
+    {
+      "name": "Accessory Styling Session",
+      "description": "Style accessories for an outfit or event.",
+      "searchNames": [
+        "styling"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    },
+    {
+      "name": "Handbag Repair",
+      "description": "Repair strap, zip or lining of a handbag.",
+      "searchNames": [
+        "bag repair"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998822"
+    },
+    {
+      "name": "Watch Battery Replacement",
+      "description": "Replace a watch battery.",
+      "searchNames": [
+        "watch battery"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Fashion Jewellery Cleaning",
+      "description": "Clean fashion jewellery.",
+      "searchNames": [
+        "jewellery clean"
+      ],
+      "categories": [
+        "Jewellery"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Gift Wrapping Accessories",
+      "description": "Gift wrap of boutique purchases.",
+      "searchNames": [
+        "gift wrap"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    },
+    {
+      "name": "Personal Shopping Assistance",
+      "description": "Assisted shopping for accessories.",
+      "searchNames": [
+        "personal shopper"
+      ],
+      "categories": [
+        "Boutique Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    },
+    {
+      "name": "Watch Strap Fitting",
+      "description": "Fit a new watch strap.",
+      "searchNames": [
+        "strap change"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "STORE",
+      "sacCode": "998599"
+    },
+    {
+      "name": "Hair Accessory Trial",
+      "description": "Try bridal hair jewellery with a hairstyle.",
+      "searchNames": [
+        "hair jewellery trial"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "998399"
+    }
+  ],
+  "packages": []
+}

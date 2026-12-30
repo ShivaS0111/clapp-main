@@ -1,0 +1,1225 @@
+{
+  "businessTypeId": 50,
+  "businessTypeName": "Taxi Service",
+  "businessTypeStatus": 1,
+  "description": "Provides passenger transportation services.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [],
+  "services": [
+    {
+      "name": "Local Hatchback up to 4 km",
+      "description": "City hatchback ride covering the first 4 km slab.",
+      "searchNames": [
+        "local taxi",
+        "city cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Sedan up to 4 km",
+      "description": "City sedan ride covering the first 4 km slab.",
+      "searchNames": [
+        "sedan taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local SUV up to 4 km",
+      "description": "City SUV ride covering the first 4 km slab.",
+      "searchNames": [
+        "SUV taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Hatchback 4 to 8 km",
+      "description": "City hatchback ride on the 4 to 8 km slab.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 35,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Sedan 4 to 8 km",
+      "description": "City sedan ride on the 4 to 8 km slab.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 35,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Hatchback 8 to 12 km",
+      "description": "City hatchback ride on the 8 to 12 km slab.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Sedan 8 to 12 km",
+      "description": "City sedan ride on the 8 to 12 km slab.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Extra Kilometre Hatchback",
+      "description": "Each extra kilometre after the booked local hatchback slab.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Extra Kilometre Sedan",
+      "description": "Each extra kilometre after the booked local sedan slab.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Pickup Hatchback",
+      "description": "Meet at the airport and drop to a city address in a hatchback.",
+      "searchNames": [
+        "airport taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Drop Sedan",
+      "description": "Pickup from city address and drop at the airport in a sedan.",
+      "searchNames": [
+        "airport drop"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Pickup SUV",
+      "description": "Airport pickup in an SUV for families with luggage.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 80,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Railway Station Transfer Sedan",
+      "description": "Sedan transfer between railway station and city address.",
+      "searchNames": [
+        "station taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bus Stand Transfer Hatchback",
+      "description": "Hatchback transfer to or from the city bus stand.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hourly Rental 4 Hours 40 km",
+      "description": "Hatchback or sedan kept for 4 hours and 40 km in the city.",
+      "searchNames": [
+        "hourly cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hourly Rental 8 Hours 80 km",
+      "description": "Full-day city cab for 8 hours and 80 km.",
+      "searchNames": [
+        "full day cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hourly Rental 12 Hours 120 km",
+      "description": "Extended city cab for 12 hours and 120 km.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Outstation One Way Sedan",
+      "description": "One-way outstation sedan with driver, billed by kilometre.",
+      "searchNames": [
+        "outstation cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Outstation Round Trip Sedan",
+      "description": "Round-trip outstation sedan with driver night halt as booked.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Outstation One Way SUV",
+      "description": "One-way outstation SUV for family or hill routes.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 420,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Outstation Innova Crysta",
+      "description": "Outstation Innova Crysta with driver for family travel.",
+      "searchNames": [
+        "Innova taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Night Charge City Ride",
+      "description": "Night allowance added to a city ride after 11 pm.",
+      "searchNames": [
+        "night taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Waiting Charge per 15 Minutes",
+      "description": "Waiting time billed in 15-minute blocks after free minutes.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wedding Car Sedan with Driver",
+      "description": "Decor-ready sedan with driver for wedding pickup and drop.",
+      "searchNames": [
+        "wedding car"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wedding Car Luxury with Driver",
+      "description": "Luxury sedan with driver for the wedding couple.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Cab Employee Pickup",
+      "description": "Scheduled employee pickup on a corporate cab roster.",
+      "searchNames": [
+        "office cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Cab Monthly Roster",
+      "description": "Monthly rostered cabs for a company shift pattern.",
+      "searchNames": [
+        "corporate taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tempo Traveller 12 Seater Local",
+      "description": "12-seater tempo traveller for local group city travel.",
+      "searchNames": [
+        "tempo traveller"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tempo Traveller 17 Seater Local",
+      "description": "17-seater tempo traveller for local group city travel.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tempo Traveller Outstation Day",
+      "description": "Tempo traveller for an outstation day trip with driver.",
+      "searchNames": [
+        "TT outstation"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996422",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mini Bus 25 Seater Local",
+      "description": "25-seater mini bus for local group movement.",
+      "searchNames": [
+        "mini bus"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "996411",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Intercity Shared Cab Seat",
+      "description": "Shared seat on a scheduled intercity cab.",
+      "searchNames": [
+        "shared cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lady Driver City Cab",
+      "description": "City cab operated by a woman driver on request.",
+      "searchNames": [
+        "women taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pet Friendly City Cab",
+      "description": "City cab that accepts a pet with a carrier.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Wheelchair Accessible Cab",
+      "description": "Cab with ramp or extra space for a wheelchair user.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 50,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Local Sightseeing 8 Hours",
+      "description": "8-hour city sightseeing cab covering listed local spots.",
+      "searchNames": [
+        "sightseeing cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hill Station Outstation SUV",
+      "description": "SUV outstation trip on ghat roads to a hill station.",
+      "searchNames": [
+        "hill station cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 600,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Meet and Greet Airport",
+      "description": "Driver waits at arrival with a name board.",
+      "searchNames": [
+        "meet and greet"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Child Seat Add-on Ride",
+      "description": "Fit a child seat in the booked cab for the trip.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Extra Luggage Roof Carrier",
+      "description": "Roof carrier for extra bags on an outstation cab.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multi Stop City Tour",
+      "description": "City cab with up to four planned stops.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hospital Visit Round Trip",
+      "description": "Wait-and-return cab for a hospital visit.",
+      "searchNames": [
+        "hospital cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Pickup Monthly Cab",
+      "description": "Monthly school pickup and drop on a fixed route.",
+      "searchNames": [
+        "school cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Senior Citizen Assisted Cab",
+      "description": "Cab with driver help at pickup for senior citizens.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Outstation Driver Night Halt",
+      "description": "Driver night halt allowance on a round-trip outstation.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Toll and Parking Handling",
+      "description": "Pay toll and parking on the trip and recover on the bill.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 15,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "One Way Drop to Nearby City",
+      "description": "One-way drop to a nearby city without return fare.",
+      "searchNames": [
+        "one way cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Round Trip Same Day Outstation",
+      "description": "Same-day outstation round trip without night halt.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 600,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Premium Sedan City Ride",
+      "description": "City ride in a premium sedan such as Ciaz or City.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 40,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electric Cab City Ride",
+      "description": "City ride in an electric hatchback or sedan.",
+      "searchNames": [
+        "EV cab"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 35,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CNG Hatchback City Ride",
+      "description": "City ride in a CNG hatchback.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Bike Taxi City Ride",
+      "description": "Two-wheeler taxi for a single rider in the city.",
+      "searchNames": [
+        "bike taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Auto Rickshaw City Booking",
+      "description": "Book a metered or slab auto for a city trip.",
+      "searchNames": [
+        "auto booking"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 25,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tourist Cab Darshan Circuit",
+      "description": "Cab covering a local temple or darshan circuit.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 300,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Event Guest Shuttle Hourly",
+      "description": "Hourly shuttle cabs for wedding or event guests.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Late Night Railway Pickup",
+      "description": "Late-night pickup from the railway station.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Outstation Permit Assistance",
+      "description": "Arrange interstate taxi permit for an outstation trip.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cab Booking at Stand",
+      "description": "Walk-in booking and dispatch from the taxi stand.",
+      "searchNames": [
+        "taxi stand"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "STORE",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Advance Cab Booking",
+      "description": "Reserve a cab for a later date and time.",
+      "searchNames": [
+        "advance taxi"
+      ],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 10,
+      "visitLocation": "ONLINE",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monthly Cab Pass City",
+      "description": "Prepaid monthly city cab rides up to a kilometre cap.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Outstation Innova Round Trip",
+      "description": "Round-trip Innova with driver for family outstation travel.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 720,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SUV Hourly Rental 8 Hours",
+      "description": "SUV kept for 8 hours and 80 km in the city.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Airport Pickup Innova",
+      "description": "Airport pickup in an Innova for family luggage.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 80,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Airport Transfer",
+      "description": "Company-billed airport transfer for visiting staff.",
+      "searchNames": [],
+      "categories": [
+        "Transport Services"
+      ],
+      "brands": [],
+      "durationMinutes": 75,
+      "visitLocation": "HOME",
+      "sacCode": "996412",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

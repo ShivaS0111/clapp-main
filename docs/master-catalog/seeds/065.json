@@ -1,0 +1,1082 @@
+{
+  "products": [
+    {
+      "name": "Personal Loan Application Kit",
+      "description": "Printed application form, checklist and document envelope for a salaried personal loan file.",
+      "searchNames": [
+        "personal loan form",
+        "vyaktigat loan form"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Home Loan Document Folder",
+      "description": "Indexed folder for sale deed, occupancy certificate, tax receipts and bank statements used in a home loan file.",
+      "searchNames": [
+        "housing loan file",
+        "ghar loan folder"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Gold Loan Valuation Pouch",
+      "description": "Tamper-evident pouch used to hold pledged gold after purity and weight check at the branch.",
+      "searchNames": [
+        "gold pledge pouch",
+        "sona loan pouch"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4202"
+    },
+    {
+      "name": "Vehicle Loan RC Copy Folder",
+      "description": "Folder for RC, insurance, invoice and hypothecation papers for a two-wheeler or car loan.",
+      "searchNames": [
+        "vehicle loan file",
+        "gaadi loan papers"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Automotive"
+      ],
+      "brands": [],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Business Loan Proposal Binder",
+      "description": "Binder with project summary sheets, cash-flow pages and KYC pockets for MSME loan proposals.",
+      "searchNames": [
+        "msme loan binder",
+        "vyapar loan file"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Education Loan Checklist Booklet",
+      "description": "Printed checklist covering admission letter, fee structure, co-applicant KYC and collateral notes.",
+      "searchNames": [
+        "student loan checklist",
+        "shiksha loan booklet"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "Non-Judicial Stamp Paper 100 Rupees",
+      "description": "Single 100-rupee non-judicial stamp paper used for loan affidavits and undertakings.",
+      "searchNames": [
+        "stamp paper 100",
+        "stamp kagaz"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Non-Judicial Stamp Paper 500 Rupees",
+      "description": "Single 500-rupee non-judicial stamp paper used for higher-value loan agreements.",
+      "searchNames": [
+        "stamp paper 500"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4907"
+    },
+    {
+      "name": "Loan Affidavit Form Set",
+      "description": "Set of blank income, address and no-dues affidavit formats commonly attached to retail loan files.",
+      "searchNames": [
+        "affidavit forms",
+        "shapath patra"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "EMI Schedule Print Pack",
+      "description": "Printed repayment schedule booklet showing instalment dates, principal and interest split.",
+      "searchNames": [
+        "emi chart",
+        "kist schedule"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Loan Agreement Print Set",
+      "description": "Blank sanction letter, loan agreement and hypothecation deed print set for branch execution.",
+      "searchNames": [
+        "loan agreement papers"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "KYC Document Envelope",
+      "description": "Window envelope for Aadhaar, PAN, photograph and address-proof copies collected at login.",
+      "searchNames": [
+        "kyc cover",
+        "document envelope"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4817"
+    },
+    {
+      "name": "Income Proof Checklist Card",
+      "description": "Pocket card listing salary slips, Form 16, ITR and bank-statement months required for income proof.",
+      "searchNames": [
+        "income proof list"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Property Document Checklist",
+      "description": "Checklist for title deed, encumbrance certificate, tax receipt and approved plan in secured loans.",
+      "searchNames": [
+        "property papers list",
+        "title deed checklist"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Gold Purity Testing Slip Book",
+      "description": "Numbered slip book used to record karat, gross weight, net weight and stone deduction.",
+      "searchNames": [
+        "gold testing slip",
+        "kasauti slip"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Loan File Storage Box",
+      "description": "Corrugated box for storing sanctioned loan files by month and product code at the branch.",
+      "searchNames": [
+        "loan file box"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Storage"
+      ],
+      "brands": [],
+      "hsnCode": "4819"
+    },
+    {
+      "name": "Customer ID Card Holder",
+      "description": "Plastic holder issued with the loan account number for branch visits and EMI counter payments.",
+      "searchNames": [
+        "loan id holder"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "3926"
+    },
+    {
+      "name": "EMI Reminder Calendar",
+      "description": "Wall calendar printed with EMI due dates and branch holiday list for the financial year.",
+      "searchNames": [
+        "emi calendar",
+        "kist calendar"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "4910"
+    },
+    {
+      "name": "Retail Credit Guide Booklet",
+      "description": "Customer booklet explaining eligibility, documents, charges, foreclosure and grievance contacts.",
+      "searchNames": [
+        "loan guide",
+        "credit booklet"
+      ],
+      "categories": [
+        "Books & Stationery",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4901"
+    },
+    {
+      "name": "NACH Mandate Form Pack",
+      "description": "Pack of NACH and auto-debit mandate forms for EMI collection from the borrower's bank account.",
+      "searchNames": [
+        "nach form",
+        "auto debit form"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    },
+    {
+      "name": "Loan Closure NOC Folder",
+      "description": "Folder used to issue no-objection certificate, closed-account letter and released security papers.",
+      "searchNames": [
+        "noc folder",
+        "loan close papers"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4820"
+    },
+    {
+      "name": "Co-Applicant KYC Kit",
+      "description": "Additional KYC envelope and consent forms for adding a co-applicant or guarantor to a loan.",
+      "searchNames": [
+        "co applicant kit",
+        "guarantor kit"
+      ],
+      "categories": [
+        "Office Supplies",
+        "Loan Documents"
+      ],
+      "brands": [],
+      "hsnCode": "4911"
+    }
+  ],
+  "services": [
+    {
+      "name": "Personal Loan Processing",
+      "description": "Login, credit check, sanction and disbursal support for a salaried or self-employed personal loan.",
+      "searchNames": [
+        "personal loan",
+        "vyaktigat loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Home Loan Processing",
+      "description": "End-to-end home loan login covering eligibility, legal check coordination and disbursement tracking.",
+      "searchNames": [
+        "housing loan",
+        "ghar loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Against Property",
+      "description": "Processing of a mortgage loan against residential or commercial property with valuation support.",
+      "searchNames": [
+        "lap",
+        "property loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Gold Loan Disbursal",
+      "description": "In-branch gold appraisal, pledge documentation and same-day gold loan disbursal.",
+      "searchNames": [
+        "gold loan",
+        "sona loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Two Wheeler Loan",
+      "description": "Loan processing for a new or used scooter or motorcycle with dealer invoice and RC hypothecation.",
+      "searchNames": [
+        "bike loan",
+        "two wheeler finance"
+      ],
+      "categories": [
+        "Loan Services",
+        "Automotive"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "New Car Loan",
+      "description": "Retail car loan processing for a new passenger vehicle with dealer disbursement.",
+      "searchNames": [
+        "car loan",
+        "gaadi loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Automotive"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Used Car Loan",
+      "description": "Used-car loan processing including valuation, RC check and hypothecation endorsement.",
+      "searchNames": [
+        "second hand car loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Automotive"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Commercial Vehicle Loan",
+      "description": "Loan processing for goods carriers, taxis and small commercial vehicles.",
+      "searchNames": [
+        "cv loan",
+        "truck loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Automotive"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Education Loan Processing",
+      "description": "Education loan login for Indian or overseas study with co-applicant income assessment.",
+      "searchNames": [
+        "student loan",
+        "shiksha loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Business Term Loan",
+      "description": "Term loan processing for machinery, shop fit-out or business expansion.",
+      "searchNames": [
+        "vyapar loan",
+        "term loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "MSME Working Capital",
+      "description": "Working-capital limit assessment using GST returns, bank statements and stock statements.",
+      "searchNames": [
+        "cc limit",
+        "od limit",
+        "msme loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Overdraft Facility Setup",
+      "description": "Setup of a secured or unsecured overdraft against salary, FD or property.",
+      "searchNames": [
+        "overdraft",
+        "od facility"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Balance Transfer",
+      "description": "Balance-transfer processing from another lender, including foreclosure letter and takeover cheque.",
+      "searchNames": [
+        "bt loan",
+        "loan takeover"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Top-Up Processing",
+      "description": "Top-up loan on an existing home or personal loan after repayment track review.",
+      "searchNames": [
+        "top up loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Restructuring Request",
+      "description": "Request handling for tenure extension, EMI revision or moratorium as per lender policy.",
+      "searchNames": [
+        "emi revision",
+        "loan recast"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "EMI Date Change",
+      "description": "Change of EMI debit date after mandate update with the borrower's bank.",
+      "searchNames": [
+        "emi date change"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Foreclosure Processing",
+      "description": "Foreclosure quote, payment collection and account closure for an active loan.",
+      "searchNames": [
+        "loan close",
+        "foreclosure"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Part Prepayment Processing",
+      "description": "Part-prepayment posting and revised EMI or tenure schedule after extra payment.",
+      "searchNames": [
+        "part payment",
+        "prepayment"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan NOC Issuance",
+      "description": "Issue of no-objection certificate after full repayment and security release.",
+      "searchNames": [
+        "noc",
+        "no objection"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Interest Certificate Issue",
+      "description": "Issue of annual interest certificate for income-tax filing.",
+      "searchNames": [
+        "interest certificate"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Account Statement",
+      "description": "Printed or emailed loan account statement for a chosen period.",
+      "searchNames": [
+        "loan statement"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 15,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Credit Score Check",
+      "description": "Assisted credit-score pull and explanation of score factors before loan login.",
+      "searchNames": [
+        "cibil check",
+        "credit score"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "CIBIL Report Assistance",
+      "description": "Help downloading and reading a full credit information report for the applicant.",
+      "searchNames": [
+        "cibil report"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "KYC Verification",
+      "description": "In-person KYC check of identity, address and photograph against original documents.",
+      "searchNames": [
+        "kyc"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Video KYC Assistance",
+      "description": "Assisted video KYC session for applicants completing login from home.",
+      "searchNames": [
+        "vkyc",
+        "video kyc"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "ONLINE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Doorstep Document Collection",
+      "description": "Field visit to collect signed forms, KYC copies and cheque leaves from the applicant.",
+      "searchNames": [
+        "document pickup",
+        "ghar se papers"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Property Legal Check Coordination",
+      "description": "Coordination of title search, legal opinion and advocate report for a secured loan.",
+      "searchNames": [
+        "legal check",
+        "title search"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Property Valuation Coordination",
+      "description": "Scheduling and collection of an empanelled valuer report for property-backed loans.",
+      "searchNames": [
+        "property valuation"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Gold Purity Check",
+      "description": "Karat and weight check of jewellery offered as gold-loan collateral.",
+      "searchNames": [
+        "gold testing",
+        "sona check"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Income Assessment",
+      "description": "Review of salary slips, ITR, GST returns and bank credits to estimate eligible EMI.",
+      "searchNames": [
+        "income check",
+        "eligibility income"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Bank Statement Analysis",
+      "description": "Twelve-month bank-statement review for average balance, bounces and cash deposits.",
+      "searchNames": [
+        "bank statement check"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "ONLINE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "ITR Review for Loan",
+      "description": "Review of filed income-tax returns and computation sheets for self-employed applicants.",
+      "searchNames": [
+        "itr check"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "GST Return Review for Loan",
+      "description": "Review of GSTR-3B and annual turnover for business-loan eligibility.",
+      "searchNames": [
+        "gst check loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Co-Applicant Addition",
+      "description": "Addition of a co-applicant after KYC, income check and consent documentation.",
+      "searchNames": [
+        "add co applicant"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Guarantor Verification",
+      "description": "KYC and contact verification of a proposed guarantor for an unsecured loan.",
+      "searchNames": [
+        "guarantor check"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Credit Life Insurance Bundling",
+      "description": "Offer and documentation of credit-life cover linked to the sanctioned loan.",
+      "searchNames": [
+        "loan insurance"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "NACH Mandate Setup",
+      "description": "Registration of NACH or e-mandate for monthly EMI collection.",
+      "searchNames": [
+        "nach setup",
+        "auto debit"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Online Loan Application Support",
+      "description": "Assisted online application, document upload and status tracking for the borrower.",
+      "searchNames": [
+        "online loan apply"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Branch Loan Consultation",
+      "description": "In-branch counselling on product choice, EMI, charges and document readiness.",
+      "searchNames": [
+        "loan counselling"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "NRI Loan Consultation",
+      "description": "Consultation for non-resident applicants covering POA, income proof and repayment from NRE or NRO accounts.",
+      "searchNames": [
+        "nri loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Pensioner Loan Processing",
+      "description": "Loan processing for pensioners using pension credit and age-based tenure rules.",
+      "searchNames": [
+        "pensioner loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Professional Loan Processing",
+      "description": "Unsecured loan processing for doctors, chartered accountants and similar professionals.",
+      "searchNames": [
+        "doctor loan",
+        "ca loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Shopkeeper Loan Processing",
+      "description": "Loan processing for kirana and retail shop owners using GST and bank turnover.",
+      "searchNames": [
+        "shop loan",
+        "dukaan loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Eligibility Check",
+      "description": "Quick eligibility estimate using income, existing EMIs, age and requested tenure.",
+      "searchNames": [
+        "eligibility check",
+        "kitna loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Sanction Letter Issue",
+      "description": "Preparation and handover of the sanction letter after credit approval.",
+      "searchNames": [
+        "sanction letter"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Disbursement Coordination",
+      "description": "Coordination of final disbursement to the borrower, seller or dealer after conditions precedent.",
+      "searchNames": [
+        "loan disbursement"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 40,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Hypothecation Endorsement Help",
+      "description": "Assistance with RTO hypothecation endorsement after vehicle-loan disbursal.",
+      "searchNames": [
+        "hp endorsement",
+        "rto hypothecation"
+      ],
+      "categories": [
+        "Loan Services",
+        "Automotive"
+      ],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Security Release After Closure",
+      "description": "Return of pledged gold, property papers or vehicle NOC after loan closure.",
+      "searchNames": [
+        "gold release",
+        "document release"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "EMI Bounce Regularisation",
+      "description": "Regularisation of a bounced EMI, including charges explanation and next debit plan.",
+      "searchNames": [
+        "emi bounce"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 20,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Grievance Handling",
+      "description": "Logged handling of borrower complaints on charges, statements or service delays.",
+      "searchNames": [
+        "loan complaint"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Agriculture Allied Loan",
+      "description": "Processing of loans for dairy, poultry or farm equipment allied to agriculture.",
+      "searchNames": [
+        "agri allied loan"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 75,
+      "visitLocation": "BOTH",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Loan Against Fixed Deposit",
+      "description": "Processing of an overdraft or loan against the applicant's fixed deposit receipt.",
+      "searchNames": [
+        "loan against fd"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    },
+    {
+      "name": "Consumer Durable Loan",
+      "description": "Point-of-sale loan processing for appliances and electronics bought from partner stores.",
+      "searchNames": [
+        "durable loan",
+        "emi purchase"
+      ],
+      "categories": [
+        "Loan Services",
+        "Financial Services"
+      ],
+      "durationMinutes": 25,
+      "visitLocation": "STORE",
+      "sacCode": "997113"
+    }
+  ],
+  "packages": []
+}

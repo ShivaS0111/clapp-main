@@ -1,0 +1,774 @@
+{
+  "products": [
+    {
+      "name": "Single Layer PCB 100x80",
+      "description": "Single-layer FR4 PCB, 100 by 80 mm, bare board.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "85340000"
+    },
+    {
+      "name": "Double Layer PCB 100x80",
+      "description": "Double-layer FR4 PCB, 100 by 80 mm, bare board.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "85340000"
+    },
+    {
+      "name": "LED Driver 12 W",
+      "description": "Constant-current LED driver, 12 watt.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "LED Driver 24 W",
+      "description": "Constant-current LED driver, 24 watt.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "LED Driver 36 W",
+      "description": "Constant-current LED driver, 36 watt.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "LED Bulb 9 W",
+      "description": "9 watt LED bulb with B22 base.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85395000"
+    },
+    {
+      "name": "LED Bulb 12 W",
+      "description": "12 watt LED bulb with B22 base.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85395000"
+    },
+    {
+      "name": "LED Tube Light 20 W",
+      "description": "20 watt LED tube light, 4 feet.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85395000"
+    },
+    {
+      "name": "LED Panel Light 15 W",
+      "description": "15 watt recessed LED panel light.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "94054090"
+    },
+    {
+      "name": "LED Street Light 50 W",
+      "description": "50 watt LED street light fixture.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "94054090"
+    },
+    {
+      "name": "SMPS Adapter 12 V 2 A",
+      "description": "12 volt 2 amp switch-mode adapter.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "SMPS Adapter 5 V 2 A",
+      "description": "5 volt 2 amp USB power adapter.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "USB Charging Cable 1 m",
+      "description": "USB-A to micro-USB charging cable, 1 metre.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85444299"
+    },
+    {
+      "name": "USB-C Cable 1 m",
+      "description": "USB-C charging cable, 1 metre.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85444299"
+    },
+    {
+      "name": "HDMI Cable 1.5 m",
+      "description": "HDMI cable, 1.5 metre.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85444299"
+    },
+    {
+      "name": "LAN Cable Cat6 3 m",
+      "description": "Cat6 Ethernet patch cable, 3 metre.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85444299"
+    },
+    {
+      "name": "Power Cord 1.5 m",
+      "description": "IEC power cord, 1.5 metre.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85444299"
+    },
+    {
+      "name": "Extension Board 4 Socket",
+      "description": "4-socket extension board with switch.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85366990"
+    },
+    {
+      "name": "Spike Guard 4 Socket",
+      "description": "4-socket spike guard with surge protection.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85363000"
+    },
+    {
+      "name": "MCB 16 A Single Pole",
+      "description": "16 amp single-pole miniature circuit breaker.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "85362030"
+    },
+    {
+      "name": "RCCB 25 A",
+      "description": "25 amp residual-current circuit breaker.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "85363000"
+    },
+    {
+      "name": "Modular Switch 6 A",
+      "description": "6 amp modular electrical switch.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85365090"
+    },
+    {
+      "name": "Modular Socket 6 A",
+      "description": "6 amp modular socket.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85366990"
+    },
+    {
+      "name": "Ceiling Fan Regulator",
+      "description": "Electronic ceiling-fan regulator.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "84149090"
+    },
+    {
+      "name": "Doorbell Unit",
+      "description": "Wired electric doorbell unit.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85318000"
+    },
+    {
+      "name": "IR Remote Control",
+      "description": "Universal infrared remote for set-top and TV.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85437099"
+    },
+    {
+      "name": "Set Top Box Basic",
+      "description": "Basic digital set-top box.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85287100"
+    },
+    {
+      "name": "Bluetooth Speaker 5 W",
+      "description": "Portable 5 watt Bluetooth speaker.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Audio Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85182200"
+    },
+    {
+      "name": "Wired Earphones",
+      "description": "3.5 mm wired earphones.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Audio Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85183000"
+    },
+    {
+      "name": "Power Bank 10000 mAh",
+      "description": "10000 mAh USB power bank.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "85076000"
+    },
+    {
+      "name": "Li-ion Cell 18650",
+      "description": "18650 lithium-ion cell for packs.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "85076000"
+    },
+    {
+      "name": "Battery Pack 12 V 7 Ah",
+      "description": "12 volt 7 Ah sealed lead-acid battery.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85072000"
+    },
+    {
+      "name": "Solar Charge Controller 10 A",
+      "description": "10 amp PWM solar charge controller.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "Inverter 850 VA",
+      "description": "850 VA home inverter.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "Voltage Stabilizer 1 kVA",
+      "description": "1 kVA automatic voltage stabilizer.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Appliances"
+      ],
+      "brands": [],
+      "hsnCode": "85044040"
+    },
+    {
+      "name": "SMPS 12 V 10 A",
+      "description": "12 volt 10 amp enclosed SMPS.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "85044090"
+    },
+    {
+      "name": "Relay Module 5 V",
+      "description": "5 volt single-channel relay module.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "85364100"
+    },
+    {
+      "name": "Arduino Compatible Board",
+      "description": "ATmega-based development board.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "84733099"
+    },
+    {
+      "name": "ESP Wi-Fi Module",
+      "description": "Wi-Fi microcontroller module.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85176290"
+    },
+    {
+      "name": "Temperature Sensor Module",
+      "description": "Digital temperature sensor module.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "90251990"
+    },
+    {
+      "name": "PIR Motion Sensor",
+      "description": "PIR motion sensor module.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Smart Home Devices"
+      ],
+      "brands": [],
+      "hsnCode": "85318000"
+    },
+    {
+      "name": "Ultrasonic Sensor Module",
+      "description": "Ultrasonic distance sensor module.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "90318000"
+    },
+    {
+      "name": "7 Segment Display",
+      "description": "Common-cathode 7-segment LED display.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85312000"
+    },
+    {
+      "name": "LCD 16x2 Module",
+      "description": "16x2 character LCD module.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85312000"
+    },
+    {
+      "name": "Heat Sink Aluminium",
+      "description": "Aluminium heat sink for power devices.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "76169990"
+    },
+    {
+      "name": "Cooling Fan 80 mm",
+      "description": "80 mm DC cooling fan.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "84145990"
+    },
+    {
+      "name": "Cable Tie Pack 100",
+      "description": "Pack of 100 nylon cable ties.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "39269099"
+    },
+    {
+      "name": "Heat Shrink Tube Kit",
+      "description": "Assorted heat-shrink tube kit.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "39173290"
+    },
+    {
+      "name": "Solder Wire 100 g",
+      "description": "Rosin-core solder wire, 100 g.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Industrial Supplies"
+      ],
+      "brands": [],
+      "hsnCode": "83113010"
+    },
+    {
+      "name": "PCB Enclosure ABS",
+      "description": "ABS enclosure for a small PCB.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [],
+      "hsnCode": "85381010"
+    }
+  ],
+  "services": [
+    {
+      "name": "SMT Assembly Job Work",
+      "description": "Surface-mount assembly of customer PCBs.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Through-Hole Assembly Job Work",
+      "description": "Through-hole insertion and soldering of PCBs.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "PCB Fabrication Job Work",
+      "description": "Fabrication of PCBs from customer Gerber files.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 1440,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Box Build Assembly",
+      "description": "Final box-build of an electronic product.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Cable Harness Assembly",
+      "description": "Cutting, crimping and assembly of cable harnesses.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Functional Testing Job Work",
+      "description": "Functional test of assembled boards or products.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "In-Circuit Testing",
+      "description": "ICT of assembled PCBs.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Burn-in Testing",
+      "description": "Burn-in of finished electronic units.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    },
+    {
+      "name": "Conformal Coating Job Work",
+      "description": "Conformal coating of assembled PCBs.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Firmware Loading",
+      "description": "Programming of firmware onto assembled boards.",
+      "searchNames": [],
+      "categories": [
+        "Electronics",
+        "Software"
+      ],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Product Labelling and Packing",
+      "description": "Serial labelling and retail packing of units.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "998540"
+    },
+    {
+      "name": "Prototype PCB Assembly",
+      "description": "Prototype assembly of a small PCB lot.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998873"
+    },
+    {
+      "name": "Schematic and Layout Design",
+      "description": "Circuit schematic and PCB layout from a brief.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Enclosure Design Support",
+      "description": "Mechanical enclosure design support for a product.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998391"
+    },
+    {
+      "name": "Repair of Assembled Boards",
+      "description": "Repair of failed assembled boards.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 90,
+      "visitLocation": "STORE",
+      "sacCode": "998719"
+    },
+    {
+      "name": "On-site Installation of Panels",
+      "description": "Installation of control panels or lighting systems.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Street Light Installation",
+      "description": "On-site installation of LED street lights.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Inverter Installation",
+      "description": "Home or office installation of an inverter.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998739"
+    },
+    {
+      "name": "Preventive Maintenance Visit",
+      "description": "Scheduled maintenance of installed electronic systems.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 120,
+      "visitLocation": "HOME",
+      "sacCode": "998719"
+    },
+    {
+      "name": "Pickup of Bare Boards",
+      "description": "Collection of customer boards or kits for assembly.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "Delivery of Assembled Lot",
+      "description": "Delivery of assembled electronic lots.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "996511"
+    },
+    {
+      "name": "EMC Pre-compliance Test",
+      "description": "Pre-compliance EMC check of a prototype.",
+      "searchNames": [],
+      "categories": [
+        "Electronics"
+      ],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998346"
+    }
+  ],
+  "packages": []
+}

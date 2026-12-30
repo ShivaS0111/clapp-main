@@ -1,0 +1,1474 @@
+{
+  "businessTypeId": 22,
+  "businessTypeName": "Cloud Services Provider",
+  "businessTypeStatus": 1,
+  "description": "Offers cloud computing and storage solutions.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "AWS Business Support Monthly Plan",
+      "description": "AWS Business Support plan billed through a partner for production workloads.",
+      "searchNames": [
+        "aws support"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [
+        "Amazon Web Services"
+      ],
+      "hsnCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microsoft Azure Reserved VM Credit Pack",
+      "description": "Prepaid Azure compute credit pack for reserved virtual machines.",
+      "searchNames": [
+        "azure credits"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Google Cloud Platform Credit Pack",
+      "description": "Prepaid GCP credit pack for compute, storage and BigQuery usage.",
+      "searchNames": [
+        "gcp credits"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [
+        "Google"
+      ],
+      "hsnCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microsoft 365 Business Premium License",
+      "description": "Microsoft 365 Business Premium seat with advanced security and device management.",
+      "searchNames": [
+        "m365 premium"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Google Workspace Business Standard Seat",
+      "description": "Google Workspace Business Standard mailbox, Meet and shared Drive seat.",
+      "searchNames": [
+        "google workspace"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Google"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Acronis Cyber Protect Cloud License",
+      "description": "Cloud backup license for servers, Microsoft 365 and endpoints.",
+      "searchNames": [
+        "cloud backup"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Acronis"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Veeam Backup Essentials License",
+      "description": "Veeam backup license for virtual machines and cloud workloads.",
+      "searchNames": [
+        "veeam"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Veeam"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "cPanel VPS Hosting Annual Plan",
+      "description": "Managed VPS with cPanel for websites and business email.",
+      "searchNames": [
+        "vps hosting"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [],
+      "hsnCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Dedicated Server Monthly Rental",
+      "description": "Monthly rental of a dedicated server in an Indian or nearby data centre.",
+      "searchNames": [
+        "dedicated server"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [],
+      "hsnCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Object Storage 1 TB Annual",
+      "description": "1 TB object storage allocation for backups, media and archives.",
+      "searchNames": [
+        "s3 storage"
+      ],
+      "categories": [
+        "Software",
+        "IT Services"
+      ],
+      "brands": [],
+      "hsnCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SSL Wildcard Certificate Annual",
+      "description": "Wildcard SSL certificate covering a domain and its subdomains.",
+      "searchNames": [
+        "wildcard ssl"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Synology NAS DS224 Plus",
+      "description": "Two-bay NAS used as on-premise backup target alongside cloud replication.",
+      "searchNames": [
+        "nas"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Synology"
+      ],
+      "hsnCode": "84717020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "WD Red Plus 4 TB NAS Drive",
+      "description": "NAS-rated 4 TB hard drive for local backup appliances.",
+      "searchNames": [
+        "nas hdd"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [
+        "Western Digital"
+      ],
+      "hsnCode": "84717020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Ubiquiti UniFi Cloud Gateway",
+      "description": "Cloud-managed gateway for office networks connected to hosted applications.",
+      "searchNames": [
+        "unifi gateway"
+      ],
+      "categories": [
+        "Electronics"
+      ],
+      "brands": [
+        "Ubiquiti"
+      ],
+      "hsnCode": "85176290",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Architecture Diagram Pack",
+      "description": "Printed and PDF reference architecture diagrams handed over after a migration.",
+      "searchNames": [
+        "architecture diagrams"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office 365 Email Migration License",
+      "description": "Mailbox migration license used when moving on-premise mail to Microsoft 365.",
+      "searchNames": [
+        "email migration"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [
+        "Microsoft"
+      ],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "AWS Account Setup and Landing Zone",
+      "description": "Create a secure AWS account structure with billing alerts, IAM and logging.",
+      "searchNames": [
+        "aws setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microsoft Azure Subscription Setup",
+      "description": "Set up Azure subscriptions, management groups, budgets and baseline policies.",
+      "searchNames": [
+        "azure setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Google Cloud Project Setup",
+      "description": "Create GCP projects, billing, IAM and organisation policies for a new workload.",
+      "searchNames": [
+        "gcp setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Readiness Assessment",
+      "description": "Assess applications, data and skills before a cloud migration.",
+      "searchNames": [
+        "cloud readiness"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Lift and Shift Server Migration",
+      "description": "Move existing virtual machines to cloud with minimal application change.",
+      "searchNames": [
+        "lift and shift"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Application Replatforming to Cloud",
+      "description": "Move an application onto managed databases, containers or PaaS services.",
+      "searchNames": [
+        "replatform"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Website Hosting on Cloud",
+      "description": "Host a business website on cloud compute or managed hosting with SSL and backups.",
+      "searchNames": [
+        "cloud hosting"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Managed WordPress Hosting",
+      "description": "Managed WordPress hosting with updates, backups and malware scanning.",
+      "searchNames": [
+        "wordpress hosting"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microsoft 365 Tenant Setup",
+      "description": "Create a Microsoft 365 tenant, domains, mailboxes and baseline security.",
+      "searchNames": [
+        "office 365 setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Google Workspace Tenant Setup",
+      "description": "Create Google Workspace, migrate mail and configure shared drives.",
+      "searchNames": [
+        "google workspace setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Email Migration to Cloud",
+      "description": "Migrate mailboxes from cPanel, Exchange or another host to Microsoft 365 or Google.",
+      "searchNames": [
+        "email migration service"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Backup for Servers",
+      "description": "Configure scheduled cloud backups for application and database servers.",
+      "searchNames": [
+        "server backup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Microsoft 365 Backup Service",
+      "description": "Independent backup of Exchange, OneDrive, SharePoint and Teams data.",
+      "searchNames": [
+        "m365 backup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Disaster Recovery as a Service",
+      "description": "Replicate critical servers to a second region with a documented failover drill.",
+      "searchNames": [
+        "draas"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Virtual Desktop Infrastructure Setup",
+      "description": "Set up cloud desktops for remote staff or a BPO floor.",
+      "searchNames": [
+        "vdi"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Kubernetes Cluster Setup",
+      "description": "Provision and harden a managed Kubernetes cluster for container workloads.",
+      "searchNames": [
+        "kubernetes"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Docker Containerisation of Application",
+      "description": "Package an existing application into containers with compose or Helm charts.",
+      "searchNames": [
+        "docker"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "CI CD Pipeline on Cloud",
+      "description": "Build cloud-based pipelines for test, staging and production deploys.",
+      "searchNames": [
+        "cloud cicd"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Infrastructure as Code Setup",
+      "description": "Codify cloud resources with Terraform or CloudFormation and a review process.",
+      "searchNames": [
+        "terraform"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Cost Optimisation Review",
+      "description": "Right-size instances, remove idle resources and recommend reserved capacity.",
+      "searchNames": [
+        "finops",
+        "cloud cost"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Monitoring and Alerting Setup",
+      "description": "Set up metrics, logs, uptime checks and on-call alerts.",
+      "searchNames": [
+        "cloud monitoring"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Managed Cloud Operations Retainer",
+      "description": "Monthly operations covering patches, backups, incidents and capacity.",
+      "searchNames": [
+        "managed cloud"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "24x7 Cloud NOC Monitoring",
+      "description": "Round-the-clock monitoring of production cloud infrastructure.",
+      "searchNames": [
+        "noc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Security Baseline Hardening",
+      "description": "Apply CIS benchmarks, private networking and least-privilege IAM.",
+      "searchNames": [
+        "cloud hardening"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "VPC and Network Design",
+      "description": "Design VPCs, subnets, NAT, VPN and security groups for a multi-tier app.",
+      "searchNames": [
+        "vpc design"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Hybrid Cloud Connectivity Setup",
+      "description": "Connect on-premise networks to cloud using VPN or dedicated interconnect.",
+      "searchNames": [
+        "hybrid cloud"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Database Migration to Managed SQL",
+      "description": "Migrate MySQL, PostgreSQL or SQL Server to a managed cloud database.",
+      "searchNames": [
+        "rds migration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Object Storage and CDN Setup",
+      "description": "Configure object storage and a CDN for static assets and media.",
+      "searchNames": [
+        "cdn setup"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Auto Scaling Configuration",
+      "description": "Configure auto scaling groups or cloud-native scaling for traffic spikes.",
+      "searchNames": [
+        "autoscaling"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Load Balancer Setup",
+      "description": "Configure application load balancers with health checks and TLS.",
+      "searchNames": [
+        "load balancer"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "DNS and Domain Management",
+      "description": "Manage DNS zones, records and failover for hosted applications.",
+      "searchNames": [
+        "dns management"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SSL Certificate Installation",
+      "description": "Issue and install SSL certificates on cloud load balancers or servers.",
+      "searchNames": [
+        "ssl install"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud File Share Setup",
+      "description": "Set up SharePoint, Google Drive or cloud file shares with permissions.",
+      "searchNames": [
+        "cloud file share"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Active Directory on Cloud",
+      "description": "Deploy Microsoft Entra Domain Services or AD on cloud VMs.",
+      "searchNames": [
+        "cloud ad"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "SAP or ERP Hosting on Cloud",
+      "description": "Host SAP Business One, Tally on cloud or similar ERP workloads.",
+      "searchNames": [
+        "erp hosting"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tally on Cloud Setup",
+      "description": "Host TallyPrime on a cloud server with secure remote access for accountants.",
+      "searchNames": [
+        "tally on cloud"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "GPU Cloud Instance Setup",
+      "description": "Provision GPU instances for rendering, analytics or model training.",
+      "searchNames": [
+        "gpu cloud"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Big Data Cluster Setup",
+      "description": "Set up managed Spark, EMR or Dataproc for batch analytics.",
+      "searchNames": [
+        "big data"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Serverless Function Deployment",
+      "description": "Deploy Lambda, Azure Functions or Cloud Functions for event-driven jobs.",
+      "searchNames": [
+        "serverless"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998314",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "API Gateway Setup on Cloud",
+      "description": "Expose APIs through a managed gateway with keys, throttling and logs.",
+      "searchNames": [
+        "api gateway"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Multi Region High Availability Design",
+      "description": "Design active-passive or active-active deployment across regions.",
+      "searchNames": [
+        "high availability"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Compliance Evidence Pack",
+      "description": "Collect logging, encryption and access evidence for audits.",
+      "searchNames": [
+        "cloud compliance"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Data Residency Configuration for India",
+      "description": "Pin storage and processing to Indian regions where the provider supports it.",
+      "searchNames": [
+        "india region"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Training for IT Staff",
+      "description": "Hands-on training on the client's cloud console, billing and operations.",
+      "searchNames": [
+        "cloud training"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Architecture Review of Cloud Workload",
+      "description": "Review an existing cloud design for reliability, security and cost.",
+      "searchNames": [
+        "well architected review"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Proof of Concept Cloud Migration",
+      "description": "Migrate one non-critical application as a proof before full cutover.",
+      "searchNames": [
+        "cloud poc"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 360,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Onsite Cloud Discovery Workshop",
+      "description": "Onsite workshop to inventory servers, licenses and integration points.",
+      "searchNames": [
+        "cloud discovery"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cutover Weekend Support",
+      "description": "Weekend cutover support with rollback checkpoints and user validation.",
+      "searchNames": [
+        "cloud cutover"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 480,
+      "visitLocation": "BOTH",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Patch Management for Cloud Servers",
+      "description": "Scheduled OS and middleware patching for managed cloud servers.",
+      "searchNames": [
+        "cloud patching"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Antivirus and EDR for Cloud VMs",
+      "description": "Deploy endpoint protection on cloud virtual machines.",
+      "searchNames": [
+        "cloud vm security"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "WAF Setup for Public Applications",
+      "description": "Configure a web application firewall in front of public sites and APIs.",
+      "searchNames": [
+        "waf"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "DDoS Protection Enablement",
+      "description": "Enable provider DDoS protection and alerting for public endpoints.",
+      "searchNames": [
+        "ddos protection"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998316",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Identity Federation with Cloud Apps",
+      "description": "Federate corporate identity to cloud consoles and SaaS apps.",
+      "searchNames": [
+        "cloud sso"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Shared Hosting to VPS Upgrade",
+      "description": "Move a growing website from shared hosting to a managed VPS.",
+      "searchNames": [
+        "vps upgrade"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mail Server to Cloud Mail Migration",
+      "description": "Retire an on-premise mail server after cloud mailbox cutover.",
+      "searchNames": [
+        "exchange migration"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 240,
+      "visitLocation": "BOTH",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Cloud Print and Scan Workflow",
+      "description": "Set up scan-to-cloud and print workflows for a distributed office.",
+      "searchNames": [
+        "cloud print"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "998315",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Monthly Cloud Billing Reconciliation",
+      "description": "Reconcile provider invoices, tags and cost centres for finance.",
+      "searchNames": [
+        "cloud billing"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Capacity Planning for Cloud Growth",
+      "description": "Forecast compute and storage needs for the next two quarters.",
+      "searchNames": [
+        "capacity planning"
+      ],
+      "categories": [
+        "IT Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "ONLINE",
+      "sacCode": "998313",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

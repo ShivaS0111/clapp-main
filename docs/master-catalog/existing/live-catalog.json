@@ -1,0 +1,6513 @@
+{
+  "exportedFrom": "local clapp database",
+  "businessTypes": [
+    {
+      "id": 1,
+      "businessName": "Retail Store",
+      "description": "A place that sells goods directly to consumers.",
+      "status": 1
+    },
+    {
+      "id": 2,
+      "businessName": "E-Commerce Platform",
+      "description": "Online marketplace for buying and selling products.",
+      "status": 1
+    },
+    {
+      "id": 3,
+      "businessName": "Supermarket",
+      "description": "Large retail store offering diverse consumer goods.",
+      "status": 1
+    },
+    {
+      "id": 4,
+      "businessName": "Shopping Mall",
+      "description": "Multi-store shopping center with various retailers.",
+      "status": 1
+    },
+    {
+      "id": 5,
+      "businessName": "Department Store",
+      "description": "Large store divided into multiple departments.",
+      "status": 1
+    },
+    {
+      "id": 6,
+      "businessName": "Restaurant",
+      "description": "An establishment where meals are prepared and served to customers.",
+      "status": 1
+    },
+    {
+      "id": 7,
+      "businessName": "Cafe & Coffee Shop",
+      "description": "Serves beverages and light food items.",
+      "status": 1
+    },
+    {
+      "id": 8,
+      "businessName": "Fast Food Chain",
+      "description": "Quick service restaurant with standardized menu.",
+      "status": 1
+    },
+    {
+      "id": 9,
+      "businessName": "Bakery",
+      "description": "Produces and sells baked goods and pastries.",
+      "status": 1
+    },
+    {
+      "id": 10,
+      "businessName": "Pizzeria",
+      "description": "Specializes in pizza preparation and delivery.",
+      "status": 1
+    },
+    {
+      "id": 11,
+      "businessName": "Ice Cream Parlor",
+      "description": "Serves ice cream and frozen desserts.",
+      "status": 1
+    },
+    {
+      "id": 12,
+      "businessName": "Bar & Pub",
+      "description": "Serves alcoholic beverages and food.",
+      "status": 1
+    },
+    {
+      "id": 13,
+      "businessName": "Food Truck",
+      "description": "Mobile food service operating from vehicle.",
+      "status": 1
+    },
+    {
+      "id": 14,
+      "businessName": "Catering Service",
+      "description": "Provides food service for events and functions.",
+      "status": 1
+    },
+    {
+      "id": 15,
+      "businessName": "Bakery & Confectionery",
+      "description": "Bakes and sells cakes, bread, and sweets.",
+      "status": 1
+    },
+    {
+      "id": 16,
+      "businessName": "IT Services",
+      "description": "A business offering technology solutions, support, and consulting.",
+      "status": 1
+    },
+    {
+      "id": 17,
+      "businessName": "Software Development",
+      "description": "Develops custom software and applications.",
+      "status": 1
+    },
+    {
+      "id": 18,
+      "businessName": "Web Design Agency",
+      "description": "Creates and maintains websites for businesses.",
+      "status": 1
+    },
+    {
+      "id": 19,
+      "businessName": "Digital Marketing Agency",
+      "description": "Provides online marketing and advertising services.",
+      "status": 1
+    },
+    {
+      "id": 20,
+      "businessName": "Data Analytics Firm",
+      "description": "Analyzes data to provide business insights.",
+      "status": 1
+    },
+    {
+      "id": 21,
+      "businessName": "Cybersecurity Services",
+      "description": "Protects businesses from digital threats.",
+      "status": 1
+    },
+    {
+      "id": 22,
+      "businessName": "Cloud Services Provider",
+      "description": "Offers cloud computing and storage solutions.",
+      "status": 1
+    },
+    {
+      "id": 23,
+      "businessName": "Construction",
+      "description": "A business involved in building infrastructure, homes, and commercial properties.",
+      "status": 1
+    },
+    {
+      "id": 24,
+      "businessName": "Real Estate",
+      "description": "Deals with buying, selling, and managing properties.",
+      "status": 1
+    },
+    {
+      "id": 25,
+      "businessName": "Property Management",
+      "description": "Manages rental properties and tenant relations.",
+      "status": 1
+    },
+    {
+      "id": 26,
+      "businessName": "Interior Design",
+      "description": "Designs interior spaces and provides furniture solutions.",
+      "status": 1
+    },
+    {
+      "id": 27,
+      "businessName": "Architecture Firm",
+      "description": "Designs buildings and structures.",
+      "status": 1
+    },
+    {
+      "id": 28,
+      "businessName": "Home Renovation",
+      "description": "Renovates and remodels residential properties.",
+      "status": 1
+    },
+    {
+      "id": 29,
+      "businessName": "Commercial Real Estate",
+      "description": "Focuses on commercial property transactions.",
+      "status": 1
+    },
+    {
+      "id": 30,
+      "businessName": "Real Estate Brokerage",
+      "description": "Acts as intermediary for property sales and purchases.",
+      "status": 1
+    },
+    {
+      "id": 31,
+      "businessName": "Healthcare Clinic",
+      "description": "Provides medical services to patients on an outpatient basis.",
+      "status": 1
+    },
+    {
+      "id": 32,
+      "businessName": "Hospital",
+      "description": "Provides comprehensive medical and surgical services.",
+      "status": 1
+    },
+    {
+      "id": 33,
+      "businessName": "Dental Clinic",
+      "description": "Provides dental care and orthodontic services.",
+      "status": 1
+    },
+    {
+      "id": 34,
+      "businessName": "Opticals Store",
+      "description": "Sells eyeglasses, contact lenses, and eye care products.",
+      "status": 1
+    },
+    {
+      "id": 35,
+      "businessName": "Pharmacy",
+      "description": "Dispenses medicines and health products.",
+      "status": 1
+    },
+    {
+      "id": 36,
+      "businessName": "Fitness Center",
+      "description": "Provides gymnasium and fitness training facilities.",
+      "status": 1
+    },
+    {
+      "id": 37,
+      "businessName": "Yoga Studio",
+      "description": "Offers yoga classes and wellness programs.",
+      "status": 1
+    },
+    {
+      "id": 38,
+      "businessName": "Spa & Salon",
+      "description": "Provides beauty, wellness, and relaxation services.",
+      "status": 1
+    },
+    {
+      "id": 39,
+      "businessName": "Therapy Center",
+      "description": "Offers mental health and therapeutic services.",
+      "status": 1
+    },
+    {
+      "id": 40,
+      "businessName": "Wellness Retreat",
+      "description": "Provides holistic health and wellness programs.",
+      "status": 1
+    },
+    {
+      "id": 41,
+      "businessName": "Education & Training",
+      "description": "Offers educational courses and professional training.",
+      "status": 1
+    },
+    {
+      "id": 42,
+      "businessName": "School",
+      "description": "Provides primary and secondary education.",
+      "status": 1
+    },
+    {
+      "id": 43,
+      "businessName": "College/University",
+      "description": "Offers higher education and degree programs.",
+      "status": 1
+    },
+    {
+      "id": 44,
+      "businessName": "Coaching Center",
+      "description": "Provides test preparation and academic tutoring.",
+      "status": 1
+    },
+    {
+      "id": 45,
+      "businessName": "Online Course Platform",
+      "description": "Offers digital courses and e-learning.",
+      "status": 1
+    },
+    {
+      "id": 46,
+      "businessName": "Skill Development Center",
+      "description": "Trains in professional and technical skills.",
+      "status": 1
+    },
+    {
+      "id": 47,
+      "businessName": "Language Institute",
+      "description": "Teaches foreign languages and communication.",
+      "status": 1
+    },
+    {
+      "id": 48,
+      "businessName": "Music Academy",
+      "description": "Provides music lessons and training.",
+      "status": 1
+    },
+    {
+      "id": 49,
+      "businessName": "Logistics & Transportation",
+      "description": "Handles the movement of goods and people from one place to another.",
+      "status": 1
+    },
+    {
+      "id": 50,
+      "businessName": "Taxi Service",
+      "description": "Provides passenger transportation services.",
+      "status": 1
+    },
+    {
+      "id": 51,
+      "businessName": "Courier Service",
+      "description": "Delivers packages and documents.",
+      "status": 1
+    },
+    {
+      "id": 52,
+      "businessName": "Shipping Company",
+      "description": "Transports cargo via sea and air.",
+      "status": 1
+    },
+    {
+      "id": 53,
+      "businessName": "Warehouse Management",
+      "description": "Manages storage and distribution facilities.",
+      "status": 1
+    },
+    {
+      "id": 54,
+      "businessName": "Car Rental",
+      "description": "Rents vehicles to customers.",
+      "status": 1
+    },
+    {
+      "id": 55,
+      "businessName": "Moving & Relocation",
+      "description": "Assists in household and office relocations.",
+      "status": 1
+    },
+    {
+      "id": 56,
+      "businessName": "Public Transportation",
+      "description": "Operates buses, trains, or metro services.",
+      "status": 1
+    },
+    {
+      "id": 57,
+      "businessName": "Financial Services",
+      "description": "Provides banking, investment, insurance, and other money-related services.",
+      "status": 1
+    },
+    {
+      "id": 58,
+      "businessName": "Bank",
+      "description": "Provides banking and financial products.",
+      "status": 1
+    },
+    {
+      "id": 59,
+      "businessName": "Insurance Company",
+      "description": "Offers insurance products and coverage.",
+      "status": 1
+    },
+    {
+      "id": 60,
+      "businessName": "Investment Firm",
+      "description": "Manages investments and portfolios.",
+      "status": 1
+    },
+    {
+      "id": 61,
+      "businessName": "Financial Advisory",
+      "description": "Provides financial planning and advice.",
+      "status": 1
+    },
+    {
+      "id": 62,
+      "businessName": "Stock Brokerage",
+      "description": "Facilitates buying and selling of stocks.",
+      "status": 1
+    },
+    {
+      "id": 63,
+      "businessName": "Microfinance",
+      "description": "Provides small loans to entrepreneurs.",
+      "status": 1
+    },
+    {
+      "id": 64,
+      "businessName": "Accounting Firm",
+      "description": "Provides bookkeeping and tax services.",
+      "status": 1
+    },
+    {
+      "id": 65,
+      "businessName": "Loan Agency",
+      "description": "Provides personal and business loans.",
+      "status": 1
+    },
+    {
+      "id": 66,
+      "businessName": "Entertainment",
+      "description": "Produces and distributes content for leisure, including movies, music, and events.",
+      "status": 1
+    },
+    {
+      "id": 67,
+      "businessName": "Movie Theater",
+      "description": "Shows films to audiences.",
+      "status": 1
+    },
+    {
+      "id": 68,
+      "businessName": "Music Production",
+      "description": "Records and produces music albums.",
+      "status": 1
+    },
+    {
+      "id": 69,
+      "businessName": "Event Management",
+      "description": "Organizes and manages events and conferences.",
+      "status": 1
+    },
+    {
+      "id": 70,
+      "businessName": "Gaming Studio",
+      "description": "Develops video games.",
+      "status": 1
+    },
+    {
+      "id": 71,
+      "businessName": "Broadcasting Company",
+      "description": "Produces and broadcasts TV and radio content.",
+      "status": 1
+    },
+    {
+      "id": 72,
+      "businessName": "Amusement Park",
+      "description": "Operates rides and entertainment attractions.",
+      "status": 1
+    },
+    {
+      "id": 73,
+      "businessName": "Concert Venue",
+      "description": "Hosts live music performances.",
+      "status": 1
+    },
+    {
+      "id": 74,
+      "businessName": "Theater",
+      "description": "Produces and stages theatrical performances.",
+      "status": 1
+    },
+    {
+      "id": 75,
+      "businessName": "Streaming Service",
+      "description": "Provides on-demand video and audio content.",
+      "status": 1
+    },
+    {
+      "id": 76,
+      "businessName": "Bike Mechanic Services",
+      "description": "Repairs and maintains motorcycles and bicycles.",
+      "status": 1
+    },
+    {
+      "id": 77,
+      "businessName": "Car Service Center",
+      "description": "Repairs and maintains automobiles.",
+      "status": 1
+    },
+    {
+      "id": 78,
+      "businessName": "Electrical Services",
+      "description": "Provides electrical installation and repair.",
+      "status": 1
+    },
+    {
+      "id": 79,
+      "businessName": "Plumbing Services",
+      "description": "Handles water supply and drainage systems.",
+      "status": 1
+    },
+    {
+      "id": 80,
+      "businessName": "Cleaning Services",
+      "description": "Provides residential and commercial cleaning.",
+      "status": 1
+    },
+    {
+      "id": 81,
+      "businessName": "Laundry Service",
+      "description": "Washes and irons clothes for customers.",
+      "status": 1
+    },
+    {
+      "id": 82,
+      "businessName": "Pest Control",
+      "description": "Controls and eliminates pests.",
+      "status": 1
+    },
+    {
+      "id": 83,
+      "businessName": "Security Services",
+      "description": "Provides security and surveillance.",
+      "status": 1
+    },
+    {
+      "id": 84,
+      "businessName": "Landscaping",
+      "description": "Designs and maintains outdoor spaces.",
+      "status": 1
+    },
+    {
+      "id": 85,
+      "businessName": "Printing Services",
+      "description": "Prints documents, brochures, and banners.",
+      "status": 1
+    },
+    {
+      "id": 86,
+      "businessName": "Clothing Store",
+      "description": "Sells apparel and fashion items.",
+      "status": 1
+    },
+    {
+      "id": 87,
+      "businessName": "Shoe Store",
+      "description": "Specializes in footwear sales.",
+      "status": 1
+    },
+    {
+      "id": 88,
+      "businessName": "Jewelry Store",
+      "description": "Sells jewelry and accessories.",
+      "status": 1
+    },
+    {
+      "id": 89,
+      "businessName": "Tailor Shop",
+      "description": "Provides custom clothing alteration and tailoring.",
+      "status": 1
+    },
+    {
+      "id": 90,
+      "businessName": "Fashion Design Studio",
+      "description": "Designs and creates custom fashion.",
+      "status": 1
+    },
+    {
+      "id": 91,
+      "businessName": "Fabric Store",
+      "description": "Sells textiles and fabric materials.",
+      "status": 1
+    },
+    {
+      "id": 92,
+      "businessName": "Accessories Boutique",
+      "description": "Sells fashion accessories and accessories.",
+      "status": 1
+    },
+    {
+      "id": 93,
+      "businessName": "Fitness Training",
+      "description": "Personalized workout plans and diet consulting.",
+      "status": 1
+    },
+    {
+      "id": 94,
+      "businessName": "Personal Training Studio",
+      "description": "Offers one-on-one fitness coaching.",
+      "status": 1
+    },
+    {
+      "id": 95,
+      "businessName": "CrossFit Box",
+      "description": "Specializes in CrossFit training programs.",
+      "status": 1
+    },
+    {
+      "id": 96,
+      "businessName": "Swimming Pool",
+      "description": "Operates swimming and water fitness facility.",
+      "status": 1
+    },
+    {
+      "id": 97,
+      "businessName": "Boxing Gym",
+      "description": "Provides boxing training and equipment.",
+      "status": 1
+    },
+    {
+      "id": 98,
+      "businessName": "Hotel",
+      "description": "Provides lodging and accommodation services.",
+      "status": 1
+    },
+    {
+      "id": 99,
+      "businessName": "Hostel",
+      "description": "Budget accommodation for travelers.",
+      "status": 1
+    },
+    {
+      "id": 100,
+      "businessName": "Resort",
+      "description": "Luxury vacation destination with amenities.",
+      "status": 1
+    },
+    {
+      "id": 101,
+      "businessName": "Bed & Breakfast",
+      "description": "Provides lodging with breakfast service.",
+      "status": 1
+    },
+    {
+      "id": 102,
+      "businessName": "Apartment Rental",
+      "description": "Rents furnished apartments to customers.",
+      "status": 1
+    },
+    {
+      "id": 103,
+      "businessName": "Camping Ground",
+      "description": "Provides camping and outdoor accommodation.",
+      "status": 1
+    },
+    {
+      "id": 104,
+      "businessName": "Manufacturing",
+      "description": "Produces goods from raw materials.",
+      "status": 1
+    },
+    {
+      "id": 105,
+      "businessName": "Textile Mill",
+      "description": "Manufactures fabric and textiles.",
+      "status": 1
+    },
+    {
+      "id": 106,
+      "businessName": "Food Processing",
+      "description": "Processes and packages food products.",
+      "status": 1
+    },
+    {
+      "id": 107,
+      "businessName": "Pharmaceutical",
+      "description": "Manufactures medicines and drugs.",
+      "status": 1
+    },
+    {
+      "id": 108,
+      "businessName": "Electronics Manufacturing",
+      "description": "Manufactures electronic components and devices.",
+      "status": 1
+    },
+    {
+      "id": 109,
+      "businessName": "Furniture Manufacturing",
+      "description": "Manufactures furniture and wood products.",
+      "status": 1
+    },
+    {
+      "id": 110,
+      "businessName": "Plastic Manufacturing",
+      "description": "Manufactures plastic products and components.",
+      "status": 1
+    },
+    {
+      "id": 111,
+      "businessName": "Opticals",
+      "description": "Sells eyeglasses, lenses, and vision care products.",
+      "status": 1
+    },
+    {
+      "id": 112,
+      "businessName": "Optometry Clinic",
+      "description": "Provides eye examinations and corrective lenses.",
+      "status": 1
+    },
+    {
+      "id": 113,
+      "businessName": "Contact Lens Provider",
+      "description": "Specializes in contact lens sales and services.",
+      "status": 1
+    },
+    {
+      "id": 114,
+      "businessName": "Agriculture",
+      "description": "Grows crops and raises livestock.",
+      "status": 1
+    },
+    {
+      "id": 115,
+      "businessName": "Organic Farm",
+      "description": "Produces organic crops without synthetic inputs.",
+      "status": 1
+    },
+    {
+      "id": 116,
+      "businessName": "Nursery",
+      "description": "Grows and sells plants and seeds.",
+      "status": 1
+    },
+    {
+      "id": 117,
+      "businessName": "Animal Feed Supplier",
+      "description": "Provides feed for livestock and pets.",
+      "status": 1
+    },
+    {
+      "id": 118,
+      "businessName": "Dairy Farm",
+      "description": "Produces milk and dairy products.",
+      "status": 1
+    },
+    {
+      "id": 119,
+      "businessName": "Poultry Farm",
+      "description": "Raises poultry for eggs and meat.",
+      "status": 1
+    },
+    {
+      "id": 120,
+      "businessName": "Agricultural Equipment Supplier",
+      "description": "Sells farming tools and machinery.",
+      "status": 1
+    },
+    {
+      "id": 121,
+      "businessName": "Law Firm",
+      "description": "Provides legal advice and representation.",
+      "status": 1
+    },
+    {
+      "id": 122,
+      "businessName": "Consulting Firm",
+      "description": "Provides business consulting services.",
+      "status": 1
+    },
+    {
+      "id": 123,
+      "businessName": "Tax Consultant",
+      "description": "Advises on tax planning and compliance.",
+      "status": 1
+    },
+    {
+      "id": 124,
+      "businessName": "Human Resources",
+      "description": "Provides HR consulting and recruitment.",
+      "status": 1
+    },
+    {
+      "id": 125,
+      "businessName": "Audit Firm",
+      "description": "Conducts financial and compliance audits.",
+      "status": 0
+    },
+    {
+      "id": 126,
+      "businessName": "Immigration Services",
+      "description": "Assists with visa and immigration matters.",
+      "status": 1
+    },
+    {
+      "id": 127,
+      "businessName": "Patent Agency",
+      "description": "Helps register and protect intellectual property.",
+      "status": 1
+    },
+    {
+      "id": 128,
+      "businessName": "Corporate Advisory",
+      "description": "Advises on business strategy and mergers.",
+      "status": 1
+    },
+    {
+      "id": 129,
+      "businessName": "Ladies Corner & Boutique",
+      "description": "Ladies retail for cosmetics, jewellery, hair accessories and boutique services",
+      "status": 0
+    }
+  ],
+  "categories": [
+    {
+      "id": 1,
+      "name": "Electronics",
+      "parentId": null
+    },
+    {
+      "id": 2,
+      "name": "Fashion",
+      "parentId": null
+    },
+    {
+      "id": 3,
+      "name": "Home & Kitchen",
+      "parentId": null
+    },
+    {
+      "id": 4,
+      "name": "Sports & Outdoors",
+      "parentId": null
+    },
+    {
+      "id": 5,
+      "name": "Books & Stationery",
+      "parentId": null
+    },
+    {
+      "id": 6,
+      "name": "Automotive",
+      "parentId": null
+    },
+    {
+      "id": 7,
+      "name": "Toys & Games",
+      "parentId": null
+    },
+    {
+      "id": 8,
+      "name": "Beauty & Personal Care",
+      "parentId": null
+    },
+    {
+      "id": 9,
+      "name": "Health & Wellness",
+      "parentId": null
+    },
+    {
+      "id": 10,
+      "name": "Grocery & Gourmet",
+      "parentId": null
+    },
+    {
+      "id": 11,
+      "name": "Jewelry",
+      "parentId": null
+    },
+    {
+      "id": 12,
+      "name": "Baby Products",
+      "parentId": null
+    },
+    {
+      "id": 13,
+      "name": "Pet Supplies",
+      "parentId": null
+    },
+    {
+      "id": 14,
+      "name": "Garden & Tools",
+      "parentId": null
+    },
+    {
+      "id": 15,
+      "name": "Office Supplies",
+      "parentId": null
+    },
+    {
+      "id": 16,
+      "name": "Music Instruments",
+      "parentId": null
+    },
+    {
+      "id": 17,
+      "name": "Movies & Entertainment",
+      "parentId": null
+    },
+    {
+      "id": 18,
+      "name": "Industrial Supplies",
+      "parentId": null
+    },
+    {
+      "id": 19,
+      "name": "Travel & Luggage",
+      "parentId": null
+    },
+    {
+      "id": 20,
+      "name": "Software",
+      "parentId": null
+    },
+    {
+      "id": 21,
+      "name": "Mobiles",
+      "parentId": 1
+    },
+    {
+      "id": 22,
+      "name": "Laptops",
+      "parentId": 1
+    },
+    {
+      "id": 23,
+      "name": "Cameras",
+      "parentId": 1
+    },
+    {
+      "id": 24,
+      "name": "Audio Devices",
+      "parentId": 1
+    },
+    {
+      "id": 25,
+      "name": "Wearables",
+      "parentId": 1
+    },
+    {
+      "id": 26,
+      "name": "Gaming Consoles",
+      "parentId": 1
+    },
+    {
+      "id": 27,
+      "name": "Smart Home Devices",
+      "parentId": 1
+    },
+    {
+      "id": 28,
+      "name": "Accessories",
+      "parentId": 1
+    },
+    {
+      "id": 73,
+      "name": "Furniture",
+      "parentId": 3
+    },
+    {
+      "id": 74,
+      "name": "Decor",
+      "parentId": 3
+    },
+    {
+      "id": 75,
+      "name": "Kitchenware",
+      "parentId": 3
+    },
+    {
+      "id": 76,
+      "name": "Appliances",
+      "parentId": 3
+    },
+    {
+      "id": 77,
+      "name": "Storage",
+      "parentId": 3
+    },
+    {
+      "id": 78,
+      "name": "Sofas",
+      "parentId": 73
+    },
+    {
+      "id": 79,
+      "name": "Beds",
+      "parentId": 73
+    },
+    {
+      "id": 80,
+      "name": "Tables",
+      "parentId": 73
+    },
+    {
+      "id": 81,
+      "name": "Chairs",
+      "parentId": 73
+    },
+    {
+      "id": 82,
+      "name": "Wardrobes",
+      "parentId": 73
+    },
+    {
+      "id": 83,
+      "name": "Wall Art",
+      "parentId": 74
+    },
+    {
+      "id": 84,
+      "name": "Clocks",
+      "parentId": 74
+    },
+    {
+      "id": 85,
+      "name": "Lamps",
+      "parentId": 74
+    },
+    {
+      "id": 86,
+      "name": "Curtains",
+      "parentId": 74
+    },
+    {
+      "id": 87,
+      "name": "Rugs",
+      "parentId": 74
+    },
+    {
+      "id": 88,
+      "name": "Vases",
+      "parentId": 74
+    },
+    {
+      "id": 89,
+      "name": "Cookware",
+      "parentId": 75
+    },
+    {
+      "id": 90,
+      "name": "Dinner Sets",
+      "parentId": 75
+    },
+    {
+      "id": 91,
+      "name": "Cutlery",
+      "parentId": 75
+    },
+    {
+      "id": 92,
+      "name": "Storage Containers",
+      "parentId": 75
+    },
+    {
+      "id": 93,
+      "name": "Utensils",
+      "parentId": 75
+    },
+    {
+      "id": 94,
+      "name": "Refrigerators",
+      "parentId": 76
+    },
+    {
+      "id": 95,
+      "name": "Washing Machines",
+      "parentId": 76
+    },
+    {
+      "id": 96,
+      "name": "Microwaves",
+      "parentId": 76
+    },
+    {
+      "id": 97,
+      "name": "Blenders",
+      "parentId": 76
+    },
+    {
+      "id": 98,
+      "name": "Vacuum Cleaners",
+      "parentId": 76
+    },
+    {
+      "id": 99,
+      "name": "Fitness Equipment",
+      "parentId": 4
+    },
+    {
+      "id": 100,
+      "name": "Outdoor Gear",
+      "parentId": 4
+    },
+    {
+      "id": 101,
+      "name": "Team Sports",
+      "parentId": 4
+    },
+    {
+      "id": 102,
+      "name": "Cycling",
+      "parentId": 4
+    },
+    {
+      "id": 103,
+      "name": "Camping & Hiking",
+      "parentId": 4
+    },
+    {
+      "id": 104,
+      "name": "Treadmills",
+      "parentId": 99
+    },
+    {
+      "id": 105,
+      "name": "Dumbbells",
+      "parentId": 99
+    },
+    {
+      "id": 106,
+      "name": "Yoga Mats",
+      "parentId": 99
+    },
+    {
+      "id": 107,
+      "name": "Resistance Bands",
+      "parentId": 99
+    },
+    {
+      "id": 108,
+      "name": "Cricket",
+      "parentId": 101
+    },
+    {
+      "id": 109,
+      "name": "Football",
+      "parentId": 101
+    },
+    {
+      "id": 110,
+      "name": "Basketball",
+      "parentId": 101
+    },
+    {
+      "id": 111,
+      "name": "Badminton",
+      "parentId": 101
+    },
+    {
+      "id": 112,
+      "name": "Cricket Bats",
+      "parentId": 108
+    },
+    {
+      "id": 113,
+      "name": "Cricket Balls",
+      "parentId": 108
+    },
+    {
+      "id": 114,
+      "name": "Football Shoes",
+      "parentId": 109
+    },
+    {
+      "id": 115,
+      "name": "Goalkeeper Gloves",
+      "parentId": 109
+    },
+    {
+      "id": 116,
+      "name": "Basketballs",
+      "parentId": 110
+    },
+    {
+      "id": 117,
+      "name": "Badminton Rackets",
+      "parentId": 111
+    },
+    {
+      "id": 118,
+      "name": "Shuttlecocks",
+      "parentId": 111
+    },
+    {
+      "id": 119,
+      "name": "Books",
+      "parentId": 5
+    },
+    {
+      "id": 120,
+      "name": "Notebooks",
+      "parentId": 5
+    },
+    {
+      "id": 121,
+      "name": "Art Supplies",
+      "parentId": 5
+    },
+    {
+      "id": 122,
+      "name": "Office Essentials",
+      "parentId": 5
+    },
+    {
+      "id": 123,
+      "name": "Fiction",
+      "parentId": 119
+    },
+    {
+      "id": 124,
+      "name": "Non-Fiction",
+      "parentId": 119
+    },
+    {
+      "id": 125,
+      "name": "Comics",
+      "parentId": 119
+    },
+    {
+      "id": 126,
+      "name": "Educational",
+      "parentId": 119
+    },
+    {
+      "id": 127,
+      "name": "Children",
+      "parentId": 119
+    },
+    {
+      "id": 128,
+      "name": "Car Accessories",
+      "parentId": 6
+    },
+    {
+      "id": 129,
+      "name": "Bike Accessories",
+      "parentId": 6
+    },
+    {
+      "id": 130,
+      "name": "Oils & Fluids",
+      "parentId": 6
+    },
+    {
+      "id": 131,
+      "name": "Tyres",
+      "parentId": 6
+    },
+    {
+      "id": 132,
+      "name": "Cleaning Kits",
+      "parentId": 6
+    },
+    {
+      "id": 133,
+      "name": "Skincare",
+      "parentId": 8
+    },
+    {
+      "id": 134,
+      "name": "Haircare",
+      "parentId": 8
+    },
+    {
+      "id": 135,
+      "name": "Fragrances",
+      "parentId": 8
+    },
+    {
+      "id": 136,
+      "name": "Bath & Body",
+      "parentId": 8
+    },
+    {
+      "id": 137,
+      "name": "Beverages",
+      "parentId": 10
+    },
+    {
+      "id": 138,
+      "name": "Snacks",
+      "parentId": 10
+    },
+    {
+      "id": 139,
+      "name": "Dairy Products",
+      "parentId": 10
+    },
+    {
+      "id": 140,
+      "name": "Cooking Essentials",
+      "parentId": 10
+    },
+    {
+      "id": 141,
+      "name": "Organic Food",
+      "parentId": 10
+    },
+    {
+      "id": 142,
+      "name": "Gold Jewelry",
+      "parentId": 11
+    },
+    {
+      "id": 143,
+      "name": "Silver Jewelry",
+      "parentId": 11
+    },
+    {
+      "id": 144,
+      "name": "Diamond Jewelry",
+      "parentId": 11
+    },
+    {
+      "id": 145,
+      "name": "Fashion Jewelry",
+      "parentId": 11
+    },
+    {
+      "id": 146,
+      "name": "Dog Supplies",
+      "parentId": 13
+    },
+    {
+      "id": 147,
+      "name": "Cat Supplies",
+      "parentId": 13
+    },
+    {
+      "id": 148,
+      "name": "Fish Supplies",
+      "parentId": 13
+    },
+    {
+      "id": 149,
+      "name": "Bird Supplies",
+      "parentId": 13
+    },
+    {
+      "id": 150,
+      "name": "Suitcases",
+      "parentId": 19
+    },
+    {
+      "id": 151,
+      "name": "Backpacks",
+      "parentId": 19
+    },
+    {
+      "id": 152,
+      "name": "Travel Accessories",
+      "parentId": 19
+    },
+    {
+      "id": 153,
+      "name": "Duffel Bags",
+      "parentId": 19
+    },
+    {
+      "id": 154,
+      "name": "Operating Systems",
+      "parentId": 20
+    },
+    {
+      "id": 155,
+      "name": "Office Suites",
+      "parentId": 20
+    },
+    {
+      "id": 156,
+      "name": "Security Software",
+      "parentId": 20
+    },
+    {
+      "id": 157,
+      "name": "Development Tools",
+      "parentId": 20
+    },
+    {
+      "id": 158,
+      "name": "Plants & Seeds",
+      "parentId": 14
+    },
+    {
+      "id": 159,
+      "name": "Gardening Tools",
+      "parentId": 14
+    },
+    {
+      "id": 160,
+      "name": "Outdoor Furniture",
+      "parentId": 14
+    },
+    {
+      "id": 161,
+      "name": "Lawn Care",
+      "parentId": 14
+    },
+    {
+      "id": 162,
+      "name": "Planters",
+      "parentId": 14
+    },
+    {
+      "id": 163,
+      "name": "Guitars",
+      "parentId": 16
+    },
+    {
+      "id": 164,
+      "name": "Keyboards",
+      "parentId": 16
+    },
+    {
+      "id": 165,
+      "name": "Drums",
+      "parentId": 16
+    },
+    {
+      "id": 166,
+      "name": "Microphones",
+      "parentId": 16
+    },
+    {
+      "id": 167,
+      "name": "DJ Equipment",
+      "parentId": 16
+    },
+    {
+      "id": 168,
+      "name": "Diapers",
+      "parentId": 12
+    },
+    {
+      "id": 169,
+      "name": "Baby Food",
+      "parentId": 12
+    },
+    {
+      "id": 170,
+      "name": "Toys",
+      "parentId": 12
+    },
+    {
+      "id": 171,
+      "name": "Strollers",
+      "parentId": 12
+    },
+    {
+      "id": 172,
+      "name": "Clothing",
+      "parentId": 12
+    },
+    {
+      "id": 173,
+      "name": "Supplements",
+      "parentId": 9
+    },
+    {
+      "id": 174,
+      "name": "Medical Equipment",
+      "parentId": 9
+    },
+    {
+      "id": 175,
+      "name": "Personal Hygiene",
+      "parentId": 9
+    },
+    {
+      "id": 176,
+      "name": "First Aid",
+      "parentId": 9
+    },
+    {
+      "id": 177,
+      "name": "Fitness Nutrition",
+      "parentId": 9
+    },
+    {
+      "id": 178,
+      "name": "Action Figures",
+      "parentId": 7
+    },
+    {
+      "id": 179,
+      "name": "Board Games",
+      "parentId": 7
+    },
+    {
+      "id": 180,
+      "name": "Educational Toys",
+      "parentId": 7
+    },
+    {
+      "id": 181,
+      "name": "Outdoor Toys",
+      "parentId": 7
+    },
+    {
+      "id": 182,
+      "name": "Puzzles",
+      "parentId": 7
+    },
+    {
+      "id": 183,
+      "name": "Dolls",
+      "parentId": 7
+    },
+    {
+      "id": 184,
+      "name": "Safety Equipment",
+      "parentId": 18
+    },
+    {
+      "id": 185,
+      "name": "Power Tools",
+      "parentId": 18
+    },
+    {
+      "id": 186,
+      "name": "Electrical Supplies",
+      "parentId": 18
+    },
+    {
+      "id": 187,
+      "name": "Fasteners",
+      "parentId": 18
+    },
+    {
+      "id": 188,
+      "name": "Hand Tools",
+      "parentId": 18
+    },
+    {
+      "id": 189,
+      "name": "DVDs",
+      "parentId": 17
+    },
+    {
+      "id": 190,
+      "name": "Blu-Ray",
+      "parentId": 17
+    },
+    {
+      "id": 191,
+      "name": "Merchandise",
+      "parentId": 17
+    },
+    {
+      "id": 192,
+      "name": "Collectibles",
+      "parentId": 17
+    },
+    {
+      "id": 193,
+      "name": "Notebooks",
+      "parentId": 15
+    },
+    {
+      "id": 194,
+      "name": "Pens & Pencils",
+      "parentId": 15
+    },
+    {
+      "id": 195,
+      "name": "Folders",
+      "parentId": 15
+    },
+    {
+      "id": 196,
+      "name": "Desk Accessories",
+      "parentId": 15
+    },
+    {
+      "id": 197,
+      "name": "Paper",
+      "parentId": 15
+    },
+    {
+      "id": 198,
+      "name": "Envelopes",
+      "parentId": 15
+    },
+    {
+      "id": 199,
+      "name": "Food",
+      "parentId": null
+    },
+    {
+      "id": 201,
+      "name": "Thorough Category",
+      "parentId": null
+    },
+    {
+      "id": 213,
+      "name": "Hair Accessories",
+      "parentId": null
+    },
+    {
+      "id": 214,
+      "name": "Daily Use Essentials",
+      "parentId": null
+    },
+    {
+      "id": 215,
+      "name": "Skincare and Personal Care",
+      "parentId": null
+    },
+    {
+      "id": 216,
+      "name": "Makeup Products",
+      "parentId": null
+    },
+    {
+      "id": 217,
+      "name": "Jewellery",
+      "parentId": null
+    },
+    {
+      "id": 218,
+      "name": "Bangles",
+      "parentId": null
+    },
+    {
+      "id": 219,
+      "name": "Traditional Hair Jewellery",
+      "parentId": null
+    },
+    {
+      "id": 220,
+      "name": "Bags and Fashion Accessories",
+      "parentId": null
+    },
+    {
+      "id": 221,
+      "name": "Boutique Services",
+      "parentId": null
+    },
+    {
+      "id": 222,
+      "name": "Hair Rubber Bands",
+      "parentId": 213
+    },
+    {
+      "id": 223,
+      "name": "Tic-Tac Hair Clips",
+      "parentId": 213
+    },
+    {
+      "id": 224,
+      "name": "Hair Clutches",
+      "parentId": 213
+    },
+    {
+      "id": 225,
+      "name": "Designer Hair Clips",
+      "parentId": 213
+    },
+    {
+      "id": 226,
+      "name": "Black Hair Pins",
+      "parentId": 213
+    },
+    {
+      "id": 227,
+      "name": "Bobby Pins",
+      "parentId": 213
+    },
+    {
+      "id": 228,
+      "name": "Bobby Pins",
+      "parentId": 219
+    },
+    {
+      "id": 229,
+      "name": "U-Pins",
+      "parentId": 213
+    },
+    {
+      "id": 230,
+      "name": "U-Pins",
+      "parentId": 219
+    },
+    {
+      "id": 231,
+      "name": "Hair Bands – Small",
+      "parentId": 213
+    },
+    {
+      "id": 232,
+      "name": "Hair Bands – Black",
+      "parentId": 213
+    },
+    {
+      "id": 233,
+      "name": "Colourful Hair Bands",
+      "parentId": 213
+    },
+    {
+      "id": 234,
+      "name": "Scrunchies",
+      "parentId": 213
+    },
+    {
+      "id": 235,
+      "name": "Kids Hair Accessories",
+      "parentId": 213
+    },
+    {
+      "id": 236,
+      "name": "Jada Billalu",
+      "parentId": 213
+    },
+    {
+      "id": 237,
+      "name": "Jada Billalu",
+      "parentId": 219
+    },
+    {
+      "id": 238,
+      "name": "Savaralu",
+      "parentId": 213
+    },
+    {
+      "id": 239,
+      "name": "Savaralu",
+      "parentId": 219
+    },
+    {
+      "id": 240,
+      "name": "Hair Jewellery",
+      "parentId": 213
+    },
+    {
+      "id": 241,
+      "name": "Hair Jewellery",
+      "parentId": 219
+    },
+    {
+      "id": 242,
+      "name": "Surya Chandralu",
+      "parentId": 213
+    },
+    {
+      "id": 243,
+      "name": "Surya Chandralu",
+      "parentId": 219
+    },
+    {
+      "id": 244,
+      "name": "Maang Tikka",
+      "parentId": 213
+    },
+    {
+      "id": 245,
+      "name": "Maang Tikka",
+      "parentId": 219
+    },
+    {
+      "id": 246,
+      "name": "Small Combs",
+      "parentId": 214
+    },
+    {
+      "id": 247,
+      "name": "Large Combs",
+      "parentId": 214
+    },
+    {
+      "id": 248,
+      "name": "Wide-Tooth Combs",
+      "parentId": 214
+    },
+    {
+      "id": 249,
+      "name": "Small Mirrors",
+      "parentId": 214
+    },
+    {
+      "id": 250,
+      "name": "Large Mirrors",
+      "parentId": 214
+    },
+    {
+      "id": 251,
+      "name": "Regular Bindis",
+      "parentId": 214
+    },
+    {
+      "id": 252,
+      "name": "Fancy Bindis",
+      "parentId": 214
+    },
+    {
+      "id": 253,
+      "name": "Sindoor",
+      "parentId": 214
+    },
+    {
+      "id": 254,
+      "name": "Kumkum",
+      "parentId": 214
+    },
+    {
+      "id": 255,
+      "name": "Mehendi Cones",
+      "parentId": 214
+    },
+    {
+      "id": 256,
+      "name": "Safety Pins",
+      "parentId": 214
+    },
+    {
+      "id": 257,
+      "name": "Saree Pins",
+      "parentId": 214
+    },
+    {
+      "id": 258,
+      "name": "Nail Cutters",
+      "parentId": 214
+    },
+    {
+      "id": 259,
+      "name": "Nail Polish",
+      "parentId": 214
+    },
+    {
+      "id": 260,
+      "name": "Nail Polish Remover",
+      "parentId": 214
+    },
+    {
+      "id": 261,
+      "name": "Small Wallets",
+      "parentId": 214
+    },
+    {
+      "id": 262,
+      "name": "Face Wash",
+      "parentId": 215
+    },
+    {
+      "id": 263,
+      "name": "Face Cream",
+      "parentId": 215
+    },
+    {
+      "id": 264,
+      "name": "Moisturizer",
+      "parentId": 215
+    },
+    {
+      "id": 265,
+      "name": "Sunscreen",
+      "parentId": 215
+    },
+    {
+      "id": 266,
+      "name": "Body Lotion",
+      "parentId": 215
+    },
+    {
+      "id": 267,
+      "name": "Glow & Lovely",
+      "parentId": 215
+    },
+    {
+      "id": 268,
+      "name": "Lipstick",
+      "parentId": 216
+    },
+    {
+      "id": 269,
+      "name": "Lip Gloss",
+      "parentId": 216
+    },
+    {
+      "id": 270,
+      "name": "Lip Liner",
+      "parentId": 216
+    },
+    {
+      "id": 271,
+      "name": "Kajal",
+      "parentId": 216
+    },
+    {
+      "id": 272,
+      "name": "Eyeliner",
+      "parentId": 216
+    },
+    {
+      "id": 273,
+      "name": "Mascara",
+      "parentId": 216
+    },
+    {
+      "id": 274,
+      "name": "Foundation",
+      "parentId": 216
+    },
+    {
+      "id": 275,
+      "name": "Compact Powder",
+      "parentId": 216
+    },
+    {
+      "id": 276,
+      "name": "Concealer",
+      "parentId": 216
+    },
+    {
+      "id": 277,
+      "name": "Blush",
+      "parentId": 216
+    },
+    {
+      "id": 278,
+      "name": "Highlighter",
+      "parentId": 216
+    },
+    {
+      "id": 279,
+      "name": "Makeup Brushes",
+      "parentId": 216
+    },
+    {
+      "id": 280,
+      "name": "Makeup Sponges",
+      "parentId": 216
+    },
+    {
+      "id": 281,
+      "name": "Earrings",
+      "parentId": 217
+    },
+    {
+      "id": 282,
+      "name": "Jhumkas",
+      "parentId": 217
+    },
+    {
+      "id": 283,
+      "name": "Small Earrings / Tops",
+      "parentId": 217
+    },
+    {
+      "id": 284,
+      "name": "Necklaces",
+      "parentId": 217
+    },
+    {
+      "id": 285,
+      "name": "Chains",
+      "parentId": 217
+    },
+    {
+      "id": 286,
+      "name": "Black Bead Chains",
+      "parentId": 217
+    },
+    {
+      "id": 287,
+      "name": "Bracelets",
+      "parentId": 217
+    },
+    {
+      "id": 288,
+      "name": "Nose Pins",
+      "parentId": 217
+    },
+    {
+      "id": 289,
+      "name": "Septum Rings",
+      "parentId": 217
+    },
+    {
+      "id": 290,
+      "name": "Bugadi Earrings",
+      "parentId": 217
+    },
+    {
+      "id": 291,
+      "name": "Chaara Saralu",
+      "parentId": 217
+    },
+    {
+      "id": 292,
+      "name": "Kadas",
+      "parentId": 217
+    },
+    {
+      "id": 293,
+      "name": "Mangalsutra Chains",
+      "parentId": 217
+    },
+    {
+      "id": 294,
+      "name": "Regular Bangles",
+      "parentId": 218
+    },
+    {
+      "id": 295,
+      "name": "Regular Bangles",
+      "parentId": 217
+    },
+    {
+      "id": 296,
+      "name": "Fancy Bangles",
+      "parentId": 218
+    },
+    {
+      "id": 297,
+      "name": "Fancy Bangles",
+      "parentId": 217
+    },
+    {
+      "id": 298,
+      "name": "Glass Bangles",
+      "parentId": 218
+    },
+    {
+      "id": 299,
+      "name": "Glass Bangles",
+      "parentId": 217
+    },
+    {
+      "id": 300,
+      "name": "Metal Bangles",
+      "parentId": 218
+    },
+    {
+      "id": 301,
+      "name": "Metal Bangles",
+      "parentId": 217
+    },
+    {
+      "id": 302,
+      "name": "Stone-Studded Bangles",
+      "parentId": 218
+    },
+    {
+      "id": 303,
+      "name": "Stone-Studded Bangles",
+      "parentId": 217
+    },
+    {
+      "id": 304,
+      "name": "Traditional Bangles",
+      "parentId": 218
+    },
+    {
+      "id": 305,
+      "name": "Traditional Bangles",
+      "parentId": 217
+    },
+    {
+      "id": 306,
+      "name": "Decorative Hair Jewellery",
+      "parentId": 219
+    },
+    {
+      "id": 307,
+      "name": "Hair Pins",
+      "parentId": 219
+    },
+    {
+      "id": 308,
+      "name": "Handbags",
+      "parentId": 220
+    },
+    {
+      "id": 309,
+      "name": "Small Purses",
+      "parentId": 220
+    },
+    {
+      "id": 310,
+      "name": "Fashion Wallets",
+      "parentId": 220
+    },
+    {
+      "id": 311,
+      "name": "Ladies' Accessories",
+      "parentId": 220
+    },
+    {
+      "id": 312,
+      "name": "Designer Blouse Stitching",
+      "parentId": 221
+    },
+    {
+      "id": 313,
+      "name": "Dress Stitching",
+      "parentId": 221
+    },
+    {
+      "id": 314,
+      "name": "Saree Pico",
+      "parentId": 221
+    },
+    {
+      "id": 315,
+      "name": "Saree Fall",
+      "parentId": 221
+    },
+    {
+      "id": 316,
+      "name": "Custom Stitching",
+      "parentId": 221
+    },
+    {
+      "id": 317,
+      "name": "Alterations",
+      "parentId": 221
+    },
+    {
+      "id": 318,
+      "name": "Hair Services",
+      "parentId": null
+    },
+    {
+      "id": 319,
+      "name": "Skin & Facial Services",
+      "parentId": null
+    },
+    {
+      "id": 320,
+      "name": "Grooming Services",
+      "parentId": null
+    },
+    {
+      "id": 321,
+      "name": "Waxing & Threading",
+      "parentId": null
+    },
+    {
+      "id": 322,
+      "name": "Manicure & Pedicure",
+      "parentId": null
+    }
+  ],
+  "brands": [
+    {
+      "id": 1,
+      "name": "Apple"
+    },
+    {
+      "id": 2,
+      "name": "Samsung"
+    },
+    {
+      "id": 3,
+      "name": "Sony"
+    },
+    {
+      "id": 4,
+      "name": "LG"
+    },
+    {
+      "id": 5,
+      "name": "Panasonic"
+    },
+    {
+      "id": 6,
+      "name": "OnePlus"
+    },
+    {
+      "id": 7,
+      "name": "Xiaomi"
+    },
+    {
+      "id": 8,
+      "name": "Dell"
+    },
+    {
+      "id": 9,
+      "name": "HP"
+    },
+    {
+      "id": 10,
+      "name": "Lenovo"
+    },
+    {
+      "id": 11,
+      "name": "Microsoft Xbox"
+    },
+    {
+      "id": 12,
+      "name": "Sony PlayStation"
+    },
+    {
+      "id": 13,
+      "name": "Nintendo"
+    },
+    {
+      "id": 14,
+      "name": "Razer"
+    },
+    {
+      "id": 15,
+      "name": "Logitech"
+    },
+    {
+      "id": 16,
+      "name": "Nike"
+    },
+    {
+      "id": 17,
+      "name": "Adidas"
+    },
+    {
+      "id": 18,
+      "name": "Puma"
+    },
+    {
+      "id": 19,
+      "name": "Zara"
+    },
+    {
+      "id": 20,
+      "name": "H&M"
+    },
+    {
+      "id": 21,
+      "name": "Levis"
+    },
+    {
+      "id": 22,
+      "name": "Gucci"
+    },
+    {
+      "id": 23,
+      "name": "Louis Vuitton"
+    },
+    {
+      "id": 24,
+      "name": "IKEA"
+    },
+    {
+      "id": 25,
+      "name": "Godrej Interio"
+    },
+    {
+      "id": 26,
+      "name": "Urban Ladder"
+    },
+    {
+      "id": 27,
+      "name": "Pepperfry"
+    },
+    {
+      "id": 28,
+      "name": "Nilkamal"
+    },
+    {
+      "id": 29,
+      "name": "Whirlpool"
+    },
+    {
+      "id": 30,
+      "name": "Bosch"
+    },
+    {
+      "id": 31,
+      "name": "IFB"
+    },
+    {
+      "id": 32,
+      "name": "Haier"
+    },
+    {
+      "id": 33,
+      "name": "Philips"
+    },
+    {
+      "id": 34,
+      "name": "L’Oreal"
+    },
+    {
+      "id": 35,
+      "name": "Lakme"
+    },
+    {
+      "id": 36,
+      "name": "Nivea"
+    },
+    {
+      "id": 37,
+      "name": "Dove"
+    },
+    {
+      "id": 38,
+      "name": "Maybelline"
+    },
+    {
+      "id": 39,
+      "name": "Himalaya"
+    },
+    {
+      "id": 40,
+      "name": "Patanjali"
+    },
+    {
+      "id": 41,
+      "name": "Amway"
+    },
+    {
+      "id": 42,
+      "name": "Herbalife"
+    },
+    {
+      "id": 43,
+      "name": "MuscleBlaze"
+    },
+    {
+      "id": 44,
+      "name": "Nestle"
+    },
+    {
+      "id": 45,
+      "name": "PepsiCo"
+    },
+    {
+      "id": 46,
+      "name": "Coca-Cola"
+    },
+    {
+      "id": 47,
+      "name": "ITC"
+    },
+    {
+      "id": 48,
+      "name": "Britannia"
+    },
+    {
+      "id": 49,
+      "name": "Amul"
+    },
+    {
+      "id": 50,
+      "name": "Tanishq"
+    },
+    {
+      "id": 51,
+      "name": "Kalyan Jewellers"
+    },
+    {
+      "id": 52,
+      "name": "Malabar Gold"
+    },
+    {
+      "id": 53,
+      "name": "Cartier"
+    },
+    {
+      "id": 54,
+      "name": "Toyota"
+    },
+    {
+      "id": 55,
+      "name": "Honda"
+    },
+    {
+      "id": 56,
+      "name": "Hyundai"
+    },
+    {
+      "id": 57,
+      "name": "Ford"
+    },
+    {
+      "id": 58,
+      "name": "Bosch Automotive"
+    },
+    {
+      "id": 59,
+      "name": "Yonex"
+    },
+    {
+      "id": 60,
+      "name": "SG"
+    },
+    {
+      "id": 61,
+      "name": "Cosco"
+    },
+    {
+      "id": 62,
+      "name": "Decathlon"
+    },
+    {
+      "id": 63,
+      "name": "Wilson"
+    },
+    {
+      "id": 64,
+      "name": "Penguin Random House"
+    },
+    {
+      "id": 65,
+      "name": "HarperCollins"
+    },
+    {
+      "id": 66,
+      "name": "Camlin"
+    },
+    {
+      "id": 67,
+      "name": "Classmate"
+    },
+    {
+      "id": 68,
+      "name": "Navneet"
+    },
+    {
+      "id": 69,
+      "name": "Pedigree"
+    },
+    {
+      "id": 70,
+      "name": "Whiskas"
+    },
+    {
+      "id": 71,
+      "name": "Royal Canin"
+    },
+    {
+      "id": 72,
+      "name": "American Tourister"
+    },
+    {
+      "id": 73,
+      "name": "Samsonite"
+    },
+    {
+      "id": 74,
+      "name": "VIP"
+    },
+    {
+      "id": 75,
+      "name": "Skybags"
+    },
+    {
+      "id": 76,
+      "name": "Microsoft"
+    },
+    {
+      "id": 77,
+      "name": "Adobe"
+    },
+    {
+      "id": 78,
+      "name": "Oracle"
+    },
+    {
+      "id": 79,
+      "name": "SAP"
+    },
+    {
+      "id": 80,
+      "name": "Google"
+    },
+    {
+      "id": 81,
+      "name": "Amazon Web Services"
+    },
+    {
+      "id": 82,
+      "name": "Salesforce"
+    },
+    {
+      "id": 83,
+      "name": "Zoho"
+    },
+    {
+      "id": 84,
+      "name": "Atlassian"
+    },
+    {
+      "id": 85,
+      "name": "VMware"
+    },
+    {
+      "id": 86,
+      "name": "Apollo Hospitals"
+    },
+    {
+      "id": 87,
+      "name": "Fortis Healthcare"
+    },
+    {
+      "id": 88,
+      "name": "Cipla"
+    },
+    {
+      "id": 89,
+      "name": "Sun Pharma"
+    },
+    {
+      "id": 90,
+      "name": "McDonalds"
+    },
+    {
+      "id": 91,
+      "name": "KFC"
+    },
+    {
+      "id": 92,
+      "name": "Dominos"
+    },
+    {
+      "id": 93,
+      "name": "Starbucks"
+    },
+    {
+      "id": 94,
+      "name": "Taj Hotels"
+    },
+    {
+      "id": 95,
+      "name": "OYO"
+    },
+    {
+      "id": 96,
+      "name": "Marriott"
+    },
+    {
+      "id": 97,
+      "name": "Cult Fit"
+    },
+    {
+      "id": 98,
+      "name": "Golds Gym"
+    },
+    {
+      "id": 99,
+      "name": "Reebok Fitness"
+    },
+    {
+      "id": 100,
+      "name": "Stanley"
+    },
+    {
+      "id": 101,
+      "name": "Makita"
+    },
+    {
+      "id": 102,
+      "name": "3M"
+    },
+    {
+      "id": 103,
+      "name": "Siemens"
+    },
+    {
+      "id": 104,
+      "name": "BYJUS"
+    },
+    {
+      "id": 105,
+      "name": "Coursera"
+    },
+    {
+      "id": 106,
+      "name": "Udemy"
+    },
+    {
+      "id": 107,
+      "name": "DHL"
+    },
+    {
+      "id": 108,
+      "name": "FedEx"
+    },
+    {
+      "id": 109,
+      "name": "Blue Dart"
+    },
+    {
+      "id": 110,
+      "name": "HDFC Bank"
+    },
+    {
+      "id": 111,
+      "name": "ICICI Bank"
+    },
+    {
+      "id": 112,
+      "name": "Axis Bank"
+    },
+    {
+      "id": 113,
+      "name": "Paytm"
+    },
+    {
+      "id": 114,
+      "name": "DLF"
+    },
+    {
+      "id": 115,
+      "name": "Lodha Group"
+    },
+    {
+      "id": 116,
+      "name": "Prestige Group"
+    },
+    {
+      "id": 117,
+      "name": "Netflix"
+    },
+    {
+      "id": 118,
+      "name": "Disney"
+    },
+    {
+      "id": 119,
+      "name": "Warner Bros"
+    },
+    {
+      "id": 120,
+      "name": "John Deere"
+    },
+    {
+      "id": 121,
+      "name": "Mahindra Tractors"
+    },
+    {
+      "id": 122,
+      "name": "Bayer CropScience"
+    },
+    {
+      "id": 123,
+      "name": "Tata Steel"
+    },
+    {
+      "id": 124,
+      "name": "JSW Steel"
+    },
+    {
+      "id": 125,
+      "name": "Larsen & Toubro"
+    },
+    {
+      "id": 126,
+      "name": "Honeywell"
+    },
+    {
+      "id": 127,
+      "name": "Hikvision"
+    },
+    {
+      "id": 128,
+      "name": "Reliance Retail"
+    },
+    {
+      "id": 129,
+      "name": "DMart"
+    },
+    {
+      "id": 130,
+      "name": "Spencers"
+    },
+    {
+      "id": 131,
+      "name": "Vivo"
+    },
+    {
+      "id": 132,
+      "name": "Oppo"
+    },
+    {
+      "id": 133,
+      "name": "Realme"
+    },
+    {
+      "id": 134,
+      "name": "Motorola"
+    },
+    {
+      "id": 135,
+      "name": "Nothing"
+    },
+    {
+      "id": 136,
+      "name": "Asus"
+    },
+    {
+      "id": 137,
+      "name": "Acer"
+    },
+    {
+      "id": 138,
+      "name": "MSI"
+    },
+    {
+      "id": 139,
+      "name": "Alienware"
+    },
+    {
+      "id": 140,
+      "name": "Toshiba"
+    },
+    {
+      "id": 141,
+      "name": "Canon"
+    },
+    {
+      "id": 142,
+      "name": "Nikon"
+    },
+    {
+      "id": 143,
+      "name": "GoPro"
+    },
+    {
+      "id": 144,
+      "name": "JBL"
+    },
+    {
+      "id": 145,
+      "name": "Bose"
+    },
+    {
+      "id": 146,
+      "name": "Sennheiser"
+    },
+    {
+      "id": 147,
+      "name": "Ring"
+    },
+    {
+      "id": 148,
+      "name": "TP-Link"
+    },
+    {
+      "id": 149,
+      "name": "Netgear"
+    },
+    {
+      "id": 150,
+      "name": "Wipro Smart"
+    },
+    {
+      "id": 151,
+      "name": "Syska"
+    },
+    {
+      "id": 152,
+      "name": "Tommy Hilfiger"
+    },
+    {
+      "id": 153,
+      "name": "Calvin Klein"
+    },
+    {
+      "id": 154,
+      "name": "Ray-Ban"
+    },
+    {
+      "id": 155,
+      "name": "Titan"
+    },
+    {
+      "id": 156,
+      "name": "Fastrack"
+    },
+    {
+      "id": 157,
+      "name": "Durian"
+    },
+    {
+      "id": 158,
+      "name": "Home Centre"
+    },
+    {
+      "id": 159,
+      "name": "Spaces"
+    },
+    {
+      "id": 160,
+      "name": "DDecor"
+    },
+    {
+      "id": 161,
+      "name": "FabIndia"
+    },
+    {
+      "id": 162,
+      "name": "Prestige"
+    },
+    {
+      "id": 163,
+      "name": "Butterfly"
+    },
+    {
+      "id": 164,
+      "name": "Bajaj Electricals"
+    },
+    {
+      "id": 165,
+      "name": "Morphy Richards"
+    },
+    {
+      "id": 166,
+      "name": "Wonderchef"
+    },
+    {
+      "id": 167,
+      "name": "PowerMax"
+    },
+    {
+      "id": 168,
+      "name": "Cockatoo"
+    },
+    {
+      "id": 169,
+      "name": "Protoner"
+    },
+    {
+      "id": 170,
+      "name": "Head"
+    },
+    {
+      "id": 171,
+      "name": "Spartan"
+    },
+    {
+      "id": 172,
+      "name": "MRF Sports"
+    },
+    {
+      "id": 173,
+      "name": "Nivia"
+    },
+    {
+      "id": 174,
+      "name": "Vector X"
+    },
+    {
+      "id": 175,
+      "name": "Scholastic"
+    },
+    {
+      "id": 176,
+      "name": "Oxford Press"
+    },
+    {
+      "id": 177,
+      "name": "Pearson"
+    },
+    {
+      "id": 178,
+      "name": "Rupa Publications"
+    },
+    {
+      "id": 179,
+      "name": "Faber-Castell"
+    },
+    {
+      "id": 180,
+      "name": "Parker"
+    },
+    {
+      "id": 181,
+      "name": "Reynolds"
+    },
+    {
+      "id": 182,
+      "name": "Kangaro"
+    },
+    {
+      "id": 183,
+      "name": "Castrol"
+    },
+    {
+      "id": 184,
+      "name": "Mobil 1"
+    },
+    {
+      "id": 185,
+      "name": "Bridgestone"
+    },
+    {
+      "id": 186,
+      "name": "Michelin"
+    },
+    {
+      "id": 187,
+      "name": "Exide"
+    },
+    {
+      "id": 188,
+      "name": "MAC Cosmetics"
+    },
+    {
+      "id": 189,
+      "name": "Estee Lauder"
+    },
+    {
+      "id": 190,
+      "name": "Nykaa"
+    },
+    {
+      "id": 191,
+      "name": "Biotique"
+    },
+    {
+      "id": 192,
+      "name": "Organic India"
+    },
+    {
+      "id": 193,
+      "name": "Aashirvaad"
+    },
+    {
+      "id": 194,
+      "name": "Saffola"
+    },
+    {
+      "id": 195,
+      "name": "Tata Sampann"
+    },
+    {
+      "id": 196,
+      "name": "Pampers"
+    },
+    {
+      "id": 197,
+      "name": "Huggies"
+    },
+    {
+      "id": 198,
+      "name": "Johnson & Johnson Baby"
+    },
+    {
+      "id": 199,
+      "name": "Mee Mee"
+    },
+    {
+      "id": 200,
+      "name": "Drools"
+    },
+    {
+      "id": 201,
+      "name": "Farmina"
+    },
+    {
+      "id": 202,
+      "name": "Trixie"
+    },
+    {
+      "id": 203,
+      "name": "Radisson"
+    },
+    {
+      "id": 204,
+      "name": "Hyatt"
+    },
+    {
+      "id": 205,
+      "name": "MakeMyTrip"
+    },
+    {
+      "id": 206,
+      "name": "Yatra"
+    },
+    {
+      "id": 207,
+      "name": "GitHub"
+    },
+    {
+      "id": 208,
+      "name": "GitLab"
+    },
+    {
+      "id": 209,
+      "name": "JetBrains"
+    },
+    {
+      "id": 210,
+      "name": "Red Hat"
+    },
+    {
+      "id": 211,
+      "name": "Kaspersky"
+    },
+    {
+      "id": 212,
+      "name": "Norton"
+    },
+    {
+      "id": 213,
+      "name": "Quick Heal"
+    },
+    {
+      "id": 214,
+      "name": "Palo Alto Networks"
+    },
+    {
+      "id": 215,
+      "name": "Deloitte"
+    },
+    {
+      "id": 216,
+      "name": "PwC"
+    },
+    {
+      "id": 217,
+      "name": "EY"
+    },
+    {
+      "id": 218,
+      "name": "KPMG"
+    },
+    {
+      "id": 219,
+      "name": "Maersk"
+    },
+    {
+      "id": 220,
+      "name": "Delhivery"
+    },
+    {
+      "id": 221,
+      "name": "DTDC"
+    },
+    {
+      "id": 222,
+      "name": "Ecom Express"
+    },
+    {
+      "id": 223,
+      "name": "FIITJEE"
+    },
+    {
+      "id": 224,
+      "name": "Aakash Institute"
+    },
+    {
+      "id": 225,
+      "name": "Allen Career Institute"
+    },
+    {
+      "id": 226,
+      "name": "Vedantu"
+    },
+    {
+      "id": 227,
+      "name": "Medanta"
+    },
+    {
+      "id": 228,
+      "name": "Max Healthcare"
+    },
+    {
+      "id": 229,
+      "name": "Dr Lal PathLabs"
+    },
+    {
+      "id": 230,
+      "name": "Thyrocare"
+    },
+    {
+      "id": 231,
+      "name": "Sobha"
+    },
+    {
+      "id": 232,
+      "name": "Brigade Group"
+    },
+    {
+      "id": 233,
+      "name": "Shapoorji Pallonji"
+    },
+    {
+      "id": 234,
+      "name": "Hiranandani Group"
+    },
+    {
+      "id": 235,
+      "name": "ABB"
+    },
+    {
+      "id": 236,
+      "name": "Schneider Electric"
+    },
+    {
+      "id": 237,
+      "name": "Crompton"
+    },
+    {
+      "id": 238,
+      "name": "Kirloskar"
+    },
+    {
+      "id": 239,
+      "name": "Sony Pictures"
+    },
+    {
+      "id": 240,
+      "name": "Universal Studios"
+    },
+    {
+      "id": 241,
+      "name": "Zee Entertainment"
+    },
+    {
+      "id": 242,
+      "name": "Viacom18"
+    },
+    {
+      "id": 243,
+      "name": "Godrej Security"
+    },
+    {
+      "id": 244,
+      "name": "CP Plus"
+    },
+    {
+      "id": 245,
+      "name": "Bosch Security"
+    },
+    {
+      "id": 246,
+      "name": "Big Bazaar"
+    },
+    {
+      "id": 247,
+      "name": "More Retail"
+    },
+    {
+      "id": 248,
+      "name": "Vishal Mega Mart"
+    },
+    {
+      "id": 249,
+      "name": "Lifestyle"
+    },
+    {
+      "id": 250,
+      "name": "Art of Living"
+    },
+    {
+      "id": 251,
+      "name": "Isha Foundation"
+    },
+    {
+      "id": 252,
+      "name": "VLCC"
+    },
+    {
+      "id": 253,
+      "name": "Bodycraft"
+    },
+    {
+      "id": 255,
+      "name": "Thorough Brand"
+    },
+    {
+      "id": 256,
+      "name": null
+    },
+    {
+      "id": 257,
+      "name": null
+    },
+    {
+      "id": 258,
+      "name": null
+    },
+    {
+      "id": 259,
+      "name": null
+    },
+    {
+      "id": 260,
+      "name": null
+    },
+    {
+      "id": 261,
+      "name": null
+    },
+    {
+      "id": 262,
+      "name": null
+    },
+    {
+      "id": 263,
+      "name": null
+    },
+    {
+      "id": 264,
+      "name": null
+    },
+    {
+      "id": 265,
+      "name": null
+    },
+    {
+      "id": 266,
+      "name": null
+    },
+    {
+      "id": 267,
+      "name": null
+    },
+    {
+      "id": 268,
+      "name": null
+    },
+    {
+      "id": 269,
+      "name": null
+    },
+    {
+      "id": 270,
+      "name": null
+    },
+    {
+      "id": 271,
+      "name": null
+    },
+    {
+      "id": 272,
+      "name": null
+    },
+    {
+      "id": 273,
+      "name": null
+    },
+    {
+      "id": 274,
+      "name": null
+    },
+    {
+      "id": 275,
+      "name": null
+    },
+    {
+      "id": 276,
+      "name": null
+    },
+    {
+      "id": 277,
+      "name": null
+    },
+    {
+      "id": 278,
+      "name": null
+    },
+    {
+      "id": 279,
+      "name": null
+    },
+    {
+      "id": 280,
+      "name": null
+    },
+    {
+      "id": 281,
+      "name": "Glow & Lovely"
+    }
+  ],
+  "products": [
+    {
+      "sourceId": 1,
+      "sourceBusinessId": 101,
+      "name": "Hair Rubber Bands",
+      "description": "Pack of stretch hair rubber bands for everyday tying.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Hair Rubber Bands"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 25.0,
+      "mrp": 40.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 2,
+      "sourceBusinessId": 101,
+      "name": "Tic-Tac Hair Clips",
+      "description": "Coloured tic-tac hair clips for daily styling.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Tic-Tac Hair Clips"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 30.0,
+      "mrp": 50.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 3,
+      "sourceBusinessId": 101,
+      "name": "Hair Clutches",
+      "description": "Plastic hair clutches for holding longer hair.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Hair Clutches"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 45.0,
+      "mrp": 70.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 4,
+      "sourceBusinessId": 101,
+      "name": "Designer Hair Clips",
+      "description": "Decorative designer hair clips for festive wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Designer Hair Clips"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 80.0,
+      "mrp": 120.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 5,
+      "sourceBusinessId": 101,
+      "name": "Black Hair Pins",
+      "description": "Black hair pins for secure everyday styling.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Black Hair Pins"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 20.0,
+      "mrp": 35.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 6,
+      "sourceBusinessId": 101,
+      "name": "Bobby Pins",
+      "description": "Metal bobby pins for neat hair setting.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Bobby Pins"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 25.0,
+      "mrp": 40.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 7,
+      "sourceBusinessId": 101,
+      "name": "U-Pins",
+      "description": "U-shaped hair pins for buns and traditional styles.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "U-Pins"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 30.0,
+      "mrp": 50.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 8,
+      "sourceBusinessId": 101,
+      "name": "Hair Bands – Small",
+      "description": "Small elastic hair bands for light hold.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Small"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 20.0,
+      "mrp": 35.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 9,
+      "sourceBusinessId": 101,
+      "name": "Hair Bands – Black",
+      "description": "Black elastic hair bands for daily use.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Hair Bands – Black"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 20.0,
+      "mrp": 35.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 10,
+      "sourceBusinessId": 101,
+      "name": "Colourful Hair Bands",
+      "description": "Assorted colourful hair bands.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Colourful Hair Bands"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 25.0,
+      "mrp": 40.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 11,
+      "sourceBusinessId": 101,
+      "name": "Scrunchies",
+      "description": "Fabric scrunchies in assorted colours.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Scrunchies"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 40.0,
+      "mrp": 60.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 12,
+      "sourceBusinessId": 101,
+      "name": "Kids Hair Accessories",
+      "description": "Hair clips and bands suited for children.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Kids Hair Accessories"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 50.0,
+      "mrp": 80.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 13,
+      "sourceBusinessId": 101,
+      "name": "Jada Billalu",
+      "description": "Traditional jada billalu hair ornaments for braids.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Jada Billalu"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 150.0,
+      "mrp": 220.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 14,
+      "sourceBusinessId": 101,
+      "name": "Savaralu",
+      "description": "Traditional savaralu hair accessory for braided hair.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Savaralu"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 180.0,
+      "mrp": 260.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 15,
+      "sourceBusinessId": 101,
+      "name": "Hair Jewellery",
+      "description": "Decorative hair jewellery for festive styling.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Hair Jewellery"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 120.0,
+      "mrp": 180.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 16,
+      "sourceBusinessId": 101,
+      "name": "Surya Chandralu",
+      "description": "Surya chandralu hair ornaments for traditional looks.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Surya Chandralu"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 160.0,
+      "mrp": 240.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 17,
+      "sourceBusinessId": 101,
+      "name": "Maang Tikka",
+      "description": "Maang tikka forehead jewellery for festive wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Hair Accessories",
+        "Traditional Hair Jewellery",
+        "Maang Tikka"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 199.0,
+      "mrp": 299.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 18,
+      "sourceBusinessId": 101,
+      "name": "Small Combs",
+      "description": "Pocket-size combs for daily grooming.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Combs"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 20.0,
+      "mrp": 35.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 19,
+      "sourceBusinessId": 101,
+      "name": "Large Combs",
+      "description": "Full-size combs for everyday hair care.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Combs"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 35.0,
+      "mrp": 55.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 20,
+      "sourceBusinessId": 101,
+      "name": "Wide-Tooth Combs",
+      "description": "Wide-tooth combs for detangling.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Wide-Tooth Combs"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 40.0,
+      "mrp": 60.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 21,
+      "sourceBusinessId": 101,
+      "name": "Small Mirrors",
+      "description": "Compact pocket mirrors.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Mirrors"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 40.0,
+      "mrp": 70.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 22,
+      "sourceBusinessId": 101,
+      "name": "Large Mirrors",
+      "description": "Handheld large mirrors for dressing.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Large Mirrors"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 90.0,
+      "mrp": 140.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 23,
+      "sourceBusinessId": 101,
+      "name": "Regular Bindis",
+      "description": "Everyday round bindi packs.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Regular Bindis"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 25.0,
+      "mrp": 40.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 24,
+      "sourceBusinessId": 101,
+      "name": "Fancy Bindis",
+      "description": "Decorative fancy bindi packs.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Fancy Bindis"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 45.0,
+      "mrp": 70.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 25,
+      "sourceBusinessId": 101,
+      "name": "Sindoor",
+      "description": "Sindoor for traditional daily use.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Sindoor"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 30.0,
+      "mrp": 50.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 26,
+      "sourceBusinessId": 101,
+      "name": "Kumkum",
+      "description": "Kumkum for daily and festive use.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Kumkum"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 25.0,
+      "mrp": 40.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 27,
+      "sourceBusinessId": 101,
+      "name": "Mehendi Cones",
+      "description": "Ready-to-use mehendi cones.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Mehendi Cones"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 35.0,
+      "mrp": 55.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 28,
+      "sourceBusinessId": 101,
+      "name": "Safety Pins",
+      "description": "Assorted safety pins for clothing and draping.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Safety Pins"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 20.0,
+      "mrp": 30.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 29,
+      "sourceBusinessId": 101,
+      "name": "Saree Pins",
+      "description": "Saree pins for securing pleats and pallu.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Saree Pins"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 25.0,
+      "mrp": 40.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 30,
+      "sourceBusinessId": 101,
+      "name": "Nail Cutters",
+      "description": "Everyday nail cutters.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Cutters"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 40.0,
+      "mrp": 65.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 31,
+      "sourceBusinessId": 101,
+      "name": "Nail Polish",
+      "description": "Nail polish in popular shades.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 60.0,
+      "mrp": 99.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 32,
+      "sourceBusinessId": 101,
+      "name": "Nail Polish Remover",
+      "description": "Nail polish remover for home use.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Nail Polish Remover"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 55.0,
+      "mrp": 85.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 33,
+      "sourceBusinessId": 101,
+      "name": "Small Wallets",
+      "description": "Small daily-use wallets.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Daily Use Essentials",
+        "Small Wallets"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 149.0,
+      "mrp": 249.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 34,
+      "sourceBusinessId": 101,
+      "name": "Face Wash",
+      "description": "Daily face wash for regular cleansing.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Wash"
+      ],
+      "brand": "Himalaya",
+      "brands": [
+        "Himalaya"
+      ],
+      "amount": 99.0,
+      "mrp": 149.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 35,
+      "sourceBusinessId": 101,
+      "name": "Face Cream",
+      "description": "Everyday face cream for routine care.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Skincare and Personal Care",
+        "Face Cream"
+      ],
+      "brand": "Nivea",
+      "brands": [
+        "Nivea"
+      ],
+      "amount": 120.0,
+      "mrp": 175.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 36,
+      "sourceBusinessId": 101,
+      "name": "Moisturizer",
+      "description": "Daily moisturizer for face and skin.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Skincare and Personal Care",
+        "Moisturizer"
+      ],
+      "brand": "Nivea",
+      "brands": [
+        "Nivea"
+      ],
+      "amount": 149.0,
+      "mrp": 199.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 37,
+      "sourceBusinessId": 101,
+      "name": "Sunscreen",
+      "description": "Sunscreen lotion for daytime protection.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Skincare and Personal Care",
+        "Sunscreen"
+      ],
+      "brand": "Lakme",
+      "brands": [
+        "Lakme"
+      ],
+      "amount": 199.0,
+      "mrp": 299.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 38,
+      "sourceBusinessId": 101,
+      "name": "Body Lotion",
+      "description": "Body lotion for daily moisturising.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Skincare and Personal Care",
+        "Body Lotion"
+      ],
+      "brand": "Nivea",
+      "brands": [
+        "Nivea"
+      ],
+      "amount": 175.0,
+      "mrp": 249.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 39,
+      "sourceBusinessId": 101,
+      "name": "Glow & Lovely",
+      "description": "Glow & Lovely face cream for daily use.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Skincare and Personal Care",
+        "Glow & Lovely"
+      ],
+      "brand": "Glow & Lovely",
+      "brands": [
+        "Glow & Lovely"
+      ],
+      "amount": 85.0,
+      "mrp": 120.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 40,
+      "sourceBusinessId": 101,
+      "name": "Lipstick",
+      "description": "Lipstick in everyday and festive shades.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Lipstick"
+      ],
+      "brand": "Lakme",
+      "brands": [
+        "Lakme"
+      ],
+      "amount": 199.0,
+      "mrp": 299.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 41,
+      "sourceBusinessId": 101,
+      "name": "Lip Gloss",
+      "description": "Shiny lip gloss for daily makeup.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Lip Gloss"
+      ],
+      "brand": "Maybelline",
+      "brands": [
+        "Maybelline"
+      ],
+      "amount": 149.0,
+      "mrp": 225.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 42,
+      "sourceBusinessId": 101,
+      "name": "Lip Liner",
+      "description": "Lip liner pencil for defined lips.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Lip Liner"
+      ],
+      "brand": "Lakme",
+      "brands": [
+        "Lakme"
+      ],
+      "amount": 129.0,
+      "mrp": 199.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 43,
+      "sourceBusinessId": 101,
+      "name": "Kajal",
+      "description": "Kajal for everyday eye definition.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Kajal"
+      ],
+      "brand": "Lakme",
+      "brands": [
+        "Lakme"
+      ],
+      "amount": 99.0,
+      "mrp": 150.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 44,
+      "sourceBusinessId": 101,
+      "name": "Eyeliner",
+      "description": "Liquid or pencil eyeliner.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Eyeliner"
+      ],
+      "brand": "Maybelline",
+      "brands": [
+        "Maybelline"
+      ],
+      "amount": 149.0,
+      "mrp": 225.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 45,
+      "sourceBusinessId": 101,
+      "name": "Mascara",
+      "description": "Mascara for everyday lashes.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Mascara"
+      ],
+      "brand": "Maybelline",
+      "brands": [
+        "Maybelline"
+      ],
+      "amount": 199.0,
+      "mrp": 299.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 46,
+      "sourceBusinessId": 101,
+      "name": "Foundation",
+      "description": "Foundation for even skin tone.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Foundation"
+      ],
+      "brand": "Lakme",
+      "brands": [
+        "Lakme"
+      ],
+      "amount": 249.0,
+      "mrp": 375.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 47,
+      "sourceBusinessId": 101,
+      "name": "Compact Powder",
+      "description": "Compact powder for daily touch-up.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Compact Powder"
+      ],
+      "brand": "Lakme",
+      "brands": [
+        "Lakme"
+      ],
+      "amount": 175.0,
+      "mrp": 250.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 48,
+      "sourceBusinessId": 101,
+      "name": "Concealer",
+      "description": "Concealer for covering spots and dark circles.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Concealer"
+      ],
+      "brand": "Maybelline",
+      "brands": [
+        "Maybelline"
+      ],
+      "amount": 199.0,
+      "mrp": 299.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 49,
+      "sourceBusinessId": 101,
+      "name": "Blush",
+      "description": "Blush for a natural cheek colour.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Blush"
+      ],
+      "brand": "Lakme",
+      "brands": [
+        "Lakme"
+      ],
+      "amount": 199.0,
+      "mrp": 299.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 50,
+      "sourceBusinessId": 101,
+      "name": "Highlighter",
+      "description": "Highlighter for a soft glow.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Highlighter"
+      ],
+      "brand": "Lakme",
+      "brands": [
+        "Lakme"
+      ],
+      "amount": 225.0,
+      "mrp": 349.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 51,
+      "sourceBusinessId": 101,
+      "name": "Makeup Brushes",
+      "description": "Brush set for applying makeup.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Makeup Brushes"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 249.0,
+      "mrp": 399.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 52,
+      "sourceBusinessId": 101,
+      "name": "Makeup Sponges",
+      "description": "Makeup sponges for blending.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Makeup Products",
+        "Makeup Sponges"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 79.0,
+      "mrp": 129.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 53,
+      "sourceBusinessId": 101,
+      "name": "Earrings",
+      "description": "Everyday fashion earrings.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Earrings"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 99.0,
+      "mrp": 149.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 54,
+      "sourceBusinessId": 101,
+      "name": "Jhumkas",
+      "description": "Traditional jhumka earrings.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Jhumkas"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 149.0,
+      "mrp": 249.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 55,
+      "sourceBusinessId": 101,
+      "name": "Small Earrings / Tops",
+      "description": "Small earring tops for daily wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Small Earrings / Tops"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 79.0,
+      "mrp": 129.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 56,
+      "sourceBusinessId": 101,
+      "name": "Necklaces",
+      "description": "Fashion necklaces for daily and festive wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Necklaces"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 199.0,
+      "mrp": 349.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 57,
+      "sourceBusinessId": 101,
+      "name": "Chains",
+      "description": "Simple chains for daily wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Chains"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 149.0,
+      "mrp": 249.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 58,
+      "sourceBusinessId": 101,
+      "name": "Black Bead Chains",
+      "description": "Black bead chains for traditional wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Black Bead Chains"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 129.0,
+      "mrp": 199.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 59,
+      "sourceBusinessId": 101,
+      "name": "Bracelets",
+      "description": "Fashion bracelets.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Bracelets"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 99.0,
+      "mrp": 179.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 60,
+      "sourceBusinessId": 101,
+      "name": "Nose Pins",
+      "description": "Nose pins for daily and festive wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Nose Pins"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 49.0,
+      "mrp": 89.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 61,
+      "sourceBusinessId": 101,
+      "name": "Septum Rings",
+      "description": "Septum rings in simple designs.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Septum Rings"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 79.0,
+      "mrp": 129.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 62,
+      "sourceBusinessId": 101,
+      "name": "Bugadi Earrings",
+      "description": "Traditional bugadi earrings.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Bugadi Earrings"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 129.0,
+      "mrp": 199.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 63,
+      "sourceBusinessId": 101,
+      "name": "Chaara Saralu",
+      "description": "Traditional chaara saralu neck jewellery.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Chaara Saralu"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 249.0,
+      "mrp": 399.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 64,
+      "sourceBusinessId": 101,
+      "name": "Kadas",
+      "description": "Kada bracelets for traditional wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Kadas"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 179.0,
+      "mrp": 279.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 65,
+      "sourceBusinessId": 101,
+      "name": "Mangalsutra Chains",
+      "description": "Mangalsutra chains for traditional wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Mangalsutra Chains"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 299.0,
+      "mrp": 499.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 66,
+      "sourceBusinessId": 101,
+      "name": "Regular Bangles",
+      "description": "Regular everyday bangle sets. Available in common sizes and colours.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Regular Bangles"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 80.0,
+      "mrp": 120.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 67,
+      "sourceBusinessId": 101,
+      "name": "Fancy Bangles",
+      "description": "Fancy decorated bangle sets. Available in assorted sizes and colours.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Fancy Bangles"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 120.0,
+      "mrp": 180.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 68,
+      "sourceBusinessId": 101,
+      "name": "Glass Bangles",
+      "description": "Glass bangle sets in assorted colours and sizes.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Glass Bangles"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 70.0,
+      "mrp": 110.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 69,
+      "sourceBusinessId": 101,
+      "name": "Metal Bangles",
+      "description": "Metal bangle sets in assorted sizes.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Metal Bangles"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 99.0,
+      "mrp": 159.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 70,
+      "sourceBusinessId": 101,
+      "name": "Stone-Studded Bangles",
+      "description": "Stone-studded bangle sets for festive wear.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Stone-Studded Bangles"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 149.0,
+      "mrp": 229.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 71,
+      "sourceBusinessId": 101,
+      "name": "Traditional Bangles",
+      "description": "Traditional design bangle sets in assorted sizes and colours.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Jewellery",
+        "Bangles",
+        "Traditional Bangles"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 130.0,
+      "mrp": 199.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 72,
+      "sourceBusinessId": 101,
+      "name": "Decorative Hair Jewellery",
+      "description": "Decorative hair jewellery pieces for festive styling.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery",
+        "Decorative Hair Jewellery"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 140.0,
+      "mrp": 220.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 73,
+      "sourceBusinessId": 101,
+      "name": "Hair Pins",
+      "description": "Decorative and everyday hair pins.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Traditional Hair Jewellery",
+        "Hair Pins"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 30.0,
+      "mrp": 50.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 74,
+      "sourceBusinessId": 101,
+      "name": "Handbags",
+      "description": "Ladies handbags for daily use.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Handbags"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 499.0,
+      "mrp": 799.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 75,
+      "sourceBusinessId": 101,
+      "name": "Small Purses",
+      "description": "Small purses for everyday carry.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Small Purses"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 199.0,
+      "mrp": 349.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 76,
+      "sourceBusinessId": 101,
+      "name": "Fashion Wallets",
+      "description": "Fashion wallets for ladies.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Fashion Wallets"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 249.0,
+      "mrp": 399.0,
+      "hsnCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 77,
+      "sourceBusinessId": 101,
+      "name": "Ladies' Accessories",
+      "description": "Assorted ladies fashion accessories.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Bags and Fashion Accessories",
+        "Ladies' Accessories"
+      ],
+      "brand": null,
+      "brands": [],
+      "amount": 149.0,
+      "mrp": 249.0,
+      "hsnCode": null,
+      "taxClassification": null
+    }
+  ],
+  "services": [
+    {
+      "sourceId": 1,
+      "sourceBusinessId": 101,
+      "name": "Designer Blouse Stitching",
+      "description": "Designer blouse stitching with fitting.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Boutique Services",
+        "Designer Blouse Stitching"
+      ],
+      "brands": [],
+      "amount": 799.0,
+      "mrp": 999.0,
+      "minCost": null,
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 2,
+      "sourceBusinessId": 101,
+      "name": "Dress Stitching",
+      "description": "Dress stitching as per measurement.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Boutique Services",
+        "Dress Stitching"
+      ],
+      "brands": [],
+      "amount": 699.0,
+      "mrp": 899.0,
+      "minCost": null,
+      "durationMinutes": 180,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 3,
+      "sourceBusinessId": 101,
+      "name": "Saree Pico",
+      "description": "Saree pico finishing.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Boutique Services",
+        "Saree Pico"
+      ],
+      "brands": [],
+      "amount": 80.0,
+      "mrp": 120.0,
+      "minCost": 30.0,
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 4,
+      "sourceBusinessId": 101,
+      "name": "Saree Fall",
+      "description": "Saree fall stitching.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Boutique Services",
+        "Saree Fall"
+      ],
+      "brands": [],
+      "amount": 120.0,
+      "mrp": 180.0,
+      "minCost": null,
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 5,
+      "sourceBusinessId": 101,
+      "name": "Custom Stitching",
+      "description": "Custom stitching for boutique orders.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Boutique Services",
+        "Custom Stitching"
+      ],
+      "brands": [],
+      "amount": 899.0,
+      "mrp": 1299.0,
+      "minCost": 600.0,
+      "durationMinutes": 240,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 6,
+      "sourceBusinessId": 101,
+      "name": "Alterations",
+      "description": "Clothing alterations and fitting adjustments.",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 129,
+      "businessTypeName": "Ladies Corner & Boutique",
+      "businessTypes": [
+        "Ladies Corner & Boutique"
+      ],
+      "categories": [
+        "Boutique Services",
+        "Alterations"
+      ],
+      "brands": [],
+      "amount": 150.0,
+      "mrp": 250.0,
+      "minCost": 80.0,
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 101,
+      "sourceBusinessId": 151,
+      "name": "Haircut",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": 200.0,
+      "mrp": 300.0,
+      "minCost": 150.0,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": "EXEMPT"
+    },
+    {
+      "sourceId": 102,
+      "sourceBusinessId": 151,
+      "name": "Hair styling",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 103,
+      "sourceBusinessId": 151,
+      "name": "Hair wash",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 104,
+      "sourceBusinessId": 151,
+      "name": "Hair blow-dry",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 105,
+      "sourceBusinessId": 151,
+      "name": "Hair spa",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 106,
+      "sourceBusinessId": 151,
+      "name": "Hair smoothening",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 107,
+      "sourceBusinessId": 151,
+      "name": "Hair straightening",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 108,
+      "sourceBusinessId": 151,
+      "name": "Hair keratin treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 109,
+      "sourceBusinessId": 151,
+      "name": "Hair botox treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 110,
+      "sourceBusinessId": 151,
+      "name": "Hair rebonding",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 111,
+      "sourceBusinessId": 151,
+      "name": "Hair coloring",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 112,
+      "sourceBusinessId": 151,
+      "name": "Global hair color",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 113,
+      "sourceBusinessId": 151,
+      "name": "Root touch-up",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 114,
+      "sourceBusinessId": 151,
+      "name": "Highlights",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 115,
+      "sourceBusinessId": 151,
+      "name": "Balayage",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 116,
+      "sourceBusinessId": 151,
+      "name": "Hair repair treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 117,
+      "sourceBusinessId": 151,
+      "name": "Anti-dandruff treatment",
+      "description": "Hair Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Hair Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 118,
+      "sourceBusinessId": 151,
+      "name": "Basic facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 119,
+      "sourceBusinessId": 151,
+      "name": "Advanced facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 120,
+      "sourceBusinessId": 151,
+      "name": "Cleanup",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 121,
+      "sourceBusinessId": 151,
+      "name": "Deep cleansing",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 122,
+      "sourceBusinessId": 151,
+      "name": "Hydrating facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 123,
+      "sourceBusinessId": 151,
+      "name": "Anti-aging facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 124,
+      "sourceBusinessId": 151,
+      "name": "Acne treatment facial",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": 400.0,
+      "minCost": 200.0,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 125,
+      "sourceBusinessId": 151,
+      "name": "Skin polishing",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 126,
+      "sourceBusinessId": 151,
+      "name": "Face de-tan",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 127,
+      "sourceBusinessId": 151,
+      "name": "Face bleach",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 128,
+      "sourceBusinessId": 151,
+      "name": "Face masks and skin treatments",
+      "description": "Skin & Facial Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Skin & Facial Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 129,
+      "sourceBusinessId": 151,
+      "name": "Beard trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 130,
+      "sourceBusinessId": 151,
+      "name": "Beard styling",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 131,
+      "sourceBusinessId": 151,
+      "name": "Shaving",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 132,
+      "sourceBusinessId": 151,
+      "name": "Mustache trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 133,
+      "sourceBusinessId": 151,
+      "name": "Head massage",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 134,
+      "sourceBusinessId": 151,
+      "name": "Hairline grooming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 135,
+      "sourceBusinessId": 151,
+      "name": "Eyebrow trimming",
+      "description": "Grooming Services",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Grooming Services"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 136,
+      "sourceBusinessId": 151,
+      "name": "Full arms waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 137,
+      "sourceBusinessId": 151,
+      "name": "Half arms waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 138,
+      "sourceBusinessId": 151,
+      "name": "Full legs waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 139,
+      "sourceBusinessId": 151,
+      "name": "Half legs waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 140,
+      "sourceBusinessId": 151,
+      "name": "Underarm waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 141,
+      "sourceBusinessId": 151,
+      "name": "Full body waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 142,
+      "sourceBusinessId": 151,
+      "name": "Face waxing",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 143,
+      "sourceBusinessId": 151,
+      "name": "Eyebrow threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 144,
+      "sourceBusinessId": 151,
+      "name": "Upper lip threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 145,
+      "sourceBusinessId": 151,
+      "name": "Forehead threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 146,
+      "sourceBusinessId": 151,
+      "name": "Full face threading",
+      "description": "Waxing & Threading",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Waxing & Threading"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 147,
+      "sourceBusinessId": 151,
+      "name": "Basic manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 148,
+      "sourceBusinessId": 151,
+      "name": "Premium manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 149,
+      "sourceBusinessId": 151,
+      "name": "Spa manicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 150,
+      "sourceBusinessId": 151,
+      "name": "Basic pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 151,
+      "sourceBusinessId": 151,
+      "name": "Premium pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 152,
+      "sourceBusinessId": 151,
+      "name": "Spa pedicure",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 153,
+      "sourceBusinessId": 151,
+      "name": "Nail shaping",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    },
+    {
+      "sourceId": 154,
+      "sourceBusinessId": 151,
+      "name": "Nail care",
+      "description": "Manicure & Pedicure",
+      "searchNames": [],
+      "status": 1,
+      "businessTypeId": 38,
+      "businessTypeName": "Spa & Salon",
+      "businessTypes": [
+        "Spa & Salon"
+      ],
+      "categories": [
+        "Manicure & Pedicure"
+      ],
+      "brands": [],
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "durationMinutes": null,
+      "visitLocation": "STORE",
+      "sacCode": null,
+      "taxClassification": null
+    }
+  ],
+  "packages": [
+    {
+      "sourceId": 1,
+      "storeId": 1,
+      "name": "Hair Care Combo",
+      "description": "",
+      "status": 1,
+      "sellingPrice": 220.0,
+      "mrp": 350.0,
+      "searchNames": []
+    }
+  ]
+}

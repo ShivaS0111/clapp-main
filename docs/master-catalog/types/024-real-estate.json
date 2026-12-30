@@ -1,0 +1,1465 @@
+{
+  "businessTypeId": 24,
+  "businessTypeName": "Real Estate",
+  "businessTypeStatus": 1,
+  "description": "Deals with buying, selling, and managing properties.",
+  "reviewStatus": "draft",
+  "notes": "Draft master catalog for review. Live rows are reused from the local database.",
+  "products": [
+    {
+      "name": "Printed Property Brochure Pack",
+      "description": "Printed project brochure with floor plans, amenities and location map.",
+      "searchNames": [
+        "property brochure"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111010",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Site Plan and Floor Plan Print Set",
+      "description": "A3 print set of site plan, typical floor plans and unit layouts.",
+      "searchNames": [
+        "floor plan print"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Property For Sale Board",
+      "description": "Weatherproof for-sale board placed at a listed property.",
+      "searchNames": [
+        "for sale board"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Property For Rent Board",
+      "description": "Weatherproof to-let board for a rental listing.",
+      "searchNames": [
+        "to let board"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49111090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Loan Document Checklist Folder",
+      "description": "Printed folder with KYC, income and property document checklist for buyers.",
+      "searchNames": [
+        "home loan checklist"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "48201090",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vastu Layout Guide Booklet",
+      "description": "Short printed booklet on common Vastu pointers for Indian home buyers.",
+      "searchNames": [
+        "vastu booklet"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49019900",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Society NOC and Transfer Form Kit",
+      "description": "Printed society transfer, NOC and share-certificate checklist forms.",
+      "searchNames": [
+        "society noc forms"
+      ],
+      "categories": [
+        "Books & Stationery"
+      ],
+      "brands": [],
+      "hsnCode": "49119990",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Digital Property Listing Photo Pack",
+      "description": "Edited photo set of a listed flat or house for portals and WhatsApp.",
+      "searchNames": [
+        "property photos"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "3D Floor Plan Image Pack",
+      "description": "Rendered 3D floor plan images for a resale or rental listing.",
+      "searchNames": [
+        "3d floor plan"
+      ],
+      "categories": [
+        "Software"
+      ],
+      "brands": [],
+      "hsnCode": "85238020",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Key Handover Kit with Tags",
+      "description": "Tagged key set and handover acknowledgement sheet for a closed deal.",
+      "searchNames": [
+        "key handover"
+      ],
+      "categories": [
+        "Accessories"
+      ],
+      "brands": [],
+      "hsnCode": "83017000",
+      "amount": null,
+      "mrp": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "services": [
+    {
+      "name": "Residential Property Site Visit",
+      "description": "Accompanied site visit to a flat, villa or plot with a property advisor.",
+      "searchNames": [
+        "site visit",
+        "property visit"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Buyer Property Search Consultation",
+      "description": "Understand budget, locality and configuration, then shortlist matching homes.",
+      "searchNames": [
+        "property search"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Seller Property Listing Service",
+      "description": "List a resale property on portals and the agency network with photos and pricing advice.",
+      "searchNames": [
+        "property listing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Rental Property Listing Service",
+      "description": "List a flat or house for rent with photos, rent guidance and tenant enquiries.",
+      "searchNames": [
+        "rental listing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997211",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Residential Sale Brokerage",
+      "description": "Broker a residential sale between buyer and seller through to token and agreement.",
+      "searchNames": [
+        "sale brokerage"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Residential Rent Brokerage",
+      "description": "Broker a residential rental including tenant introduction and agreement coordination.",
+      "searchNames": [
+        "rent brokerage"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997211",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Property Valuation for Resale",
+      "description": "Indicative market valuation based on recent comparables in the same locality.",
+      "searchNames": [
+        "property valuation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Loan Assistance",
+      "description": "Help a buyer compare home loan offers and assemble bank documents.",
+      "searchNames": [
+        "home loan help"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Legal Title Due Diligence Coordination",
+      "description": "Coordinate advocate review of title deeds, EC and approvals.",
+      "searchNames": [
+        "title check"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Encumbrance Certificate Assistance",
+      "description": "Assist in applying for and collecting an encumbrance certificate.",
+      "searchNames": [
+        "ec certificate"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sale Agreement Drafting Coordination",
+      "description": "Coordinate drafting of agreement to sell with advocate and parties.",
+      "searchNames": [
+        "agreement to sell"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Sale Deed Registration Assistance",
+      "description": "Assist with stamp duty estimate, registration slot and document set.",
+      "searchNames": [
+        "sale deed registration"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Token and Booking Support for New Project",
+      "description": "Support a buyer through project booking, allotment and payment schedule.",
+      "searchNames": [
+        "project booking"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Under Construction Project Advisory",
+      "description": "Advise on builder track record, RERA status and possession timeline.",
+      "searchNames": [
+        "rera project advice"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "RERA Project Verification",
+      "description": "Check a project's RERA registration, promoter details and declared completion.",
+      "searchNames": [
+        "rera check"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Plot and Land Purchase Advisory",
+      "description": "Advise on plot purchase including zoning, access and conversion status.",
+      "searchNames": [
+        "plot purchase"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Agricultural to Non Agricultural Conversion Guidance",
+      "description": "Guide owners on NA conversion process and typical documents.",
+      "searchNames": [
+        "na conversion"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NRI Property Purchase Assistance",
+      "description": "Assist NRI buyers with remote site visits, POA and FEMA-aware purchase steps.",
+      "searchNames": [
+        "nri property"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "NRI Property Sale Assistance",
+      "description": "Assist NRI sellers with listing, POA and repatriation document coordination.",
+      "searchNames": [
+        "nri sale"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Virtual Property Tour",
+      "description": "Live video tour of a listed property for outstation buyers.",
+      "searchNames": [
+        "virtual tour"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Neighbourhood Locality Report",
+      "description": "Short report on schools, commute, water and upcoming infrastructure near a property.",
+      "searchNames": [
+        "locality report"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Comparative Market Analysis",
+      "description": "Compare recent listings and registrations for a subject property.",
+      "searchNames": [
+        "cma report"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Open House Event for Listing",
+      "description": "Host a weekend open house for a resale or rental listing.",
+      "searchNames": [
+        "open house"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 180,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tenant Search for Landlord",
+      "description": "Market a rental, screen enquiries and introduce suitable tenants.",
+      "searchNames": [
+        "find tenant"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997211",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Tenant Placement Service",
+      "description": "Place a tenant including police verification coordination and rent agreement.",
+      "searchNames": [
+        "tenant placement"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997211",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Leave and License Agreement Coordination",
+      "description": "Coordinate 11-month leave and license agreement, stamp and registration where required.",
+      "searchNames": [
+        "rent agreement",
+        "leave and license"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997211",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Police Verification Assistance for Tenant",
+      "description": "Help landlord and tenant complete local police verification.",
+      "searchNames": [
+        "tenant police verification"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997211",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Society Transfer Assistance",
+      "description": "Assist buyer and seller with society transfer forms, NOC and share certificate.",
+      "searchNames": [
+        "society transfer"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Khata or Property Tax Transfer Assistance",
+      "description": "Assist with municipal khata or property tax name transfer after purchase.",
+      "searchNames": [
+        "khata transfer"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Electricity and Water Connection Transfer",
+      "description": "Coordinate utility name transfer after possession.",
+      "searchNames": [
+        "utility transfer"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Possession and Snag Inspection",
+      "description": "Inspect a new flat at possession and list snags for the builder.",
+      "searchNames": [
+        "possession inspection"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Pre Purchase Home Inspection Coordination",
+      "description": "Coordinate a technical inspection of seepage, structure and services.",
+      "searchNames": [
+        "home inspection"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Interior Ready Property Staging Advice",
+      "description": "Advise light staging and repairs that improve resale presentation.",
+      "searchNames": [
+        "home staging"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Property Photography and Listing Shoot",
+      "description": "Photograph a listed property for portals and brochures.",
+      "searchNames": [
+        "property photography"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Drone Shoot for Villa or Plot",
+      "description": "Aerial photos and video of a villa, plot or plotted layout.",
+      "searchNames": [
+        "drone property shoot"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Investment Property Advisory",
+      "description": "Advise on rental yield, appreciation and holding costs for an investment buy.",
+      "searchNames": [
+        "property investment"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Portfolio Review for Multiple Properties",
+      "description": "Review an owner's residential holdings for rent, vacancy and sale timing.",
+      "searchNames": [
+        "property portfolio"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Joint Development Advisory for Landowner",
+      "description": "Advise a landowner on joint development terms with a builder.",
+      "searchNames": [
+        "joint development"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Redevelopment Advisory for Society",
+      "description": "Advise a housing society on redevelopment process and member rights.",
+      "searchNames": [
+        "society redevelopment"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Builder Floor Sale Advisory",
+      "description": "Advise on independent builder-floor purchase including floor rights and parking.",
+      "searchNames": [
+        "builder floor"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "PG and Co Living Placement",
+      "description": "Help a tenant find a paying-guest or co-living bed in a chosen locality.",
+      "searchNames": [
+        "pg accommodation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997211",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Corporate Lease of Staff Housing",
+      "description": "Source and negotiate staff flats for a company.",
+      "searchNames": [
+        "staff housing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 120,
+      "visitLocation": "BOTH",
+      "sacCode": "997211",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Relocation Home Search",
+      "description": "End-to-end home search for a family relocating to a new city.",
+      "searchNames": [
+        "relocation housing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "School Proximity Home Search",
+      "description": "Shortlist homes near preferred schools and coaching centres.",
+      "searchNames": [
+        "home near school"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Senior Friendly Home Search",
+      "description": "Shortlist lift-enabled, low-floor homes suitable for senior residents.",
+      "searchNames": [
+        "senior housing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Vastu Consultation for Property",
+      "description": "Vastu review of a shortlisted flat or plot before token.",
+      "searchNames": [
+        "vastu consultation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Property Document Digitisation",
+      "description": "Scan and organise title, tax and society papers for a client.",
+      "searchNames": [
+        "document digitisation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Online Property Consultation",
+      "description": "Video consultation to discuss budget, localities and next steps.",
+      "searchNames": [
+        "online property advice"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Office Walk-in Property Counselling",
+      "description": "Walk-in counselling at the agency office with inventory presentation.",
+      "searchNames": [
+        "property counselling"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "STORE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Price Negotiation Representation",
+      "description": "Represent buyer or seller in price and payment-term negotiation.",
+      "searchNames": [
+        "price negotiation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Deal Closure and Token Handling",
+      "description": "Coordinate token receipt, receipts and next documentation milestones.",
+      "searchNames": [
+        "token payment"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Handover Coordination on Possession Day",
+      "description": "Coordinate keys, meter readings and inventory on handover day.",
+      "searchNames": [
+        "possession handover"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "HOME",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Resale Marketing Campaign for One Property",
+      "description": "Portal boosts, WhatsApp broadcast and broker network push for one listing.",
+      "searchNames": [
+        "property marketing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Channel Partner Project Briefing",
+      "description": "Briefing on a new project inventory, pricing and brokerage terms.",
+      "searchNames": [
+        "project briefing"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "STORE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Land Record Extract Assistance",
+      "description": "Assist in obtaining 7/12, RTC or equivalent land record extracts.",
+      "searchNames": [
+        "7/12 extract"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Mutation Entry Follow Up",
+      "description": "Follow up mutation of revenue records after a land or plot purchase.",
+      "searchNames": [
+        "mutation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Home Insurance Referral Coordination",
+      "description": "Coordinate home insurance quotes after purchase or for a landlord.",
+      "searchNames": [
+        "home insurance"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Property Tax Assessment Assistance",
+      "description": "Help an owner understand municipal property tax assessment and dues.",
+      "searchNames": [
+        "property tax"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 45,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Second Home Holiday Property Search",
+      "description": "Search villas or apartments in hill, beach or weekend destinations.",
+      "searchNames": [
+        "holiday home"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Auction Property Advisory",
+      "description": "Advise on bank auction notices, EMD and possession risks.",
+      "searchNames": [
+        "bank auction property"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 90,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Builder Buyer Agreement Review Coordination",
+      "description": "Coordinate review of builder-buyer agreement clauses before signing.",
+      "searchNames": [
+        "builder buyer agreement"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Maintenance Deposit and Corpus Guidance",
+      "description": "Explain society maintenance, sinking fund and corpus charges to a buyer.",
+      "searchNames": [
+        "society charges"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "ONLINE",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Parking and Amenity Rights Advisory",
+      "description": "Clarify allotted parking, clubhouse and terrace rights in a project.",
+      "searchNames": [
+        "parking rights"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 30,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    },
+    {
+      "name": "Exit Advisory for Under Construction Booking",
+      "description": "Advise on cancellation, transfer or resale of an under-construction booking.",
+      "searchNames": [
+        "booking cancellation"
+      ],
+      "categories": [
+        "Property Services"
+      ],
+      "brands": [],
+      "durationMinutes": 60,
+      "visitLocation": "BOTH",
+      "sacCode": "997222",
+      "amount": null,
+      "mrp": null,
+      "minCost": null,
+      "source": "gathered",
+      "sourceId": null,
+      "sourceBusinessId": null
+    }
+  ],
+  "packages": []
+}

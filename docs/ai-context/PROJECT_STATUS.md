@@ -2,8 +2,9 @@
 
 ## Current checkpoint · 2026-12-30
 
-- Revisions: root `main` `bd7c1c0`, backend `f67685f` on `dec26-dev`, dashboard `5e48af8` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
-- Schema: Flyway V1 through V74. The local `clapp` database is at V74.
+- Revisions: root `main` `d157ee6`, backend `801a75d` on `dec26-dev`, dashboard `781be70` on `2026-08-09-8tt0`. Application source is committed locally and not pushed. Backend logs, uploaded prescription check files and dashboard pricing preview files are left out of commits.
+- Schema: Flyway V1 through V75. The local `clapp` database is at V75.
+- Account emails: account created, invite, password reset, account activate or deactivate, and staff-access emails are sent. An invite login must set a new password before other access. [Testing](TESTING.md#latest-account-email-checks)
 - Header width: customer shop and signed-in dashboard bodies stay within the header width. [Testing](TESTING.md#latest-header-width-checks)
 - Dark theme tiles: dashboard, permission, Express Saloons and customer catalog tiles use `#1b24219e`. Search fields and dialogs stay solid. [Testing](TESTING.md#latest-dark-theme-tile-checks)
 - Permission pages: `/user-role-permissions` and `/privileges` show readable role names, permission titles and allowed counts. User Role Permissions stays preview-only. [Testing](TESTING.md#latest-permission-page-checks)

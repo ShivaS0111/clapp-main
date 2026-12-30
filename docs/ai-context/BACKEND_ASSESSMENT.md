@@ -1,5 +1,11 @@
 # Backend assessment
 
+## Later changes · 2026-12-30
+
+Committed through backend `801a75d`. Local schema is V75.
+
+- **Account emails and first-login password change.** V75 adds `user.must_change_password`. Account created, invite, password-reset, account status and staff-access emails go through `AccountMailService`. An invite login can change the password, refresh or log out, and other APIs return 403 until the flag is cleared. Local mail stays in log mode. [Testing](TESTING.md#latest-account-email-checks)
+
 ## Later changes · 2026-12-29
 
 Committed through backend `794a4e5`. Local schema is V70.
@@ -153,7 +159,7 @@ The scope resolver checks the selected store's owning business, denies mismatche
 
 Employee and membership writes check role delegation for explicit assignments and when retained roles are carried into a different business or reactivated. Platform admins can grant membership ownership. Scoped actors need an active owner membership in the destination business and can grant staff roles whose permissions they hold there. The membership API rejects platform administrator grants. Existing account roles and role definitions were preserved. [Delegation check](../../ClappN/src/main/java/biz/craftline/server/config/security/MembershipRoleDelegation.java)
 
-Email provisioning checks store and business access, store ownership, destination-business `user.create` and any requested role before account lookup or creation. Account, membership and profile writes share a transaction, and the new-account invite is sent after commit. Mail delivery is still best effort. Verify HTTP authorization, database rollback and mail behavior in the isolated environment. [Employee controller](../../ClappN/src/main/java/biz/craftline/server/feature/employeemanagement/api/controller/EmployeeController.java) · [Testing](TESTING.md)
+Email provisioning checks store and business access, store ownership, destination-business `user.create` and any requested role before account lookup or creation. Account, membership and profile writes share a transaction, and the new-account invite is sent after commit. A live local invite, first-login password change and staff-access emails were checked in log mail. Mail delivery is still best effort. Isolated rollback verification remains open. [Employee controller](../../ClappN/src/main/java/biz/craftline/server/feature/employeemanagement/api/controller/EmployeeController.java) · [Testing](TESTING.md)
 
 The cash-first alignment removed `STORE_MANAGER` grants that sat outside `BUSINESS_OWNER` and added `inventory.audit` to the owner. A consistency test now requires owner grants to cover business admin, business manager, store owner, store admin, store manager and cashier. Live owner assignment of those roles was not re-run in this pass. [Role seed catalog](../../ClappN/src/main/java/biz/craftline/server/config/RbacSeedData.java) · [Testing](TESTING.md#cash-first-role-grant-alignment)
 

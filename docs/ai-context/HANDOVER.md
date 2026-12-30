@@ -1,6 +1,18 @@
 # Handover
 
+## In progress · 2026-12-30
+
+Draft master catalogs for all 129 live business types are in `docs/master-catalog/`. They reuse the live Kavya Ladies Corner products and boutique services, the Express Saloons salon services, and the Hair Care Combo package. Gathered products and services fill each type to at least 60 items. `validate.py` passed on 129 type files. Nothing was imported into MySQL. Review is still open. Do not push.
+
 ## Current checkpoint · 2026-12-30
+
+Root `d157ee6`, backend `801a75d` and dashboard `781be70`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite.
+
+Account created, invite, password-reset, account activate or deactivate, and staff-access emails are sent in local log mail. Register of a throwaway account logged the account-created email. A new Express Saloons cashier received an invite, and first login required a new password before other access. User management, employee management and store Personnel on `/store/51` sent reset emails. Completing a reset signed the throwaway account back in with the new password. Disable and enable sent the account status emails. Employee deactivate and activate sent the staff-access emails. The throwaway cashier was left inactive. Kavya staff were not changed. A new business-owner account email was not created in this live pass. Dark theme was left on `/store/51`.
+
+See [account email checks](TESTING.md#latest-account-email-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-30
 
 Root `bd7c1c0`, backend `f67685f` and dashboard `5e48af8`. Local `clapp` is at V74. Backend 9090 is UP. Dashboard 5173 is serving Vite.
 

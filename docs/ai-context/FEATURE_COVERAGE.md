@@ -2,6 +2,10 @@
 
 Current completed, partial, pending and deferred status for each feature is in [FEATURE_ANNEXURE.md](FEATURE_ANNEXURE.md). Update that annexure whenever a feature is completed.
 
+### Account emails and password recovery
+
+Register, admin user create and a new business-owner account send an account-created email. A new employee account receives an invite with a temporary password and must set a new password on first login. Login, `/forgot-password` and `/reset-password` complete a reset. User management, employee management and store Personnel can send a reset email. User enable or disable and employee activate or deactivate send status emails. [Testing](TESTING.md#latest-account-email-checks)
+
 ### Header width
 
 Customer shop and signed-in dashboard bodies stay within the header width. [Testing](TESTING.md#latest-header-width-checks)
@@ -362,16 +366,16 @@ Same clean application revisions as the preceding workflow checkpoints. Acceptan
 
 Same clean application revisions as the preceding checkpoints. Acceptance checks are proposed pending authorization and session policy.
 
-- **IAM-001 · Maintain scoped user accounts — partially implemented.** Account listing and deletion have matching frontend and backend routes. The status action sends a field the backend update DTO does not accept. Acceptance: authorized actions persist the intended enabled state and verify it on reload. Target visibility and authority to change a global account must match approved policy. [User administration trace](API_UI_MAPPING.md#iam-001--maintain-scoped-user-accounts)
+- **IAM-001 · Maintain scoped user accounts — implemented.** Account listing, deletion, enable and disable have matching frontend and backend routes. User management sends `enabled` when the status changes, and the throwaway disable and enable checks persisted. Acceptance: authorized actions persist the intended enabled state and verify it on reload. Target visibility and authority to change a global account must match approved policy. [User administration trace](API_UI_MAPPING.md#iam-001--maintain-scoped-user-accounts)
 - **IAM-002 · Edit shared role permissions — implemented but unverified.** The privileges screen uses the backend role permission routes. Acceptance: authorized changes persist, are visible on reload and are reflected in the affected user's server-resolved context. Scope, revocation timing and multi-tenant effects remain unverified. [Shared privileges trace](API_UI_MAPPING.md#iam-002--edit-shared-role-permissions)
 - **IAM-003 · Assign user roles and individual permissions — partially implemented.** `/user-role-permissions` now previews the staff role from the employee directory and does not save role or permission changes. The backend supports a separate role assignment route, and individual allow/deny evaluation is present. An active override-writing endpoint was not identified in the reviewed controllers. Acceptance: use the approved role/override contracts with explicit delegation rules and show success only after persisted access is verified. [User role trace](API_UI_MAPPING.md#iam-003--assign-user-roles-and-individual-permissions)
-- **IAM-004 · Change or recover credentials and end sessions — partially implemented.** Profile password change and administrative recovery initiation are wired. No active self-service reset completion screen was found. Acceptance: supported recovery can be completed by the intended user, with old sessions invalidated according to policy and safe feedback throughout. [Account lifecycle trace](API_UI_MAPPING.md#iam-004--change-or-recover-credentials-and-end-sessions)
+- **IAM-004 · Change or recover credentials and end sessions — implemented.** Profile password change, public forgot-password, `/reset-password`, first-login password change, and admin, business and store reset triggers are wired. Completing a reset or first-login change signs the user out so they sign in with the new password. [Account lifecycle trace](API_UI_MAPPING.md#iam-004--change-or-recover-credentials-and-end-sessions)
 
 ## Coverage reconciliation
 
 The map contains 21 source-mapped capabilities across POS, onboarding, catalog, stock, promotions, customers, bookings and account administration. This is an inventory count. Approved MVP scope has not established a denominator for completion percentages. No capability has verified end-to-end status.
 
-Standalone delivery, virtual-product and payment-info CRUD are administrator surfaces; a dedicated cashier screen is inapplicable to the mapped POS workflow. The component showcase is internal. Active bulk catalog assignment UI and generic linked-address UI remain unknown. Individual override writes and self-service reset completion are missing from the active paths reviewed. Booking scheduling rules remain incomplete in the backend. Runtime verification is blocked for provider and database scenarios until safe environments and test data are confirmed. Reports and legacy offers are outside the active route set, with MVP scope unknown. [Backend assessment](BACKEND_ASSESSMENT.md) · [Frontend assessment](FRONTEND_ASSESSMENT.md)
+Standalone delivery, virtual-product and payment-info CRUD are administrator surfaces; a dedicated cashier screen is inapplicable to the mapped POS workflow. The component showcase is internal. Active bulk catalog assignment UI and generic linked-address UI remain unknown. Individual override writes remain missing from the active paths reviewed. Self-service reset completion is now on `/reset-password`. Booking scheduling rules remain incomplete in the backend. Runtime verification is blocked for provider and database scenarios until safe environments and test data are confirmed. Reports and legacy offers are outside the active route set, with MVP scope unknown. [Backend assessment](BACKEND_ASSESSMENT.md) · [Frontend assessment](FRONTEND_ASSESSMENT.md)
 
 ## Customer membership history
 

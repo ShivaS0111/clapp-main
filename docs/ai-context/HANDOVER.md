@@ -6,7 +6,7 @@ Draft master catalogs for all 129 live business types are in `docs/master-catalo
 
 ## Current checkpoint · 2026-12-30
 
-Root `629a505`, backend `112bd79`, dashboard `781be70` and public site `e9cc289`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Public site 5174 is serving Vite.
+Root `3b950db`, backend `112bd79`, dashboard `781be70` and public site `e9cc289`. Local `clapp` is at V75. Backend 9090 is UP. Dashboard 5173 is serving Vite. Public site 5174 is serving Vite.
 
 The public Clapp site is a separate website on port 5174. Home, features, pricing, guides, promotions, social and create-account loaded. Pricing showed Launch as Open now and Studio and Multi-store as Talk to us. Share links used the page URL. `/social` said the official Facebook, Instagram and YouTube page links are not added yet. Create account created Site Reset Studio, reset the form, and logged the account-created email. A second signup with the same email was rejected. The new owner signed in as Business owner with no stores yet. Site Check Studio from the earlier signup remained. Official social URLs were not added. Inbox delivery was not attempted.
 

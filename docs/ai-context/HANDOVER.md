@@ -1,10 +1,26 @@
 # Handover
 
+## Current checkpoint · 2026-12-31
+
+Root `d9c989e`, backend `38de8b1`, dashboard `7ff0040`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is PostgreSQL 16 at Flyway V3, listening on 5432. `start-postgres.ps1` at the workspace root starts the portable server under `ClappN/.local-private` when it is not already running, and leaves it alone when database `clapp` already answers. Backend 9090 was not started in this pass.
+
 ## In progress · 2026-12-30
 
 Draft master catalogs for all 129 live business types are in `docs/master-catalog/`. They reuse the earlier Kavya Ladies Corner products and boutique services, the Express Saloons salon services, and the Hair Care Combo package. Gathered products and services fill each type to at least 60 items. `validate.py` passed on 129 type files. Nothing was imported into the fresh PostgreSQL database. Review is still open. Do not push.
 
 ## Current checkpoint · 2026-12-30
+
+Root `d9c989e`, backend `38de8b1`, dashboard `7ff0040`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is PostgreSQL at Flyway V3. Backend 9090 is UP. Dashboard 5173 is serving Vite.
+
+Kavya Ladies Corner now has store **Kavya** with 77 boutique products, 6 boutique services, 78 lots and Hair Care Combo at ₹220. Express Saloons has **Express Saloon @ Hitech City** and **Express Saloon @ Banjara Hills**, each with the 54 live salon services. Kavya owner POS sold Hair Rubber Bands for ₹25 cash on orders `#1` and `#2`, both Completed. Kavya booking `#1` is Alterations for 2026-12-31 10:00. Express bookings `#2` and `#3` are Haircut at ₹200. Express POS stays off because those stores offer services only. Haircut can be booked on both branches. Acne treatment facial is priced at ₹300 on Banjara Hills only. The other Express services still need selling prices, minimum cost and MRP before they can be booked. Ladies' Accessories has a catalog amount and no restored lot. The Express owner session was left on `/bookings` for Banjara Hills. See [store and catalog checks](TESTING.md#latest-kavya-and-express-saloons-store-catalog-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-30
+
+Root `d9c989e`, backend `38de8b1`, dashboard `7ff0040`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is PostgreSQL at Flyway V3. Backend 9090 is UP. Dashboard 5173 is serving Vite.
+
+Public signup created **Kavya Ladies Corner** for `kavya@clapp.com` and **Express Saloons** for `shishira@clapp.com`. Both owners signed in as `BUSINESS_OWNER` with no stores yet. System Admin `/businesses` listed both businesses as Active, each with 1 employee and 0 stores. Stores, catalog, lots and a POS sale are still open. Local account-created mail was logged. See [business signup checks](TESTING.md#latest-kavya-and-express-saloons-signup-checks) and [NEXT_PLAN.md](NEXT_PLAN.md).
+
+## Previous checkpoint · 2026-12-30
 
 Root `da48bc8`, backend `9660cc3`, dashboard `54f0688`, design 1 `fb065a2`, design 2 `e9ab167` and website 3 `9cc7906`. Local `clapp` is PostgreSQL at Flyway V3. Backend 9090 is UP. Dashboard 5173 is serving Vite. Design 1 5174, design 2 5176 and website 3 5177 are serving Vite.
 
